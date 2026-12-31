@@ -1,0 +1,13 @@
+GIMP Palette
+Name: Qom trees, gold
+Columns: 9
+# CC0, free for any use
+ 42  24   6	outline
+207 160  64	field
+ 74  90  40	second ground
+255 244 214	first motif colour
+184  50  64	second motif colour
+230 118  74	third motif colour
+ 76 112  52	stems and leaves
+122 138  48	second leaf
+255 248 224	highlights

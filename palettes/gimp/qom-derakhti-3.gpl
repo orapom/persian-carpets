@@ -1,0 +1,13 @@
+GIMP Palette
+Name: Qom trees, purple
+Columns: 9
+# CC0, free for any use
+ 20   8  32	outline
+ 90  42 116	field
+ 44  16  64	second ground
+244 228 212	first motif colour
+224 138 168	second motif colour
+232 180  92	third motif colour
+164 184 120	stems and leaves
+108 156 134	second leaf
+250 240 224	highlights

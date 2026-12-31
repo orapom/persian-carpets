@@ -1,0 +1,13 @@
+GIMP Palette
+Name: Vist hooked hexagons, red
+Columns: 9
+# CC0, free for any use
+ 20  16  30	outline
+217  74  50	field
+ 31  30  66	second ground
+232 220 200	first motif colour
+217  74  50	second motif colour
+ 47 109 148	third motif colour
+110 138  94	stems and leaves
+199 154  69	second leaf
+239 229 208	highlights

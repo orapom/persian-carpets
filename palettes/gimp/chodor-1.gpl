@@ -1,0 +1,13 @@
+GIMP Palette
+Name: Chodor, purple-brown, purple
+Columns: 9
+# CC0, free for any use
+ 30  20  25	outline
+ 90  64  68	field
+ 28  36  64	second ground
+235 221 180	first motif colour
+196  87  58	second motif colour
+ 44  74 134	third motif colour
+168  80  58	stems and leaves
+ 75  42  51	second leaf
+240 229 198	highlights

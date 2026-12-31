@@ -1,0 +1,13 @@
+GIMP Palette
+Name: Arab Khamseh, dark on dark, navy
+Columns: 9
+# CC0, free for any use
+ 13  12  20	outline
+ 27  33  54	field
+ 36  26  34	second ground
+176 138  84	first motif colour
+142  31  38	second motif colour
+ 62  88 120	third motif colour
+ 60  90  76	stems and leaves
+ 90  58  44	second leaf
+230 220 200	highlights

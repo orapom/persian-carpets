@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://orapom.github.io/persian-carpets/sitemap.xml

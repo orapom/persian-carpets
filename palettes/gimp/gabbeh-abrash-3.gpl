@@ -1,0 +1,13 @@
+GIMP Palette
+Name: Gabbeh, red on navy
+Columns: 9
+# CC0, free for any use
+ 20  26  48	outline
+ 35  49  90	field
+ 20  31  64	second ground
+230 218 193	first motif colour
+185  52  46	second motif colour
+216 163  63	third motif colour
+107 125  79	stems and leaves
+127 163 184	second leaf
+242 232 210	highlights

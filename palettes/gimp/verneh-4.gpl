@@ -1,0 +1,13 @@
+GIMP Palette
+Name: Varni with birds and beasts, navy
+Columns: 9
+# CC0, free for any use
+ 16  16  30	outline
+ 34  42  70	field
+ 20  24  44	second ground
+160  40  51	first motif colour
+201 123  46	second motif colour
+216 153 154	third motif colour
+ 94 127  85	stems and leaves
+127 160 184	second leaf
+237 230 218	highlights

@@ -1,0 +1,13 @@
+GIMP Palette
+Name: Qaradagh star and lozenge, navy
+Columns: 9
+# CC0, free for any use
+ 14  18  38	outline
+ 34  52  96	field
+122  42  37	second ground
+178  58  46	first motif colour
+217 164  58	second motif colour
+143 182 200	third motif colour
+ 94 133 113	stems and leaves
+122  74  52	second leaf
+236 227 206	highlights

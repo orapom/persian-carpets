@@ -1,0 +1,13 @@
+GIMP Palette
+Name: Kerman millefleur, navy
+Columns: 9
+# CC0, free for any use
+ 10  13  30	outline
+ 30  44  88	field
+124  32  56	second ground
+240 213 176	first motif colour
+197  69  92	second motif colour
+127 178 196	third motif colour
+169 165 106	stems and leaves
+ 95 154 128	second leaf
+251 240 220	highlights

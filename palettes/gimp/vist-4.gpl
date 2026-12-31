@@ -1,0 +1,13 @@
+GIMP Palette
+Name: Vist hooked hexagons, vermilion
+Columns: 9
+# CC0, free for any use
+ 14  18  32	outline
+ 47 109 148	field
+ 28  27  58	second ground
+232 220 200	first motif colour
+208  67  47	second motif colour
+ 47 109 148	third motif colour
+126 154 110	stems and leaves
+201 160  74	second leaf
+239 229 208	highlights

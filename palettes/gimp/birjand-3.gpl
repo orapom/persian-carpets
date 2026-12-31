@@ -1,0 +1,13 @@
+GIMP Palette
+Name: Birjand sun and tiles, tiled
+Columns: 9
+# CC0, free for any use
+ 30  22  32	outline
+142  38  48	field
+ 38  48  79	second ground
+230 217 189	first motif colour
+154  47  53	second motif colour
+125 156 176	third motif colour
+ 94 116  80	stems and leaves
+ 70  96  72	second leaf
+240 230 206	highlights

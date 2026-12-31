@@ -1,0 +1,13 @@
+GIMP Palette
+Name: Saryk guls, brick
+Columns: 9
+# CC0, free for any use
+ 25  12  13	outline
+124  42  32	field
+ 34  40  74	second ground
+234 223 198	first motif colour
+169  58  56	second motif colour
+110  58 106	third motif colour
+166  90  56	stems and leaves
+ 51  32  27	second leaf
+243 235 214	highlights
