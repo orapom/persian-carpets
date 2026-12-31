@@ -1344,7 +1344,7 @@ export function* carpet(design, o = {}) {
     g.globalCompositeOperation = 'destination-in';
     g.drawImage(shape, 0, 0);
     g.restore();
-    if (design.edge) { K = k; g.save(); yield* design.edge(g, W, H, p, at); g.restore(); }      // fringes, cords and ends, thread by thread, without the pile
+    if (design.edge) { K = k; g.save(); g.setTransform(k, 0, 0, k, 0, 0); yield* design.edge(g, W, H, p, at); g.restore(); }      // fringes, cords and ends, thread by thread, without the pile
   }
   return c;
 }
