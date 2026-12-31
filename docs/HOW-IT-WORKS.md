@@ -46,7 +46,9 @@ python3 tools/check.py                               # everything; must be clean
 
 - The page shows no pictures. Every carpet on it is woven in the browser by `page/draw.js`, with the same designs, at the size it is seen. Until it is ready one sees the colour of its ground. Only a browser that cannot weave gets the pictures.
 - The list shows near pieces. The switch “Whole carpets” shows whole ones; it is off at first.
-- An opened carpet is always shown whole. It can be zoomed until its pixels would show, and no further.
+- An opened carpet is always shown whole. It can be zoomed until single strands of wool are seen: `page/near.js` draws them on the graphics card. Without one, zooming ends where the pixels would show.
+- Carpets lie on their side, unless their figures would lie too: those in `STAND` in `page/page.js`, and all that follow a real carpet, stand upright.
+- With whole carpets on, each row is as high as it must be for its carpets, whatever their proportions, to fill it.
 - A download is woven at that moment too, in the size and format the reader picks. Beside it is a link to the code of that carpet.
 - The head of a page is a carpet spread under the words, on phones too: soft beneath them, clear below.
 - Language, day or night and the switch are remembered on the device.

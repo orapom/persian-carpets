@@ -32,6 +32,7 @@ Border first, then the outline of the field and the large figures, then the smal
 - `src/knots.js`: tools for drawing knot by knot. New ones may be added; those that are there do not change.
 - The design's file in `src/designs/` takes it in with one line, `add(designs, 'ID', N, …)`.
 - `src/compose.js`, table `real`: its plan (`bare`: the drawing has its own true edge) and `ratio`, length to width with the fringes. `carpets.json` names the same `ratio` with the variant.
+- The page stands these carpets upright, as they hang in the photograph, so `draw` and `edge` must work for a sheet higher than wide as well as for one that lies. From very near, a knot keeps its edge: enlarge a small sheet of knots without smoothing once a knot is wider than about six pixels.
 - `python3 tools/draw.py --id ID-N --size 1440` for a trial; the height follows from the ratio.
 
 The new carpet is a further variant; the older one stays beside it.
