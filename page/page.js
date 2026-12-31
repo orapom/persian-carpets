@@ -324,7 +324,7 @@ function chrome(){root.lang=L;root.dir=L=='fa'?'rtl':'ltr';root.dataset.theme=da
  $('#foot').innerHTML=`${w('foot')} <a class="u" href="${CODE}/issues" target="_blank" rel="noopener">${w('tell')}</a><nav class="ft" aria-label="${w('gNav')}">${ways.map(([h,k])=>`<a class="u" href="#/carpets${h}">${w(k)}</a>`).join('')}${out.replace('<a','<a class="u"')}</nav>`}
 let bandH=0,drawn=false,gAt='',gY=['',0];const over=()=>$('#head').classList.toggle('solid',scrollY>bandH-70);
 function render(keep){letGo($('#main'));blind();shownR=[];chrome();const m=$('#main'),t=titleOf();m.innerHTML=view();document.title=(t?t+(L=='fa'?'، ':' – '):'')+w('brand');
- bandH=m.firstElementChild.offsetHeight;if(!keep){scrollTo(0,0);if(drawn){const f=m.querySelector('h1');f.focus({preventScroll:true})}}drawn=true;
+ bandH=m.firstElementChild.offsetHeight;document.fonts?.ready.then(()=>{const b=$('#main').firstElementChild;if(b&&b.offsetHeight!=bandH){bandH=b.offsetHeight;hang();over()}});if(!keep){scrollTo(0,0);if(drawn){const f=m.querySelector('h1');f.focus({preventScroll:true})}}drawn=true;
  over();hang();if(big.open){big._go=1;big.close()}watchWall();hideNote();namesOn();
  // back in the gallery one stands where one left it; a word asked for comes to the middle
  const h=here(),was=gAt;gAt=location.hash;if(!keep&&!h.b&&was!=gAt&&gY[0]==gAt&&gY[1]>200)scrollTo(0,gY[1]);
