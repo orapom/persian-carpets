@@ -1,0 +1,13 @@
+GIMP Palette
+Name: Heriz, dark blue
+Columns: 9
+# CC0, free for any use
+ 16  21  42	outline
+ 31  43  77	field
+ 30  36  64	second ground
+232 220 192	first motif colour
+ 30  36  64	second motif colour
+181 138  69	third motif colour
+ 95 127  92	stems and leaves
+ 79 127 149	second leaf
+233 224 203	highlights

@@ -1,0 +1,13 @@
+GIMP Palette
+Name: Mud, fine and quiet, tiled
+Columns: 9
+# CC0, free for any use
+ 28  20  32	outline
+138  31  42	field
+ 31  35  64	second ground
+231 222 200	first motif colour
+168  48  56	second motif colour
+127 156 184	third motif colour
+ 94 120  72	stems and leaves
+ 72 104  78	second leaf
+242 235 218	highlights

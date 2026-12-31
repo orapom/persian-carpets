@@ -1,0 +1,81 @@
+{
+ "regions": {
+  "azerbaijan": {"en": "Azerbaijan, Ardabil and Zanjan", "fa": "آذربایجان، اردبیل و زنجان"},
+  "kurdistan": {"en": "Kurdistan and Kermanshah", "fa": "کردستان و کرمانشاه"},
+  "hamadan": {"en": "Hamadan and Malayer", "fa": "همدان و ملایر"},
+  "markazi": {"en": "Arak, Farahan and Sarouk", "fa": "اراک، فراهان و ساروق"},
+  "central": {"en": "Kashan, Qom and Tehran", "fa": "کاشان، قم و تهران"},
+  "isfahan": {"en": "Isfahan and Nain", "fa": "اصفهان و نائین"},
+  "chaharmahal": {"en": "Chaharmahal and Bakhtiari", "fa": "چهارمحال و بختیاری"},
+  "yazd-kerman": {"en": "Yazd and Kerman", "fa": "یزد و کرمان"},
+  "fars": {"en": "Fars", "fa": "فارس"},
+  "lorestan-khuzestan": {"en": "Lorestan and Khuzestan", "fa": "لرستان و خوزستان"},
+  "khorasan": {"en": "Khorasan", "fa": "خراسان"},
+  "turkmen": {"en": "Turkmen lands", "fa": "سرزمین‌های ترکمن"},
+  "baluch": {"en": "Baluch lands and Sistan", "fa": "بلوچ و سیستان"},
+  "afghanistan": {"en": "Afghanistan", "fa": "افغانستان"},
+  "caucasus": {"en": "The Caucasus", "fa": "قفقاز"},
+  "historic": {"en": "Historic and court carpets", "fa": "قالی‌های تاریخی و درباری"},
+  "many": {"en": "Found in many places", "fa": "در جاهای بسیار"}
+ },
+ "kinds": {
+  "city": {"en": "City", "fa": "شهری"},
+  "town": {"en": "Town", "fa": "شهر کوچک"},
+  "village": {"en": "Village", "fa": "روستایی"},
+  "tribal": {"en": "Tribal", "fa": "ایلی"},
+  "flatweave": {"en": "Flat weave", "fa": "تخت‌بافت"},
+  "court": {"en": "Court and classical", "fa": "درباری و کهن"},
+  "design": {"en": "Design family", "fa": "خانوادهٔ طرح"}
+ },
+ "periods": [
+  {"id": "early", "from": -600, "to": 1500, "en": "Before 1500", "fa": "پیش از ۱۵۰۰ میلادی"},
+  {"id": "safavid", "from": 1501, "to": 1722, "en": "1501–1722, Safavid", "fa": "۱۵۰۱ تا ۱۷۲۲، صفوی"},
+  {"id": "zand", "from": 1723, "to": 1850, "en": "1723–1850", "fa": "۱۷۲۳ تا ۱۸۵۰"},
+  {"id": "qajar", "from": 1851, "to": 1925, "en": "1851–1925, late Qajar", "fa": "۱۸۵۱ تا ۱۹۲۵، اواخر قاجار"},
+  {"id": "modern", "from": 1926, "to": 1999, "en": "1926–1999", "fa": "۱۹۲۶ تا ۱۹۹۹"},
+  {"id": "today", "from": 2000, "to": 9999, "en": "Still woven", "fa": "هنوز بافته می‌شود"}
+ ],
+ "colours": {
+  "red": {"hex": "#9c2a2a", "en": "Red", "fa": "سرخ", "tones": ["red", "crimson", "wine red", "brick", "raspberry"]},
+  "rose": {"hex": "#d08080", "en": "Rose and pink", "fa": "گلی و صورتی", "tones": ["rose", "pink", "salmon", "coral", "magenta"]},
+  "orange": {"hex": "#bf6a35", "en": "Orange and copper", "fa": "نارنجی و مسی", "tones": ["orange", "copper", "apricot", "amber"]},
+  "yellow": {"hex": "#cf9f3c", "en": "Yellow and gold", "fa": "زرد و طلایی", "tones": ["gold", "saffron", "yellow", "lemon", "sand"]},
+  "green": {"hex": "#5a8557", "en": "Green", "fa": "سبز", "tones": ["green", "pistachio", "olive", "mint"]},
+  "turquoise": {"hex": "#2f9297", "en": "Turquoise", "fa": "فیروزه‌ای", "tones": ["turquoise", "teal"]},
+  "blue": {"hex": "#2b4a85", "en": "Blue and navy", "fa": "آبی و سرمه‌ای", "tones": ["blue", "navy", "cobalt", "indigo"]},
+  "purple": {"hex": "#694480", "en": "Purple", "fa": "بنفش", "tones": ["purple", "lilac", "lavender", "plum"]},
+  "brown": {"hex": "#75523a", "en": "Brown and camel", "fa": "قهوه‌ای و شتری", "tones": ["brown"]},
+  "ivory": {"hex": "#ece2cc", "en": "Ivory and white", "fa": "عاجی و سفید", "tones": ["ivory", "beige", "white", "silver"]},
+  "black": {"hex": "#2a2625", "en": "Black and grey", "fa": "سیاه و خاکستری", "tones": ["black", "grey"]}
+ },
+ "tones": {
+  "crimson": "قرمز", "wine red": "شرابی", "salmon": "گلی‌نارنجی"
+ },
+ "structures": {
+  "medallion": "medallion", "medallion and corners": "medallion-corners", "all-over": "allover", "lattice": "repeat", "repeat in rows": "repeat",
+  "compartments": "compartment", "medallions in a row": "multi-medallion", "garden plan": "garden", "prayer niches": "prayer", "stripes": "stripes",
+  "directional": "directional", "scene": "pictorial", "radiating from the centre": "medallion"
+ },
+ "confidence": {
+  "high": {"en": "high: good sources agree", "fa": "زیاد: منابع خوب با هم می‌خوانند",
+   "long": {"en": "Good sources agree on this type.", "fa": "منابع خوب دربارهٔ این گونه با هم می‌خوانند."}},
+  "medium": {"en": "medium: the main points are sourced, details may be uncertain", "fa": "متوسط: اصل مطلب منبع دارد، ولی شاید جزئیات قطعی نباشد",
+   "long": {"en": "The main points are well sourced; some details are uncertain.", "fa": "اصل مطلب منبع خوبی دارد، ولی برخی جزئیات قطعی نیست."}},
+  "low": {"en": "low: few sources, or they disagree", "fa": "کم: منابع اندک‌اند یا با هم نمی‌خوانند",
+   "long": {"en": "The sources on this type are few or disagree, so take the details as a first guide.", "fa": "منابع این گونه اندک‌اند یا با هم نمی‌خوانند؛ جزئیات را راهنمایی نخستین بدانید."}}
+ },
+ "checked": {
+  "en": "The texts were gathered from the listed sources and have not been reviewed by a specialist; corrections are welcome.",
+  "fa": "متن‌ها از منابع نام‌برده گرد آمده و کارشناسی آن‌ها را بازبینی نکرده است؛ از هر اصلاحی استقبال می‌کنیم."
+ },
+ "after": {
+  "follows": {"en": "Drawn after the carpet on this page", "fa": "کشیده‌شده از روی قالیِ این صفحه"},
+  "own": {"en": "Varies the type from its documented motifs and follows no single carpet", "fa": "بر پایهٔ نقش‌های ثبت‌شدهٔ این گونه کشیده شده و از روی قالی معینی نیست"}
+ },
+ "knots": {
+  "symmetric": {"en": "symmetric", "fa": "متقارن (ترکی)"},
+  "asymmetric": {"en": "asymmetric", "fa": "نامتقارن (فارسی)"},
+  "both": {"en": "symmetric and asymmetric", "fa": "هر دو گره"},
+  "flatweave": {"en": "none, a flat weave", "fa": "بی‌گره، تخت‌بافت"}
+ }
+}

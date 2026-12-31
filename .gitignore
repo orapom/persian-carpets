@@ -1,0 +1,6 @@
+.cache/
+out/
+__pycache__/
+*.part
+*.tmp
+.DS_Store

@@ -1,0 +1,21 @@
+{
+  "name": "persian-carpets",
+  "version": "2.0.0",
+  "description": "A gallery of Persian carpets and their neighbours to learn from, and the code that draws them on a canvas. No dependencies.",
+  "license": "CC0-1.0",
+  "type": "module",
+  "homepage": "https://orapom.github.io/persian-carpets/",
+  "repository": "github:orapom/persian-carpets",
+  "exports": {
+    ".": "./src/loom.js",
+    "./compose": "./src/compose.js",
+    "./designs/*": "./src/designs/*.js",
+    "./carpets.json": "./carpets.json",
+    "./types.json": "./types.json",
+    "./glossary.json": "./glossary.json",
+    "./palettes.json": "./palettes/palettes.json",
+    "./palettes.css": "./palettes/carpets.css"
+  },
+  "files": ["src", "palettes", "carpets.json", "types.json", "glossary.json"],
+  "keywords": ["carpet", "rug", "persian", "afghan", "pattern", "canvas", "generative", "palette", "encyclopedia"]
+}

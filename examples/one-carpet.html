@@ -1,0 +1,23 @@
+<!doctype html>
+<!-- One carpet, drawn in your page. Copy it, change it, use it for anything: CC0, no credit needed. -->
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One carpet</title>
+<style>
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #d9cdbd; }
+  canvas { width: min(92vw, 1100px); height: auto; box-shadow: 0 18px 50px #0005; }
+</style>
+<body>
+<script type="module">
+  import { now } from 'https://orapom.github.io/persian-carpets/src/loom.js';
+  import { plan } from 'https://orapom.github.io/persian-carpets/src/compose.js';
+  import designs from 'https://orapom.github.io/persian-carpets/src/designs/tribal.js';
+
+  const id = 'heris-leaves';   // a design of the file above; all ids are in carpets.json, with the file under "school"
+  const v = 0;                 // its variant, 0 to 3
+  const carpet = now(designs[id], { ...plan(id, 'tribal', v), v, width: 1800, height: 1200 });
+  document.body.append(carpet);
+</script>
+</body>
+</html>

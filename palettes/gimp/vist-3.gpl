@@ -1,0 +1,13 @@
+GIMP Palette
+Name: Vist hooked hexagons, scarlet
+Columns: 9
+# CC0, free for any use
+ 20  12  26	outline
+210  38  43	field
+ 28  35  80	second ground
+232 220 200	first motif colour
+210  38  43	second motif colour
+ 47 109 148	third motif colour
+110 138  94	stems and leaves
+201 151  63	second leaf
+240 228 206	highlights

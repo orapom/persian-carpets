@@ -1,0 +1,13 @@
+# Carpets with empty places that belong to them; tools/qa.py does not flag these. Each was looked at whole.
+quchan-stars-3    # plain dark band inside the star
+vist-3            # the plain red outer band of the runner it follows
+vist-4            # plain red ground, a mark of the type
+enjelas-2         # plain dark blue inside the medallion
+arab-khamseh-2    # plain hearts of the diamonds
+luri-fars-3       # quiet dark ground, a mark of the type
+lion-gabbeh-2     # one lion on a plain blue ground
+takab-afshar-2    # plain dark blue fields in the border
+mazlaghan-1       # plain red ground round the medallion
+kurdistan-old-2   # plain dark blue in the border
+sauj-bulagh-4     # plain red ground round the wheel
+heriz-2           # plain black ring of the medallion, round its ivory tendrils

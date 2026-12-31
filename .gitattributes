@@ -1,0 +1,11 @@
+* text=auto eol=lf
+*.webp binary
+*.jpg binary
+*.png binary
+*.woff2 binary
+page/data/** linguist-generated
+types/*.md linguist-generated
+palettes/** linguist-generated
+GALLERY.md linguist-generated
+GLOSSARY.md linguist-generated
+*.csv linguist-generated

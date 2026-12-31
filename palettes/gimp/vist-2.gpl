@@ -1,0 +1,13 @@
+GIMP Palette
+Name: Vist hooked hexagons, navy
+Columns: 9
+# CC0, free for any use
+ 12  15  24	outline
+ 29  39  64	field
+ 17  23  38	second ground
+232 220 200	first motif colour
+203  63  43	second motif colour
+111 147 166	third motif colour
+110 138  94	stems and leaves
+199 154  69	second leaf
+235 223 200	highlights

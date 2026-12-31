@@ -1,0 +1,13 @@
+GIMP Palette
+Name: Tree of life, navy
+Columns: 9
+# CC0, free for any use
+ 10  16  32	outline
+ 35  49  79	field
+ 92  64  47	second ground
+240 226 194	first motif colour
+194  82  74	second motif colour
+148 178 194	third motif colour
+111 154 102	stems and leaves
+ 76 127 110	second leaf
+250 242 220	highlights
