@@ -327,6 +327,7 @@ def main():
                 if (ROOT / full).exists():
                     with Image.open(ROOT / full) as im:
                         x.update(image=full, small=small, width=im.width, height=im.height, bytes=(ROOT / full).stat().st_size)
+                    x.setdefault('made', time.strftime('%Y-%m-%dT%H:%MZ', time.gmtime()))      # the newest lie at the top of the list
         write(data)
         import build
         build.build()

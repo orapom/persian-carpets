@@ -13,6 +13,8 @@ WEFT_COLOURS = ((r'blue', 'آبی'), (r'\bred\b|coral', 'سرخ'), (r'pink', 'ص
 PLAIN = {'none': 'ندارد؛ نمد بافته نیست', 'as in the place of weaving': 'مانند بافته‌های دیگر همان جا', 'split reed, palm leaf, rush or stalks': 'نی شکافته، برگ خرما، جگن یا ساقهٔ گیاه'}      # said as a whole
 HEIGHT = ((r'short', 'کوتاه'), (r'medium', 'متوسط'), (r'long|high', 'بلند'))
 
+NEWEST = 8      # so many of the newest carpets lie at the top of the list
+
 
 def stuff(s):
     seen = list(dict.fromkeys(fa for _, fa in sorted((s.find(k), fa) for k, fa in MATERIAL if k in s)))
@@ -130,6 +132,9 @@ def make(b, compact):
                           'l': like, 'o': once([[s.get('title') or s['url'], s['url']] for s in t.get('sources') or [] if web(s.get('url'))]), 'i': once(real),
                           **({'v': [[p['fa'], p['name'], p.get('source') or ''] for p in t['parts']]} if t.get('parts') else {})}
     rugs, special = [], {}
+    late = {}                                    # the newest carpets, one of a type, for the top of the list
+    for made, c, v in sorted(((v['made'], c, v) for c in b.carpets for v in c['variants'] if v.get('made')), key=lambda x: x[0], reverse=True):
+        late.setdefault(c['type_id'] or c['id'], f'{c["id"]}-{v["n"]}')
     for c in b.carpets:
         pot = lambda v: {p['role']: p['hex'] for p in v['palette']}
         rugs.append([c['id'], c['school'], c['type_id'], *two(c['name']), *two(b.place(c)), [[v['n'], *two(v['tone']), colour_family(v['tone']['en'], pot(v)['field'], page['colours']), pot(v)['field'], v['pile'], *(pot(v).get(f'{k} motif colour', '') for k in ('first', 'second')), *([two(v['name'])] if v.get('name') else [])] for v in c['variants']]])
@@ -144,7 +149,7 @@ def make(b, compact):
         met = [] if x.get('quiet') else sorted({s for s in say if len(s) > 2})
         words.append([t['id'], t['fa'], t['en'], *two(t['text']), [s for s in met if re.search('[\u0600-\u06ff]', s)], [y for s in met if re.fullmatch(r"[a-zà-ž' -]+", s) for y in (s, s + 's')], x.get('leads_to', '')])
     head = {'name': two(name), 'first': page['first'], 't': types, 'c': [list(k) for k in names], 'm': used, 'mg': named(page['motif_groups']), 'kd': named(page['kinds']), 'ly': named(page['layouts']), 'pd': named(page['periods']),
-            'rg': named(page['regions']), 'fam': {k: [*two(v), v['show']] for k, v in page['colours'].items()}, 'w': words, 'rugs': rugs, **({'woven': 1} if b.woven else {})}
+            'rg': named(page['regions']), 'fam': {k: [*two(v), v['show']] for k, v in page['colours'].items()}, 'w': words, 'rugs': rugs, 'new': list(late.values())[:NEWEST], **({'woven': 1} if b.woven else {})}
     rows = lambda x: '[\n' + ',\n'.join(compact(y) for y in x) + '\n]' if isinstance(x, list) and len(x) > 3 else compact(x)
     lines = lambda x: '{\n' + ',\n'.join(f'{compact(k)}:{compact(v)}' for k, v in x.items()) + '\n}'
     note = '// made by tools/build.py; do not edit\n'
