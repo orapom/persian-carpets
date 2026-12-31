@@ -1,16 +1,16 @@
-# A carpet after a real one, in five rounds
+# A carpet after a real one, in five to ten rounds
 
 From January 2027 on, a carpet that follows a real one is to be as near to it as code can come: proportions, plan, figures, colours, texture. This page says how. The rules in [QUALITY.md](QUALITY.md) hold as well.
 
 ## The rounds
 
-At least five for every carpet; more, as long as the judge still finds a large fault.
+At least five for every carpet, and up to ten as long as the judge still finds a large fault.
 
 1. **Weave.** One worker studies the photographs, measures, and draws.
 2. **Judge.** Another one, who did not draw it, lays our carpet beside the real one, whole and in a dozen close cuts, measures, and writes down every fault with its place and size, the largest first, a score from 0 to 100, and the number of large faults: those one sees within a minute.
 3. **Mend.** The next round begins with that list. What was good stays.
 
-A carpet is ready after the fifth round if no large fault is left. The owner sees the real one, our earlier carpet if there is one, and the new one side by side before it is published.
+A carpet is ready when no large fault is left, after the fifth round at the earliest and the tenth at the latest. What is still poorer then is said openly. The owner sees the real one, our earlier carpet if there is one, and the new one side by side before it is published.
 
 ## How to measure
 
