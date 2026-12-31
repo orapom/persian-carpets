@@ -161,10 +161,10 @@ New drawings after the type, made in code. They are not pictures of real carpets
 
 **Arab rug of Ferdows · قالیچهٔ عربی فردوس**
 
-| camel · شتری | black · سیاه | caramel · کاراملی | terracotta · سفالی |
-|:-:|:-:|:-:|:-:|
-| <a href="../images/ferdows-arab/ferdows-arab-1.webp"><img src="../images/small/ferdows-arab-1.webp" width="180" loading="lazy" alt="Arab rug of Ferdows, camel"></a> | <a href="../images/ferdows-arab/ferdows-arab-2.webp"><img src="../images/small/ferdows-arab-2.webp" width="180" loading="lazy" alt="Arab rug of Ferdows, black"></a> | <a href="../images/ferdows-arab/ferdows-arab-3.webp"><img src="../images/small/ferdows-arab-3.webp" width="180" loading="lazy" alt="Arab rug of Ferdows, caramel"></a> | <a href="../images/ferdows-arab/ferdows-arab-4.webp"><img src="../images/small/ferdows-arab-4.webp" width="180" loading="lazy" alt="Arab rug of Ferdows, terracotta"></a> |
-| [drawn after · کشیده از روی](<https://www.rugrabbit.com/node/248863>) | [drawn after · کشیده از روی](<https://www.rugrabbit.com/node/249910>) | [drawn after · کشیده از روی](<https://www.antiqueweavings.com/arab-baluch-camel-herati-rug-jkd-213>) | [drawn after · کشیده از روی](<https://www.brianmacdonaldantiquerugs.co.uk/849531/antique-pillowbag-face-balisht-baluch-tribes-ferdows-southeast-persia/>) |
+| camel · شتری | black · سیاه | caramel · کاراملی | terracotta · سفالی | brick red · آجری |
+|:-:|:-:|:-:|:-:|:-:|
+| <a href="../images/ferdows-arab/ferdows-arab-1.webp"><img src="../images/small/ferdows-arab-1.webp" width="180" loading="lazy" alt="Arab rug of Ferdows, camel"></a> | <a href="../images/ferdows-arab/ferdows-arab-2.webp"><img src="../images/small/ferdows-arab-2.webp" width="180" loading="lazy" alt="Arab rug of Ferdows, black"></a> | <a href="../images/ferdows-arab/ferdows-arab-3.webp"><img src="../images/small/ferdows-arab-3.webp" width="180" loading="lazy" alt="Arab rug of Ferdows, caramel"></a> | <a href="../images/ferdows-arab/ferdows-arab-4.webp"><img src="../images/small/ferdows-arab-4.webp" width="180" loading="lazy" alt="Arab rug of Ferdows, terracotta"></a> | <a href="../images/ferdows-arab/ferdows-arab-5.webp"><img src="../images/small/ferdows-arab-5.webp" width="180" loading="lazy" alt="Arab rug of Ferdows, brick red"></a> |
+| [drawn after · کشیده از روی](<https://www.rugrabbit.com/node/248863>) | [drawn after · کشیده از روی](<https://www.rugrabbit.com/node/249910>) | [drawn after · کشیده از روی](<https://www.antiqueweavings.com/arab-baluch-camel-herati-rug-jkd-213>) | [drawn after · کشیده از روی](<https://www.brianmacdonaldantiquerugs.co.uk/849531/antique-pillowbag-face-balisht-baluch-tribes-ferdows-southeast-persia/>) | [drawn after · کشیده از روی](<https://www.brianmacdonaldantiquerugs.co.uk/849531/antique-pillowbag-face-balisht-baluch-tribes-ferdows-southeast-persia/>) |
 
 **Dokhtar-e Qazi prayer rug · سجادهٔ دختر قاضی**
 

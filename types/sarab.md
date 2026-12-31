@@ -129,10 +129,10 @@ New drawings after the type, made in code. They are not pictures of real carpets
 
 **Sarab, lozenges on camel · سراب، لوزی بر زمینهٔ شتری**
 
-| brown · قهوه‌ای | camel · شتری | honey · عسلی | straw · کاهی |
-|:-:|:-:|:-:|:-:|
-| <a href="../images/sarab/sarab-1.webp"><img src="../images/small/sarab-1.webp" width="180" loading="lazy" alt="Sarab, lozenges on camel, brown"></a> | <a href="../images/sarab/sarab-2.webp"><img src="../images/small/sarab-2.webp" width="180" loading="lazy" alt="Sarab, lozenges on camel, camel"></a> | <a href="../images/sarab/sarab-3.webp"><img src="../images/small/sarab-3.webp" width="180" loading="lazy" alt="Sarab, lozenges on camel, honey"></a> | <a href="../images/sarab/sarab-4.webp"><img src="../images/small/sarab-4.webp" width="180" loading="lazy" alt="Sarab, lozenges on camel, straw"></a> |
-| [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/sarab-rugs/>) | [drawn after · کشیده از روی](<https://www.jozan.net/auction-prices/persian-rugs/sarab/>) | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/sarab-rugs/>) | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/sarab-rugs/>) |
+| brown · قهوه‌ای | camel · شتری | honey · عسلی | straw · کاهی | golden camel · شتری طلایی |
+|:-:|:-:|:-:|:-:|:-:|
+| <a href="../images/sarab/sarab-1.webp"><img src="../images/small/sarab-1.webp" width="180" loading="lazy" alt="Sarab, lozenges on camel, brown"></a> | <a href="../images/sarab/sarab-2.webp"><img src="../images/small/sarab-2.webp" width="180" loading="lazy" alt="Sarab, lozenges on camel, camel"></a> | <a href="../images/sarab/sarab-3.webp"><img src="../images/small/sarab-3.webp" width="180" loading="lazy" alt="Sarab, lozenges on camel, honey"></a> | <a href="../images/sarab/sarab-4.webp"><img src="../images/small/sarab-4.webp" width="180" loading="lazy" alt="Sarab, lozenges on camel, straw"></a> | <a href="../images/sarab/sarab-5.webp"><img src="../images/small/sarab-5.webp" width="180" loading="lazy" alt="Sarab, lozenges on camel, golden camel"></a> |
+| [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/sarab-rugs/>) | [drawn after · کشیده از روی](<https://www.jozan.net/auction-prices/persian-rugs/sarab/>) | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/sarab-rugs/>) | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/sarab-rugs/>) | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/sarab-rugs/>) |
 
 ## Sources · منابع
 

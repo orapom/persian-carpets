@@ -156,9 +156,9 @@ New drawings after the type, made in code. They are not pictures of real carpets
 
 **Tabriz mahi · ماهی تبریز**
 
-| beige · بژ | navy · سرمه‌ای | turquoise · فیروزه‌ای | brown · قهوه‌ای |
-|:-:|:-:|:-:|:-:|
-| <a href="../images/tabriz-mahi/tabriz-mahi-1.webp"><img src="../images/small/tabriz-mahi-1.webp" width="180" loading="lazy" alt="Tabriz mahi, beige"></a> | <a href="../images/tabriz-mahi/tabriz-mahi-2.webp"><img src="../images/small/tabriz-mahi-2.webp" width="180" loading="lazy" alt="Tabriz mahi, navy"></a> | <a href="../images/tabriz-mahi/tabriz-mahi-3.webp"><img src="../images/small/tabriz-mahi-3.webp" width="180" loading="lazy" alt="Tabriz mahi, turquoise"></a> | <a href="../images/tabriz-mahi/tabriz-mahi-4.webp"><img src="../images/small/tabriz-mahi-4.webp" width="180" loading="lazy" alt="Tabriz mahi, brown"></a> |
+| beige · بژ | navy · سرمه‌ای | turquoise · فیروزه‌ای | brown · قهوه‌ای | sand · شنی | indigo · نیلی | teal · سبزآبی | nut brown · فندقی |
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| <a href="../images/tabriz-mahi/tabriz-mahi-1.webp"><img src="../images/small/tabriz-mahi-1.webp" width="180" loading="lazy" alt="Tabriz mahi, beige"></a> | <a href="../images/tabriz-mahi/tabriz-mahi-2.webp"><img src="../images/small/tabriz-mahi-2.webp" width="180" loading="lazy" alt="Tabriz mahi, navy"></a> | <a href="../images/tabriz-mahi/tabriz-mahi-3.webp"><img src="../images/small/tabriz-mahi-3.webp" width="180" loading="lazy" alt="Tabriz mahi, turquoise"></a> | <a href="../images/tabriz-mahi/tabriz-mahi-4.webp"><img src="../images/small/tabriz-mahi-4.webp" width="180" loading="lazy" alt="Tabriz mahi, brown"></a> | <a href="../images/tabriz-mahi/tabriz-mahi-5.webp"><img src="../images/small/tabriz-mahi-5.webp" width="180" loading="lazy" alt="Tabriz mahi, sand"></a> | <a href="../images/tabriz-mahi/tabriz-mahi-6.webp"><img src="../images/small/tabriz-mahi-6.webp" width="180" loading="lazy" alt="Tabriz mahi, indigo"></a> | <a href="../images/tabriz-mahi/tabriz-mahi-7.webp"><img src="../images/small/tabriz-mahi-7.webp" width="180" loading="lazy" alt="Tabriz mahi, teal"></a> | <a href="../images/tabriz-mahi/tabriz-mahi-8.webp"><img src="../images/small/tabriz-mahi-8.webp" width="180" loading="lazy" alt="Tabriz mahi, nut brown"></a> |
 
 ## Sources · منابع
 

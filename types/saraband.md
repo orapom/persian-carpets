@@ -129,10 +129,10 @@ New drawings after the type, made in code. They are not pictures of real carpets
 
 **Saraband boteh rows · سرابند، ردیف بته‌ها**
 
-| rose · گلی | madder red · سرخ روناسی | navy · سرمه‌ای | cherry · آلبالویی |
-|:-:|:-:|:-:|:-:|
-| <a href="../images/saraband/saraband-1.webp"><img src="../images/small/saraband-1.webp" width="180" loading="lazy" alt="Saraband boteh rows, rose"></a> | <a href="../images/saraband/saraband-2.webp"><img src="../images/small/saraband-2.webp" width="180" loading="lazy" alt="Saraband boteh rows, madder red"></a> | <a href="../images/saraband/saraband-3.webp"><img src="../images/small/saraband-3.webp" width="180" loading="lazy" alt="Saraband boteh rows, navy"></a> | <a href="../images/saraband/saraband-4.webp"><img src="../images/small/saraband-4.webp" width="180" loading="lazy" alt="Saraband boteh rows, cherry"></a> |
-| [drawn after · کشیده از روی](<https://commons.wikimedia.org/wiki/File:Serabend_carpet,_ca._1880.jpg>) | [drawn after · کشیده از روی](<https://www.sellingantiques.co.uk/962921/serabend-rug-with-botehs-persia-circa-1900-232m-x-125m/>) | [drawn after · کشیده از روی](<https://www.knightsantiques.co.uk/598792/antique-north-west-persian-serabend-village-rug-boteh-design-circa-1900/>) | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/sarabend-rugs/>) |
+| rose · گلی | madder red · سرخ روناسی | navy · سرمه‌ای | cherry · آلبالویی | indigo · نیلی |
+|:-:|:-:|:-:|:-:|:-:|
+| <a href="../images/saraband/saraband-1.webp"><img src="../images/small/saraband-1.webp" width="180" loading="lazy" alt="Saraband boteh rows, rose"></a> | <a href="../images/saraband/saraband-2.webp"><img src="../images/small/saraband-2.webp" width="180" loading="lazy" alt="Saraband boteh rows, madder red"></a> | <a href="../images/saraband/saraband-3.webp"><img src="../images/small/saraband-3.webp" width="180" loading="lazy" alt="Saraband boteh rows, navy"></a> | <a href="../images/saraband/saraband-4.webp"><img src="../images/small/saraband-4.webp" width="180" loading="lazy" alt="Saraband boteh rows, cherry"></a> | <a href="../images/saraband/saraband-5.webp"><img src="../images/small/saraband-5.webp" width="180" loading="lazy" alt="Saraband boteh rows, indigo"></a> |
+| [drawn after · کشیده از روی](<https://commons.wikimedia.org/wiki/File:Serabend_carpet,_ca._1880.jpg>) | [drawn after · کشیده از روی](<https://www.sellingantiques.co.uk/962921/serabend-rug-with-botehs-persia-circa-1900-232m-x-125m/>) | [drawn after · کشیده از روی](<https://www.knightsantiques.co.uk/598792/antique-north-west-persian-serabend-village-rug-boteh-design-circa-1900/>) | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/sarabend-rugs/>) | [drawn after · کشیده از روی](<https://www.knightsantiques.co.uk/598792/antique-north-west-persian-serabend-village-rug-boteh-design-circa-1900/>) |
 
 ## Sources · منابع
 

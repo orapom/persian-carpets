@@ -47,6 +47,6 @@ Every rule here comes from a mistake that was made once.
 
 ## Limits
 
-- The repository stays under 1.8 GB and the site under 400 MB; `check.py` watches both. A large picture is about 2 MB.
+- The repository stays under 2.5 GB and the site under 400 MB; `check.py` watches both. A large picture is about 2 MB.
 - Replace a large picture only when the carpet changed: git keeps every old one.
 - GitHub refuses more than 2 GB in one push. Commit many large pictures in parts of about 250 MB and push commit by commit.

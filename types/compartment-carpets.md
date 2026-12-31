@@ -119,9 +119,9 @@ New drawings after the type, made in code. They are not pictures of real carpets
 
 **Safavid compartment · قاب‌قابی صفوی**
 
-| red · سرخ | navy · سرمه‌ای | ivory · عاجی | copper · مسی |
-|:-:|:-:|:-:|:-:|
-| <a href="../images/safavid-compartment/safavid-compartment-1.webp"><img src="../images/small/safavid-compartment-1.webp" width="180" loading="lazy" alt="Safavid compartment, red"></a> | <a href="../images/safavid-compartment/safavid-compartment-2.webp"><img src="../images/small/safavid-compartment-2.webp" width="180" loading="lazy" alt="Safavid compartment, navy"></a> | <a href="../images/safavid-compartment/safavid-compartment-3.webp"><img src="../images/small/safavid-compartment-3.webp" width="180" loading="lazy" alt="Safavid compartment, ivory"></a> | <a href="../images/safavid-compartment/safavid-compartment-4.webp"><img src="../images/small/safavid-compartment-4.webp" width="180" loading="lazy" alt="Safavid compartment, copper"></a> |
+| red · سرخ | navy · سرمه‌ای | ivory · عاجی | copper · مسی | cream · کرم |
+|:-:|:-:|:-:|:-:|:-:|
+| <a href="../images/safavid-compartment/safavid-compartment-1.webp"><img src="../images/small/safavid-compartment-1.webp" width="180" loading="lazy" alt="Safavid compartment, red"></a> | <a href="../images/safavid-compartment/safavid-compartment-2.webp"><img src="../images/small/safavid-compartment-2.webp" width="180" loading="lazy" alt="Safavid compartment, navy"></a> | <a href="../images/safavid-compartment/safavid-compartment-3.webp"><img src="../images/small/safavid-compartment-3.webp" width="180" loading="lazy" alt="Safavid compartment, ivory"></a> | <a href="../images/safavid-compartment/safavid-compartment-4.webp"><img src="../images/small/safavid-compartment-4.webp" width="180" loading="lazy" alt="Safavid compartment, copper"></a> | <a href="../images/safavid-compartment/safavid-compartment-5.webp"><img src="../images/small/safavid-compartment-5.webp" width="180" loading="lazy" alt="Safavid compartment, cream"></a> |
 
 ## Sources · منابع
 

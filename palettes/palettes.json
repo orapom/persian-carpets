@@ -61,6 +61,21 @@
     "highlights": "#FFF6DE"
    }
   },
+  "isfahan-spirals-5": {
+   "name": "Isfahan Shah Abbasi, rose pink",
+   "name_fa": "شاه‌عباسی اصفهان، صورتی",
+   "dyes": {
+    "outline": "#2B0A14",
+    "field": "#B8405A",
+    "second-ground": "#1C2C52",
+    "first-motif-colour": "#F2DDB4",
+    "second-motif-colour": "#23406F",
+    "third-motif-colour": "#E8A25C",
+    "stems-and-leaves": "#EBC98A",
+    "second-leaf": "#5F8E78",
+    "highlights": "#FFF3DC"
+   }
+  },
   "kashan-medallion-1": {
    "name": "Kashan medallion, red",
    "name_fa": "لچک‌ترنج کاشان، سرخ",
@@ -238,6 +253,21 @@
     "third-motif-colour": "#8E5B45",
     "stems-and-leaves": "#6E7F6C",
     "second-leaf": "#93AEB6",
+    "highlights": "#FFFFFF"
+   }
+  },
+  "nain-silk-5": {
+   "name": "Nain, silk outlines, sky blue",
+   "name_fa": "نائین گل‌ابریشم، آبی آسمانی",
+   "dyes": {
+    "outline": "#F2ECDC",
+    "field": "#8FB6CC",
+    "second-ground": "#F1EADA",
+    "first-motif-colour": "#264A74",
+    "second-motif-colour": "#5C88AC",
+    "third-motif-colour": "#C9A877",
+    "stems-and-leaves": "#3E6A8A",
+    "second-leaf": "#5F8E92",
     "highlights": "#FFFFFF"
    }
   },
@@ -469,6 +499,66 @@
   "tabriz-mahi-4": {
    "name": "Tabriz mahi, brown",
    "name_fa": "ماهی تبریز، قهوه‌ای",
+   "dyes": {
+    "outline": "#1D0F0A",
+    "field": "#7A4A30",
+    "second-ground": "#1F3A4C",
+    "first-motif-colour": "#EFD5A6",
+    "second-motif-colour": "#A23230",
+    "third-motif-colour": "#D79A5C",
+    "stems-and-leaves": "#B7AE78",
+    "second-leaf": "#6E94A0",
+    "highlights": "#FBF0D8"
+   }
+  },
+  "tabriz-mahi-5": {
+   "name": "Tabriz mahi, sand",
+   "name_fa": "ماهی تبریز، شنی",
+   "dyes": {
+    "outline": "#2A1C18",
+    "field": "#DCC9A6",
+    "second-ground": "#22355E",
+    "first-motif-colour": "#A5443C",
+    "second-motif-colour": "#2C4A78",
+    "third-motif-colour": "#C08A5A",
+    "stems-and-leaves": "#6C7F5E",
+    "second-leaf": "#8AA3AE",
+    "highlights": "#FAF0DC"
+   }
+  },
+  "tabriz-mahi-6": {
+   "name": "Tabriz mahi, indigo",
+   "name_fa": "ماهی تبریز، نیلی",
+   "dyes": {
+    "outline": "#070B1B",
+    "field": "#1B2E60",
+    "second-ground": "#8C2A32",
+    "first-motif-colour": "#E2C89C",
+    "second-motif-colour": "#B8504A",
+    "third-motif-colour": "#7D9FC0",
+    "stems-and-leaves": "#9C9468",
+    "second-leaf": "#5B7FA6",
+    "highlights": "#F5EAD4"
+   }
+  },
+  "tabriz-mahi-7": {
+   "name": "Tabriz mahi, teal",
+   "name_fa": "ماهی تبریز، سبزآبی",
+   "dyes": {
+    "outline": "#04191B",
+    "field": "#17605E",
+    "second-ground": "#D9C6A0",
+    "first-motif-colour": "#EFD9AE",
+    "second-motif-colour": "#C46A4A",
+    "third-motif-colour": "#8FC2B4",
+    "stems-and-leaves": "#C2A660",
+    "second-leaf": "#4E9A90",
+    "highlights": "#FBF2DC"
+   }
+  },
+  "tabriz-mahi-8": {
+   "name": "Tabriz mahi, nut brown",
+   "name_fa": "ماهی تبریز، فندقی",
    "dyes": {
     "outline": "#1D0F0A",
     "field": "#7A4A30",
@@ -2596,6 +2686,21 @@
     "highlights": "#FBF0D8"
    }
   },
+  "safavid-compartment-5": {
+   "name": "Safavid compartment, cream",
+   "name_fa": "قاب‌قابی صفوی، کرم",
+   "dyes": {
+    "outline": "#2B1A18",
+    "field": "#EADDC0",
+    "second-ground": "#1E4A44",
+    "first-motif-colour": "#9E2430",
+    "second-motif-colour": "#C9862E",
+    "third-motif-colour": "#2C5A7C",
+    "stems-and-leaves": "#5D7F5A",
+    "second-leaf": "#A9884E",
+    "highlights": "#FBF5E4"
+   }
+  },
   "tabriz-arabesque-1": {
    "name": "Old Tabriz arabesque, blue",
    "name_fa": "اسلیمی تبریز کهن، آبی",
@@ -2654,6 +2759,21 @@
     "stems-and-leaves": "#8E62A8",
     "second-leaf": "#7A4E96",
     "highlights": "#F8EADA"
+   }
+  },
+  "tabriz-arabesque-5": {
+   "name": "Old Tabriz arabesque, emerald",
+   "name_fa": "اسلیمی تبریز کهن، زمردی",
+   "dyes": {
+    "outline": "#06170F",
+    "field": "#1B6547",
+    "second-ground": "#0B3425",
+    "first-motif-colour": "#EED49A",
+    "second-motif-colour": "#C8582E",
+    "third-motif-colour": "#A9CFA0",
+    "stems-and-leaves": "#4C9A72",
+    "second-leaf": "#368460",
+    "highlights": "#F8EED4"
    }
   },
   "hall-two-medallions-1": {
@@ -4996,6 +5116,21 @@
     "highlights": "#EADFC6"
    }
   },
+  "saraband-5": {
+   "name": "Saraband boteh rows, indigo",
+   "name_fa": "سرابند، ردیف بته‌ها، نیلی",
+   "dyes": {
+    "outline": "#0A0E1C",
+    "field": "#1B2E58",
+    "second-ground": "#131E3C",
+    "first-motif-colour": "#D2BA8A",
+    "second-motif-colour": "#A8432C",
+    "third-motif-colour": "#5B7AA4",
+    "stems-and-leaves": "#7A7E50",
+    "second-leaf": "#CC7A3E",
+    "highlights": "#E6D8B8"
+   }
+  },
   "kashan-silk-1": {
    "name": "Silk Kashan niche and garden, gold",
    "name_fa": "کاشان ابریشمی، محراب و باغ، طلایی",
@@ -5296,6 +5431,21 @@
     "highlights": "#F0E4C8"
    }
   },
+  "enjelas-5": {
+   "name": "Enjelas herati, deep blue",
+   "name_fa": "انجلاس، ماهی‌درهم، سرمه‌ای تیره",
+   "dyes": {
+    "outline": "#12121F",
+    "field": "#262848",
+    "second-ground": "#1A1C30",
+    "first-motif-colour": "#DD8268",
+    "second-motif-colour": "#C9574A",
+    "third-motif-colour": "#5B7693",
+    "stems-and-leaves": "#8E9A7A",
+    "second-leaf": "#D9B04A",
+    "highlights": "#EFE4C4"
+   }
+  },
   "mehraban-hamadan-1": {
    "name": "Mehraban roses, red",
    "name_fa": "مهربان، گل سرخ، سرخ",
@@ -5429,6 +5579,36 @@
     "stems-and-leaves": "#3E6B66",
     "second-leaf": "#B25A30",
     "highlights": "#ECE0C6"
+   }
+  },
+  "kizil-ayak-6": {
+   "name": "Kizil Ayak, brick red",
+   "name_fa": "قزل‌ایاغ، آجری",
+   "dyes": {
+    "outline": "#170F18",
+    "field": "#96332A",
+    "second-ground": "#22304E",
+    "first-motif-colour": "#E8DDC6",
+    "second-motif-colour": "#22304E",
+    "third-motif-colour": "#3E6B66",
+    "stems-and-leaves": "#D9AE4E",
+    "second-leaf": "#3E6B66",
+    "highlights": "#F1E8D4"
+   }
+  },
+  "kizil-ayak-7": {
+   "name": "Kizil Ayak, dark rust",
+   "name_fa": "قزل‌ایاغ، زنگاری تیره",
+   "dyes": {
+    "outline": "#150D14",
+    "field": "#96332A",
+    "second-ground": "#22304E",
+    "first-motif-colour": "#22304E",
+    "second-motif-colour": "#E8DDC6",
+    "third-motif-colour": "#3E6B66",
+    "stems-and-leaves": "#D9AE4E",
+    "second-leaf": "#3E6B66",
+    "highlights": "#EFE5CF"
    }
   },
   "chodor-1": {
@@ -5719,6 +5899,21 @@
   "ferdows-arab-4": {
    "name": "Arab rug of Ferdows, terracotta",
    "name_fa": "قالیچهٔ عربی فردوس، سفالی",
+   "dyes": {
+    "outline": "#150C10",
+    "field": "#7E3A30",
+    "second-ground": "#1E2546",
+    "first-motif-colour": "#C08F55",
+    "second-motif-colour": "#3F7A70",
+    "third-motif-colour": "#D07A3A",
+    "stems-and-leaves": "#4C7048",
+    "second-leaf": "#2A3A66",
+    "highlights": "#EFE4CC"
+   }
+  },
+  "ferdows-arab-5": {
+   "name": "Arab rug of Ferdows, brick red",
+   "name_fa": "قالیچهٔ عربی فردوس، آجری",
    "dyes": {
     "outline": "#150C10",
     "field": "#7E3A30",
@@ -6076,6 +6271,36 @@
     "highlights": "#E9DEC6"
    }
   },
+  "qashqai-emblem-5": {
+   "name": "Qashqai emblem, ivory and red",
+   "name_fa": "ترنج قشقایی، عاجی و سرخ",
+   "dyes": {
+    "outline": "#1A1218",
+    "field": "#1D2843",
+    "second-ground": "#9C2C27",
+    "first-motif-colour": "#D99A6C",
+    "second-motif-colour": "#9C2C27",
+    "third-motif-colour": "#4F6E94",
+    "stems-and-leaves": "#6A7750",
+    "second-leaf": "#4A3226",
+    "highlights": "#E9DEC6"
+   }
+  },
+  "qashqai-emblem-6": {
+   "name": "Qashqai emblem, red and indigo",
+   "name_fa": "ترنج قشقایی، سرخ و نیلی",
+   "dyes": {
+    "outline": "#1B0F12",
+    "field": "#9C2C27",
+    "second-ground": "#1D2843",
+    "first-motif-colour": "#D0A046",
+    "second-motif-colour": "#A8322B",
+    "third-motif-colour": "#52779C",
+    "stems-and-leaves": "#55704D",
+    "second-leaf": "#C9793F",
+    "highlights": "#E9DEC6"
+   }
+  },
   "shekarlu-1": {
    "name": "Shekarlu combs, red",
    "name_fa": "شکرلو، نقش شانه، سرخ",
@@ -6223,6 +6448,21 @@
     "third-motif-colour": "#5F84A4",
     "stems-and-leaves": "#55704D",
     "second-leaf": "#CF8F5B",
+    "highlights": "#E4D8BE"
+   }
+  },
+  "khamseh-6": {
+   "name": "Khamseh confederacy, many-coloured",
+   "name_fa": "خمسه، رنگارنگ",
+   "dyes": {
+    "outline": "#13111A",
+    "field": "#E4D8BE",
+    "second-ground": "#1A2138",
+    "first-motif-colour": "#B98E3E",
+    "second-motif-colour": "#872823",
+    "third-motif-colour": "#3F6A96",
+    "stems-and-leaves": "#4E6B4C",
+    "second-leaf": "#7A5128",
     "highlights": "#E4D8BE"
    }
   },
@@ -6781,6 +7021,21 @@
     "highlights": "#EFE3C6"
    }
   },
+  "sarab-5": {
+   "name": "Sarab, lozenges on camel, golden camel",
+   "name_fa": "سراب، لوزی بر زمینهٔ شتری، شتری طلایی",
+   "dyes": {
+    "outline": "#2B1A14",
+    "field": "#C9A468",
+    "second-ground": "#5A3826",
+    "first-motif-colour": "#8E2A24",
+    "second-motif-colour": "#7FA6B8",
+    "third-motif-colour": "#3A5A7C",
+    "stems-and-leaves": "#6E7A5A",
+    "second-leaf": "#8A6A4A",
+    "highlights": "#EAE1CB"
+   }
+  },
   "qaradagh-1": {
    "name": "Qaradagh star and lozenge, navy",
    "name_fa": "قره‌داغ، ستاره و لوزی، سرمه‌ای",
@@ -7231,6 +7486,21 @@
     "highlights": "#E8DCB8"
    }
   },
+  "kurdistan-old-6": {
+   "name": "Old Kurdistan carpet, dark grey",
+   "name_fa": "قالی کهن کردستان، خاکستری تیره",
+   "dyes": {
+    "outline": "#1A1C18",
+    "field": "#3E423A",
+    "second-ground": "#1A2032",
+    "first-motif-colour": "#A8322A",
+    "second-motif-colour": "#CC6A50",
+    "third-motif-colour": "#D9A83F",
+    "stems-and-leaves": "#6E9078",
+    "second-leaf": "#D9A0A0",
+    "highlights": "#E3D9C0"
+   }
+  },
   "sauj-bulagh-1": {
    "name": "Sauj Bulagh colours, coral",
    "name_fa": "ساوجبلاغ رنگارنگ، مرجانی",
@@ -7306,6 +7576,21 @@
     "highlights": "#F0E5CE"
    }
   },
+  "sauj-bulagh-6": {
+   "name": "Sauj Bulagh colours, dark brown",
+   "name_fa": "ساوجبلاغ رنگارنگ، قهوه‌ای تیره",
+   "dyes": {
+    "outline": "#180C0A",
+    "field": "#2E1A17",
+    "second-ground": "#7A1C20",
+    "first-motif-colour": "#D24545",
+    "second-motif-colour": "#3A78B8",
+    "third-motif-colour": "#D9A648",
+    "stems-and-leaves": "#6E8A5A",
+    "second-leaf": "#8E2430",
+    "highlights": "#EFE4CC"
+   }
+  },
   "silk-heriz-1": {
    "name": "Silk Heriz, gold",
    "name_fa": "هریس ابریشمی، طلایی",
@@ -7364,6 +7649,21 @@
     "stems-and-leaves": "#6E7A4E",
     "second-leaf": "#8A6A3A",
     "highlights": "#EFE2C4"
+   }
+  },
+  "silk-heriz-5": {
+   "name": "Silk Heriz, golden yellow",
+   "name_fa": "هریس ابریشمی، زرد طلایی",
+   "dyes": {
+    "outline": "#1E1418",
+    "field": "#D3A85A",
+    "second-ground": "#24304A",
+    "first-motif-colour": "#B23C2E",
+    "second-motif-colour": "#24304A",
+    "third-motif-colour": "#EADBB4",
+    "stems-and-leaves": "#4E5A44",
+    "second-leaf": "#7E8A62",
+    "highlights": "#F0E4C2"
    }
   },
   "mashhad-amoghli-1": {
@@ -8581,6 +8881,36 @@
     "highlights": "#EDE3CC"
    }
   },
+  "gonbadi-5": {
+   "name": "Dome carpets, pale ivory",
+   "name_fa": "گنبدی، عاجی روشن",
+   "dyes": {
+    "outline": "#4A3B34",
+    "field": "#E9DEC5",
+    "second-ground": "#C8BEA5",
+    "first-motif-colour": "#C99A8C",
+    "second-motif-colour": "#C08B80",
+    "third-motif-colour": "#8FB0BE",
+    "stems-and-leaves": "#97A27A",
+    "second-leaf": "#B9A878",
+    "highlights": "#F3EAD6"
+   }
+  },
+  "gonbadi-6": {
+   "name": "Dome carpets, turquoise and navy",
+   "name_fa": "گنبدی، فیروزه‌ای و سرمه‌ای",
+   "dyes": {
+    "outline": "#1E1B22",
+    "field": "#C9B48C",
+    "second-ground": "#A9956E",
+    "first-motif-colour": "#EDE3CC",
+    "second-motif-colour": "#A85C4C",
+    "third-motif-colour": "#4F8FA0",
+    "stems-and-leaves": "#6E9A8C",
+    "second-leaf": "#5E9CA6",
+    "highlights": "#EDE3CC"
+   }
+  },
   "boteh-1": {
    "name": "Boteh carpets, navy",
    "name_fa": "بته، سرمه‌ای",
@@ -9556,6 +9886,51 @@
     "highlights": "#F1E6CC"
    }
   },
+  "kerman-arjmand-6": {
+   "name": "Kerman, the Arjmand manner, salmon",
+   "name_fa": "کرمان به شیوهٔ ارجمند، گلی روشن",
+   "dyes": {
+    "outline": "#1A0F1C",
+    "field": "#B5524A",
+    "second-ground": "#1D2545",
+    "first-motif-colour": "#EAD9B4",
+    "second-motif-colour": "#1F2B52",
+    "third-motif-colour": "#C9A04C",
+    "stems-and-leaves": "#5B6F4C",
+    "second-leaf": "#5E93A0",
+    "highlights": "#F1E6CC"
+   }
+  },
+  "kerman-arjmand-7": {
+   "name": "Kerman, the Arjmand manner, rust",
+   "name_fa": "کرمان به شیوهٔ ارجمند، زنگاری",
+   "dyes": {
+    "outline": "#170E14",
+    "field": "#9A4A2E",
+    "second-ground": "#1C2444",
+    "first-motif-colour": "#E2C27C",
+    "second-motif-colour": "#1C2444",
+    "third-motif-colour": "#E6D6B8",
+    "stems-and-leaves": "#C08F42",
+    "second-leaf": "#4F7F87",
+    "highlights": "#F0E2C0"
+   }
+  },
+  "kerman-arjmand-8": {
+   "name": "Kerman, the Arjmand manner, ruby",
+   "name_fa": "کرمان به شیوهٔ ارجمند، یاقوتی",
+   "dyes": {
+    "outline": "#160B16",
+    "field": "#7E2230",
+    "second-ground": "#2C2A44",
+    "first-motif-colour": "#E6D6B8",
+    "second-motif-colour": "#2F4470",
+    "third-motif-colour": "#C99643",
+    "stems-and-leaves": "#6E8557",
+    "second-leaf": "#5E93A0",
+    "highlights": "#F1E6CC"
+   }
+  },
   "khorasan-classical-1": {
    "name": "Classical Khorasan, raspberry",
    "name_fa": "قالی کهن خراسان، تمشکی",
@@ -9629,6 +10004,36 @@
     "stems-and-leaves": "#7FA09A",
     "second-leaf": "#3F7470",
     "highlights": "#F4EBD6"
+   }
+  },
+  "khorasan-classical-6": {
+   "name": "Classical Khorasan, cochineal red",
+   "name_fa": "قالی کهن خراسان، سرخ قرمزدانه",
+   "dyes": {
+    "outline": "#1E0A12",
+    "field": "#8C2338",
+    "second-ground": "#23304C",
+    "first-motif-colour": "#E8DDC4",
+    "second-motif-colour": "#D27A38",
+    "third-motif-colour": "#3F7470",
+    "stems-and-leaves": "#7E9A74",
+    "second-leaf": "#4F8A86",
+    "highlights": "#F3EAD4"
+   }
+  },
+  "khorasan-classical-7": {
+   "name": "Classical Khorasan, madder red",
+   "name_fa": "قالی کهن خراسان، سرخ روناسی",
+   "dyes": {
+    "outline": "#1E0B12",
+    "field": "#A8402F",
+    "second-ground": "#23304C",
+    "first-motif-colour": "#E3B56A",
+    "second-motif-colour": "#8C2338",
+    "third-motif-colour": "#3F7470",
+    "stems-and-leaves": "#4F7F6E",
+    "second-leaf": "#23304C",
+    "highlights": "#F1E7D0"
    }
   },
   "small-silk-kashan-1": {
@@ -9961,6 +10366,21 @@
     "highlights": "#EAD9B4"
    }
   },
+  "arabzadeh-6": {
+   "name": "Pictures in the manner of Arabzadeh, ochre",
+   "name_fa": "تابلوفرش به شیوهٔ رسام عرب‌زاده، اخرایی",
+   "dyes": {
+    "outline": "#160F16",
+    "field": "#E6DAC0",
+    "second-ground": "#202B45",
+    "first-motif-colour": "#F1E6CE",
+    "second-motif-colour": "#862B2B",
+    "third-motif-colour": "#B98A45",
+    "stems-and-leaves": "#566A4A",
+    "second-leaf": "#3F9AA0",
+    "highlights": "#F6EEDA"
+   }
+  },
   "safavid-multiple-medallion-1": {
    "name": "Safavid many medallions, red",
    "name_fa": "قالی چندترنج صفوی، سرخ",
@@ -10017,6 +10437,21 @@
     "second-motif-colour": "#A8332F",
     "third-motif-colour": "#D3AC57",
     "stems-and-leaves": "#5E8F88",
+    "second-leaf": "#CF7A3B",
+    "highlights": "#F4EBD4"
+   }
+  },
+  "safavid-multiple-medallion-5": {
+   "name": "Safavid many medallions, dark red",
+   "name_fa": "قالی چندترنج صفوی، سرخ تیره",
+   "dyes": {
+    "outline": "#180A10",
+    "field": "#78222C",
+    "second-ground": "#22201F",
+    "first-motif-colour": "#EADFC4",
+    "second-motif-colour": "#22314F",
+    "third-motif-colour": "#D3AC57",
+    "stems-and-leaves": "#44746F",
     "second-leaf": "#CF7A3B",
     "highlights": "#F4EBD4"
    }
@@ -11356,6 +11791,21 @@
     "highlights": "#F4ECD8"
    }
   },
+  "gol-barjasteh-5": {
+   "name": "Raised-flower kilim, cream",
+   "name_fa": "گلیم گل‌برجسته، کرم",
+   "dyes": {
+    "outline": "#24222E",
+    "field": "#EADFC8",
+    "second-ground": "#2C3552",
+    "first-motif-colour": "#A8342E",
+    "second-motif-colour": "#4C6A9A",
+    "third-motif-colour": "#C0622D",
+    "stems-and-leaves": "#6B4A35",
+    "second-leaf": "#6B4A35",
+    "highlights": "#F4ECD8"
+   }
+  },
   "ehrami-1": {
    "name": "Ehrami cloth, ivory",
    "name_fa": "احرامی، عاجی",
@@ -11431,6 +11881,21 @@
     "highlights": "#EAE4D6"
    }
   },
+  "ehrami-6": {
+   "name": "Ehrami cloth, cobalt blue",
+   "name_fa": "احرامی، آبی لاجوردی",
+   "dyes": {
+    "outline": "#22304A",
+    "field": "#2F4F80",
+    "second-ground": "#2F4F80",
+    "first-motif-colour": "#EEE8DA",
+    "second-motif-colour": "#2F4F80",
+    "third-motif-colour": "#2F4F80",
+    "stems-and-leaves": "#2F4F80",
+    "second-leaf": "#2F4F80",
+    "highlights": "#EEE8DA"
+   }
+  },
   "sofreh-ardi-qaen-1": {
    "name": "Flour sofreh of Qaenat, ivory",
    "name_fa": "سفرهٔ آردی قاینات، عاجی",
@@ -11491,6 +11956,21 @@
     "highlights": "#EDE4D0"
    }
   },
+  "sofreh-ardi-qaen-5": {
+   "name": "Flour sofreh of Qaenat, milk white",
+   "name_fa": "سفرهٔ آردی قاینات، شیری",
+   "dyes": {
+    "outline": "#2B2224",
+    "field": "#E5DCC5",
+    "second-ground": "#2B2224",
+    "first-motif-colour": "#7A2430",
+    "second-motif-colour": "#B98A4A",
+    "third-motif-colour": "#7A2430",
+    "stems-and-leaves": "#B98A4A",
+    "second-leaf": "#3A4E78",
+    "highlights": "#E9E0CA"
+   }
+  },
   "khotan-1": {
    "name": "Khotan, navy",
    "name_fa": "ختن، سرمه‌ای",
@@ -11545,6 +12025,21 @@
     "second-ground": "#17131C",
     "first-motif-colour": "#E9DEC4",
     "second-motif-colour": "#A2302B",
+    "third-motif-colour": "#CFA254",
+    "stems-and-leaves": "#5C7F70",
+    "second-leaf": "#7FA6B8",
+    "highlights": "#E9DEC4"
+   }
+  },
+  "khotan-5": {
+   "name": "Khotan, lapis blue",
+   "name_fa": "ختن، لاجوردی",
+   "dyes": {
+    "outline": "#17131C",
+    "field": "#2A3F6B",
+    "second-ground": "#17131C",
+    "first-motif-colour": "#E9DEC4",
+    "second-motif-colour": "#B0563A",
     "third-motif-colour": "#CFA254",
     "stems-and-leaves": "#5C7F70",
     "second-leaf": "#7FA6B8",
@@ -11691,6 +12186,76 @@
     "second-leaf": "#54101A"
    }
   },
+  "heris-star-6": {
+   "name": "Heris stepped medallion, madder",
+   "name_fa": "ترنج پله‌ای هریس، روناسی",
+   "dyes": {
+    "outline": "#19060B",
+    "field": "#7C1122",
+    "second-ground": "#3A0710",
+    "first-motif-colour": "#CFA468",
+    "second-motif-colour": "#1D3556",
+    "third-motif-colour": "#B4643C",
+    "stems-and-leaves": "#AE8650",
+    "second-leaf": "#7E4428"
+   }
+  },
+  "heris-star-7": {
+   "name": "Heris stepped medallion, petrol blue",
+   "name_fa": "ترنج پله‌ای هریس، آبی نفتی",
+   "dyes": {
+    "outline": "#04161D",
+    "field": "#0B4F5E",
+    "second-ground": "#06232E",
+    "first-motif-colour": "#CFA75F",
+    "second-motif-colour": "#8A2A3C",
+    "third-motif-colour": "#53A0A4",
+    "stems-and-leaves": "#93AE98",
+    "second-leaf": "#1B7682"
+   }
+  },
+  "heris-star-8": {
+   "name": "Heris stepped medallion, walnut",
+   "name_fa": "ترنج پله‌ای هریس، گردویی",
+   "dyes": {
+    "outline": "#120805",
+    "field": "#4E2B1B",
+    "second-ground": "#24110A",
+    "first-motif-colour": "#D0A46C",
+    "second-motif-colour": "#8A2C24",
+    "third-motif-colour": "#4E787E",
+    "stems-and-leaves": "#A3824F",
+    "second-leaf": "#7C4D2F"
+   }
+  },
+  "heris-star-9": {
+   "name": "Heris stepped medallion, dark blue",
+   "name_fa": "ترنج پله‌ای هریس، سرمه‌ای تیره",
+   "dyes": {
+    "outline": "#060A18",
+    "field": "#142A60",
+    "second-ground": "#0A1230",
+    "first-motif-colour": "#C9A06A",
+    "second-motif-colour": "#7E2230",
+    "third-motif-colour": "#4B7BA4",
+    "stems-and-leaves": "#988A62",
+    "second-leaf": "#31588C"
+   }
+  },
+  "heris-star-10": {
+   "name": "Stepped medallion in the manner of Heriz, soot black",
+   "name_fa": "ترنج پله‌ای هریس، سیاه دودی",
+   "dyes": {
+    "outline": "#0A0406",
+    "field": "#8E0E18",
+    "second-ground": "#16080B",
+    "first-motif-colour": "#B4181E",
+    "second-motif-colour": "#6A0B14",
+    "third-motif-colour": "#2A0B10",
+    "stems-and-leaves": "#7E1118",
+    "second-leaf": "#54101A"
+   }
+  },
   "old-city-1": {
    "name": "Old city medallion, navy",
    "name_fa": "ترنج شهری کهن، سرمه‌ای",
@@ -11761,6 +12326,20 @@
     "second-leaf": "#5F5768"
    }
   },
+  "khotan-fret-2": {
+   "name": "Fret and cloud-head lattice of Khotan, smoke grey",
+   "name_fa": "شبکهٔ کلیددار ختن (ترکستان شرقی)، دودی",
+   "dyes": {
+    "outline": "#17141B",
+    "field": "#3A3540",
+    "second-ground": "#25212A",
+    "first-motif-colour": "#8E8494",
+    "second-motif-colour": "#5A4E60",
+    "third-motif-colour": "#564F78",
+    "stems-and-leaves": "#756C7C",
+    "second-leaf": "#5F5768"
+   }
+  },
   "salor-rows-1": {
    "name": "Salor main carpet layout, red",
    "name_fa": "گل سالور (ترکمن)، سرخ",
@@ -11778,6 +12357,20 @@
   "sickle-mirrored-1": {
    "name": "Sickle-leaf carpet of Kerman, deep turquoise",
    "name_fa": "برگ‌داسی کرمان، فیروزه‌ای تیره",
+   "dyes": {
+    "outline": "#06202E",
+    "field": "#04738A",
+    "second-ground": "#0A3A5C",
+    "first-motif-colour": "#C99B45",
+    "second-motif-colour": "#8D2138",
+    "third-motif-colour": "#3FC3C4",
+    "stems-and-leaves": "#8CCFC6",
+    "second-leaf": "#0FA3AE"
+   }
+  },
+  "sickle-mirrored-2": {
+   "name": "Sickle-leaf carpet of Kerman, petrol blue",
+   "name_fa": "برگ‌داسی کرمان، آبی نفتی",
    "dyes": {
     "outline": "#06202E",
     "field": "#04738A",

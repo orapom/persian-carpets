@@ -135,10 +135,10 @@ New drawings after the type, made in code. They are not pictures of real carpets
 
 **Enjelas herati · انجلاس، ماهی‌درهم**
 
-| navy · سرمه‌ای | wine red · شرابی | red · سرخ | orange red · سرخ نارنجی |
-|:-:|:-:|:-:|:-:|
-| <a href="../images/enjelas/enjelas-1.webp"><img src="../images/small/enjelas-1.webp" width="180" loading="lazy" alt="Enjelas herati, navy"></a> | <a href="../images/enjelas/enjelas-2.webp"><img src="../images/small/enjelas-2.webp" width="180" loading="lazy" alt="Enjelas herati, wine red"></a> | <a href="../images/enjelas/enjelas-3.webp"><img src="../images/small/enjelas-3.webp" width="180" loading="lazy" alt="Enjelas herati, red"></a> | <a href="../images/enjelas/enjelas-4.webp"><img src="../images/small/enjelas-4.webp" width="180" loading="lazy" alt="Enjelas herati, orange red"></a> |
-| [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/angelas-rugs/>) | [drawn after · کشیده از روی](<https://en.naintrading.com/oriental-carpets/hamadan-rugs-c-31>) | [drawn after · کشیده از روی](<https://www.christopherleggeorientalcarpets.com/products/view/antique-injelas/>) | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/angelas-rugs/>) |
+| navy · سرمه‌ای | wine red · شرابی | red · سرخ | orange red · سرخ نارنجی | deep blue · سرمه‌ای تیره |
+|:-:|:-:|:-:|:-:|:-:|
+| <a href="../images/enjelas/enjelas-1.webp"><img src="../images/small/enjelas-1.webp" width="180" loading="lazy" alt="Enjelas herati, navy"></a> | <a href="../images/enjelas/enjelas-2.webp"><img src="../images/small/enjelas-2.webp" width="180" loading="lazy" alt="Enjelas herati, wine red"></a> | <a href="../images/enjelas/enjelas-3.webp"><img src="../images/small/enjelas-3.webp" width="180" loading="lazy" alt="Enjelas herati, red"></a> | <a href="../images/enjelas/enjelas-4.webp"><img src="../images/small/enjelas-4.webp" width="180" loading="lazy" alt="Enjelas herati, orange red"></a> | <a href="../images/enjelas/enjelas-5.webp"><img src="../images/small/enjelas-5.webp" width="180" loading="lazy" alt="Enjelas herati, deep blue"></a> |
+| [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/angelas-rugs/>) | [drawn after · کشیده از روی](<https://en.naintrading.com/oriental-carpets/hamadan-rugs-c-31>) | [drawn after · کشیده از روی](<https://www.christopherleggeorientalcarpets.com/products/view/antique-injelas/>) | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/angelas-rugs/>) | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/angelas-rugs/>) |
 
 **Hamadan pole medallion · همدان ترنج میله‌ای**
 

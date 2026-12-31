@@ -135,9 +135,9 @@ New drawings after the type, made in code. They are not pictures of real carpets
 
 **Nain, silk outlines · نائین گل‌ابریشم**
 
-| ivory · عاجی | blue · آبی | navy · سرمه‌ای | beige · بژ |
-|:-:|:-:|:-:|:-:|
-| <a href="../images/nain-silk/nain-silk-1.webp"><img src="../images/small/nain-silk-1.webp" width="180" loading="lazy" alt="Nain, silk outlines, ivory"></a> | <a href="../images/nain-silk/nain-silk-2.webp"><img src="../images/small/nain-silk-2.webp" width="180" loading="lazy" alt="Nain, silk outlines, blue"></a> | <a href="../images/nain-silk/nain-silk-3.webp"><img src="../images/small/nain-silk-3.webp" width="180" loading="lazy" alt="Nain, silk outlines, navy"></a> | <a href="../images/nain-silk/nain-silk-4.webp"><img src="../images/small/nain-silk-4.webp" width="180" loading="lazy" alt="Nain, silk outlines, beige"></a> |
+| ivory · عاجی | blue · آبی | navy · سرمه‌ای | beige · بژ | sky blue · آبی آسمانی |
+|:-:|:-:|:-:|:-:|:-:|
+| <a href="../images/nain-silk/nain-silk-1.webp"><img src="../images/small/nain-silk-1.webp" width="180" loading="lazy" alt="Nain, silk outlines, ivory"></a> | <a href="../images/nain-silk/nain-silk-2.webp"><img src="../images/small/nain-silk-2.webp" width="180" loading="lazy" alt="Nain, silk outlines, blue"></a> | <a href="../images/nain-silk/nain-silk-3.webp"><img src="../images/small/nain-silk-3.webp" width="180" loading="lazy" alt="Nain, silk outlines, navy"></a> | <a href="../images/nain-silk/nain-silk-4.webp"><img src="../images/small/nain-silk-4.webp" width="180" loading="lazy" alt="Nain, silk outlines, beige"></a> | <a href="../images/nain-silk/nain-silk-5.webp"><img src="../images/small/nain-silk-5.webp" width="180" loading="lazy" alt="Nain, silk outlines, sky blue"></a> |
 
 **Nain shesh-la rosace · شش‌لای نائین**
 

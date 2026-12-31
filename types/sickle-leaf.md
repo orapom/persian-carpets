@@ -127,10 +127,10 @@ New drawings after the type, made in code. They are not pictures of real carpets
 
 **Sickle-leaf carpet of Kerman · برگ‌داسی کرمان**
 
-| deep turquoise · فیروزه‌ای تیره |
-|:-:|
-| <a href="../images/sickle-mirrored/sickle-mirrored-1.webp"><img src="../images/small/sickle-mirrored-1.webp" width="180" loading="lazy" alt="Sickle-leaf carpet of Kerman, deep turquoise"></a> |
-| a real carpet near this one · قالی واقعیِ نزدیک به آن: [Carpet fragment with cypress and sickle leaves, Kirman, 1600-1700](<https://collections.vam.ac.uk/item/O115755/>), [The Clark sickle-leaf carpet, probably Kirman, 17th century](<https://iconotheca.com/artworks/unknown-kirman-vase-workshop/the-clark-sickle-leaf-carpet/>) |
+| deep turquoise · فیروزه‌ای تیره | petrol blue · آبی نفتی |
+|:-:|:-:|
+| <a href="../images/sickle-mirrored/sickle-mirrored-1.webp"><img src="../images/small/sickle-mirrored-1.webp" width="180" loading="lazy" alt="Sickle-leaf carpet of Kerman, deep turquoise"></a> | <a href="../images/sickle-mirrored/sickle-mirrored-2.webp"><img src="../images/small/sickle-mirrored-2.webp" width="180" loading="lazy" alt="Sickle-leaf carpet of Kerman, petrol blue"></a> |
+| a real carpet near this one · قالی واقعیِ نزدیک به آن: [Carpet fragment with cypress and sickle leaves, Kirman, 1600-1700](<https://collections.vam.ac.uk/item/O115755/>), [The Clark sickle-leaf carpet, probably Kirman, 17th century](<https://iconotheca.com/artworks/unknown-kirman-vase-workshop/the-clark-sickle-leaf-carpet/>) | a real carpet near this one · قالی واقعیِ نزدیک به آن: [Carpet fragment with cypress and sickle leaves, Kirman, 1600-1700](<https://collections.vam.ac.uk/item/O115755/>), [The Clark sickle-leaf carpet, probably Kirman, 17th century](<https://iconotheca.com/artworks/unknown-kirman-vase-workshop/the-clark-sickle-leaf-carpet/>) |
 
 ## Sources · منابع
 

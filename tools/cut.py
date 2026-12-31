@@ -11,7 +11,7 @@ from PIL import Image
 ROOT = Path(__file__).resolve().parent.parent
 SIZE = 1578, 842
 # the same numbers as PART in page/page.js: middle of the piece and its width, as parts of the whole; the others are taken from the very middle, half as wide
-AT = {'khotan-2': (.7, .5, .4), 'salor-3': (.735, .5, .38), 'salor-2': (.5, .367, .5), 'mihrab-5': (.27, .4, .48), 'kordi-sofreh-5': (.27, .45, .42), 'ferdows-arab-4': (.5, .495, .74), 'lion-gabbeh-3': (.51, .55, .56)}
+AT = {'khotan-2': (.7, .5, .4), 'khotan-5': (.3, .5, .4), 'salor-3': (.735, .5, .38), 'salor-2': (.5, .367, .5), 'mihrab-5': (.27, .4, .48), 'kordi-sofreh-5': (.27, .45, .42), 'ferdows-arab-4': (.5, .495, .74), 'lion-gabbeh-3': (.51, .55, .56)}
 
 
 def cut(k):

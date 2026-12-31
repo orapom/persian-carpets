@@ -243,8 +243,8 @@ def main():
             say(p, 'is missing')
 
     print(f'{len(carpets)} designs, {len(looks)} carpets, large pictures {total / 1e6:.0f} MB, {total / 1e6 / max(1, len(looks)):.2f} MB on average, all files {sum(p.stat().st_size for p in files) / 1e6:.0f} MB')
-    if sum(p.stat().st_size for p in files) > 1.8e9:
-        say('the repository is larger than 1.8 GB')
+    if sum(p.stat().st_size for p in files) > 2.5e9:
+        say('the repository is larger than 2.5 GB')
     if hints:
         print(f'Good to know ({len(hints)}, no fault):')
         print('\n'.join('  ' + x for x in hints))

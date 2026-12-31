@@ -94,12 +94,13 @@ const longIn=(g,l,b,q,v=0)=>{for(const e of[-1,1])at(g,0,0,0,e,1,g=>{wire(g,[[0,
 const across=function*(cx,cy,w,h,a,b){for(let j=-ceil(cy/b+.5);j*b-b/2<h-cy;j++)for(let i=-ceil(cx/a+.5);i*a-a/2<w-cx;i++)if(cx+i*a+a/2>0&&cy+j*b+b/2>0)yield[i,j,cx+i*a,cy+j*b]};
 
 /* ================================================================ 1 the compartment carpets of the first Safavid court */
-designs['safavid-compartment']={fa:'قاب‌قابی صفوی',en:'Safavid compartment',from:'Tabriz',tone:['red','navy','ivory','copper'],
+designs['safavid-compartment']={fa:'قاب‌قابی صفوی',en:'Safavid compartment',from:'Tabriz',tone:['red','navy','ivory','copper','cream'],
  dyes:[{k:'#1D070B',f:'#6A0F1D',g:'#9A1B2B',t:'#AD2A38',u:'#841424',d:'#14274A',a:'#EBCB8E',b:'#D9862F',c:'#6FA3B4',s:'#C99A54',t2:'#5E7F5C',i:'#F7EBD0'},
   {k:'#060B1C',f:'#13224C',g:'#1A2F66',t:'#25407F',u:'#132452',d:'#0E1A3C',a:'#EAD3A0',b:'#B9362F',c:'#5FB0B4',s:'#B79A58',t2:'#4C7F8C',i:'#F6EDD6'},
   {k:'#2B1A18',f:'#22483F',g:'#EADDC0',t:'#F3E9D2',u:'#DDCCA8',d:'#1E4A44',a:'#9E2430',b:'#C9862E',c:'#2C5A7C',s:'#5D7F5A',t2:'#A9884E',i:'#FBF5E4'},
-  {k:'#260E07',f:'#7A3012',g:'#B9561F',t:'#C96A30',u:'#A24717',d:'#5A1C10',a:'#F2D9A4',b:'#1F4560',c:'#7FB3A4',s:'#EAB863',t2:'#6E7F42',i:'#FBF0D8'}],
- draw:lie(function*(g,w,h,p,o){const{cx,cy,v}=o,z=Z(o);
+  {k:'#260E07',f:'#7A3012',g:'#B9561F',t:'#C96A30',u:'#A24717',d:'#5A1C10',a:'#F2D9A4',b:'#1F4560',c:'#7FB3A4',s:'#EAB863',t2:'#6E7F42',i:'#FBF0D8'},
+  {k:'#2B1A18',f:'#22483F',g:'#EADDC0',t:'#F3E9D2',u:'#DDCCA8',d:'#1E4A44',a:'#9E2430',b:'#C9862E',c:'#2C5A7C',s:'#5D7F5A',t2:'#A9884E',i:'#FBF5E4'}],
+ draw:lie(function*(g,w,h,p,o){const faint=o.v==4;if(faint)o={...o,v:2,seed:6};const{cx,cy,v}=o,z=Z(o);
   if(v==0){const S=300*z,A=on(p,'#16294E',{b:'#B8283A'}),B=on(p,'#EADBB8',{k:p.k,a:'#A8202E',b:'#1F3E6A',c:'#C98B3A',s:'#5D7F5A',t2:'#8A9FA0'}),C=on(p,'#D08A2C',{a:'#7C1424',b:'#1B3560',c:'#F4E4BC',s:'#5A5A26',t2:'#8A4A1C'}),D=on(p,'#2E6E6C',{b:'#A8202E',s:'#D9C48C'}),l=S*.192,b=S*.09,H=[];
    for(let i=0;i<8;i++){const a=i*TAU/8,r=S*.302;H.push({O:shield(l*(i%2?1.02:1),b),x:r*cos(a),y:r*sin(a),a,q:i%2?C:B,e:.72,fn:(g,q)=>crestIn(g,l,b,q,i%2)})}
    for(const x of[-1,1])for(const y of[-1,1])H.push({O:star(S*.2,8,.2),x:x*S/2,y:y*S/2,q:D,e:.8,fn:(g,q)=>arms(g,S*.185,8,q,1)});
@@ -116,7 +117,7 @@ designs['safavid-compartment']={fa:'قاب‌قابی صفوی',en:'Safavid comp
    for(let i=0;i<n;i++){const a=(i+.0)*TAU/n;Q.push({O:i%2?star(42*z,8,.2):scallop(27*z,8,.12),x:(i%2?332:316)*z*cos(a),y:(i%2?332:316)*z*sin(a),a,q:i%2?A:C,st:1+i%2})}
    // only whole stars: those above and below would run under the border
    const F=room(o,w,h);if(F)for(let i=Q.length-1;i>=n;i--)if(abs(Q[i].y)+44*z>F[1])Q.splice(i,1);
-   yield*grow(g,cx,cy,w,h,{...p,a:'#B23A44',b:'#D39A3A',c:'#2F6386',s:'#5F8560',t2:'#A9884E',k:'#3A2620'},null,[[M,9],...Q.map(s=>[put(s.O,s.x,s.y,s.a),6])],{seed:6,scale:.72*z,big:.5});
+   yield*grow(g,cx,cy,w,h,faint?{...p,a:'#C98C84',b:'#D2AE74',c:'#8FA6AE',s:'#A3B296',t2:'#BBB08C',k:'#A08F78'}:{...p,a:'#B23A44',b:'#D39A3A',c:'#2F6386',s:'#5F8560',t2:'#A9884E',k:'#3A2620'},null,[[M,9],...Q.map(s=>[put(s.O,s.x,s.y,s.a),6])],{seed:6,scale:.72*z,big:.5});
    g.save();g.translate(cx,cy);const D=[cell(l*2.3,b*2.8,g=>{const O=shift(shield(l,b),-l/2,0);bed(g,O,B);g.save();g.translate(-l/2,0);crestIn(g,l,b,B,0);g.restore();line3(g,O,B,.85)}),cell(90*z,64*z,g=>{const O=oblong(38*z,25*z);bed(g,O,C);longIn(g,38*z,25*z,C,0);line3(g,O,C,.8)}),cell(100*z,100*z,g=>{const O=star(42*z,8,.2);bed(g,O,A);arms(g,39*z,8,A,1);line3(g,O,A,.8)}),cell(64*z,64*z,g=>{const O=scallop(27*z,8,.12);bed(g,O,C);arms(g,26*z,8,C,0);line3(g,O,C,.7)})];yield;
    Q.forEach((s,i)=>at(g,s.x,s.y,s.a,1,1,g=>s.st?D[s.st>1?2:3].lay(g,0,0):i%2?D[1].lay(g,0,0):D[0].lay(g,l/2,0)));bed(g,M,A);arms(g,R*.93,12,A,0);yield*wreath(g,scallop(R*.9,24,.05),17*z,6*z,A);line3(g,M,A,1.25);g.restore();yield}
   if(v==3){const S=304*z,A=on(p,'#5E1B1A',{b:'#D08A3C',c:'#7FB3A4',s:'#C99A54'}),B=on(p,'#1F4A60',{b:'#C4552A',c:'#EBC27A',s:'#A9C0A0',t2:'#4F8A92'}),C=on(p,'#F0E0BC',{a:'#A33A1C',b:'#1F4A60',c:'#C98B3A',s:'#5D7F5A',t2:'#A9884E'}),H=[],l=S*.205,b=S*.092;
@@ -137,12 +138,13 @@ const eslim=(g,x,y,an,L,w,c1,c2,q,s=1)=>{const n=L/1.5,P=run(x,y,an,n,s*.55/n,1+
  dot(g,x,y,w*.42+.6,q.k);dot(g,x,y,w*.42,A.l);dot(g,x,y,w*.22,B.m)};
 // a leaf that leaves a ribbon at t, on side s, along it or against it
 const off=(g,P,t,s,L,w,c1,c2,q,back=0,turn=.42)=>{const i=max(1,min(P.length-2,floor(P.length*t))),a=P[i-1],b=P[i+1],A=atan2(b[1]-a[1],b[0]-a[0])+(back?PI:0),e=back?-s:s;eslim(g,P[i][0],P[i][1],A+e*turn,L,w,c1,c2,q,e)};
-designs['tabriz-arabesque']={fa:'اسلیمی تبریز کهن',en:'Old Tabriz arabesque',from:'Tabriz',tone:['blue','ivory','green','purple'],
+designs['tabriz-arabesque']={fa:'اسلیمی تبریز کهن',en:'Old Tabriz arabesque',from:'Tabriz',tone:['blue','ivory','green','purple','emerald'],
  dyes:[{k:'#070C22',f:'#142C72',g:'#1C3F98',t:'#2A50AD',u:'#15327F',d:'#101F54',a:'#F0D9A2',b:'#C8443A',c:'#6FB4CE',s:'#5F86C8',t2:'#3E66B8',i:'#F8EED6'},
   {k:'#2A1712',f:'#7A2018',g:'#EDE0C4',t:'#F5ECD8',u:'#E0D0AC',d:'#7A2018',a:'#B2382A',b:'#24507A',c:'#D39A40',s:'#B9A67C',t2:'#C9B68E',i:'#FCF7E8'},
   {k:'#06170F',f:'#114432',g:'#1B6547',t:'#277857',u:'#125238',d:'#0B3425',a:'#EED49A',b:'#C8582E',c:'#A9CFA0',s:'#4C9A72',t2:'#368460',i:'#F8EED4'},
-  {k:'#160A20',f:'#432058',g:'#5E2E78',t:'#6F3E8A',u:'#4E2466',d:'#2E123F',a:'#EFCF9C',b:'#C93F62',c:'#B4A8E6',s:'#8E62A8',t2:'#7A4E96',i:'#F8EADA'}],
- draw:lie(function*(g,w,h,p,o){const{cx,cy,v}=o,z=Z(o);flood(g,w,h,p,4,.8);const lt=v==1,soft={...p,a:T(p.g,lt?-.1:.12),b:p.s,c:p.t2,i:T(p.g,lt?-.14:.17),k:T(p.g,lt?-.2:-.12)};
+  {k:'#160A20',f:'#432058',g:'#5E2E78',t:'#6F3E8A',u:'#4E2466',d:'#2E123F',a:'#EFCF9C',b:'#C93F62',c:'#B4A8E6',s:'#8E62A8',t2:'#7A4E96',i:'#F8EADA'},
+  {k:'#06170F',f:'#114432',g:'#1B6547',t:'#277857',u:'#125238',d:'#0B3425',a:'#EED49A',b:'#C8582E',c:'#A9CFA0',s:'#4C9A72',t2:'#368460',i:'#F8EED4'}],
+ draw:lie(function*(g,w,h,p,o){const great=o.v==4;if(great)o={...o,v:2,seed:6};const{cx,cy,v}=o,z=Z(o);flood(g,w,h,p,4,.8);const lt=v==1,soft={...p,a:T(p.g,lt?-.1:.12),b:p.s,c:p.t2,i:T(p.g,lt?-.14:.17),k:T(p.g,lt?-.2:-.12)};
   const line=(k,P,W)=>{k.beginPath();P.forEach(([x,y],i)=>i?k.lineTo(x,y):k.moveTo(x,y));k.lineWidth=W;k.lineCap='round';k.stroke()};
   const tile=function*(a,b,L,draw,sc=.62){const l=field(ceil(a),ceil(b),k=>{k.fillStyle='#000';k.fillRect(0,0,a-1,b-1);k.globalCompositeOperation='destination-out';for(const[P,W]of L)line(k,P,W)},soft,{seed:5+v,scale:sc*z,big:0});yield;const c=cell(a,b,g=>{g.translate(-a/2,-b/2);l.forEach(f=>f(g))});yield;const d=cell(a*2,b*2,g=>quad(g,g=>draw(g)));yield;mirror(g,cx,cy,w,h,a,b,c);yield;return d};
   if(v==0){const a=162*z,b=135*z,P=bez([0,b],[a*.66,b*1.0],[a*.34,b*0],[a,0]);
@@ -154,7 +156,7 @@ designs['tabriz-arabesque']={fa:'اسلیمی تبریز کهن',en:'Old Tabriz 
    const d=yield*tile(a,b,[[S,15*z],[coil(X,Y,R*.95,1,PI*.9,1),20*z]],g=>{for(const[t,s,L,wd,c,e]of[[.12,1,60,14,p.b,p.a],[.26,-1,74,17,p.a,p.c],[.4,-1,80,18,p.b,p.a],[.5,-1,66,15,p.c,p.b],[.6,-1,56,13,p.a,p.c],[.47,1,40,10,p.c,p.a],[.72,1,34,9,p.b,p.c]])off(g,S,t,s,L*z,wd*z,c,e,p,0);ribbon(g,S,4.4*z,p.a,p);const E=S[S.length-1];palmette(g,E[0]-2*z,E[1],20*z,-2.4,p,1)});
    for(const[,,x,y]of across(cx,cy,w,h,a*2,b*2))d.lay(g,x,y);yield;
    for(const[i,j,x,y]of nodes(cx,cy,w,h,a,b,50)){if(j&1){for(const s of[-1,1])palmette(g,x,y+s*16*z,21*z,s*PI/2,p,2);for(const s of[-1,1])palmette(g,x+s*13*z,y,15*z,s>0?0:PI,p,1);rosette(g,x,y,10*z,10,p,0,0)}else{const O=star(26*z,8,.22);at(g,x,y,0,1,1,g=>{bed(g,O,on(p,p.a,{a:p.i}));rosette(g,0,0,17*z,12,{...p,a:p.i},0,0);line3(g,O,p,.8,p.c,p.b)})}}yield}
-  if(v==2){const F=room(o,w,h),z=Z(o)*(F?.69:1),n=8,H=PI/n,pt=(r,s)=>[r*z*cos(H),s*r*z*sin(H)],ps=(r,a)=>[r*z*cos(a),r*z*sin(a)],arcs=[];for(const s of[-1,1]){arcs.push([bez(ps(150,0),ps(190,s*.02),ps(222,s*H*.55),pt(262,s)),p.a,5,s,0]);arcs.push([bez(pt(150,s),ps(195,s*H*.98),ps(238,s*H*.5),ps(272,0)),p.c,4.4,s,1]);arcs.push([bez(pt(262,s),ps(318,s*H*1.22),ps(368,s*H*.72),ps(392,0)),p.a,5,s,2])}
+  if(v==2){const F=!great&&room(o,w,h),z=Z(o)*(F?.69:1),n=8,H=PI/n,pt=(r,s)=>[r*z*cos(H),s*r*z*sin(H)],ps=(r,a)=>[r*z*cos(a),r*z*sin(a)],arcs=[];for(const s of[-1,1]){arcs.push([bez(ps(150,0),ps(190,s*.02),ps(222,s*H*.55),pt(262,s)),p.a,5,s,0]);arcs.push([bez(pt(150,s),ps(195,s*H*.98),ps(238,s*H*.5),ps(272,0)),p.c,4.4,s,1]);arcs.push([great?bez(pt(262,s),ps(302,s*H*.98),ps(330,s*H*.45),ps(392,0)):bez(pt(262,s),ps(318,s*H*1.22),ps(368,s*H*.72),ps(392,0)),p.a,5,s,2])}
    const X=max(cx,w-cx),Y=max(cy,h-cy),M=scallop(150*z,16,.06),l=field(ceil(X),ceil(Y),k=>{k.fillStyle='#000';k.fillRect(0,0,X+1,Y+1);k.globalCompositeOperation='destination-out';k.beginPath();k.arc(0,0,164*z,0,TAU);k.fill();for(let i=0;i<n;i++){k.save();k.rotate(i*TAU/n);arcs.forEach(e=>line(k,e[0],16*z));k.restore()}},soft,{seed:7,scale:.72*z,big:.3});yield;yield*four(g,cx,cy,w,h,l);
    const c=cell(300*z,330*z,g=>{g.translate(-270*z,0);for(const[P,,,s,k]of arcs){if(k==0){off(g,P,.45,s,58*z,14*z,p.b,p.a,p,0);off(g,P,.75,-s,52*z,13*z,p.a,p.b,p,1)}if(k==1){off(g,P,.35,-s,40*z,10*z,p.c,p.b,p,0)}if(k==2){off(g,P,.2,s,62*z,15*z,p.c,p.b,p,0);off(g,P,.5,s,74*z,17*z,p.a,p.b,p,0);off(g,P,.62,-s,58*z,14*z,p.b,p.a,p,1)}}});yield;
    const e=cell(300*z,330*z,g=>{g.translate(-270*z,0);for(const[P,f,wd]of arcs)ribbon(g,P,wd*z,f,p);palmette(g,205*z,0,17*z,0,p,1);palmette(g,284*z,0,27*z,0,p,0);palmette(g,398*z,0,24*z,0,p,1)}),f=cell(70*z,70*z,g=>{palmette(g,0,0,24*z,0,p,2)});yield;

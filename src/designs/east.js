@@ -158,7 +158,7 @@ designs['kizil-ayak']={fa:'قزل‌ایاغ',en:'Kizil Ayak',from:'Aqcha and Sh
   DY('#6E211B','#96332A','#22304E','#E8DDC6','#22304E','#3E6B66','#D9AE4E','#3E6B66','#F1E8D4','#170F18',{m:'#6B221E'}),
   DY('#6B1F1A','#96332A','#22304E','#22304E','#E8DDC6','#3E6B66','#D9AE4E','#3E6B66','#EFE5CF','#150D14',{m:'#6E211C'}),
   DY('#611C18','#A5342B','#22304E','#22304E','#A5342B','#2F6078','#3E6B66','#B25A30','#ECE0C6','#1A1013',{m:'#7E2620'})],
- draw:function*(g,w,h,p,o){const v=o.v;
+ draw:function*(g,w,h,p,o){const mute=o.v>4,v=mute?o.v-3:o.v;
  if(v<2)yield*knots(g,w,h,p,o,1.5,function*(N){
   if(!v){const G=tauk(27,18,{q1:'i',q2:'b2'[0]=='b'?'g':'g',a1:'d',a2:'i',line:'m',rim:[[1,'k'],[1,'m'],[1,'k']],c1:'g',c2:'s',c3:'d',an:M.two,n:1,gx:14,gy:8});yield;
    const m1=chemche(13,10,{a:'d',b:'c',c:'s',k:'k'}),m2=(()=>{const n=LY(16,14);n.q4((x,y)=>{const s=LY(6,6);s.pl([[-3,-6],[3,-6],[6,-3],[6,3],[3,6],[-3,6],[-6,3],[-6,-3]],x*y>0?'d':'c');s.put(M.ros2,0,0,{m:{a:'i',b:'g',i:'s'}});n.put(s,x*8,y*7)});return n.ol('k')})(),m3=(()=>{const n=LY(17,13);n.ln(-13,0,13,0,'c',3);for(const x of[-11,-4,4,11])for(const s of[-1,1])n.path([[x,0],[x,s*7],[x+(x>0?-3:3),s*7],[x+(x>0?-3:3),s*4]],'d',2);n.di(0,0,4,4,'i').di(0,0,2,2,'g');return n.ol('k')})();yield;
@@ -195,10 +195,12 @@ designs['kizil-ayak']={fa:'قزل‌ایاغ',en:'Kizil Ayak',from:'Aqcha and Sh
    N.R(N.x0,Y+91,N.x1,Y+92,'k').R(N.x0,Y+93,N.x1,Y+94,'i').R(N.x0,Y+95,N.x1,Y+95,'k');for(const s of[-1,1])N.put(tw,s*206,137);
    for(let j=0;j<4;j++)for(let i=-9;i<=9;i++){const x=i*20+(j%2?10:0);if(abs(x)<186)N.put(OL(M.ros2,'k'),x,64+j*21,{m:{a:(i+j)%2?'i':'s',b:'d',i:'g'}})}
    follow(N,box(N,{l:N.x0+2,r:N.x1-2,t:N.y0+2,b:N.y1-2}),bd);return}
-  N.each((x,y,c)=>y<-4&&(x*7+y*13)%97==0?'s':0);rep(N,pit,999,(i,j,x)=>{if(j)return;N.put(M.ast,x+pit/2,-60,{m:{a:'d',b:'i',c:'s',i:'g',k:'k'}});N.put(M.flw,x+pit/2,-43,{m:{a:'i',b:'g',i:'s'}});if(A.port?i==0||i==-1:i==2||i==4||i==6)N.put(yr,x+pit/2,-80,{fx:A.s});else N.put(M.flw,x+pit/2,-78,{m:{a:'s',b:'g',i:'i'}});N.put(dome,x+pit/2,-6);N.put(tw,x,-6)});
+  // without the year the sixth ends at both sides with a whole tower
+  const in6=x=>!mute||abs(x)<6.1*pit;
+  N.each((x,y,c)=>y<-4&&(x*7+y*13)%97==0?'s':0);rep(N,pit,999,(i,j,x)=>{if(j)return;if(in6(x))N.put(tw,x,-6);if(!in6(x+pit/2))return;N.put(M.ast,x+pit/2,-60,{m:{a:'d',b:'i',c:'s',i:'g',k:'k'}});N.put(M.flw,x+pit/2,-43,{m:{a:'i',b:'g',i:'s'}});if(!mute&&(A.port?i==0||i==-1:i==2||i==4||i==6))N.put(yr,x+pit/2,-80,{fx:A.s});else N.put(M.flw,x+pit/2,-78,{m:{a:'s',b:'g',i:'i'}});N.put(dome,x+pit/2,-6);N.put(tw,x,-6);if(in6(x+pit))N.put(tw,x+pit,-6)});
   N.R(N.x0,-5,N.x1,9,'i').R(N.x0,-4,N.x1,8,'k');bar(N,'x',-3,1,[ln('g'),cat(on(M.ros2,'d',14,9,{m:{a:'i',b:'g',i:'s'}}),on(M.flw,'d',7,9,{m:{a:'c',b:'s',i:'i'}})),ln('g')]);yield;
-  rep(N,pit,999,(i,j,x)=>j||N.put(arch,x+(pit>>1),50));N.each((x,y,c)=>c==103&&y>9&&y<90&&x%pit==0?'k':0);
-  if(N.y1>100){N.R(N.x0,91,N.x1,92,'k').R(N.x0,93,N.x1,94,'i').R(N.x0,95,N.x1,95,'k');rep(N,22,17,(i,j,x,y)=>{if(y>10)N.put(OL(M.ros2,'k'),x+(j%2?11:0),y+90,{m:{a:(i+j)%2?'i':'s',b:'d',i:'g'}})})}
+  rep(N,pit,999,(i,j,x)=>j||N.put(arch,x+(pit>>1),50));if(mute)for(const s of[-1,1])N.R(s*258,26,s*330,90,'d').R(s*264,10,s*330,26,'d');N.each((x,y,c)=>c==103&&y>9&&y<90&&x%pit==0?'k':0);
+  if(N.y1>100){N.R(N.x0,91,N.x1,92,'k').R(N.x0,93,N.x1,94,'i').R(N.x0,95,N.x1,95,'k');rep(N,22,17,(i,j,x,y)=>{if(y>10&&(!mute||abs(x+(j%2?11:0))<250))N.put(OL(M.ros2,'k'),x+(j%2?11:0),y+90,{m:{a:(i+j)%2?'i':'s',b:'d',i:'g'}})})}
   bar(N,'x',N.y1,-1,[ln('k'),slant(['s','k','g','k','i','k'],3,5),ln('i'),ln('k')]);yield;
   if(X<N.W){const e=bar(N,'y',X,1,end);plain(N,e,'g',{0:'m',1:'m',10:'u',11:'u',26:'t',27:'t'})}
  },{});
@@ -212,15 +214,16 @@ designs['kizil-ayak']={fa:'قزل‌ایاغ',en:'Kizil Ayak',from:'Aqcha and Sh
   N.ln(164,0,282,0,'k',13).ln(164,0,281,0,'i',11).ln(164,0,280,0,'k',9).ln(164,0,279,0,'a',7);for(let x=170;x<278;x+=8)N.di(x,0,2,2,'s');yield;
   N.put(horn(56,7),212,0);N.put(horn(38,7),247,0);N.put(horn(24,5),275,0);yield;
   N.put(OL(SP(`..a.. .aaa. aabaa aabaa .aaa. ..a..`),'k'),284,0,{m:{a:'g',b:'i'}});
-  const S=(x,y,m,q)=>{for(const s of[-1,1]){let ok=1;const r=m.w/2+2;for(let j=-r;j<=r&&ok;j++)for(let i=-r;i<=r;i++){const c=N.at(round(x+i),round(s*y+j));if(c&&c!=103&&c!=109){ok=0;break}}if(ok)N.put(m,x,s*y,q)}},R=rng(4),K4=[OL(M.ros2,'k'),OL(M.flw,'k'),OL(M.kot,'k')];
+  const S=(x,y,m,q)=>{if(mute&&(x-m.w/2<3||x+m.w/2>E-3))return;for(const s of[-1,1]){let ok=1;const r=m.w/2+2;for(let j=-r;j<=r&&ok;j++)for(let i=-r;i<=r;i++){const c=N.at(round(x+i),round(s*y+j));if(c&&c!=103&&c!=109){ok=0;break}}if(ok)N.put(m,x,s*y,q)}},R=rng(4),K4=[OL(M.ros2,'k'),OL(M.flw,'k'),OL(M.kot,'k')];
   // the year 1310 on both sides of the upper horn; the lines of writing keep their ground free
-  for(const s of[-1,1])UP(N,year('1310','s','k'),277,s*48,{fx:A.s});for(const[,x,wd]of VERSE)N.R(x-9,-wd/2-2,x+8,wd/2+2,'q');
+  if(!mute)for(const s of[-1,1])UP(N,year('1310','s','k'),277,s*48,{fx:A.s});if(!mute)for(const[,x,wd]of VERSE)N.R(x-9,-wd/2-2,x+8,wd/2+2,'q');
   for(let i=0;i<900;i++){const x=round(N.x0+R()*(E-N.x0)),y=round(R()*(A.plain?88:62)),z=i<160?0:i<300?2:1,c=[['i','c','s'],['s','a','i'],['c','s','i'],['a','i','s']][i%4];if(x<164&&y<4&&y)continue;S(x,i%9?y:0,K4[z],{m:{a:c[0],b:c[1],i:c[2],c:'i'}})}
   N.each((x,y,c)=>c==113?'m':0);yield;const D=follow(N,box(N,{l:A.plain?N.x0+2:undefined,t:N.y0+2,b:N.y1-2,r:E+depth(tiles)}),tiles);yield;plain(N,E+D+1,'f',{4:'a',5:'a',9:'s',24:'t',25:'t'})
- },{turn:1,x0:-22,over:(g,at)=>{for(const[id,x,wd]of VERSE)script(g,at,'kizil-ayak-'+id,x,0,wd,p.s)}})}};
+ },mute?{turn:1}:{turn:1,x0:-22,over:(g,at)=>{for(const[id,x,wd]of VERSE)script(g,at,'kizil-ayak-'+id,x,0,wd,p.s)}})}};
 /* the inscription: name of the line, place along the rug, length. One line stands close under the arch, the rest in the field below */
 const VERSE=[[1,107,44],[4,88,62],[2,58,56],[3,38,66]];
 
+{const d=designs['kizil-ayak'];for(const[i,c]of[[2,'brick red'],[3,'dark rust']]){d.tone.push(c);d.dyes.push(d.dyes[i]);d.like.push(d.like[i])}}
 /* ------------------------------------------------ Chodor */
 const ertmen=(A,B,o)=>{const n=LY(A+1,B+1),st=6,P=[];for(let i=0;i<=st;i++){const t=i/st,b=B*(1-t),a=A*(t**.8);P.push([a,-b]);if(i<st){const t2=(i+1)/st;P.push([A*(t2**.8),-b])}}const Q=[...P,...P.slice().reverse().map(([x,y])=>[x,-y]),...P.map(([x,y])=>[-x,-y]),...P.slice().reverse().map(([x,y])=>[-x,y])];n.pl(Q,o.g);n.nest([[1,'k'],[2,o.l1],[1,'k'],[1,o.l2],[1,'k']]);
   for(const s of[-1,1]){n.ln(0,0,0,s*B*.66,o.h,3);n.path([[0,s*B*.62],[-A*.24,s*B*.62],[-A*.24,s*B*.42],[-A*.12,s*B*.42]],o.h,2).path([[0,s*B*.62],[A*.24,s*B*.62],[A*.24,s*B*.42],[A*.12,s*B*.42]],o.h,2);n.path([[0,s*B*.24],[A*.3,s*B*.24],[A*.3,s*B*.1]],o.h,2).path([[0,s*B*.24],[-A*.3,s*B*.24],[-A*.3,s*B*.1]],o.h,2);
@@ -439,7 +442,7 @@ designs['ferdows-arab']={fa:'قالیچهٔ عربی فردوس',en:'Arab rug of
   DY('#15182B','#15182B','#1B1F38','#EBDDBE','#A83A2C','#3F78B5','#CDA878','#8C684C','#F0E4C8','#08080F',{m:'#54508C'}),
   DY('#5E3418','#B87A44','#1B1F38','#8A3626','#26307A','#E0BE6E','#B84A34','#4A2C20','#EEDFBE','#150E14',{m:'#8E3226'}),
   DY('#5E2A22','#7E3A30','#1E2546','#C08F55','#3F7A70','#D07A3A','#4C7048','#2A3A66','#EFE4CC','#150C10',{m:'#4C7048',r:'#B8452F'})],
- draw:function*(g,w,h,p,o){const v=o.v;yield*knots(g,w,h,p,o,1.5,function*(N,A){const l=N.x0-9;
+ draw:function*(g,w,h,p,o){const alone=o.v==4,v=alone?3:o.v;yield*knots(g,w,h,p,o,1.5,function*(N,A){const l=N.x0-9;
   if(v==0){const E=248,out=[ln('k',2),dots('i','d',5,3),ln('k'),teeth('b','k',4),ln('k'),TL(52,26,n=>{for(const e of[0,1]){n.put(blk(10,e?'a':'e',e?'e':'i',e?'b':'d'),e*26+13,13);n.path([[e*26-3,6],[e*26,6],[e*26,20],[e*26+3,20]],'d',2)}n.path([[49,20],[51,20]],'d',2)},'b'),ln('k'),teeth('i','k',3),dots('i','d',5,3),ln('k')],O=depth(out);follow(N,box(N,{t:N.y0+1,b:N.y1-1,r:E}),out);yield;const y1=N.y1-1-O,x1=E-O;
    const F=[blk(13,'a','d','b'),blk(13,'e','b','i'),lozb('c','b',11,13),blk(13,'d','a','s'),lozb('b','c',11,13)];
    for(let k=-7;k<9;k++){const x=k*27-8;if(x>x1-24)break;for(const s of[-1,1]){const L=k%2?20:42,ex=x+L,ey=s*(6+L);if(ex>x1-10)continue;N.ln(x,s*3,ex,ey,'k',5);N.ln(x,s*3,ex,ey,k%2?'b':'d',3);for(let t=6;t<L-6;t+=4)for(const e of[-1,1])N.R(x+t+e*4,s*(3+t)-e*s*3,x+t+e*4+1,s*(3+t)-e*s*3+1,'d')}}yield;
@@ -467,9 +470,9 @@ designs['ferdows-arab']={fa:'قالیچهٔ عربی فردوس',en:'Arab rug of
    sow(N,'g',[[OL(M.ros2,'k'),300,[{a:'c',b:'s',i:'k'},{a:'b',b:'i',i:'s'},{a:'s',b:'d',i:'i'}],2],[OL(M.flw,'k'),500,[{a:'a',b:'i',i:'k'},{a:'b',b:'c',i:'i'}],2],[M.crs,700,[{a:'d',b:'c'},{a:'a',b:'i'}],2],[SP('a'),700,[{a:'a'},{a:'i'}],2]],{sym:1,x1:E-O-3});yield;plain(N,E+1,'e',{4:'m',5:'m',18:'g',19:'k',34:'m',35:'m'})}
   if(v==3){const T=(()=>{const n=new Kn(-19,19,-66,66);n.R(-3,-48,3,64,'k').R(-2,-47,2,63,'a');for(let y=-46;y<63;y+=6)n.R(-2,y,2,y+1,'e').p(0,y+3,'k');for(let i=0;i<6;i++){const y=50-i*17,c=i%2?'b':'c';for(const s of[-1,1]){const m=new Kn(-19,19,-66,66);m.pl([[s*3,y],[s*11,y-3],[s*17,y-14],[s*12,y-12],[s*12,y-18],[s*7,y-11],[s*3,y-7]],i%2?'b':'s');n.put(OL(m,'k'));n.ln(s*4,y-3,s*12,y-10,'i');n.p(s*15,y-12,'c')}}const f=blk(9,'c','a','d');n.put(f,0,-54);return n})();yield;
    // two women, the one over the other; in every third place they take the room of a tree. Shown whole, there is one pair, on the middle line
-   const wo=[woman({up:1,jk:'s',sk:'e',hd:'e'}),woman({jk:'d',sk:'b',hd:'e'})],pw=A.plain,sx=pw?0:-10,her=i=>pw?!i:i%3==0,ft=A.port?[N.y0+92,N.y1-8]:[-5,86];yield;
-   rep(N,48,999,(i,j,x)=>{if(j)return;if(her(i))wo.forEach((e,k)=>N.put(e,x+sx,ft[k]));else N.put(T,x+sx,0)});yield;const hc=OL(M.kot,'k'),bare=(x,y)=>{for(let b=-8;b<9;b++)for(let a=-8;a<9;a++){const c=N.at(x+a,y+b);if(c&&c!=103)return 0}return 1};rep(N,48,34,(i,j,x,y)=>{const X=x+24+sx,Y=y+(j%2?2:-2);if(pw&&(abs(X)>150||abs(Y)>80))return;if(!her(i)&&!her(i+1)||bare(X,Y))N.put(hc,X,Y,{m:{a:(i+j)%2?'b':'e',b:'i',c:'c'}})});
-   sow(N,'g',[[OL(M.ros2,'k'),260,[{a:'c',b:'i',i:'e'},{a:'i',b:'b',i:'c'}],2],[OL(M.flw,'k'),500,[{a:'b',b:'c',i:'i'},{a:'a',b:'i',i:'k'}],1],[M.crs,900,[{a:'c',b:'i'},{a:'a',b:'e'}],1]],pw?{x0:-157,x1:157,y0:-80,y1:80}:{});yield;
+   const wo=[woman({up:1,jk:'s',sk:'e',hd:'e'}),woman({jk:'d',sk:'b',hd:'e'})],pw=A.plain,sx=pw?0:-10,her=i=>!alone&&(pw?!i:i%3==0),ft=A.port?[N.y0+92,N.y1-8]:[-5,86];yield;
+   rep(N,48,999,(i,j,x)=>{if(j)return;if(her(i))wo.forEach((e,k)=>N.put(e,x+sx,ft[k]));else N.put(T,x+sx,0)});yield;const hc=OL(M.kot,'k'),bare=(x,y)=>{for(let b=-8;b<9;b++)for(let a=-8;a<9;a++){const c=N.at(x+a,y+b);if(c&&c!=103)return 0}return 1};rep(N,48,34,(i,j,x,y)=>{const X=x+24+sx,Y=y+(j%2?2:-2);if(pw&&(abs(X)>150||abs(Y)>80)||alone&&(X>156||X<-262))return;if(!her(i)&&!her(i+1)||bare(X,Y))N.put(hc,X,Y,{m:{a:(i+j)%2?'b':'e',b:'i',c:'c'}})});
+   sow(N,'g',[[OL(M.ros2,'k'),260,[{a:'c',b:'i',i:'e'},{a:'i',b:'b',i:'c'}],2],[OL(M.flw,'k'),500,[{a:'b',b:'c',i:'i'},{a:'a',b:'i',i:'k'}],1],[M.crs,900,[{a:'c',b:'i'},{a:'a',b:'e'}],1]],pw?{x0:-157,x1:157,y0:-80,y1:80}:alone?{x0:-268,x1:161,y0:-121,y1:121}:{});yield;
    const ib=TL(30,15,n=>{for(const e of[0,1]){const x=e*15;for(let y=1;y<14;y++){const z=6-abs(y-7);n.R(x+3+floor(y*.6)-z*.4,y,x+3+floor(y*.6)+z*.5,y,e?'b':'s')}n.di(x+13,4,1,1,'c').ln(x+3,2,x+10,12,'k')}},'a'),bd=[ln('k'),ln('i'),ln('k'),ib,ln('k'),ln('c'),ln('k'),cat(...['i','c','i','b'].map((c,i)=>TL(26,30,n=>{n.put(blk(12,i%2?c:'i',i%2?'a':'i',i%2?'e':'b'),13,15);n.put(M.crs,0,5,{m:{a:'c',b:'i'}}).put(M.crs,0,24,{m:{a:'b',b:'i'}})},'d'))),ln('k'),ln('c'),ln('k'),ln('a',2),teeth('i','k',4),ln('k')];if(pw){follow(N,box(N,{l:N.x0+2,r:N.x1-2,t:N.y0+2,b:N.y1-2}),bd.slice().reverse());return}
    const e=bar(N,'y',172,1,bd);yield;
    // brocaded band
@@ -500,6 +503,7 @@ const camelS=(c,o)=>{const n=new Kn(-66,60,-112,3); // looks to the left
  const x0=-15,x1=31,Y=-95;n.R(x0-1,Y-1,x1+1,-41,'k').R(x0,Y,x1,-42,o.r);n.R(x0,Y,x1,Y+1,o.i).R(x0,-44,x1,-43,o.i);for(const[y,k]of[[Y+8,0],[Y+23,1],[Y+38,0]]){n.R(x0,y+7,x1,y+7,o.i).R(x0,y+8,x1,y+8,'k');for(let i=0;i<4;i++){const X=x0+6+i*11.5;n.put(k?OL(M.kot,'k').re({}):OL(M.ros2,'k'),X,y,{m:k?{a:i%2?o.i:o.y,b:'b',c:'i'}:{a:i%2?o.b:o.i,b:i%2?o.i:o.r,i:o.y}})}}
  for(let x=x0;x<=x1;x+=3)n.R(x,-41,x+1,-33+(x&1),x%2?o.b:o.r).p(x,-32+(x&1),o.i);n.R(-3,-101,18,-96,'k').R(-2,-100,17,-97,o.b);for(let x=-1;x<17;x+=4)n.R(x,-99,x+1,-98,o.i);return n};
 const baluchB=(a,b,c,bg)=>TL(28,20,n=>{for(const e of[0,1]){const x=e*14+7;n.put(OL(e?M.star8.re({}):M.ros2,'k'),x,10,{m:{a:e?b:a,b:c,i:c}});if(!e){n.path([[x-5,4],[x,1],[x+5,4]],b).path([[x-5,16],[x,19],[x+5,16]],b)}}n.ln(0,3,0,16,c)},bg);
+{const d=designs['ferdows-arab'];for(const[i,c]of[[3,'brick red']]){d.tone.push(c);d.dyes.push(d.dyes[i]);d.like.push(d.like[i])}}
 designs['gonabad']={fa:'قالیچهٔ گناباد',en:'Gonabad cushion rug',from:'Gonabad',type:'gonabad',like:['https://goljaam.icsa.ir/article-1-676-fa.pdf','https://goljaam.icsa.ir/article-1-676-fa.pdf','https://goljaam.icsa.ir/article-1-676-fa.pdf','https://goljaam.icsa.ir/article-1-676-fa.pdf'],tone:['white','red','crimson','henna'],
  dyes:[DY('#4A1720','#E6DDCB','#27305A','#A3713F','#9B2230','#1F6F66','#6A4A8A','#1F5A4C','#EFE7D6','#231B1E',{m:'#6E1A28',n:'#5E3A22'}),
   DY('#6E121C','#A51E2B','#231B1E','#E6DDCB','#231B1E','#27305A','#A8683A','#5A1218','#F0E8D8','#140C0F',{m:'#7E1620'}),

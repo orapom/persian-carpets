@@ -124,9 +124,9 @@ New drawings after the type, made in code. They are not pictures of real carpets
 
 **Old Tabriz arabesque · اسلیمی تبریز کهن**
 
-| blue · آبی | ivory · عاجی | green · سبز | purple · بنفش |
-|:-:|:-:|:-:|:-:|
-| <a href="../images/tabriz-arabesque/tabriz-arabesque-1.webp"><img src="../images/small/tabriz-arabesque-1.webp" width="180" loading="lazy" alt="Old Tabriz arabesque, blue"></a> | <a href="../images/tabriz-arabesque/tabriz-arabesque-2.webp"><img src="../images/small/tabriz-arabesque-2.webp" width="180" loading="lazy" alt="Old Tabriz arabesque, ivory"></a> | <a href="../images/tabriz-arabesque/tabriz-arabesque-3.webp"><img src="../images/small/tabriz-arabesque-3.webp" width="180" loading="lazy" alt="Old Tabriz arabesque, green"></a> | <a href="../images/tabriz-arabesque/tabriz-arabesque-4.webp"><img src="../images/small/tabriz-arabesque-4.webp" width="180" loading="lazy" alt="Old Tabriz arabesque, purple"></a> |
+| blue · آبی | ivory · عاجی | green · سبز | purple · بنفش | emerald · زمردی |
+|:-:|:-:|:-:|:-:|:-:|
+| <a href="../images/tabriz-arabesque/tabriz-arabesque-1.webp"><img src="../images/small/tabriz-arabesque-1.webp" width="180" loading="lazy" alt="Old Tabriz arabesque, blue"></a> | <a href="../images/tabriz-arabesque/tabriz-arabesque-2.webp"><img src="../images/small/tabriz-arabesque-2.webp" width="180" loading="lazy" alt="Old Tabriz arabesque, ivory"></a> | <a href="../images/tabriz-arabesque/tabriz-arabesque-3.webp"><img src="../images/small/tabriz-arabesque-3.webp" width="180" loading="lazy" alt="Old Tabriz arabesque, green"></a> | <a href="../images/tabriz-arabesque/tabriz-arabesque-4.webp"><img src="../images/small/tabriz-arabesque-4.webp" width="180" loading="lazy" alt="Old Tabriz arabesque, purple"></a> | <a href="../images/tabriz-arabesque/tabriz-arabesque-5.webp"><img src="../images/small/tabriz-arabesque-5.webp" width="180" loading="lazy" alt="Old Tabriz arabesque, emerald"></a> |
 
 ## Sources · منابع
 

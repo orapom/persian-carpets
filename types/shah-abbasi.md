@@ -124,9 +124,9 @@ New drawings after the type, made in code. They are not pictures of real carpets
 
 **Isfahan Shah Abbasi · شاه‌عباسی اصفهان**
 
-| ivory · عاجی | blue · آبی | rose · گلی | turquoise · فیروزه‌ای |
-|:-:|:-:|:-:|:-:|
-| <a href="../images/isfahan-spirals/isfahan-spirals-1.webp"><img src="../images/small/isfahan-spirals-1.webp" width="180" loading="lazy" alt="Isfahan Shah Abbasi, ivory"></a> | <a href="../images/isfahan-spirals/isfahan-spirals-2.webp"><img src="../images/small/isfahan-spirals-2.webp" width="180" loading="lazy" alt="Isfahan Shah Abbasi, blue"></a> | <a href="../images/isfahan-spirals/isfahan-spirals-3.webp"><img src="../images/small/isfahan-spirals-3.webp" width="180" loading="lazy" alt="Isfahan Shah Abbasi, rose"></a> | <a href="../images/isfahan-spirals/isfahan-spirals-4.webp"><img src="../images/small/isfahan-spirals-4.webp" width="180" loading="lazy" alt="Isfahan Shah Abbasi, turquoise"></a> |
+| ivory · عاجی | blue · آبی | rose · گلی | turquoise · فیروزه‌ای | rose pink · صورتی |
+|:-:|:-:|:-:|:-:|:-:|
+| <a href="../images/isfahan-spirals/isfahan-spirals-1.webp"><img src="../images/small/isfahan-spirals-1.webp" width="180" loading="lazy" alt="Isfahan Shah Abbasi, ivory"></a> | <a href="../images/isfahan-spirals/isfahan-spirals-2.webp"><img src="../images/small/isfahan-spirals-2.webp" width="180" loading="lazy" alt="Isfahan Shah Abbasi, blue"></a> | <a href="../images/isfahan-spirals/isfahan-spirals-3.webp"><img src="../images/small/isfahan-spirals-3.webp" width="180" loading="lazy" alt="Isfahan Shah Abbasi, rose"></a> | <a href="../images/isfahan-spirals/isfahan-spirals-4.webp"><img src="../images/small/isfahan-spirals-4.webp" width="180" loading="lazy" alt="Isfahan Shah Abbasi, turquoise"></a> | <a href="../images/isfahan-spirals/isfahan-spirals-5.webp"><img src="../images/small/isfahan-spirals-5.webp" width="180" loading="lazy" alt="Isfahan Shah Abbasi, rose pink"></a> |
 
 **Herat palmettes · شاه‌عباسی هرات**
 
