@@ -462,8 +462,13 @@ footer .ft a { padding-block:6px; font-weight:600; color:var(--fg) }
   .crumb .dup { display: none }
   .crumb:not(:has(a:not(.dup))) { visibility: hidden }
 }
-/* a phone shows every carpet whole and lying down: at the head of a page, on the wall and in the large view */
+/* every carpet whole and lying down, on the wall and in the large view; on a phone at the head of a page too */
+#wall figure>button { height: auto; aspect-ratio: 3/2 }
+#wall .sheet2, #wall .room .sheet2:nth-of-type(even), #wall .pair, #wall .pair:nth-child(even) { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+#wall .sheet2>:only-child, #wall .pair>:only-child { grid-column: auto }
+#rug .rgp :is(img, canvas) { object-fit: contain }
 @media (max-width: 760px) {
+  #wall .sheet2, #wall .room .sheet2:nth-of-type(even), #wall .pair, #wall .pair:nth-child(even) { grid-template-columns: minmax(0, 1fr) }
   .band > .pc { inset: auto 0 0; aspect-ratio: 3/2 }
   .band.top:has(> .pc) { padding-bottom: calc(66.67vw + 26px) }
   .pc.still.still::after { content: none }

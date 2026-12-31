@@ -141,9 +141,9 @@ const HANDS=[0,1].map(()=>{let k=null,no=0,n=0,met=0;const wait=new Map(),stop=(
   if(!k&&!no)try{k=new Worker(HERE+'worker.js',{type:'module'});k.onerror=e=>{e.preventDefault?.();stop()};k.onmessage=e=>{const[i,x]=e.data,f=wait.get(i);wait.delete(i);met=1;if(typeof x=='string')console.warn(x);f?.(typeof x=='string'?null:x)}}catch{stop()}
   if(k){const i=++n,x=await new Promise(f=>{const late=setTimeout(()=>{if(wait.has(i)&&!met)stop()},2e4);wait.set(i,v=>{clearTimeout(late);f(v)});k.postMessage([i,job,q&&'image/jpeg',q])});if(x||k)return x}
   try{const it=await(await import(HERE+'draw.js')).start(job),c=await new Promise(r=>spin(it,r,alive));return c&&(q?await asBlob(c,q):await createImageBitmap(c))}catch(e){return null}}});
-const jobOf=o=>({id:o.id,school:o.school,v:o.v}),PHONE='(max-width:760px)',LOW=PHONE+',(max-height:500px)',on=q=>matchMedia(q).matches,
-// a phone shows every carpet whole, lying down; a wide page shows a near piece of it
-first=(o,q=PHONE)=>`<picture><source media="${q}" srcset="images/small/${o.k}.webp"><img src="images/wall/${o.k}.webp" alt="" loading="lazy" decoding="async"></picture>`;
+const jobOf=o=>({id:o.id,school:o.school,v:o.v}),PHONE='(max-width:760px)',on=q=>matchMedia(q).matches,
+// every carpet is shown whole, lying down, on the wall and in the large view
+first=o=>`<img src="images/small/${o.k}.webp" alt="" loading="lazy" decoding="async">`;
 
 /* --- the head of a page: one carpet, clear on the far side and dark under the words */
 const pc=o=>`<div class="pc${L=='fa'?' flip':''}" data-pc="${o.k}" aria-hidden="true"></div>`,kept=new Map();
@@ -172,7 +172,7 @@ async function pump(){if(pumping)return;pumping=1;try{for(;;){
   if(e&&wants.get(el)==job){wants.delete(el);lay2(el,e)}
   await new Promise(r=>setTimeout(r,0))}}finally{pumping=0}}
 let rushing=0;async function rush(h){hot.push(h);if(rushing)return;rushing=1;try{while(hot.length){const h=hot.pop();hot.length=0;if(!h.alive())continue;const c=await h.make(h.alive).catch(e=>console.error(e));if(c&&h.alive())h.done(c)}}finally{rushing=0}}
-const rugJob=(o,el)=>{if(on(PHONE))return null;const b=[el.offsetWidth,el.offsetHeight],d=D2();return{key:[o.k,...b,d].join(),async make(alive){return b[0]?HANDS[0]({...jobOf(o),wall:1,w:b[0],h:b[1],d},.9,alive):null}}};
+const rugJob=(o,el)=>{if(on(PHONE))return null;const b=[el.offsetWidth,el.offsetHeight],d=D2();return{key:[o.k,...b,d].join(),async make(alive){return b[0]?HANDS[0]({...jobOf(o),entire:1,w:b[0],h:b[0]*2/3,d},.9,alive):null}}};
 let eyes=[];const blind=()=>{eyes.forEach(e=>e.disconnect());eyes=[];wants.clear()};
 function eye(root,margin,job){const o=new IntersectionObserver(es=>es.forEach(e=>{e.isIntersecting?want(e.target,job(e.target)):(drop(e.target))}),{root,rootMargin:margin});eyes.push(o);return o}
 const letGo=box=>box&&box.querySelectorAll('.rgp').forEach(drop);
@@ -186,8 +186,8 @@ const big=$('#rug');let at=0,bigN=0,shownR=[],bigR=[];
 function openRug(k,list=shownR){bigR=list;at=Math.max(0,bigR.findIndex(o=>o.k==k));
  big.innerHTML=`<div class="rgp"></div><div class="cp"><h2 id="rugh" tabindex="-1"></h2><p id="rugp"></p><p id="rugd"></p><div><button data-go2="-1" aria-label="${w('prev')}" title="${w('prev')}">${CHEV(-1)}</button><button data-go2="1" aria-label="${w('next')}" title="${w('next')}">${CHEV(1)}</button><button data-x>${w('close')}</button></div></div>`;big.showModal();showRug();$('#rugh').focus()}
 function showRug(){const o=bigR[at],box=big.querySelector('.rgp'),n=++bigN,alive=()=>n==bigN&&big.open;big.style.setProperty('--pile',o.p.f);$('#rugh').textContent=rn(o);rugMore(o);
- const W1=box.offsetWidth,H1=box.offsetHeight,small=[...document.querySelectorAll('#wall .rgp')].find(e=>e.dataset.k==o.k)?._shot;empty(box);box._was=1;box.innerHTML=first(o,LOW);const entire=on(LOW);if(small&&!entire)unpack(small).then(c=>alive()&&!box.querySelector('canvas')&&box.replaceChildren(c));
- hot.length=0;setTimeout(()=>alive()&&rush({alive,make:a=>HANDS[1](entire?{...jobOf(o),entire:1,w:W1,h:W1*2/3,d:Math.min(devicePixelRatio||1,3)}:{...jobOf(o),wall:1,w:W1,h:H1,d:Math.min(D2(),Math.sqrt(5e6/(W1*H1)))},0,a),done:b=>box.replaceChildren(onCanvas(b))}),60)}
+ const W1=Math.min(box.offsetWidth,box.offsetHeight*1.5),small=[...document.querySelectorAll('#wall .rgp')].find(e=>e.dataset.k==o.k)?._shot;empty(box);box._was=1;box.innerHTML=first(o);if(small)unpack(small).then(c=>alive()&&!box.querySelector('canvas')&&box.replaceChildren(c));
+ hot.length=0;setTimeout(()=>alive()&&rush({alive,make:a=>HANDS[1]({...jobOf(o),entire:1,w:W1,h:W1*2/3,d:Math.min(DPR(),Math.sqrt(5e6/(W1*W1*2/3)))},0,a),done:b=>box.replaceChildren(onCanvas(b))}),60)}
 const stepRug=d=>{at=mod(at+d,bigR.length);showRug()},fullOf=o=>LARGE+o.id+'/'+o.k+'.webp';
 /* its colour and type, the short text, what is special, the real carpet it follows, how sure we are, and the full picture to take */
 function rugMore(o){const t=o.t,pl=t&&t.r!='many'&&t.p?shortP(t):cityW(o),x=GD.special?.[o.id]?.[o.v+1],row=(k,v)=>`<span><b>${w(k)}${/[?؟]$/.test(w(k))?'':':'}</b> ${v}</span>`;
