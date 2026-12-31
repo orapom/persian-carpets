@@ -1,6 +1,6 @@
 # Gallery · نگارخانه
 
-219 designs, 894 carpets, in the order of the regions. Click a picture for the large one (3840×2560). All of them are new drawings after traditional types, not pictures of real carpets.
+219 designs, 896 carpets, in the order of the regions. Click a picture for the large one (3840×2560). All of them are new drawings after traditional types, not pictures of real carpets.
 
 [All types](types/README.md) · [Glossary](GLOSSARY.md) · [Home](README.md)
 
@@ -484,10 +484,10 @@
 
 **Saraband boteh rows** · سرابند، ردیف بته‌ها · `saraband`
 
-| rose · گلی | madder red · سرخ روناسی | navy · سرمه‌ای | cherry · آلبالویی | indigo · نیلی |
-|:-:|:-:|:-:|:-:|:-:|
-| <a href="images/saraband/saraband-1.webp"><img src="images/small/saraband-1.webp" width="200" loading="lazy" alt="Saraband boteh rows, rose"></a> | <a href="images/saraband/saraband-2.webp"><img src="images/small/saraband-2.webp" width="200" loading="lazy" alt="Saraband boteh rows, madder red"></a> | <a href="images/saraband/saraband-3.webp"><img src="images/small/saraband-3.webp" width="200" loading="lazy" alt="Saraband boteh rows, navy"></a> | <a href="images/saraband/saraband-4.webp"><img src="images/small/saraband-4.webp" width="200" loading="lazy" alt="Saraband boteh rows, cherry"></a> | <a href="images/saraband/saraband-5.webp"><img src="images/small/saraband-5.webp" width="200" loading="lazy" alt="Saraband boteh rows, indigo"></a> |
-| [drawn after · کشیده از روی](<https://commons.wikimedia.org/wiki/File:Serabend_carpet,_ca._1880.jpg>) | [drawn after · کشیده از روی](<https://www.sellingantiques.co.uk/962921/serabend-rug-with-botehs-persia-circa-1900-232m-x-125m/>) | [drawn after · کشیده از روی](<https://www.knightsantiques.co.uk/598792/antique-north-west-persian-serabend-village-rug-boteh-design-circa-1900/>) | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/sarabend-rugs/>) | [drawn after · کشیده از روی](<https://www.knightsantiques.co.uk/598792/antique-north-west-persian-serabend-village-rug-boteh-design-circa-1900/>) |
+| rose · گلی | madder red · سرخ روناسی | navy · سرمه‌ای | cherry · آلبالویی | indigo · نیلی | night blue · سرمه‌ای تیره |
+|:-:|:-:|:-:|:-:|:-:|:-:|
+| <a href="images/saraband/saraband-1.webp"><img src="images/small/saraband-1.webp" width="200" loading="lazy" alt="Saraband boteh rows, rose"></a> | <a href="images/saraband/saraband-2.webp"><img src="images/small/saraband-2.webp" width="200" loading="lazy" alt="Saraband boteh rows, madder red"></a> | <a href="images/saraband/saraband-3.webp"><img src="images/small/saraband-3.webp" width="200" loading="lazy" alt="Saraband boteh rows, navy"></a> | <a href="images/saraband/saraband-4.webp"><img src="images/small/saraband-4.webp" width="200" loading="lazy" alt="Saraband boteh rows, cherry"></a> | <a href="images/saraband/saraband-5.webp"><img src="images/small/saraband-5.webp" width="200" loading="lazy" alt="Saraband boteh rows, indigo"></a> | <a href="images/saraband/saraband-6.webp"><img src="images/small/saraband-6.webp" width="200" loading="lazy" alt="Saraband boteh rows, night blue"></a> |
+| [drawn after · کشیده از روی](<https://commons.wikimedia.org/wiki/File:Serabend_carpet,_ca._1880.jpg>) | [drawn after · کشیده از روی](<https://www.sellingantiques.co.uk/962921/serabend-rug-with-botehs-persia-circa-1900-232m-x-125m/>) | [drawn after · کشیده از روی](<https://www.knightsantiques.co.uk/598792/antique-north-west-persian-serabend-village-rug-boteh-design-circa-1900/>) | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/sarabend-rugs/>) | [drawn after · کشیده از روی](<https://www.knightsantiques.co.uk/598792/antique-north-west-persian-serabend-village-rug-boteh-design-circa-1900/>) | [drawn after · کشیده از روی](<https://www.knightsantiques.co.uk/598792/antique-north-west-persian-serabend-village-rug-boteh-design-circa-1900/>) |
 
 ### [Sarouk](types/sarouk.md) · ساروق
 
@@ -1032,10 +1032,10 @@
 
 **Abadeh, Heybatlu and vases** · آباده (هیبت‌لو و گلدانی) · `abadeh`
 
-| navy and red · سرمه‌ای و سرخ | ivory · عاجی |
-|:-:|:-:|
-| <a href="images/abadeh/abadeh-1.webp"><img src="images/small/abadeh-1.webp" width="200" loading="lazy" alt="Abadeh, Heybatlu and vases, navy and red"></a> | <a href="images/abadeh/abadeh-2.webp"><img src="images/small/abadeh-2.webp" width="200" loading="lazy" alt="Abadeh, Heybatlu and vases, ivory"></a> |
-| [drawn after · کشیده از روی](<https://knightsantiques.co.uk/983845/antique-abedeh-rug-with-tribal-design-outstanding-example-circa-1920/>) | [drawn after · کشیده از روی](<https://www.knightsantiques.co.uk/528834/antique-abedeh-rug-with-zili-sultan-design-superb-soft-colours-circa-1900/>) |
+| navy and red · سرمه‌ای و سرخ | ivory · عاجی | soft ivory and madder · عاجی ملایم و روناسی |
+|:-:|:-:|:-:|
+| <a href="images/abadeh/abadeh-1.webp"><img src="images/small/abadeh-1.webp" width="200" loading="lazy" alt="Abadeh, Heybatlu and vases, navy and red"></a> | <a href="images/abadeh/abadeh-2.webp"><img src="images/small/abadeh-2.webp" width="200" loading="lazy" alt="Abadeh, Heybatlu and vases, ivory"></a> | <a href="images/abadeh/abadeh-4.webp"><img src="images/small/abadeh-4.webp" width="200" loading="lazy" alt="Abadeh, Heybatlu and vases, soft ivory and madder"></a> |
+| [drawn after · کشیده از روی](<https://knightsantiques.co.uk/983845/antique-abedeh-rug-with-tribal-design-outstanding-example-circa-1920/>) | [drawn after · کشیده از روی](<https://www.knightsantiques.co.uk/528834/antique-abedeh-rug-with-zili-sultan-design-superb-soft-colours-circa-1900/>) | [drawn after · کشیده از روی](<https://www.knightsantiques.co.uk/528834/antique-abedeh-rug-with-zili-sultan-design-superb-soft-colours-circa-1900/>) |
 
 ### [Amaleh](types/amaleh.md) · عمله
 

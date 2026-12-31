@@ -4,6 +4,8 @@
 import {
   PI, T, TAU, abs, atan2, ceil, cnv, cos, floor, hypot, max, min, rng, round, sin, sqrt,
 } from '../loom.js';
+import { add } from '../knots.js';
+import Rabadeh_4 from '../real/abadeh-4.js';
 
 const designs = {};
 {
@@ -1621,4 +1623,5 @@ designs['safi-khani'] = {
   *draw(g, w, h, p, o) { yield* loom(g, w, h, function* (b, X, Y) { yield* (o.v ? safiThree : safiLily)(b, X, Y, p); }); },
 };
 }
+add(designs, 'abadeh', 4, Rabadeh_4);
 export default designs;

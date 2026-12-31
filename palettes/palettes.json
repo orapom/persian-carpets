@@ -5131,6 +5131,21 @@
     "highlights": "#E6D8B8"
    }
   },
+  "saraband-6": {
+   "name": "Saraband boteh rows, night blue",
+   "name_fa": "سرابند، ردیف بته‌ها، سرمه‌ای تیره",
+   "dyes": {
+    "outline": "#19212B",
+    "field": "#1A273A",
+    "second-ground": "#1A2A2F",
+    "first-motif-colour": "#AE9071",
+    "second-motif-colour": "#7A2A1D",
+    "third-motif-colour": "#7D908E",
+    "stems-and-leaves": "#786140",
+    "second-leaf": "#9C6E4A",
+    "highlights": "#D3C7AC"
+   }
+  },
   "kashan-silk-1": {
    "name": "Silk Kashan niche and garden, gold",
    "name_fa": "کاشان ابریشمی، محراب و باغ، طلایی",
@@ -12584,6 +12599,21 @@
     "stems-and-leaves": "#3F5A44",
     "second-leaf": "#6D8CAC",
     "highlights": "#EEE4CA"
+   }
+  },
+  "abadeh-4": {
+   "name": "Abadeh, Heybatlu and vases, soft ivory and madder",
+   "name_fa": "آباده (هیبت‌لو و گلدانی)، عاجی ملایم و روناسی",
+   "dyes": {
+    "outline": "#1F1816",
+    "field": "#C4AE85",
+    "second-ground": "#192840",
+    "first-motif-colour": "#83382D",
+    "second-motif-colour": "#91473D",
+    "third-motif-colour": "#192840",
+    "stems-and-leaves": "#252A26",
+    "second-leaf": "#30372F",
+    "highlights": "#C4AE85"
    }
   },
   "chaleshtor-1": {

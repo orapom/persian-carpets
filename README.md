@@ -2,7 +2,7 @@
 
 # <!-- name -->Persian Carpets · فرش‌های ایرانی<!-- /name -->
 
-Which carpets are there, where do they come from, and how do you tell one from another? A gallery to walk through, in Persian and English: <!-- count -->449 types of carpet, 894 drawn carpets, 125 words explained<!-- /count -->.
+Which carpets are there, where do they come from, and how do you tell one from another? A gallery to walk through, in Persian and English: <!-- count -->449 types of carpet, 896 drawn carpets, 125 words explained<!-- /count -->.
 
 ## [Open the gallery →](https://orapom.github.io/persian-carpets/?lang=en)
 
@@ -66,7 +66,7 @@ To correct a fact or add a type or a carpet, see [CONTRIBUTING.md](CONTRIBUTING.
 
 ## فارسی
 
-چه فرش‌هایی هست، از کجا می‌آیند و چطور یکی را از دیگری بشناسیم؟ نگارخانه‌ای برای گشتن و یاد گرفتن، به فارسی و انگلیسی: <!-- count-fa -->۴۴۹ نوع فرش، ۸۹۴ فرش کشیده‌شده و شرح ۱۲۵ واژه<!-- /count-fa -->.
+چه فرش‌هایی هست، از کجا می‌آیند و چطور یکی را از دیگری بشناسیم؟ نگارخانه‌ای برای گشتن و یاد گرفتن، به فارسی و انگلیسی: <!-- count-fa -->۴۴۹ نوع فرش، ۸۹۶ فرش کشیده‌شده و شرح ۱۲۵ واژه<!-- /count-fa -->.
 
 ### [باز کردن نگارخانه ←](https://orapom.github.io/persian-carpets/?lang=fa)
 

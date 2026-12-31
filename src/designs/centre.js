@@ -6,6 +6,8 @@ import {
   guard, hypot, ink, leaf, lotus, main, max, min, ogee, palmette, petal, play, polar, rng, rosette, round,
   scroll, sin, spr, tone, trace, under,
 } from '../loom.js';
+import { add } from '../knots.js';
+import Rsaraband_6 from '../real/saraband-6.js';
 
 const designs = {};
 {
@@ -978,4 +980,5 @@ designs['mehraban-hamadan']={fa:'مهربان همدان',en:'Mehraban',from:'Me
   {k:'#1C1418',f:'#232A52',g:'#E6DCC4',t:'#D9CCAC',u:'#F0E9D8',d:'#1E2438',a:'#CF4652',b:'#232A52',c:'#6FA3B5',s:'#4E7A46',t2:'#26384A',i:'#F4ECD8'}],
  draw:function*(g,w,h,p,o){yield*on(g,w,h,o,S=>mehr[o.v](g,S,p))}};}
 }
+add(designs, 'saraband', 6, Rsaraband_6);
 export default designs;

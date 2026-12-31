@@ -80,7 +80,11 @@ def main():
                 say(k, 'wants tone or differs')
             if len(v.get('palette') or []) < 5 or not all(re.fullmatch('#[0-9A-F]{6}', p['hex']) for p in v['palette']):
                 say(k, 'has no proper palette')
-            for path, size in zip(names(i, v['n']), (FULL, SMALL)):
+            r = v.get('ratio')                   # a carpet after a real one has the proportions of that one
+            if r and not (1 <= r <= 8 and (ROOT / f'src/real/{k}.js').exists()):
+                say(k, 'has a ratio, but no file in src/real, or a ratio below 1')
+            for path, whole in zip(names(i, v['n']), (FULL, SMALL)):
+                size = (whole[0], round(FULL[0] / r / 2) * 2 if whole == FULL else round(SMALL[0] * (round(FULL[0] / r / 2) * 2) / FULL[0])) if r else whole
                 wanted.add(path)
                 p = ROOT / path
                 if not p.exists():
@@ -97,12 +101,12 @@ def main():
                             say(path, 'is', im.format, im.size, 'instead of', size)
                         if {'exif', 'xmp', 'icc_profile'} & set(im.info):
                             say(path, 'carries hidden metadata')
-                        if size == SMALL:
+                        if whole == SMALL:
                             looks.append((path, im.convert('RGB').resize((24, 16)).tobytes()))
                 except UnidentifiedImageError:
                     say(path, 'cannot be read')
                     continue
-                if size == FULL:
+                if whole == FULL:
                     total += len(raw)
                     if (v.get('width'), v.get('height'), v.get('bytes'), v.get('image')) != (*size, len(raw), path):
                         say(k, 'has other width, height, bytes or image in carpets.json than on the disk')

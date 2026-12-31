@@ -137,7 +137,7 @@ def make(b, compact):
         late.setdefault(c['type_id'] or c['id'], f'{c["id"]}-{v["n"]}')
     for c in b.carpets:
         pot = lambda v: {p['role']: p['hex'] for p in v['palette']}
-        rugs.append([c['id'], c['school'], c['type_id'], *two(c['name']), *two(b.place(c)), [[v['n'], *two(v['tone']), colour_family(v['tone']['en'], pot(v)['field'], page['colours']), pot(v)['field'], v['pile'], *(pot(v).get(f'{k} motif colour', '') for k in ('first', 'second')), *([two(v['name'])] if v.get('name') else [])] for v in c['variants']]])
+        rugs.append([c['id'], c['school'], c['type_id'], *two(c['name']), *two(b.place(c)), [[v['n'], *two(v['tone']), colour_family(v['tone']['en'], pot(v)['field'], page['colours']), pot(v)['field'], v['pile'], *(pot(v).get(f'{k} motif colour', '') for k in ('first', 'second')), *([two(v['name']) if v.get('name') else 0] if v.get('name') or v.get('ratio') else []), *([v['ratio']] if v.get('ratio') else [])] for v in c['variants']]])
         special[c['id']] = {v['n']: [*two(v.get('differs')), (v.get('after') or {}).get('url') or '', *([[[x['title'], x['where'], x['url']] for x in v['near']]] if v.get('near') else [])] for v in c['variants']}
         if not c['type_id']:                     # no type speaks for it, so its own text does
             special[c['id']]['a'] = two(c.get('about'))

@@ -1226,7 +1226,7 @@ window.GUIDE={
 ["mahal","centre","mahal","محال پرگل","Mahal garden flowers","روستاهای پیرامون اراک","Villages around Arak",[[1,"آبی","blue","blue","#4E6A92","#22375A","#E8DCC0","#A9452C"],[2,"زنگاری","rust","orange","#A9452F","#6E2418","#DDBE8C","#1C2333"],[3,"سرمه‌ای","navy","blue","#1B1D3A","#15162C","#E4D3AE","#B23A38"],[4,"آبی نفتی","petrol blue","turq","#1B4059","#15334A","#7FA9C2","#A5342C"],[5,"سرمه‌ای با حاشیهٔ شنگرفی","navy with vermilion border","blue","#1D3350","#1D3350","#DE8F78","#D24A35"]]],
 ["sultanabad","centre","sultanabad","سلطان‌آباد با گل‌های درشت","Sultanabad palmettes","سلطان‌آباد، اراک امروز","Sultanabad, today Arak",[[1,"آبی","blue","blue","#4F6D86","#2B435E","#E1D3B3","#B5452F"],[2,"سرخ","red","red","#AE2F2C","#761A1C","#EAD59C","#AE2F2C"],[3,"فیروزه‌ای","turquoise","turq","#2F6A86","#1F5068","#D6BA92","#B9493E"],[4,"شتری","camel","brown","#B98A62","#6A4327","#E2CDA2","#A8402E"],[5,"سرخ با حاشیهٔ عاجی","red with ivory border","red","#C2331F","#7E1D12","#E3CC84","#C2331F"]]],
 ["ziegler","centre","ziegler","زیگلر، گشاده و نرم","Ziegler, spacious and soft","قلعهٔ زیگلر در سلطان‌آباد، اراک امروز","The Ziegler compound at Sultanabad, today Arak",[[1,"مسی","copper","orange","#A9552F","#6E3219","#E0C684","#A23A26"],[2,"عاجی","ivory","light","#E5DCC6","#5C2A22","#D07A72","#B0362E"],[3,"سیاه","black","dark","#191B33","#15162A","#D8705A","#982C24"],[4,"سرمه‌ای","navy","blue","#1F2340","#1D2033","#D6C2A2","#B0502F"],[5,"سبز","green","green","#8E8A2C","#4C4814","#DE9A92","#A53A3C"]]],
-["saraband","centre","saraband","سرابند، ردیف بته‌ها","Saraband boteh rows","سرابند، شهرستان شازند","Saraband district, Shazand county",[[1,"گلی","rose","pink","#A5483B","#6A2A22","#D9D2AC","#A8382F"],[2,"سرخ روناسی","madder red","red","#A8322A","#761D18","#E3D3B0","#22284A"],[3,"سرمه‌ای","navy","blue","#1B2E58","#17274A","#D2BA8A","#A8432C"],[4,"آلبالویی","cherry","red","#B03A34","#7A1E1C","#E2D6BD","#23294A"],[5,"نیلی","indigo","blue","#1B2E58","#17274A","#D2BA8A","#A8432C"]]],
+["saraband","centre","saraband","سرابند، ردیف بته‌ها","Saraband boteh rows","سرابند، شهرستان شازند","Saraband district, Shazand county",[[1,"گلی","rose","pink","#A5483B","#6A2A22","#D9D2AC","#A8382F"],[2,"سرخ روناسی","madder red","red","#A8322A","#761D18","#E3D3B0","#22284A"],[3,"سرمه‌ای","navy","blue","#1B2E58","#17274A","#D2BA8A","#A8432C"],[4,"آلبالویی","cherry","red","#B03A34","#7A1E1C","#E2D6BD","#23294A"],[5,"نیلی","indigo","blue","#1B2E58","#17274A","#D2BA8A","#A8432C"],[6,"سرمه‌ای تیره","night blue","dark","#1A273A","#16203A","#AE9071","#7A2A1D",0,1.422]]],
 ["kashan-silk","centre","kashan-silk","کاشان ابریشمی، محراب و باغ","Silk Kashan niche and garden","کاشان","Kashan",[[1,"طلایی","gold","gold","#DCC9A6","#6A3428","#A8644F","#7E3A50"],[2,"عاجی","ivory","light","#D9CB9E","#5E1628","#7A1F35","#C49A48"],[3,"قرمز","crimson","red","#8F2B34","#6A1626","#E8DCC0","#C9A350"],[4,"مسی","copper","orange","#B5422E","#7A2419","#E6D6A8","#B5402F"]]],
 ["vist","centre","vist","ویست، شش‌گوش قلاب‌دار","Vist hooked hexagons","ویست، شهرستان خوانسار","Vist, Khansar county",[[1,"سرخ","red","red","#D94A32","#8C2416","#E8DCC8","#D94A32"],[2,"سرمه‌ای","navy","blue","#1D2740","#1A2233","#E8DCC8","#CB3F2B"],[3,"سرخ آتشین","scarlet","red","#D2262B","#7E141A","#E8DCC8","#D2262B"],[4,"شنگرفی","vermilion","orange","#2F6D94","#1B3F5C","#E8DCC8","#D0432F"]]],
 ["qom-jamshidi","centre","qom-jamshidi","جمشیدی قم، گنبد و ستاره","Jamshidi Qom, dome and star","قم","Qom",[[1,"یاسی گلی","rose lilac","pink","#B3A6C4","#2B2566","#E8D8C0","#C4705C"],[2,"سیاه","black","dark","#1C1D16","#1C1C16","#D8CB92","#8E3A34"],[3,"مسی","copper","orange","#B9604F","#6A2C24","#E8DCBC","#9C5A2C"],[4,"برنزی","bronze","brown","#17181A","#1E1812","#C9BE84","#9C5A2C"]]],
@@ -1341,7 +1341,7 @@ window.GUIDE={
 ["shesh-boluki","iran-2","shesh-boluki","شش‌بلوکی (مرغ گردن‌دراز و گل‌های ردیفی)","Shesh Boluki, fowl and flower rows","فارس؛ سردسیر در شمال فارس، پیرامون اقلید و آباده","Fars; summer lands in the north of the province",[[1,"عاجی","ivory","light","#D9CBA6","#1B2C52","#D9986C","#AE2230"],[2,"آبی","blue","blue","#1C4460","#16304A","#E0B584","#A2302A"]]],
 ["arab-jinni","iran-2","arab-jinni","عرب جنی (آدمک‌ها و شیر و خورشید)","Arab Jinni, people and sun lions","دشت مرغاب؛ زمستان‌گاه احتمالی نزدیک فسا","The Morghab plain; possible winter lands near Fasa",[[1,"سرمه‌ای","deep blue","blue","#262246","#201A3A","#D9A060","#A8202C"],[2,"سیاه","black","dark","#1D1614","#2A1A16","#D07A4A","#A02C24"]]],
 ["baharlu","iran-2","baharlu","بهارلو (باغ پرندگان)","Baharlu, garden of birds","داراب و دشت‌های خاور فارس","Darab and the plains of eastern Fars",[[1,"سرمه‌ای تیره","night blue","dark","#1D2140","#1A1C36","#D48A72","#B0302C"],[2,"نیلی","indigo","blue","#22305E","#1B2450","#C27C5E","#A03426"]]],
-["abadeh","iran-2","abadeh","آباده (هیبت‌لو و گلدانی)","Abadeh, Heybatlu and vases","آباده، شمال فارس","Abadeh, northern Fars",[[1,"سرمه‌ای و سرخ","navy and red","blue","#1E2542","#1A1E3A","#CE8466","#A2302C"],[2,"عاجی","ivory","light","#E6D9B8","#5C2A48","#D98C78","#B8504A"]]],
+["abadeh","iran-2","abadeh","آباده (هیبت‌لو و گلدانی)","Abadeh, Heybatlu and vases","آباده، شمال فارس","Abadeh, northern Fars",[[1,"سرمه‌ای و سرخ","navy and red","blue","#1E2542","#1A1E3A","#CE8466","#A2302C"],[2,"عاجی","ivory","light","#E6D9B8","#5C2A48","#D98C78","#B8504A"],[4,"عاجی ملایم و روناسی","soft ivory and madder","light","#C4AE85","#4A211C","#83382D","#91473D",0,1.3482]]],
 ["chaleshtor","iran-2","chaleshtor","چالشتر (ترنج‌های پَرپَر)","Chaleshtor, petalled medallions","چالشتر، شمال شهرکرد","Chaleshtor, just north of Shahrekord",[[1,"روناسی","madder red","red","#A8242F","#5E121E","#E07480","#C93A4C"],[2,"زرشکی","crimson","red","#A01E30","#58101E","#E08484","#C43A4A"]]],
 ["saman","iran-2","saman","سامان (خشتی و ترنجی)","Saman, panels and medallion","سامان، شمال شهرکرد، نزدیک زاینده‌رود","Saman, north of Shahrekord, near the Zayandeh Rud",[[1,"عاجی و سرخ","ivory and red","light","#8F3A32","#5E1F1E","#E0988A","#A83234"],[2,"سرخ قهوه‌ای","brownish red","red","#86382E","#54201E","#DB9A82","#A23A34"]]],
 ["boldaji","iran-2","boldaji","بلداجی (خشت‌های شکسته)","Boldaji, angular panels","بلداجی، جنوب باختری بروجن","Boldaji, south-west of Borujen",[[1,"سبز سیر و سیاه","dark green and black","green","#17382F","#16302A","#D9826E","#A2362E"],[2,"یاقوتی و عاجی","ruby and ivory","red","#A81F3C","#4A1424","#E27C8C","#B02440"]]],
@@ -1366,14 +1366,14 @@ window.GUIDE={
 ["joshaqani-shrubs","classics","joshaqani","جوشقانی (بوته‌های شکسته)","Joshaqani, angular flowering shrubs","جوشقان، میان کاشان و اصفهان","Joshaqan, between Kashan and Isfahan",[[1,"آبی نفتی","petrol blue","turq","#14090B","#0B4356","#C08A3C","#B3162E"]]]
 ],
 "new":[
+"saraband-6",
+"abadeh-4",
 "isfahan-haghighi-1",
 "isfahan-ahmad-1",
 "isfahan-davari-1",
 "nain-habibian-1",
 "kashan-dabir-1",
-"kashan-manchester-1",
-"kerman-shawl-1",
-"kerman-american-1"
+"kashan-manchester-1"
 ],
 "woven":1
 };
