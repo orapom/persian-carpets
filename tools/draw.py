@@ -282,7 +282,9 @@ def main():
     begun, lock = time.time(), threading.Lock()
 
     def keep(j, raw, ms):
-        im = Image.frombuffer('RGBA', (j['width'], j['height']), raw, 'raw', 'RGBA', 0, 1).convert('RGB')
+        im = Image.frombuffer('RGBA', (j['width'], j['height']), raw, 'raw', 'RGBA', 0, 1)
+        if im.getextrema()[3][0] == 255:       # a carpet with fringes keeps its clear surroundings
+            im = im.convert('RGB')
         id, n = j['id'], j['v'] + 1
         if j.get('wall'):
             p = ROOT / on_wall(id, n)

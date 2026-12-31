@@ -4,11 +4,12 @@ import {
   PI, T, TAU, abs, atan2, ceil, cnv, cos, floor, hypot, max, min, rng, round, sin, sqrt,
 } from './loom.js';
 
-/* Put a carpet of src/real/ into its design as variant n. R: { tone, dyes, like, draw } */
+/* Put a carpet of src/real/ into its design as variant n. R: { tone, dyes, like, draw, edge } */
 export const add = (designs, id, n, R) => {
-  const d = designs[id], was = d.draw;
+  const d = designs[id], was = d.draw, hem = d.edge;
   for (const k of ['tone', 'dyes', 'like']) { d[k] = [...(d[k] || [])]; if (k in R) d[k][n - 1] = R[k]; }
   d.draw = function* (g, w, h, p, o) { yield* (o.v == n - 1 ? R.draw : was).call(this, g, w, h, p, o); };
+  if (R.edge || hem) d.edge = function* (g, w, h, p, o) { const f = o.v == n - 1 ? R.edge : hem; if (f) yield* f.call(this, g, w, h, p, o); };
 };
 /* ---------- the sheet of knots ----------
    One dot of the sheet is one knot. A knot is U units, so that at 3840 pixels it is exactly 4 pixels wide.

@@ -18,6 +18,7 @@ A carpet is ready after the fifth round if no large fault is left. The owner see
 - Count the knots on the back, or on one figure of known size. Straighten the whole view to one pixel a knot. From then on, places and sizes are read off.
 - Measure the proportions. A carpet of 204 by 142 cm is drawn as 1.44 to 1.
 - Find the symmetry first: half, quarter, none, and where the weaver broke it.
+- Look at the edges: fringes, flat-woven ends, cords along the sides. They belong to the carpet and are drawn as they are; a carpet without them has none.
 - Take colours from daylight close-ups, with the share of each. Most of the surface is in the quiet dyes.
 - List the stripes of the border with their widths and their repeats.
 
@@ -27,10 +28,10 @@ Border first, then the outline of the field and the large figures, then the smal
 
 ## Where it stands in the code
 
-- `src/real/ID-N.js`: one file for each carpet, with `tone`, `dyes`, `like` (the page of the real one) and `draw`.
+- `src/real/ID-N.js`: one file for each carpet, with `tone`, `dyes`, `like` (the page of the real one), `draw` for the wool and `edge` for fringes, flat ends and cords.
 - `src/knots.js`: tools for drawing knot by knot. New ones may be added; those that are there do not change.
 - The design's file in `src/designs/` takes it in with one line, `add(designs, 'ID', N, …)`.
-- `src/compose.js`, table `real`: its plan and `ratio`, length to width. `carpets.json` names the same `ratio` with the variant.
+- `src/compose.js`, table `real`: its plan (`bare`: the drawing has its own true edge) and `ratio`, length to width with the fringes. `carpets.json` names the same `ratio` with the variant.
 - `python3 tools/draw.py --id ID-N --size 1440` for a trial; the height follows from the ratio.
 
 The new carpet is a further variant; the older one stays beside it.
