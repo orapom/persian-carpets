@@ -7,7 +7,8 @@
           s                CSS pixels to one unit of the drawing
           d                device pixels to one CSS pixel
           o                where the design is set out from: cx, cy, W, L, R, seed, e
-          entire           1 for the whole carpet with its border, as phones show it; w to h is 3 to 2
+          entire           1 for the whole carpet with its border; w to h is 3 to 2, or what the real carpet has that it follows
+          ground           what is laid under a carpet with fringes, for a kind of picture that cannot be clear
           wall             1 for a frame of the gallery: s and o follow from its size
           stops            for the head of a page: where the carpet goes dark and out of focus, so that words can stand on it } */
 import { carpet, cnv, ctx, hex, weave, zoom } from '../src/loom.js';
@@ -85,11 +86,24 @@ function* middle(it, { id, school, v, w, h, d, part: [x, y, p] }) {
   return c;
 }
 
+/* the whole carpet; one that follows a real carpet knows best how large its knots are */
+function* all(it, { id, school, v, w, h, d, knot, fuzz, ground }) {
+  const P = plan(id, school, v), c = yield* carpet(it, { ...P, v, width: Math.round(w * d), height: Math.round(h * d), knot: P.bare && P.knot || knot, fuzz });
+  if (ground && P.bare) {
+    const g = ctx(c);
+    g.setTransform(1, 0, 0, 1, 0, 0);
+    g.globalCompositeOperation = 'destination-over';
+    g.fillStyle = ground;
+    g.fillRect(0, 0, c.width, c.height);
+  }
+  return c;
+}
+
 /* a generator that stops often; its last value is the finished canvas */
 export async function start(job) {
   if (job.pile) return pile(job);
   if (job.part) return middle(await design(job.id, job.school), job);
-  if (job.entire) return carpet(await design(job.id, job.school), { ...plan(job.id, job.school, job.v), v: job.v, width: Math.round(job.w * job.d), height: Math.round(job.h * job.d), knot: job.knot, fuzz: job.fuzz });
+  if (job.entire) return all(await design(job.id, job.school), job);
   return piece(await design(job.id, job.school), job.wall ? { ...job, ...whole(job.w, job.h, plan(job.id, job.school, job.v).full) } : job);
 }
 

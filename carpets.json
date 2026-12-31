@@ -9651,6 +9651,38 @@
      "height": 2560,
      "bytes": 1629262,
      "made": "2026-12-31T14:36Z"
+    },
+    {
+     "n": 6,
+     "tone": {"en": "night blue", "fa": "سرمه‌ای تیره"},
+     "differs": {
+      "en": "Nineteen close rows of small ivory botehs, a broad ivory border with red rosettes, white cords at the sides and fringes at both ends.",
+      "fa": "نوزده ردیف فشرده از بته‌های کوچک کرم‌رنگ، حاشیهٔ پهن کرم با گل‌های سرخ، شیرازهٔ سفید در دو پهلو و ریشه در هر دو سر."
+     },
+     "after": {
+      "en": "Drawn after the carpet on this page",
+      "fa": "کشیده‌شده از روی قالیِ این صفحه",
+      "url": "https://www.knightsantiques.co.uk/598792/antique-north-west-persian-serabend-village-rug-boteh-design-circa-1900/"
+     },
+     "palette": [
+      {"role": "outline", "hex": "#19212B"},
+      {"role": "field", "hex": "#1A273A"},
+      {"role": "second ground", "hex": "#1A2A2F"},
+      {"role": "first motif colour", "hex": "#AE9071"},
+      {"role": "second motif colour", "hex": "#7A2A1D"},
+      {"role": "third motif colour", "hex": "#7D908E"},
+      {"role": "stems and leaves", "hex": "#786140"},
+      {"role": "second leaf", "hex": "#9C6E4A"},
+      {"role": "highlights", "hex": "#D3C7AC"}
+     ],
+     "pile": "#16203A",
+     "ratio": 1.422,
+     "image": "images/saraband/saraband-6.webp",
+     "small": "images/small/saraband-6.webp",
+     "width": 3840,
+     "height": 2700,
+     "bytes": 1793230,
+     "made": "2026-12-31T22:07Z"
     }
    ]
   },
@@ -26883,6 +26915,38 @@
      "height": 2560,
      "bytes": 1731182,
      "made": "2026-12-31T14:45Z"
+    },
+    {
+     "n": 4,
+     "tone": {"en": "soft ivory and madder", "fa": "عاجی ملایم و روناسی"},
+     "differs": {
+      "en": "One real carpet followed knot by knot: eight staggered rows of vases, with great birds or a leafed stem above them by turns, a lotus in a blue vase between every two, and a white border of palmettes, small trees and flowers between two rows of beads. Loose white fringes at both ends, a brown and a red cord along the sides.",
+      "fa": "پیروی گره‌به‌گره از یک قالی واقعی: هشت ردیف گلدان یک‌درمیان جابه‌جا، بالای آن‌ها به نوبت مرغ‌های بزرگ یا ساقه‌ای پربرگ، میان هر دو گلدان نیلوفری در گلدان آبی، و حاشیه‌ای سفید از گل‌های نخلی و درختچه و گل میان دو ردیف دانه. ریشه‌های سفید و باز در دو سر و دو شیرازه، یکی قهوه‌ای و یکی روناسی، در کناره‌ها."
+     },
+     "after": {
+      "en": "Drawn after the carpet on this page",
+      "fa": "کشیده‌شده از روی قالیِ این صفحه",
+      "url": "https://www.knightsantiques.co.uk/528834/antique-abedeh-rug-with-zili-sultan-design-superb-soft-colours-circa-1900/"
+     },
+     "ratio": 1.3482,
+     "pile": "#4A211C",
+     "palette": [
+      {"role": "outline", "hex": "#1F1816"},
+      {"role": "field", "hex": "#C4AE85"},
+      {"role": "second ground", "hex": "#192840"},
+      {"role": "first motif colour", "hex": "#83382D"},
+      {"role": "second motif colour", "hex": "#91473D"},
+      {"role": "third motif colour", "hex": "#192840"},
+      {"role": "stems and leaves", "hex": "#252A26"},
+      {"role": "second leaf", "hex": "#30372F"},
+      {"role": "highlights", "hex": "#C4AE85"}
+     ],
+     "image": "images/abadeh/abadeh-4.webp",
+     "small": "images/small/abadeh-4.webp",
+     "width": 3840,
+     "height": 2848,
+     "bytes": 2171438,
+     "made": "2026-12-31T21:59Z"
     }
    ]
   },

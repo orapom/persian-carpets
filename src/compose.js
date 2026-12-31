@@ -233,6 +233,8 @@ const sheet = new Set(`hamadan-shahrbaf-5 kurdistan-old-1 kurdistan-old-3 kurdis
   tehran-vase-5 mashhad-amoghli-5 kizil-ayak-3 kizil-ayak-4 ferdows-arab-4 bijar-hexagon-5 bashir-clouds-5`.split(/\s+/));
 /* the carpets of src/real/, each by its number */
 const real = {
+  'saraband-6': { bare: 1, full: 1, exact: 5000, ratio: 1.422, knot: 1 },
+  'abadeh-4': { bare: 1, full: 1, knot: 1, exact: 1100, ratio: 1.3482 },
 };
 export function plan(id, sch, v) {
   const r = real[`${id}-${v + 1}`];
