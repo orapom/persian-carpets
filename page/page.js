@@ -49,7 +49,7 @@ const W={
   seeR:'دیدن فرش‌های این منطقه', ntypes:n=>`${n} نوع`, prevR:'منطقهٔ قبلی', nextR:'منطقهٔ بعدی', wordsT:'واژه‌های فرش',
   wordsS:'این‌ها را در صفحهٔ فرش‌ها زیاد می‌بینی. هر جا زیر واژه‌ای نقطه‌چین بود، رویش بزن تا معنی‌اش بیاید.', seeW:'فرش‌هایش', allW2:'همهٔ واژه‌ها', repo:'گیت‌هاب',
   tFail:'نوشتهٔ این صفحه باز نشد.', tLoad:'نوشتهٔ این صفحه دارد باز می‌شود…', drawnNo:'بر پایهٔ نقش‌های ثبت‌شدهٔ این نوع کشیده شده و فرش معینی به‌عنوان الگوی آن ثبت نشده است.', sure3:['کم','متوسط','زیاد'],
-  take:'دریافت تصویر کامل', taking:'در حال دریافت…',
+  codeT:'کد این فرش', take:'دانلود', sizeT:'اندازه به پیکسل', kindT:'نوع فایل', taking:'در حال بافتن…', takeT:(a,b)=>`${a} در ${b}`, taking:'در حال دریافت…',
   foot:'فرش‌ها نقاشی‌هایی تازه از روی نوع‌های سنتی‌اند، ساخته با کد و کمک هوش مصنوعی، نه عکس فرش‌های واقعی. نوشته‌ها از منابع نام‌برده گرد آمده و هنوز کارشناسی آن‌ها را بازبینی نکرده است. همه‌چیز اینجا برای هر کاری آزاد است (CC0).',
   tell:'اگر چیزی اشتباه است، بگو.', some:'از هر منطقه یکی',
  },
@@ -89,7 +89,7 @@ const W={
   ntypes:n=>`${n} ${n=='1'?'type':'types'}`, prevR:'Previous region', nextR:'Next region', wordsT:'Words of the carpet',
   wordsS:'You will meet these often in the guide. Where a word has a dotted line under it, press it to see what it means.', seeW:'Its carpets', allW2:'All words', repo:'GitHub',
   tFail:'The text of this page did not open.', tLoad:'Opening the text of this page…', drawnNo:'Drawn from the documented motifs of its type; no single carpet is recorded as its model.',
-  sure3:['a little','fairly','very'], take:'Download the full picture', taking:'Downloading…',
+  sure3:['a little','fairly','very'], codeT:'Code of this carpet', take:'Download', sizeT:'Size in pixels', kindT:'Kind of file', taking:'Weaving…', takeT:(a,b)=>`${a} × ${b}`, taking:'Downloading…',
   foot:'The carpets are new drawings after traditional types, made in code with the help of AI; they are not photographs of real carpets. The texts were gathered from the sources they name and have not been reviewed by a specialist. Everything here is free for any use (CC0).',
   tell:'Tell us if something is wrong.', some:'One from each region',
  },
@@ -137,14 +137,14 @@ let still=0,lone=0;addEventListener('scroll',()=>still=performance.now(),{passiv
 function spin(it,done,alive){if(!alive())return done();if(performance.now()-still<160&&still)return setTimeout(spin,90,it,done,alive);
  const t=performance.now();let r;do r=it.next();while(!r.done&&performance.now()-t<10);r.done?done(r.value):setTimeout(spin,0,it,done,alive)}
 const asBlob=(c,q)=>lone?c:new Promise(r=>c.toBlob(r,'image/jpeg',q)),onCanvas=b=>{const c=document.createElement('canvas');c.width=b.width;c.height=b.height;c.getContext('bitmaprenderer').transferFromImageBitmap(b);return c};
-// two hands: one weaves what comes near, the other the large pictures. hand(job, quality, alive) → a JPEG, or bare pixels without a quality
-const HANDS=[0,1].map(()=>{let k=null,no=0,n=0,met=0;const wait=new Map(),stop=()=>{no=lone=1;k?.terminate();k=null;for(const f of wait.values())f(null);wait.clear()};
+// hands: the second weaves the large pictures, the others what comes near. hand(job, quality, alive) → a JPEG, or bare pixels without a quality
+const HANDS=[0,1,2,3].map(()=>{let k=null,no=0,n=0,met=0;const wait=new Map(),stop=()=>{no=lone=1;k?.terminate();k=null;for(const f of wait.values())f(null);wait.clear()};
  return async(job,q,alive)=>{
   if(!k&&!no)try{k=new Worker(HERE+'worker.js',{type:'module'});k.onerror=e=>{e.preventDefault?.();stop()};k.onmessage=e=>{const[i,x]=e.data,f=wait.get(i);wait.delete(i);met=1;if(typeof x=='string')console.warn(x);f?.(typeof x=='string'?null:x)}}catch{stop()}
-  if(k){const i=++n,x=await new Promise(f=>{const late=setTimeout(()=>{if(wait.has(i)&&!met)stop()},2e4);wait.set(i,v=>{clearTimeout(late);f(v)});k.postMessage([i,job,q&&'image/jpeg',q])});if(x||k)return x}
+  if(k){const i=++n,x=await new Promise(f=>{const late=setTimeout(()=>{if(wait.has(i)&&!met)stop()},2e4);wait.set(i,v=>{clearTimeout(late);f(v)});k.postMessage([i,job,q&&(job.type||'image/jpeg'),q])});if(x||k)return x}
   try{const it=await(await import(HERE+'draw.js')).start(job),c=await new Promise(r=>spin(it,r,alive));return c&&(q?await asBlob(c,q):await createImageBitmap(c))}catch(e){return null}}});
 const jobOf=o=>({id:o.id,school:o.school,v:o.v}),PHONE='(max-width:760px)',on=q=>matchMedia(q).matches,
-// the wall shows a near piece of every carpet, or the whole of it when the reader asks; the large view always shows the whole
+// everything on this page is woven here; until a carpet is ready one sees the colour of its ground. Only a browser that cannot weave gets this picture
 first=(o,near)=>`<img src="images/${near?'wall':'small'}/${o.k}.webp" alt="" loading="lazy" decoding="async">`;
 
 /* --- the head of a page: one carpet, clear on the far side and dark under the words */
@@ -163,23 +163,25 @@ HANDS[1]({pile:1,d:D2()},0,()=>true).then(b=>b&&onCanvas(b).toBlob(x=>root.style
 /* --- the frames: finished pictures are kept, packed, up to a limit */
 const store=(max)=>{const m=new Map();let sum=0;return{get(k){const e=m.get(k);if(e){m.delete(k);m.set(k,e)}return e},has:k=>m.has(k),put(k,blob){if(m.has(k))return m.get(k);const e={blob,use:0};m.set(k,e);sum+=weight(blob);for(const[q,x]of m){if(sum<=max)break;if(x.use||x==e)continue;m.delete(q);sum-=weight(x.blob)}return e},size:()=>[m.size,sum]}};
 const weight=x=>x.size??x.width*x.height*4;
-const shots=store(72e6),wants=new Map(),hot=[];let pumping=0;
+const shots=store(72e6),wants=new Map(),hot=[];
 function want(el,job){if(!job)return;const e=shots.get(job.key);e?lay2(el,e):(wants.set(el,job),pump())}
 const unpack=e=>createImageBitmap(e.blob).then(onCanvas),empty=el=>{for(const c of el.querySelectorAll('canvas'))c.width=0;el.replaceChildren()};
-function lay2(el,e){if(el._shot==e)return;drop(el);e.use++;el._shot=e;unpack(e).then(c=>{if(el._shot==e)el.replaceChildren(c)})}
-function drop(el){wants.delete(el);if(el._shot){el._shot.use--;el._shot=null;empty(el);if(el.dataset.k)el.innerHTML=first(RUGK[el.dataset.k],!whole)}}
+function lay2(el,e,fresh){if(el._shot==e)return;drop(el);e.use++;el._shot=e;unpack(e).then(c=>{if(el._shot!=e)return;if(fresh)c.className='new';el.replaceChildren(c)})}
+function drop(el){wants.delete(el);if(el._shot){el._shot.use--;el._shot=null;empty(el)}}
 const visible=(el)=>{const r=el.getBoundingClientRect(),y=r.top+r.height/2,x=r.left+r.width/2;return Math.abs(y-innerHeight/2)+Math.abs(x-innerWidth/2)*.5+(r.bottom<0||r.top>innerHeight||r.right<0||r.left>innerWidth?1e4:0)};
-async function pump(){if(pumping)return;pumping=1;try{for(;;){
-  let el=null,b=1e9;for(const[e]of wants){if(!e.isConnected){wants.delete(e);continue}const s=visible(e);if(s<b){b=s;el=e}}
-  if(!el)break;const job=wants.get(el),alive=()=>el.isConnected&&wants.get(el)==job;
-  let e=shots.get(job.key);if(!e){const blob=await job.make(alive);if(blob)e=shots.put(job.key,blob);else if(alive())wants.delete(el)}
-  if(e&&wants.get(el)==job){wants.delete(el);lay2(el,e)}
-  await new Promise(r=>setTimeout(r,0))}}finally{pumping=0}}
-let rushing=0;async function rush(h){hot.push(h);if(rushing)return;rushing=1;try{while(hot.length){const h=hot.pop();hot.length=0;if(!h.alive())continue;const c=await h.make(h.alive).catch(e=>console.error(e));if(c&&h.alive())h.done(c)}}finally{rushing=0}}
-// near pieces that are cut from the finished picture and not woven, because their drawing has a border on one side only (tools/cut.py)
-const CUT=new Set('boteh-1 boteh-2 boteh-3 boteh-4 chodor-4 enjelas-1 enjelas-2 enjelas-3 enjelas-4 garden-carpets-1 garden-carpets-2 garden-carpets-3 garden-carpets-4 gonbadi-1 gonbadi-2 gonbadi-4 heriz-1 heriz-2 heriz-3 heriz-4 joshaqani-1 joshaqani-2 joshaqani-3 joshaqani-4 kashan-1 kashan-2 kashan-3 kashan-4 kashan-silk-1 kashan-silk-2 kashan-silk-3 kashan-silk-4 kheshti-1 kheshti-2 kheshti-3 kheshti-4 khotan-1 khotan-2 khotan-3 khotan-4 mahal-1 mahal-2 mahal-3 mahal-4 mehraban-hamadan-1 mehraban-hamadan-3 mehraban-hamadan-4 qom-jamshidi-1 qom-jamshidi-4 qom-silk-book-1 qom-silk-book-2 qom-silk-book-3 qom-silk-book-4 salor-1 salor-2 salor-3 salor-4 saraband-1 saraband-2 saraband-3 saryk-3 sickle-leaf-2 sickle-leaf-3 sickle-leaf-4 sultanabad-1 sultanabad-2 sultanabad-3 sultanabad-4 tuyserkan-1 tuyserkan-2 tuyserkan-3 tuyserkan-4 vist-1 vist-4 ziegler-1 ziegler-2 ziegler-3 ziegler-4'.split(' '));
+const cores=navigator.hardwareConcurrency||4,LOOMS=[0,...cores>5?[2,3]:cores>3?[2]:[]],busy=new Set,doing=new Set,pump=()=>LOOMS.forEach(pumpOne);
+async function pumpOne(hand){if(busy.has(hand))return;busy.add(hand);try{for(;;){
+  let el=null,b=1e9;for(const[e]of wants){if(!e.isConnected){wants.delete(e);continue}if(doing.has(e))continue;const s=visible(e);if(s<b){b=s;el=e}}
+  if(!el)break;const job=wants.get(el),alive=()=>el.isConnected&&wants.get(el)==job;let e=shots.get(job.key),fresh=!e;doing.add(el);
+  try{if(!e){const blob=await job.make(alive,hand);if(blob)e=shots.put(job.key,blob);else if(alive()){wants.delete(el);el.innerHTML=first(RUGK[el.dataset.k],!whole)}}
+   if(e&&wants.get(el)==job){wants.delete(el);lay2(el,e,fresh)}}finally{doing.delete(el)}
+  await new Promise(r=>setTimeout(r,0))}}finally{busy.delete(hand)}}
+let rushing=0;async function rush(h){hot.push(h);if(rushing)return;rushing=1;try{while(hot.length){const h=hot.pop();hot.length=0;if(!h.alive())continue;const c=await h.make(h.alive).catch(e=>console.error(e));if(h.alive())c?h.done(c):h.fail?.()}}finally{rushing=0}}
+// carpets whose drawing has a border on one side only: a near piece of the drawing would be bare on the other side, so for these the
+// whole carpet is woven and its middle shown. Three show another part: middle and width, as parts of the whole
+const MIDDLE=new Set('boteh-1 boteh-2 boteh-3 boteh-4 chodor-4 enjelas-1 enjelas-2 enjelas-3 enjelas-4 garden-carpets-1 garden-carpets-2 garden-carpets-3 garden-carpets-4 gonbadi-1 gonbadi-2 gonbadi-4 heriz-1 heriz-2 heriz-3 heriz-4 joshaqani-1 joshaqani-2 joshaqani-3 joshaqani-4 kashan-1 kashan-2 kashan-3 kashan-4 kashan-silk-1 kashan-silk-2 kashan-silk-3 kashan-silk-4 kheshti-1 kheshti-2 kheshti-3 kheshti-4 khotan-1 khotan-2 khotan-3 khotan-4 mahal-1 mahal-2 mahal-3 mahal-4 mehraban-hamadan-1 mehraban-hamadan-3 mehraban-hamadan-4 qom-jamshidi-1 qom-jamshidi-4 qom-silk-book-1 qom-silk-book-2 qom-silk-book-3 qom-silk-book-4 salor-1 salor-2 salor-3 salor-4 saraband-1 saraband-2 saraband-3 saryk-3 sickle-leaf-2 sickle-leaf-3 sickle-leaf-4 sultanabad-1 sultanabad-2 sultanabad-3 sultanabad-4 tuyserkan-1 tuyserkan-2 tuyserkan-3 tuyserkan-4 vist-1 vist-4 ziegler-1 ziegler-2 ziegler-3 ziegler-4'.split(' ')),PART={'khotan-2':[.7,.5,.4],'salor-3':[.735,.5,.38],'salor-2':[.5,.367,.5]};
 let whole=mem.get('whole',false)===true;root.classList.toggle('whole',whole);
-const rugJob=(o,el)=>{if(whole?on(PHONE):CUT.has(o.k))return null;const b=[el.offsetWidth,el.offsetHeight],d=D2();return{key:[o.k,...b,d,whole].join(),async make(alive){return b[0]?HANDS[0](whole?{...jobOf(o),entire:1,w:b[0],h:b[0]*2/3,d}:{...jobOf(o),wall:1,w:b[0],h:b[1],d},.9,alive):null}}};
+const rugJob=(o,el)=>{const b=[el.offsetWidth,el.offsetHeight],d=D2();return{key:[o.k,...b,d,whole].join(),async make(alive,hand){return b[0]?HANDS[hand](whole?{...jobOf(o),entire:1,w:b[0],h:b[0]*2/3,d}:MIDDLE.has(o.k)?{...jobOf(o),part:PART[o.k]||[.5,.5,.5],w:b[0],h:b[1],d}:{...jobOf(o),wall:1,w:b[0],h:b[1],d},.9,alive):null}}};
 let eyes=[];const blind=()=>{eyes.forEach(e=>e.disconnect());eyes=[];wants.clear()};
 function eye(root,margin,job){const o=new IntersectionObserver(es=>es.forEach(e=>{e.isIntersecting?want(e.target,job(e.target)):(drop(e.target))}),{root,rootMargin:margin});eyes.push(o);return o}
 const letGo=box=>box&&box.querySelectorAll('.rgp').forEach(drop);
@@ -193,8 +195,8 @@ const big=$('#rug');let at=0,bigN=0,shownR=[],bigR=[];
 function openRug(k,list=shownR){bigR=list;at=Math.max(0,bigR.findIndex(o=>o.k==k));
  big.innerHTML=`<div class="rgp"></div><div class="cp"><h2 id="rugh" tabindex="-1"></h2><p id="rugp"></p><p id="rugd"></p><div><button data-go2="-1" aria-label="${w('prev')}" title="${w('prev')}">${CHEV(-1)}</button><button data-go2="1" aria-label="${w('next')}" title="${w('next')}">${CHEV(1)}</button><button data-z="-1" aria-label="${w('zout')}" title="${w('zout')}">${SIGN('')}</button><button data-z="1" aria-label="${w('zin')}" title="${w('zin')}">${SIGN('M12 5v14')}</button><button data-x>${w('close')}</button></div></div>`;big.showModal();showRug();$('#rugh').focus()}
 function showRug(){const o=bigR[at],box=big.querySelector('.rgp'),n=++bigN,alive=()=>n==bigN&&big.open;big.style.setProperty('--pile',o.p.f);$('#rugh').textContent=rn(o);rugMore(o);
- const W1=Math.min(box.offsetWidth,box.offsetHeight*1.5),small=whole&&[...document.querySelectorAll('#wall .rgp')].find(e=>e.dataset.k==o.k)?._shot;empty(box);box._was=1;box.innerHTML=first(o);if(small)unpack(small).then(c=>alive()&&!box.querySelector('canvas')&&layRug(box,c));
- const rd=Math.min(DPR(),Math.sqrt(5e6/(W1*W1*2/3)));restZ(box,o);hot.length=0;setTimeout(()=>alive()&&rush({alive,make:a=>HANDS[1]({...jobOf(o),entire:1,w:W1,h:W1*2/3,d:rd,knot:Math.max(1,Math.round(W1*rd/1440))},0,a),done:b=>layRug(box,onCanvas(b))}),60)}
+ const W1=Math.min(box.offsetWidth,box.offsetHeight*1.5),small=whole&&[...document.querySelectorAll('#wall .rgp')].find(e=>e.dataset.k==o.k)?._shot;empty(box);box._was=1;if(small)unpack(small).then(c=>alive()&&!box.querySelector('canvas')&&layRug(box,c));
+ const rd=Math.min(DPR(),Math.sqrt(5e6/(W1*W1*2/3)));restZ(box,o);hot.length=0;setTimeout(()=>alive()&&rush({alive,make:a=>HANDS[1]({...jobOf(o),entire:1,w:W1,h:W1*2/3,d:rd,knot:Math.max(1,Math.round(W1*rd/1440))},0,a),done:b=>layRug(box,onCanvas(b)),fail:()=>{box.innerHTML=first(o)}}),60)}
 /* the opened carpet from nearer: two fingers, a wheel, a double tap or the buttons; a drag moves it. With the first step nearer the
    whole carpet is woven again, as fine as at the head of a page; where that fails, the full picture comes instead. Nobody gets nearer
    than it stays sharp: FINE pixels along the carpet, one for each pixel of the screen. A phone holds no larger canvas than 16.7 million */
@@ -222,16 +224,30 @@ big.addEventListener('wheel',e=>{if(!Z||!e.target.closest('.rgp'))return;e.preve
 let gz=1;for(const t of['gesturestart','gesturechange'])big.addEventListener(t,e=>{e.preventDefault();if(!Z||fingers.size||!e.target.closest('.rgp'))return;if(t=='gesturestart')gz=Z.z;else zoomTo(gz*e.scale,...inZ(e))});
 big.addEventListener('click',e=>{const b=e.target.closest('[data-z]');if(b)midZ(b.dataset.z>0?1.5:1/1.5)});
 big.addEventListener('keydown',e=>{if(e.metaKey||e.ctrlKey||e.altKey)return;const k={'+':1.5,'=':1.5,'-':1/1.5,'0':0}[e.key];if(k!=null){e.preventDefault();k?midZ(k):zoomTo(1,0,0)}});
+/* a download is woven on the spot in the size asked for; a phone holds no canvas over 16.7 million pixels. Where weaving fails, the full picture opens */
+const SIZES=()=>on('(pointer:coarse)')?[1920,3840,4992]:[1920,3840,7680,11520,...(navigator.deviceMemory??8)<8?[]:[15360]];
+const KINDS=['jpeg','png','webp'];
+// WebP takes a browser minutes above this size
+document.addEventListener('change',e=>{const k=e.target.closest?.('[data-kind]');if(!k)return;const z=k.parentNode.querySelector('[data-size]');for(const q of z.options)q.disabled=k.value=='webp'&&+q.value>7680;if(z.selectedOptions[0]?.disabled)z.value='7680'});
+async function takeRug(b){const o=bigR[at],box=b.parentNode,x=+box.querySelector('[data-size]').value,type='image/'+box.querySelector('[data-kind]').value,all=[...box.querySelectorAll('button,select')],say=box.querySelector('[role=status]');for(const e of all)e.disabled=true;say.textContent=w('taking');
+ let f=await HANDS[1]({...jobOf(o),type,entire:1,w:x,h:x*2/3,d:1,knot:Math.max(1,Math.round(x/1440)),fuzz:Math.max(1,Math.round(x/FINE))},.95,()=>true);if(f instanceof HTMLCanvasElement){const c=f;f=await new Promise(r=>c.toBlob(r,type,.95))}
+ for(const e of all)e.disabled=false;say.textContent='';const a=document.createElement('a');
+ // a browser that cannot write the kind asked for writes another: the name follows what it is
+ if(f){a.href=URL.createObjectURL(f);a.download=`${o.k}-${x}x${x*2/3}.${f.type.slice(6).replace('jpeg','jpg')}`;setTimeout(()=>URL.revokeObjectURL(a.href),6e4)}else{a.href=fullOf(o);a.target='_blank';a.rel='noopener'}a.click();b.focus()}
+/* the drawing of this carpet in the repository; the line where it begins is found in the same file here */
+const codeOf=o=>`${CODE}/blob/main/src/designs/${o.school}.js`,codes={};
+async function codeLine(o){try{const t=await(codes[o.school]??=fetch(new URL(`../src/designs/${o.school}.js`,HERE)).then(r=>r.ok?r.text():'')),i=[`designs['${o.id}']`,`('${o.id}',`,`'${o.id}'`].map(s=>t.indexOf(s)).find(i=>i>=0),a=$('#rugd [data-code]');
+ if(i>=0&&a&&bigR[at]==o)a.href=codeOf(o)+'#L'+t.slice(0,i).split('\n').length}catch{}}
 const stepRug=d=>{at=mod(at+d,bigR.length);showRug()},fullOf=o=>LARGE+o.id+'/'+o.k+'.webp';
 /* its colour and type, the short text, what is special, the real carpet it follows, how sure we are, and the full picture to take */
 function rugMore(o){const t=o.t,pl=t&&t.r!='many'&&t.p?shortP(t):cityW(o),x=GD.special?.[o.id]?.[o.v+1],row=(k,v)=>`<span><b>${w(k)}${/[?؟]$/.test(w(k))?'':':'}</b> ${v}</span>`;
  $('#rugp').innerHTML=[t&&`${w('typeIs')}: ${typeA(t)}`,pl&&esc(pl),esc(toneW(o))].filter(Boolean).join(' · ');const y=GD.special?.[o.id]?.a;
- $('#rugd').innerHTML=(t?`<span class="sh">${ex(t.s)}</span>`:`<span class="sh"><b>${w('untypedS')}</b>${y?' '+ex(y):''}</span>`)+(x?(lx(x)?row('spec',esc(lx(x))):'')+(x[3]?row('nearT',x[3].map(r=>extA(r[2],r[0])+` <bdi>${esc(r[1])}</bdi>`).join(sep())):x[2]?row('drawnA',extA(x[2],new URL(x[2]).hostname.replace(/^www\./,''))):`<span>${w('drawnNo')}</span>`):'')+(t?row('sureT',w('sure3')[t.f]??w('sure3')[1]):'')+`<a class="u" href="${fullOf(o)}" download="${o.k}.webp" target="_blank" rel="noopener">${w('take')}</a>`;
+ $('#rugd').innerHTML=(t?`<span class="sh">${ex(t.s)}</span>`:`<span class="sh"><b>${w('untypedS')}</b>${y?' '+ex(y):''}</span>`)+(x?(lx(x)?row('spec',esc(lx(x))):'')+(x[3]?row('nearT',x[3].map(r=>extA(r[2],r[0])+` <bdi>${esc(r[1])}</bdi>`).join(sep())):x[2]?row('drawnA',extA(x[2],new URL(x[2]).hostname.replace(/^www\./,''))):`<span>${w('drawnNo')}</span>`):'')+(t?row('sureT',w('sure3')[t.f]??w('sure3')[1]):'')+`<span class="take"><select data-size aria-label="${w('sizeT')}">${SIZES().map(x=>`<option value="${x}"${x==3840?' selected':''}>${w('takeT')(num(x),num(x*2/3))}</option>`).join('')}</select><select data-kind aria-label="${w('kindT')}">${KINDS.map(k=>`<option value="${k}">${k=='jpeg'?'JPG':k=='png'?'PNG':'WebP'}</option>`).join('')}</select><button data-take>${w('take')}</button><a class="u" data-code href="${codeOf(o)}" target="_blank" rel="noopener">${w('codeT')}</a><i role="status"></i></span>`;codeLine(o);
  if(!x)texts().then(()=>big.open&&bigR[at]==o&&GD.special[o.id]&&(rugMore(o),Z?.z==1&&restZ(Z.box,o)),()=>{})}        // the text makes the frame smaller: the carpet is measured again
 // a picture from another address is fetched first, so that it is saved and not only shown
 big.addEventListener('click',async e=>{const a=e.target.closest('a[download]');if(!a||new URL(a.href).origin==location.origin||a._busy)return;e.preventDefault();a._busy=1;const was=a.textContent;a.textContent=w('taking');
  try{const r=await fetch(a.href);if(!r.ok)throw 0;const u=URL.createObjectURL(await r.blob()),b=document.createElement('a');b.href=u;b.download=a.download;b.click();setTimeout(()=>URL.revokeObjectURL(u),6e4)}catch{open(a.href,'_blank','noopener')}a._busy=0;a.textContent=was});
-big.addEventListener('click',e=>{const b=e.target.closest('[data-go2]');if(b)stepRug(+b.dataset.go2);else if(e.target==big||e.target.closest('[data-x]'))big.close();else if(e.target.closest('a:not([target])')){big._go=1;big.close()}});
+big.addEventListener('click',e=>{const b=e.target.closest('[data-go2]'),t=e.target.closest('[data-take]');if(t)takeRug(t);else if(b)stepRug(+b.dataset.go2);else if(e.target==big||e.target.closest('[data-x]'))big.close();else if(e.target.closest('a:not([target])')){big._go=1;big.close()}});
 big.addEventListener('keydown',e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d&&!e.metaKey&&!e.ctrlKey&&!e.altKey){e.preventDefault();stepRug(L=='fa'?-d:d)}});
 big.addEventListener('close',()=>{bigN++;big.querySelector('.rgp')?.replaceChildren();if(big._go){big._go=0;return}const b=bigR==shownR&&[...document.querySelectorAll('#wall [data-rug]')].find(x=>x.dataset.rug==bigR[at]?.k);if(b){const r=b.getBoundingClientRect();if(r.bottom<120||r.top>innerHeight-80)b.scrollIntoView({block:'center'});b.focus({preventScroll:true})}else $('#find')?.focus({preventScroll:true})});
 
@@ -250,7 +266,7 @@ const BARS={wall:{get S(){return gS},n:S=>found(S).length,go:(k)=>{address(k!='q
 const facets=m=>{const S=BARS[m].S;return FK.map(k=>`<button data-fc="${k}" aria-expanded="false" aria-controls="gp-${m}" class="${S[k]?'on':''}">${S[k]?`<span class="sr">${w(k)}: </span>${esc(optName(k,S[k]))}`:w(k)}${CHEV(1)}</button>`).join('')+`<button data-whole aria-pressed="${whole}">${w('whole')}</button>`};
 // near pieces or whole carpets on the wall; what the reader was looking at stays in its place
 function setWhole(){const y0=($('.gbar')?.getBoundingClientRect().bottom||0),f=[...document.querySelectorAll('#wall figure')].find(e=>e.getBoundingClientRect().bottom>y0+40),y=f?.getBoundingClientRect().top;
- whole=!whole;mem.set('whole',whole);root.classList.toggle('whole',whole);letGo($('#wall'));blind();document.querySelectorAll('#wall .rgp').forEach(e=>{e.innerHTML=first(RUGK[e.dataset.k],!whole)});
+ whole=!whole;mem.set('whole',whole);root.classList.toggle('whole',whole);letGo($('#wall'));blind();document.querySelectorAll('#wall .rgp').forEach(empty);
  document.querySelectorAll('[data-whole]').forEach(b=>b.setAttribute('aria-pressed',whole));if(f&&y<innerHeight)scrollBy({top:f.getBoundingClientRect().top-y,behavior:'instant'});watchWall()}
 const barG=m=>`<div class="gbar" data-bar="${m}"><label class="gq">${LENS}<span class="sr">${w('gFind')}</span><input type="search" value="${esc(BARS[m].S.q)}" placeholder="${w('gFind')}" autocomplete="off" spellcheck="false" enterkeyhint="search"></label><div class="fl gf" role="group" aria-label="${w('fcol')}">${facets(m)}</div><div class="gp" id="gp-${m}" role="group" hidden></div></div>`;
 const chips=m=>{const S=BARS[m].S,a=['q',...FK].filter(k=>S[k]);return a.map(k=>{const n=k=='q'?`«${S.q}»`:optName(k,S[k]);return`<button class="chip" data-drop="${k}" aria-label="${esc(W[L].without(n))}">${esc(n)}${CROSS}</button>`}).join('')+(a.length>1?`<button class="u" data-drop="*">${w('clear')}</button>`:'')};
@@ -281,7 +297,7 @@ const gl=s=>{const[m,r]=wordRx();return esc(s).replace(r,x=>{const k=m.get(x.toL
 
 
 /* ============================================================ the gallery */
-const figG=(o,flat)=>{const t=o.t,n=rn(o),one=t&&!flat&&(n==lx(t.n)||t.rugs.every(x=>x.id==o.id));return`<figure><button data-rug="${o.k}" aria-label="${w('large')}: ${esc(n)}${sep()}${toneW(o)}"><span class="rgp" data-k="${o.k}" style="--pile:${o.p.f}">${first(o,!whole)}</span></button><figcaption>${flat&&t?typeA(t,'u ty')+(n!=lx(t.n)?`<span>${n}</span>`:''):one?'':`<b>${n}</b>`}${one?`<b>${toneW(o)}</b>`:`<span>${toneW(o)}</span>`}</figcaption></figure>`};
+const figG=(o,flat)=>{const t=o.t,n=rn(o),one=t&&!flat&&(n==lx(t.n)||t.rugs.every(x=>x.id==o.id));return`<figure><button data-rug="${o.k}" aria-label="${w('large')}: ${esc(n)}${sep()}${toneW(o)}"><span class="rgp" data-k="${o.k}" style="--pile:${o.p.f}"></span></button><figcaption>${flat&&t?typeA(t,'u ty')+(n!=lx(t.n)?`<span>${n}</span>`:''):one?'':`<b>${n}</b>`}${one?`<b>${toneW(o)}</b>`:`<span>${toneW(o)}</span>`}</figcaption></figure>`};
 const sheets=(a,flat)=>two(a).map(x=>`<div class="${flat?'pair':'sheet2'}">${x.map(o=>figG(o,flat)).join('')}</div>`).join('');
 const roomG=(t,r)=>`<section class="room" style="${accS(t)}"><header><h3><a href="#/carpets/${t.i}">${wv(ex(t.n))}</a></h3><p>${[t.p&&t.r!='many'?esc(shortP(t)):'',lx(GD.kd[t.k])].filter(Boolean).join(' · ')}</p><p class="sh">${ex(t.s)}</p></header>${sheets(r)}</section>`;
 function resG(){const a=found(gS),flat=!!gS.colour,n=a.reduce((n,x)=>n+x.rugs.length,0);shownR=[];const sum=`<div id="gsum"><p>${W[L].sumT(num(a.filter(x=>x.it.t).length),num(n))}</p>${chips('wall')}</div>`;

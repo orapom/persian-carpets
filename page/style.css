@@ -494,3 +494,10 @@ footer .ft a { padding-block:6px; font-weight:600; color:var(--fg) }
   #rug.near .rgp { flex: 1; aspect-ratio: auto; min-height: 0 }
   #rug.near .cp { flex: none }
 }
+#rugd .take { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 6px }
+#rug .cp .take :is(select, button) { min-width: 0; height: 40px; padding-inline: 12px; font: inherit; font-weight: 700; color: var(--cream); background: #F8ECDA1C; border: 0; border-radius: 3px }
+#rug .cp .take button { background: var(--cream); color: var(--pile) }
+#rug .cp .take :is(select, button):disabled { opacity: .5 }
+#rug .take option { color: #111; background: #fff }
+#rugd .take a { margin-inline-start: 10px }
+#rugd .take i { font-style: normal; color: var(--cream2) }
