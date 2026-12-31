@@ -76,6 +76,8 @@ designs['garmsar-kilim']={fa:'گلیم گرمسار',en:'Garmsar and Sistan kili
   if(v==0){ // upright bands: plain coral between, then stairs, combs and hooks
    const S1=[44,p.d,48,g=>{stairs(48,42,[p.a,k,p.b,p.i])(g)}],S2=[44,p.b,36,fig(ESS,2.8,{b:p.i})],E=[36,p.c,36,fig(EYE,3.2,{a:p.i,b:p.d})];
    const L=[...th(k,p.i,k),[9,p.i,12,saw(12,9,p.b)],...th(k),[26,p.g],...th(k,p.a),S1,...th(p.a,k),[26,p.g],[12,p.c,8,combs(8,12,p.i)],...th(k),S2,...th(k),[12,p.c,8,combs(8,12,p.i)],[26,p.g],...th(k,p.i,k),E,...th(k,p.i,k),[26,p.g],[9,p.a,12,saw(12,9,p.s)],[30,p.s,32,fig(TREE,2.5,{a:p.i,b:p.a})],[9,p.s,12,saw(12,9,p.a)],[26,p.g]];
+   // a near piece ends with a whole band on both sides
+   if(o.L<140&&abs(cx-w/2)<1){let s=30,b=30;for(let i=0;s<w*.6;i++){s+=L[i%L.length][0];if(abs(s-w/2)<abs(b-w/2))b=s}g.translate(cx,0);g.scale(w/2/b,1);g.translate(-cx,0)}
    yield*both(L,30,h,cy,1);yield*run(g,[[60,p.d,54,fig(RAM,4,{a:p.a,b:p.i})]],cx-30,1,h,cy,p,1)}
   else if(v==1){ // broad level bands, cool and warm by turns
    const L=[...th(k,p.a),[10,p.i,14,saw(14,10,p.b)],...th(k),[20,p.g],[11,p.g,9,combs(9,11,p.d)],[40,p.d,58,g=>{fig(EYE,3.8,{a:p.a,b:p.b})(g);chart(g,['.i.','iii','.i.'],2.6,{i:p.i},-29,0);chart(g,['.i.','iii','.i.'],2.6,{i:p.i},29,0)}],[11,p.d,9,combs(9,11,p.g)],[20,p.g],...th(k,p.i),[46,p.b,44,g=>stairs(44,44,[p.i,k,p.c,p.a])(g)],...th(p.i,k),[18,p.g]];
