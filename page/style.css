@@ -469,7 +469,15 @@ footer .ft a { padding-block:6px; font-weight:600; color:var(--fg) }
 .whole #wall .sheet2>:only-child, .whole #wall .pair>:only-child { grid-column: auto }
 .gf [data-whole]::before { content: ""; width: 13px; height: 13px; border-radius: 2px; border: 2px solid currentColor }
 .gf [data-whole][aria-pressed=true]::before { background: currentColor; box-shadow: inset 0 0 0 2px var(--fg) }
-#rug .rgp :is(img, canvas) { object-fit: contain }
+#rug .rgp { touch-action: none; cursor: zoom-in; user-select: none; -webkit-user-select: none }
+#rug.near .rgp { cursor: grab }
+#rug.near .rgp:active { cursor: grabbing }
+#rug .rgp > * { inset: auto; left: 0; top: 0; width: var(--w); height: calc(var(--w)/1.5); max-width: none; object-fit: fill; transform-origin: 0 0; transform: translate(var(--x), var(--y)) scale(var(--z)) }
+#rug .rgp > .new { animation: none }
+#rug .cp button:disabled { opacity: .35 }
+[dir=rtl] #rug .cp [data-z] svg { scale: 1 }
+/* nearer, the words give their place to the carpet */
+#rug.near :is(#rugp, #rugd) { display: none }
 @media (max-width: 760px) {
   #wall .sheet2.sheet2, #wall .room .sheet2:nth-of-type(even), #wall .pair, #wall .pair:nth-child(even), .whole #wall .sheet2, .whole #wall .room .sheet2:nth-of-type(even), .whole #wall .pair, .whole #wall .pair:nth-child(even) { grid-template-columns: minmax(0, 1fr) }
   .gf [data-whole] { order: -1 }
@@ -486,4 +494,8 @@ footer .ft a { padding-block:6px; font-weight:600; color:var(--fg) }
   #rug[open] { flex-direction: row; align-items: center }
   #rug .rgp { width: min(150dvh, 66vw) }
   #rug .cp { align-self: stretch }
+}
+@media (max-width: 760px) {
+  #rug.near .rgp { flex: 1; aspect-ratio: auto; min-height: 0 }
+  #rug.near .cp { flex: none }
 }

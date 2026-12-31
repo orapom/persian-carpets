@@ -20,7 +20,7 @@ const W={
   brand:GD.name[0], find:'جست‌وجوی فرش', other:'EN', otherL:'نمایش به انگلیسی', dark:'حالت تیره', light:'حالت روشن', skip:'رفتن به محتوا', none:'چیزی پیدا نشد. نام، شهر، ایل یا نقش دیگری بنویس.',
   found:n=>`${n} نتیجه`, close:'بستن', keys:'کلید Enter صفحهٔ فرش را باز می‌کند و Shift+Enter خود فرش را بزرگ نشان می‌دهد؛ Escape می‌بندد.', newtab:'در برگهٔ تازه', carpets:'نگارخانهٔ فرش',
   csub:n=>`اینجا ${n} فرش پهن است. هر کدام از جایی آمده و داستانی دارد؛ بگرد، بزرگشان کن و یاد بگیر چطور بشناسی‌شان.`, noRug:'هنوز فرشش را نداریم', large:'دیدن بزرگ', next:'فرش بعدی',
-  prev:'فرش قبلی', fcol:'رنگ و وضع فرش', gWall:'فرش‌ها', gLearn:'خواندن فرش', gWords:'واژه‌ها', gNav:'بخش‌های راهنما', gFind:'نام فرش، شهر یا ایل', whole:'فرش کامل', region:'منطقه', kind:'گونه',
+  prev:'فرش قبلی', zin:'نزدیک‌تر', zout:'دورتر', fcol:'رنگ و وضع فرش', gWall:'فرش‌ها', gLearn:'خواندن فرش', gWords:'واژه‌ها', gNav:'بخش‌های راهنما', gFind:'نام فرش، شهر یا ایل', whole:'فرش کامل', region:'منطقه', kind:'گونه',
   layout:'نقشه', motif:'نقش', colour:'رنگ', period:'زمان', any:'همه', without:x=>`برداشتن «${x}»`, clear:'پاک‌کردن همه', again:'دوباره',
   sumT:(a,b)=>`${a} نوع${b=='۰'?'، بی‌فرش':`، ${b} فرش`}`, gNone:'چیزی با این ترکیب پیدا نشد', gNoneS:'یکی از این‌ها را بردار تا دوباره فرش ببینی:', minus:(x,n)=>`بی «${x}»: ${n}`,
   aboutR:'دربارهٔ این منطقه', othT:'نوع‌هایی که هنوز فرششان را نداریم', untyped:'فرش‌های دیگر', untypedS:'نوع این فرش‌ها هنوز در راهنما نوشته نشده است.', place:'جا', weavers:'بافندگان',
@@ -56,7 +56,7 @@ const W={
   none:'Nothing found. Try another name, town, tribe or motif.', found:n=>`${n} found`, close:'Close', keys:'Enter opens the page of a carpet, Shift+Enter shows it large, Escape closes.',
   newtab:'in a new tab', carpets:'Carpet gallery',
   csub:n=>`${n} carpets are laid out here. Each comes from somewhere and has a story: look around, open one large, and learn how to tell them apart.`, noRug:'no carpet of it yet',
-  large:'See it large', next:'Next carpet', prev:'Previous carpet', fcol:'Colour and state', gWall:'Carpets', gLearn:'Reading a carpet', gWords:'Words', gNav:'Parts of the guide',
+  large:'See it large', next:'Next carpet', prev:'Previous carpet', zin:'Nearer', zout:'Farther', fcol:'Colour and state', gWall:'Carpets', gLearn:'Reading a carpet', gWords:'Words', gNav:'Parts of the guide',
   gFind:'Carpet, town or tribe', whole:'Whole carpets', region:'Region', kind:'Kind', layout:'Layout', motif:'Motif', colour:'Colour', period:'Period', any:'All', without:x=>`Remove “${x}”`, clear:'Clear all',
   again:'Try again', sumT:(a,b)=>`${a} ${a=='1'?'type':'types'}, ${b=='0'?'no carpet yet':b+(b=='1'?' carpet':' carpets')}`, gNone:'Nothing fits this combination',
   gNoneS:'Take one of these away to see carpets again:', minus:(x,n)=>`Without “${x}”: ${n}`, aboutR:'About this region', othT:'Types we have no carpet of yet', untyped:'Other carpets',
@@ -172,8 +172,10 @@ async function pump(){if(pumping)return;pumping=1;try{for(;;){
   if(e&&wants.get(el)==job){wants.delete(el);lay2(el,e)}
   await new Promise(r=>setTimeout(r,0))}}finally{pumping=0}}
 let rushing=0;async function rush(h){hot.push(h);if(rushing)return;rushing=1;try{while(hot.length){const h=hot.pop();hot.length=0;if(!h.alive())continue;const c=await h.make(h.alive).catch(e=>console.error(e));if(c&&h.alive())h.done(c)}}finally{rushing=0}}
+// near pieces that are cut from the finished picture and not woven, because their drawing has a border on one side only (tools/cut.py)
+const CUT=new Set('boteh-1 boteh-2 boteh-3 boteh-4 chodor-4 enjelas-1 enjelas-2 enjelas-3 enjelas-4 garden-carpets-1 garden-carpets-2 garden-carpets-3 garden-carpets-4 gonbadi-1 gonbadi-2 gonbadi-4 heriz-1 heriz-2 heriz-3 heriz-4 joshaqani-1 joshaqani-2 joshaqani-3 joshaqani-4 kashan-1 kashan-2 kashan-3 kashan-4 kashan-silk-1 kashan-silk-2 kashan-silk-3 kashan-silk-4 kheshti-1 kheshti-2 kheshti-3 kheshti-4 khotan-1 khotan-2 khotan-3 khotan-4 mahal-1 mahal-2 mahal-3 mahal-4 mehraban-hamadan-1 mehraban-hamadan-3 mehraban-hamadan-4 qom-jamshidi-1 qom-jamshidi-4 qom-silk-book-1 qom-silk-book-2 qom-silk-book-3 qom-silk-book-4 salor-1 salor-2 salor-3 salor-4 saraband-1 saraband-2 saraband-3 saryk-3 sickle-leaf-2 sickle-leaf-3 sickle-leaf-4 sultanabad-1 sultanabad-2 sultanabad-3 sultanabad-4 tuyserkan-1 tuyserkan-2 tuyserkan-3 tuyserkan-4 vist-1 vist-4 ziegler-1 ziegler-2 ziegler-3 ziegler-4'.split(' '));
 let whole=mem.get('whole',false)===true;root.classList.toggle('whole',whole);
-const rugJob=(o,el)=>{if(whole&&on(PHONE))return null;const b=[el.offsetWidth,el.offsetHeight],d=D2();return{key:[o.k,...b,d,whole].join(),async make(alive){return b[0]?HANDS[0](whole?{...jobOf(o),entire:1,w:b[0],h:b[0]*2/3,d}:{...jobOf(o),wall:1,w:b[0],h:b[1],d},.9,alive):null}}};
+const rugJob=(o,el)=>{if(whole?on(PHONE):CUT.has(o.k))return null;const b=[el.offsetWidth,el.offsetHeight],d=D2();return{key:[o.k,...b,d,whole].join(),async make(alive){return b[0]?HANDS[0](whole?{...jobOf(o),entire:1,w:b[0],h:b[0]*2/3,d}:{...jobOf(o),wall:1,w:b[0],h:b[1],d},.9,alive):null}}};
 let eyes=[];const blind=()=>{eyes.forEach(e=>e.disconnect());eyes=[];wants.clear()};
 function eye(root,margin,job){const o=new IntersectionObserver(es=>es.forEach(e=>{e.isIntersecting?want(e.target,job(e.target)):(drop(e.target))}),{root,rootMargin:margin});eyes.push(o);return o}
 const letGo=box=>box&&box.querySelectorAll('.rgp').forEach(drop);
@@ -185,10 +187,34 @@ document.addEventListener('error',e=>{if(e.target.closest?.('.rgp'))e.target.rem
 document.body.insertAdjacentHTML('beforeend','<dialog id="rug" aria-labelledby="rugh"></dialog>');
 const big=$('#rug');let at=0,bigN=0,shownR=[],bigR=[];
 function openRug(k,list=shownR){bigR=list;at=Math.max(0,bigR.findIndex(o=>o.k==k));
- big.innerHTML=`<div class="rgp"></div><div class="cp"><h2 id="rugh" tabindex="-1"></h2><p id="rugp"></p><p id="rugd"></p><div><button data-go2="-1" aria-label="${w('prev')}" title="${w('prev')}">${CHEV(-1)}</button><button data-go2="1" aria-label="${w('next')}" title="${w('next')}">${CHEV(1)}</button><button data-x>${w('close')}</button></div></div>`;big.showModal();showRug();$('#rugh').focus()}
+ big.innerHTML=`<div class="rgp"></div><div class="cp"><h2 id="rugh" tabindex="-1"></h2><p id="rugp"></p><p id="rugd"></p><div><button data-go2="-1" aria-label="${w('prev')}" title="${w('prev')}">${CHEV(-1)}</button><button data-go2="1" aria-label="${w('next')}" title="${w('next')}">${CHEV(1)}</button><button data-z="-1" aria-label="${w('zout')}" title="${w('zout')}">${SIGN('')}</button><button data-z="1" aria-label="${w('zin')}" title="${w('zin')}">${SIGN('M12 5v14')}</button><button data-x>${w('close')}</button></div></div>`;big.showModal();showRug();$('#rugh').focus()}
 function showRug(){const o=bigR[at],box=big.querySelector('.rgp'),n=++bigN,alive=()=>n==bigN&&big.open;big.style.setProperty('--pile',o.p.f);$('#rugh').textContent=rn(o);rugMore(o);
- const W1=Math.min(box.offsetWidth,box.offsetHeight*1.5),small=whole&&[...document.querySelectorAll('#wall .rgp')].find(e=>e.dataset.k==o.k)?._shot;empty(box);box._was=1;box.innerHTML=first(o);if(small)unpack(small).then(c=>alive()&&!box.querySelector('canvas')&&box.replaceChildren(c));
- hot.length=0;setTimeout(()=>alive()&&rush({alive,make:a=>HANDS[1]({...jobOf(o),entire:1,w:W1,h:W1*2/3,d:Math.min(DPR(),Math.sqrt(5e6/(W1*W1*2/3)))},0,a),done:b=>box.replaceChildren(onCanvas(b))}),60)}
+ const W1=Math.min(box.offsetWidth,box.offsetHeight*1.5),small=whole&&[...document.querySelectorAll('#wall .rgp')].find(e=>e.dataset.k==o.k)?._shot;empty(box);box._was=1;box.innerHTML=first(o);if(small)unpack(small).then(c=>alive()&&!box.querySelector('canvas')&&layRug(box,c));
+ restZ(box,o);hot.length=0;setTimeout(()=>alive()&&rush({alive,make:a=>HANDS[1]({...jobOf(o),entire:1,w:W1,h:W1*2/3,d:Math.min(DPR(),Math.sqrt(5e6/(W1*W1*2/3)))},0,a),done:b=>layRug(box,onCanvas(b))}),60)}
+/* the opened carpet from nearer: two fingers, a wheel, a double tap or the buttons; a drag moves it. The full picture comes with the
+   first step nearer, and nobody gets nearer than it stays sharp: one of its pixels is never larger than a pixel and a half of a fine screen */
+const SIGN=d=>`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14${d}"/></svg>`;
+const layRug=(box,c)=>{box.querySelectorAll(':scope>:not(.hi)').forEach(e=>e.remove());box.prepend(c)};
+let Z=null;const fingers=new Map();
+function restZ(box,o){big.classList.remove('near');fingers.clear();const cw=box.clientWidth,ch=box.clientHeight,W=Math.min(cw,ch*1.5),d=devicePixelRatio||1;
+ Z={box,o,w:W,h:W/1.5,x0:(cw-W)/2,y0:(ch-W/1.5)/2,x:0,y:0,z:1,max:Math.max(1,3840/W*Math.min(1,1.5/d))};box.style.setProperty('--w',W+'px');putZ()}
+function putZ(){const{box,z}=Z;if(z<1.005){Z.z=1;Z.x=Z.x0;Z.y=Z.y0;big.classList.remove('near')}else{big.classList.add('near');const f=(p,c,s)=>s<=c?clamp(p,0,c-s):clamp(p,c-s,0);Z.x=f(Z.x,box.clientWidth,Z.w*z);Z.y=f(Z.y,box.clientHeight,Z.h*z);
+  if(!box.querySelector('.hi')){const i=new Image;i.className='hi';i.alt='';i.src=fullOf(Z.o);box.append(i)}}
+ for(const k of'xy')box.style.setProperty('--'+k,Z[k]+'px');box.style.setProperty('--z',Z.z);
+ for(const b of big.querySelectorAll('[data-z]'))b.disabled=b.dataset.z>0?Z.z>=Z.max-.001:Z.z==1}
+function zoomTo(z,px,py){z=clamp(z,1,Z.max);const k=z/Z.z;Z.x=px-(px-Z.x)*k;Z.y=py-(py-Z.y)*k;Z.z=z;putZ()}
+const midZ=k=>zoomTo(Z.z*k,Z.box.clientWidth/2,Math.min(Z.box.clientHeight/2,Z.y+Z.h*Z.z/2)),inZ=e=>{const r=Z.box.getBoundingClientRect();return[e.clientX-r.left,e.clientY-r.top]};
+let tapT=0,tapAt=[0,0],moved=0;
+big.addEventListener('pointerdown',e=>{if(!Z||e.button||!e.target.closest('.rgp'))return;e.preventDefault();if(!fingers.size)moved=0;fingers.set(e.pointerId,inZ(e));try{Z.box.setPointerCapture(e.pointerId)}catch{}});
+big.addEventListener('pointermove',e=>{const a=fingers.get(e.pointerId);if(!a)return;const b=inZ(e),other=[...fingers].find(([i])=>i!=e.pointerId)?.[1];moved+=Math.hypot(b[0]-a[0],b[1]-a[1]);fingers.set(e.pointerId,b);
+ if(other){const D=p=>Math.hypot(p[0]-other[0],p[1]-other[1])||1;Z.x+=(b[0]-a[0])/2;Z.y+=(b[1]-a[1])/2;zoomTo(Z.z*D(b)/D(a),(b[0]+other[0])/2,(b[1]+other[1])/2)}else if(Z.z>1){Z.x+=b[0]-a[0];Z.y+=b[1]-a[1];putZ()}});
+const liftZ=e=>{if(!fingers.delete(e.pointerId)||fingers.size||e.type!='pointerup'||moved>12)return;const p=inZ(e),t=performance.now();if(t-tapT<320&&Math.hypot(p[0]-tapAt[0],p[1]-tapAt[1])<30){tapT=0;zoomTo(Z.z>1?1:Math.min(Z.max,2.5),...p)}else{tapT=t;tapAt=p}};
+big.addEventListener('pointerup',liftZ);big.addEventListener('pointercancel',liftZ);
+// a pinch on a trackpad comes as a wheel with ctrl; two fingers sliding on it move the carpet, a mouse wheel brings it nearer
+big.addEventListener('wheel',e=>{if(!Z||!e.target.closest('.rgp'))return;e.preventDefault();const pad=!e.deltaMode&&(e.deltaX||e.wheelDeltaY===-3*e.deltaY);if(e.ctrlKey||!pad)zoomTo(Z.z*Math.exp(-clamp(e.deltaMode?e.deltaY*30:e.deltaY,-60,60)*(e.ctrlKey?.012:.005)),...inZ(e));else if(Z.z>1){Z.x-=e.deltaX;Z.y-=e.deltaY;putZ()}},{passive:false});
+let gz=1;for(const t of['gesturestart','gesturechange'])big.addEventListener(t,e=>{e.preventDefault();if(!Z||fingers.size||!e.target.closest('.rgp'))return;if(t=='gesturestart')gz=Z.z;else zoomTo(gz*e.scale,...inZ(e))});
+big.addEventListener('click',e=>{const b=e.target.closest('[data-z]');if(b)midZ(b.dataset.z>0?1.5:1/1.5)});
+big.addEventListener('keydown',e=>{if(e.metaKey||e.ctrlKey||e.altKey)return;const k={'+':1.5,'=':1.5,'-':1/1.5,'0':0}[e.key];if(k!=null){e.preventDefault();k?midZ(k):zoomTo(1,0,0)}});
 const stepRug=d=>{at=mod(at+d,bigR.length);showRug()},fullOf=o=>LARGE+o.id+'/'+o.k+'.webp';
 /* its colour and type, the short text, what is special, the real carpet it follows, how sure we are, and the full picture to take */
 function rugMore(o){const t=o.t,pl=t&&t.r!='many'&&t.p?shortP(t):cityW(o),x=GD.special?.[o.id]?.[o.v+1],row=(k,v)=>`<span><b>${w(k)}${/[?؟]$/.test(w(k))?'':':'}</b> ${v}</span>`;
