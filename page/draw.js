@@ -7,9 +7,11 @@
           s                CSS pixels to one unit of the drawing
           d                device pixels to one CSS pixel
           o                where the design is set out from: cx, cy, W, L, R, seed, e
+          entire           1 for the whole carpet with its border, as phones show it; w to h is 3 to 2
           wall             1 for a frame of the gallery: s and o follow from its size
           stops            for the head of a page: where the carpet goes dark and out of focus, so that words can stand on it } */
-import { cnv, ctx, hex, weave, zoom } from '../src/loom.js';
+import { carpet, cnv, ctx, hex, weave, zoom } from '../src/loom.js';
+import { plan } from '../src/compose.js';
 
 const schools = {};
 const design = async (id, school) => (await (schools[school] ??= import(`../src/designs/${school}.js`))).default[id];
@@ -77,6 +79,7 @@ function* pile({ d }) {
 /* a generator that stops often; its last value is the finished canvas */
 export async function start(job) {
   if (job.pile) return pile(job);
+  if (job.entire) return carpet(await design(job.id, job.school), { ...plan(job.id, job.school, job.v), v: job.v, width: Math.round(job.w * job.d), height: Math.round(job.h * job.d) });
   return piece(await design(job.id, job.school), job.wall ? { ...job, ...whole(job.w, job.h) } : job);
 }
 

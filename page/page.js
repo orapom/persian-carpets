@@ -141,13 +141,15 @@ const HANDS=[0,1].map(()=>{let k=null,no=0,n=0,met=0;const wait=new Map(),stop=(
   if(!k&&!no)try{k=new Worker(HERE+'worker.js',{type:'module'});k.onerror=e=>{e.preventDefault?.();stop()};k.onmessage=e=>{const[i,x]=e.data,f=wait.get(i);wait.delete(i);met=1;if(typeof x=='string')console.warn(x);f?.(typeof x=='string'?null:x)}}catch{stop()}
   if(k){const i=++n,x=await new Promise(f=>{const late=setTimeout(()=>{if(wait.has(i)&&!met)stop()},2e4);wait.set(i,v=>{clearTimeout(late);f(v)});k.postMessage([i,job,q&&'image/jpeg',q])});if(x||k)return x}
   try{const it=await(await import(HERE+'draw.js')).start(job),c=await new Promise(r=>spin(it,r,alive));return c&&(q?await asBlob(c,q):await createImageBitmap(c))}catch(e){return null}}});
-const jobOf=o=>({id:o.id,school:o.school,v:o.v}),first=o=>`<img src="images/wall/${o.k}.webp" alt="" loading="lazy" decoding="async">`;
+const jobOf=o=>({id:o.id,school:o.school,v:o.v}),PHONE='(max-width:760px)',LOW=PHONE+',(max-height:500px)',on=q=>matchMedia(q).matches,
+// a phone shows every carpet whole, lying down; a wide page shows a near piece of it
+first=(o,q=PHONE)=>`<picture><source media="${q}" srcset="images/small/${o.k}.webp"><img src="images/wall/${o.k}.webp" alt="" loading="lazy" decoding="async"></picture>`;
 
 /* --- the head of a page: one carpet, clear on the far side and dark under the words */
 const pc=o=>`<div class="pc${L=='fa'?' flip':''}" data-pc="${o.k}" aria-hidden="true"></div>`,kept=new Map();
-function headJob(o,w,h,ph,d){const s=2,W1=Math.ceil(w/s),H1=Math.ceil(h/s);return{...jobOf(o),w:W1*s,h:H1*s,s,d,down:ph,o:{cx:ph?W1*.5:W1-H1*.45,cy:ph?H1*.8:H1*.55,W:ph?W1*.98:Math.min(W1*.56,H1*1.32),L:ph?W1*.5:H1*.56,seed:5,e:-1},stops:ph?[[0,.95],[.45,.8],[.78,.1],[1,0]]:[[0,1],[.34,.92],[.62,.1],[1,0]]}}
-async function hang(){const el=$('#main .pc');if(!el)return;const o=RUGK[el.dataset.pc],ph=innerWidth<=760,b=[el.offsetWidth,el.offsetHeight],d=DPR(),key=[o.k,...b,d,ph].join();if(!b[0]||!b[1]||el._k==key)return;el._k=key;
- let c=kept.get(key);if(!c){const job=headJob(o,...b,ph,d),x=await HANDS[1](job,0,()=>el.isConnected&&el._k==key);if(!el.isConnected||el._k!=key)return;
+function headJob(o,w,h,d){const s=2,W1=Math.ceil(w/s),H1=Math.ceil(h/s);return{...jobOf(o),w:W1*s,h:H1*s,s,d,o:{cx:W1-H1*.45,cy:H1*.55,W:Math.min(W1*.56,H1*1.32),L:H1*.56,seed:5,e:-1},stops:[[0,1],[.34,.92],[.62,.1],[1,0]]}}
+async function hang(){const el=$('#main .pc');if(!el)return;const o=RUGK[el.dataset.pc],ph=on(PHONE),b=[el.offsetWidth,el.offsetHeight],d=DPR(),key=[o.k,...b,d,ph].join();if(!b[0]||!b[1]||el._k==key)return;el._k=key;if(ph){el.innerHTML=first(o);return}
+ let c=kept.get(key);if(!c){const job=headJob(o,...b,d),x=await HANDS[1](job,0,()=>el.isConnected&&el._k==key);if(!el.isConnected||el._k!=key)return;
   if(!x){el.classList.add('still');el.innerHTML=first(o);return}
   c=onCanvas(x);c.style.width=job.w+'px';c.style.height=job.h+'px';if(L=='fa')c.style.left=c.style.right='auto';kept.set(key,c);if(kept.size>6)kept.delete(kept.keys().next().value)}
  el.replaceChildren(c);el.classList.add('seen')}
@@ -158,7 +160,7 @@ HANDS[1]({pile:1,d:D2()},0,()=>true).then(b=>b&&onCanvas(b).toBlob(x=>root.style
 const store=(max)=>{const m=new Map();let sum=0;return{get(k){const e=m.get(k);if(e){m.delete(k);m.set(k,e)}return e},has:k=>m.has(k),put(k,blob){if(m.has(k))return m.get(k);const e={blob,use:0};m.set(k,e);sum+=weight(blob);for(const[q,x]of m){if(sum<=max)break;if(x.use||x==e)continue;m.delete(q);sum-=weight(x.blob)}return e},size:()=>[m.size,sum]}};
 const weight=x=>x.size??x.width*x.height*4;
 const shots=store(72e6),wants=new Map(),hot=[];let pumping=0;
-function want(el,job){const e=shots.get(job.key);e?lay2(el,e):(wants.set(el,job),pump())}
+function want(el,job){if(!job)return;const e=shots.get(job.key);e?lay2(el,e):(wants.set(el,job),pump())}
 const unpack=e=>createImageBitmap(e.blob).then(onCanvas),empty=el=>{for(const c of el.querySelectorAll('canvas'))c.width=0;el.replaceChildren()};
 function lay2(el,e){if(el._shot==e)return;drop(el);e.use++;el._shot=e;unpack(e).then(c=>{if(el._shot==e)el.replaceChildren(c)})}
 function drop(el){wants.delete(el);if(el._shot){el._shot.use--;el._shot=null;empty(el);if(el.dataset.k)el.innerHTML=first(RUGK[el.dataset.k])}}
@@ -170,7 +172,7 @@ async function pump(){if(pumping)return;pumping=1;try{for(;;){
   if(e&&wants.get(el)==job){wants.delete(el);lay2(el,e)}
   await new Promise(r=>setTimeout(r,0))}}finally{pumping=0}}
 let rushing=0;async function rush(h){hot.push(h);if(rushing)return;rushing=1;try{while(hot.length){const h=hot.pop();hot.length=0;if(!h.alive())continue;const c=await h.make(h.alive).catch(e=>console.error(e));if(c&&h.alive())h.done(c)}}finally{rushing=0}}
-const rugJob=(o,el)=>{const b=[el.offsetWidth,el.offsetHeight],d=D2();return{key:[o.k,...b,d].join(),async make(alive){return b[0]?HANDS[0]({...jobOf(o),wall:1,w:b[0],h:b[1],d},.9,alive):null}}};
+const rugJob=(o,el)=>{if(on(PHONE))return null;const b=[el.offsetWidth,el.offsetHeight],d=D2();return{key:[o.k,...b,d].join(),async make(alive){return b[0]?HANDS[0]({...jobOf(o),wall:1,w:b[0],h:b[1],d},.9,alive):null}}};
 let eyes=[];const blind=()=>{eyes.forEach(e=>e.disconnect());eyes=[];wants.clear()};
 function eye(root,margin,job){const o=new IntersectionObserver(es=>es.forEach(e=>{e.isIntersecting?want(e.target,job(e.target)):(drop(e.target))}),{root,rootMargin:margin});eyes.push(o);return o}
 const letGo=box=>box&&box.querySelectorAll('.rgp').forEach(drop);
@@ -184,8 +186,8 @@ const big=$('#rug');let at=0,bigN=0,shownR=[],bigR=[];
 function openRug(k,list=shownR){bigR=list;at=Math.max(0,bigR.findIndex(o=>o.k==k));
  big.innerHTML=`<div class="rgp"></div><div class="cp"><h2 id="rugh" tabindex="-1"></h2><p id="rugp"></p><p id="rugd"></p><div><button data-go2="-1" aria-label="${w('prev')}" title="${w('prev')}">${CHEV(-1)}</button><button data-go2="1" aria-label="${w('next')}" title="${w('next')}">${CHEV(1)}</button><button data-x>${w('close')}</button></div></div>`;big.showModal();showRug();$('#rugh').focus()}
 function showRug(){const o=bigR[at],box=big.querySelector('.rgp'),n=++bigN,alive=()=>n==bigN&&big.open;big.style.setProperty('--pile',o.p.f);$('#rugh').textContent=rn(o);rugMore(o);
- const W1=box.offsetWidth,H1=box.offsetHeight,small=[...document.querySelectorAll('#wall .rgp')].find(e=>e.dataset.k==o.k)?._shot;empty(box);box._was=1;box.innerHTML=first(o);if(small)unpack(small).then(c=>alive()&&!box.querySelector('canvas')&&box.replaceChildren(c));
- hot.length=0;setTimeout(()=>alive()&&rush({alive,make:a=>HANDS[1]({...jobOf(o),wall:1,w:W1,h:H1,d:Math.min(D2(),Math.sqrt(5e6/(W1*H1)))},0,a),done:b=>box.replaceChildren(onCanvas(b))}),60)}
+ const W1=box.offsetWidth,H1=box.offsetHeight,small=[...document.querySelectorAll('#wall .rgp')].find(e=>e.dataset.k==o.k)?._shot;empty(box);box._was=1;box.innerHTML=first(o,LOW);const entire=on(LOW);if(small&&!entire)unpack(small).then(c=>alive()&&!box.querySelector('canvas')&&box.replaceChildren(c));
+ hot.length=0;setTimeout(()=>alive()&&rush({alive,make:a=>HANDS[1](entire?{...jobOf(o),entire:1,w:W1,h:W1*2/3,d:Math.min(devicePixelRatio||1,3)}:{...jobOf(o),wall:1,w:W1,h:H1,d:Math.min(D2(),Math.sqrt(5e6/(W1*H1)))},0,a),done:b=>box.replaceChildren(onCanvas(b))}),60)}
 const stepRug=d=>{at=mod(at+d,bigR.length);showRug()},fullOf=o=>LARGE+o.id+'/'+o.k+'.webp';
 /* its colour and type, the short text, what is special, the real carpet it follows, how sure we are, and the full picture to take */
 function rugMore(o){const t=o.t,pl=t&&t.r!='many'&&t.p?shortP(t):cityW(o),x=GD.special?.[o.id]?.[o.v+1],row=(k,v)=>`<span><b>${w(k)}${/[?؟]$/.test(w(k))?'':':'}</b> ${v}</span>`;
