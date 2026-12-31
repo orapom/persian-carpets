@@ -4,7 +4,7 @@
 import {
   D, K, P, PI, T, TAU, abs, along, atan2, bands, beads, ceil, cell, contour, cos, dot, field, heart, hypot,
   ink, leaf, main, max, min, ogee, okl, palmette, petal, play, polar, rng, rosette, round, scroll, sin, tone,
-  trace, under,
+  trace, under, zoom,
 } from '../loom.js';
 
 const designs = {};
@@ -12,9 +12,11 @@ const designs = {};
 { /* ================= north-west and west Persia: helpers of this file ================= */
 /* the rug lies along the carpet: x runs its length from the centre, y its width, -135..135. On an upright sheet it is turned.
    up: the rug stands upright (for trees, birds, vases); y then runs to the real edges */
+// what is drawn S times larger is also prepared S times larger, so that no motif is blurred by enlarging
+const near=function*(S,it){for(;;){const k=K;zoom(k*S);let r;try{r=it.next()}finally{zoom(k)}if(r.done)return;yield}};
 const lay=function*(g,w,h,o,up,fn){const v=h>w,S=(v?w:h)/270;g.save();
- if(up){g.translate(o.cx,v?o.cy:h/2);g.scale(S,S);yield*fn(-o.cx/S,(w-o.cx)/S,-(v?o.cy:h/2)/S,(h-(v?o.cy:h/2))/S)}
- else{if(v){g.translate(w/2,o.cy);g.rotate(PI/2)}else g.translate(o.cx,h/2);g.scale(S,S);yield*fn(-(v?o.cy:o.cx)/S,((v?h-o.cy:w-o.cx))/S,-135,135)}
+ if(up){g.translate(o.cx,v?o.cy:h/2);g.scale(S,S);yield*near(S,fn(-o.cx/S,(w-o.cx)/S,-(v?o.cy:h/2)/S,(h-(v?o.cy:h/2))/S))}
+ else{if(v){g.translate(w/2,o.cy);g.rotate(PI/2)}else g.translate(o.cx,h/2);g.scale(S,S);yield*near(S,fn(-(v?o.cy:o.cx)/S,((v?h-o.cy:w-o.cx))/S,-135,135))}
  g.restore();yield};
 /* lines and shapes */
 const ln=(g,P,c,w=1,cap='butt')=>{g.beginPath();P.forEach(([x,y],i)=>i?g.lineTo(x,y):g.moveTo(x,y));g.strokeStyle=c;g.lineWidth=w;g.lineCap=cap;g.lineJoin='miter';g.stroke()};

@@ -80,11 +80,13 @@ function* pile({ d }) {
 export async function start(job) {
   if (job.pile) return pile(job);
   if (job.entire) return carpet(await design(job.id, job.school), { ...plan(job.id, job.school, job.v), v: job.v, width: Math.round(job.w * job.d), height: Math.round(job.h * job.d) });
-  return piece(await design(job.id, job.school), job.wall ? { ...job, ...whole(job.w, job.h) } : job);
+  return piece(await design(job.id, job.school), job.wall ? { ...job, ...whole(job.w, job.h, plan(job.id, job.school, job.v).full) } : job);
 }
 
-/* the same carpet in a frame of any size: its short side is always 290 units, so small and large agree */
-function whole(w, h) {
-  const s = Math.min(w, h) / 290;
+/* the same carpet in a frame of any size: its short side is always 290 units, so small and large agree.
+   A design laid out for the whole sheet is shown whole */
+function whole(w, h, full) {
+  const s = Math.min(w, h) / (full ? 453 : 290);
+  if (full) return { w, h, s, o: { cx: w / s / 2, cy: h / s / 2, W: 350, L: 165, R: 264, seed: 5, e: -1, full } };
   return { w, h, s, o: { cx: w / s / 2, cy: h / s / 2, W: 250, L: 72, R: 120, seed: 5, e: -1 } };
 }

@@ -1,0 +1,12 @@
+GIMP Palette
+Name: Kashan medallion with a millefleur field, violet
+Columns: 8
+# CC0, free for any use
+ 15   6  22	outline
+ 59  18  80	field
+ 29   8  41	second ground
+168 127 180	first motif colour
+140  29  92	second motif colour
+ 91  75 168	third motif colour
+125  79 150	stems and leaves
+ 99  48 138	second leaf

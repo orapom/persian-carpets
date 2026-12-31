@@ -1,0 +1,13 @@
+GIMP Palette
+Name: Ehrami cloth, black and white
+Columns: 9
+# CC0, free for any use
+ 35  33  31	outline
+ 35  33  31	field
+ 35  33  31	second ground
+234 228 214	first motif colour
+ 35  33  31	second motif colour
+234 228 214	third motif colour
+ 35  33  31	stems and leaves
+ 35  33  31	second leaf
+234 228 214	highlights

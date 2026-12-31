@@ -1,0 +1,13 @@
+GIMP Palette
+Name: Ehrami cloth, blue
+Columns: 9
+# CC0, free for any use
+ 34  48  74	outline
+ 47  79 128	field
+ 47  79 128	second ground
+238 232 218	first motif colour
+ 47  79 128	second motif colour
+ 47  79 128	third motif colour
+ 47  79 128	stems and leaves
+ 47  79 128	second leaf
+238 232 218	highlights

@@ -1,0 +1,13 @@
+GIMP Palette
+Name: Pack bands of the nomads, black and white
+Columns: 9
+# CC0, free for any use
+ 35  32  31	outline
+233 225 206	field
+ 35  32  31	second ground
+233 225 206	first motif colour
+ 35  32  31	second motif colour
+ 74  68  63	third motif colour
+ 58  53  50	stems and leaves
+106  98  90	second leaf
+241 235 220	highlights

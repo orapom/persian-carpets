@@ -1,0 +1,13 @@
+GIMP Palette
+Name: Herki runner, red
+Columns: 9
+# CC0, free for any use
+ 36  30  28	outline
+126  36  36	field
+ 34  41  74	second ground
+200 104  46	first motif colour
+230 220 196	second motif colour
+205 167  74	third motif colour
+ 91 115  71	stems and leaves
+140 135 125	second leaf
+239 230 210	highlights

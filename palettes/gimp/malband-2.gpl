@@ -1,0 +1,13 @@
+GIMP Palette
+Name: Pack bands of the nomads, red and navy
+Columns: 9
+# CC0, free for any use
+ 22  30  56	outline
+142  42  37	field
+ 31  42  74	second ground
+233 222 196	first motif colour
+ 31  42  74	second motif colour
+201 154  60	third motif colour
+ 47  74 109	stems and leaves
+192  98  45	second leaf
+243 236 218	highlights

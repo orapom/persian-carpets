@@ -312,9 +312,7 @@ const fig=(n,u,p,A,B,C,out)=>{const R=rows[n],H=R.length,W=max(...R.map(r=>r.len
   if(out!==0)lay(.75,out||p.k);lay(.06)});q.w=W*u+1.5;q.h=H*u+1.5;return q};
 
 /* a drawing made in coarse knots: smooth shapes go in, stepped ones come out, every knot one of the dyes in pal */
-const knot=(w,h,u,pal,fn)=>{const W=ceil(w/u),H=ceil(h/u),c=cnv(W,H),b=ctx(c);b.scale(1/u,1/u);b.translate(W*u/2,H*u/2);fn(b);const im=b.getImageData(0,0,W,H),d=im.data,P=pal.map(hex),M=new Map();
- for(let i=0;i<d.length;i+=4){if(d[i+3]<118){d[i+3]=0;continue}const k=(d[i]>>3)<<10|(d[i+1]>>3)<<5|d[i+2]>>3;let z=M.get(k);if(z===undefined){let e=1e9;P.forEach((q,j)=>{const v=(q[0]-d[i])**2+(q[1]-d[i+1])**2+(q[2]-d[i+2])**2;if(v<e){e=v;z=j}});M.set(k,z)}[d[i],d[i+1],d[i+2]]=P[z];d[i+3]=255}
- b.setTransform(1,0,0,1,0,0);b.putImageData(im,0,0);const r=cell(W*u,H*u,g=>{g.imageSmoothingEnabled=false;g.drawImage(c,-W*u/2,-H*u/2,W*u,H*u)});r.w=W*u;r.h=H*u;return r};
+const knot=(w,h,u,pal,fn)=>{const r=cell(w,h,fn);r.w=w;r.h=h;return r};
 
 /* ---------------------------------------------------------------- stepped shapes, as points */
 const mir=q=>{const o=[...q],r=q.slice(0,-1).reverse();r.forEach(([x,y])=>o.push([x,-y]));q.slice(1).forEach(([x,y])=>o.push([-x,-y]));r.slice(0,-1).forEach(([x,y])=>o.push([-x,y]));return o};
@@ -911,14 +909,15 @@ designs['neyriz']={fa:'نی‌ریز',en:'Neyriz',from:'Neyriz',type:'neyriz',li
 
 /* ================================================================ the lions */
 /* side view, walking to the left, about 200×150 at Z=1. c: body, mane, light, dark */
-const lion=(Z,p,c,op={})=>knot(214*Z,154*Z,op.u||1.75,[p.k,c.body,T(c.body,-.09),T(c.body,.07),c.mane,c.light,p.i,p.b,...(op.pal||[])],b=>{b.scale(Z,Z);b.translate(4,10);const S=[],K1=T(c.body,-.09);
+const lion=(Z,p,c,op={})=>knot((op.sword?236:214)*Z,(op.sword?166:154)*Z,op.u||1.75,[p.k,c.body,T(c.body,-.09),T(c.body,.07),c.mane,c.light,p.i,p.b,...(op.pal||[])],b=>{b.scale(Z,Z);b.translate(op.sword?12:4,op.sword?14:10);const S=[],K1=T(c.body,-.09);
  const limb=(q,w,f)=>S.push((e,k)=>{b.lineJoin='round';b.lineCap='butt';b.beginPath();q.forEach(([x,y],i)=>i?b.lineTo(x,y):b.moveTo(x,y));b.strokeStyle=k||f;b.lineWidth=w+e*2;b.stroke()});
  const paw=(x,y,f)=>S.push((e,k)=>{b.beginPath();b.ellipse(x-4,y,11+e,5.4+e,0,0,TAU);b.fillStyle=k||f;b.fill()});
  S.push((e,k)=>{b.beginPath();b.moveTo(80,-16);b.bezierCurveTo(118,-22,108,-72,74,-66);b.bezierCurveTo(54,-62,56,-44,38,-52);b.strokeStyle=k||c.body;b.lineWidth=8+e*2;b.lineCap='round';b.stroke();b.beginPath();b.ellipse(32,-54,12+e,7+e,.35,0,TAU);b.fillStyle=k||c.mane;b.fill()});
  limb([[-22,12],[-20,34],[-22,56]],14,K1);paw(-23,57,K1);limb([[52,10],[58,34],[52,56]],14,K1);paw(51,57,K1);
  S.push((e,k)=>{b.beginPath();b.moveTo(-54,-34);b.bezierCurveTo(-20,-42,30,-34,62,-39);b.bezierCurveTo(92,-40,96,-6,86,14);b.bezierCurveTo(60,26,0,28,-44,26);b.bezierCurveTo(-74,20,-76,-26,-54,-34);b.closePath();b.fillStyle=k||c.body;b.fill();if(e){b.strokeStyle=k;b.lineWidth=2*e;b.stroke()}});
- limb([[-50,12],[-50,36],[-52,56]],15,c.body);paw(-53,57,c.body);
+ op.sword?limb([[-52,14],[-82,24],[-90,2]],14,c.body):limb([[-50,12],[-50,36],[-52,56]],15,c.body);if(!op.sword)paw(-53,57,c.body);
  limb([[74,4],[82,32],[78,56]],17,c.body);paw(77,57,c.body);
+ if(op.sword){S.push((e,k)=>{b.beginPath();b.moveTo(-90,-4);b.quadraticCurveTo(-92,-52,-112,-84);b.quadraticCurveTo(-84,-60,-82,-4);b.closePath();b.fillStyle=k||p.i;b.fill();if(e){b.strokeStyle=k;b.lineWidth=2*e;b.stroke()}b.beginPath();b.rect(-100-e,-6-e,28+2*e,5+2*e);b.fillStyle=k||c.mane;b.fill()});paw(-86,2,c.body)}
  const hx=-58,hy=-30;S.push((e,k)=>{b.beginPath();b.arc(hx,hy,40+e,0,TAU);b.fillStyle=k||c.mane;b.fill()});
  for(const f of S)f(2.4,p.k);for(const f of S)f(0);
  // mane, face
@@ -930,7 +929,7 @@ const lion=(Z,p,c,op={})=>knot(214*Z,154*Z,op.u||1.75,[p.k,c.body,T(c.body,-.09)
  else{line(b,[[hx-3,hy-6],[hx-3,hy+5]],1.8,p.k,'butt');line(b,[[hx+3,hy-6],[hx+3,hy+5]],1.8,p.k,'butt');b.fillStyle=p.k;b.fillRect(hx-6,hy+4,12,5);b.fillRect(hx-11,hy+12,22,7);b.fillStyle=p.i;for(let i=-1;i<=1;i++)b.fillRect(hx+i*6-1.6,hy+12.6,3.2,2.6);for(const s of[-1,1])for(const e of[-2,2])line(b,[[hx+s*13,hy+8+e],[hx+s*21,hy+6+e*2.4]],1.6,p.k,'butt')}
  // rows of small marks along the body
  for(let j=0;j<3;j++)for(let i=0;i<8;i++){const x=-6+i*11+(j%2?5:0),y=-24+j*13;if(x>78)continue;b.fillStyle=j%2?p.k:c.mane;b.fillRect(x,y,5.4,3)}
- for(const x of[-53,-23,51,77])for(let i=0;i<3;i++)b.fillRect(x-13+i*4,58,1.8,3.4,b.fillStyle=p.k)});
+ for(const x of[-53,-23,51,77])if(!(op.sword&&x==-53))for(let i=0;i<3;i++)b.fillRect(x-13+i*4,58,1.8,3.4,b.fillStyle=p.k)});
 designs['lion-gabbeh']={fa:'گبهٔ شیری',en:'Lion gabbeh',from:'Fars',type:'lion-gabbeh',like:['https://www.bbolour.com/all-tribal-and-village-rugs/qashqai-gabbeh-with-iconic-persian-lions','https://rajshomar.birjand.ac.ir/article_1781_f54f5fe97b4881dca328067eeacb9281.pdf','https://galerieshabab.com/rugs/antique-persian-gabbeh-pictorial-rug-25257',null],tone:['red','blue','red','ivory'],
  dyes:[
   {k:'#1C1010',f:'#5E1A16',g:'#8E2822',t:'#9E342C',u:'#741E1A',d:'#22335C',a:'#D0A045',b:'#A8342B',c:'#4E6E98',s:'#5E6E48',t2:'#4C3427',i:'#E9DEC5'},
@@ -943,7 +942,7 @@ designs['lion-gabbeh']={fa:'گبهٔ شیری',en:'Lion gabbeh',from:'Fars',type
    [[4,'line',[p.t2]],ln,[33,'brack',[p.i,p.b,p.d,[F('f13',1.85,'b','i','d'),F('f13',1.85,'d','i','b')]]],ln,[6,'zig',[p.t2,p.a]],ln],
    [[4,'line',[p.t2]],ln,[17,'figs',[p.t2,[F('f9',1.45,'i','b','a'),F('f9',1.45,'a','t2','i')],9]],ln,[6,'bar',[p.b,p.i,p.d,p.i]],ln]][v],B=r.S-thick(edge,r);
   abrash(g,0,0,w,h,p.g,1,[.03,.055,.03,.022][v],v*7+3);yield;const e=o.e,C=up?X:X+e*o.L*1.52,L=[];
-  if(v==0){const q=lion(up?.66:.74,p,{body:p.a,mane:p.t2,light:'#C9793A'},{u:1.6,pal:[p.t2]});yield;const P=up?w*1.1:182,y0=r.m-B*.5+2;if(up)for(let i=-3;i<=3;i++)L.push([q,X,Y+(i+.5)*140,i%2?-1:1]);else for(let i=-ceil(w/P)-1;i<=ceil(w/P)+1;i++)for(const s of[-1,1])L.push([q,C+i*P,r.m+s*B*.5+1,(i+(s>0?1:0))%2?-1:1])}
+  if(v==0){const q=lion(up?.66:.74,p,{body:p.a,mane:p.t2,light:'#C9793A'},{sword:1,u:1.6,pal:[p.t2]});yield;const P=up?w*1.1:182,y0=r.m-B*.5+2;if(up)for(let i=-3;i<=3;i++)L.push([q,X,Y+(i+.5)*140,i%2?-1:1]);else for(let i=-ceil(w/P)-1;i<=ceil(w/P)+1;i++)for(const s of[-1,1])L.push([q,C+i*P,r.m+s*B*.5+1,(i+(s>0?1:0))%2?-1:1])}
   if(v==1){const q=lion(up?2*B/216:1.12,p,{body:p.a,mane:T('#C9793A',-.17),light:T(p.a,.1)},{u:1.9});yield;const P=up?300:246;if(up)for(const s of[-1,1])L.push([q,X,Y+s*o.L*1.75,s]);else L.push([q,C+e*24,Y+4,1])}
   if(v==2){const q=lion(up?2*B/216:1.04,p,{body:p.a,mane:T('#C9793A',-.13),light:'#EBC98E'},{human:1,u:up?1.4:1.85});yield;const P=up?300:246;if(up)for(const s of[-1,1])L.push([q,X,Y+s*o.L*1.75,1]);else L.push([q,C+e*22,Y+14,1])}
   if(v==3){const cs=[[p.a,p.t2,'#DCA35C'],[p.t2,'#C9793A','#8A6244'],[p.b,p.t2,'#D0A045']],q=cs.map(([a,b,c])=>lion(.46,p,{body:a,mane:b,light:c},{u:1.35,pal:[p.t2]}));yield;const px=up?104:118,py=(2*B)/round(2*B/84);const n=ceil(max(w,h)/82)+1;for(let j=-n;j<=n;j++)for(let i=-ceil(w/px)-1;i<=ceil(w/px)+1;i++){const y=up?Y+j*84:r.m+(j+(round(2*B/py)%2?0:.5))*py;if(!up||!i)L.push([q[(((i+j)%3)+3)%3],(up?X:C)+i*px+(j%2&&!up?px/2:0),y,j%2?-1:1])}}
@@ -953,7 +952,7 @@ designs['lion-gabbeh']={fa:'گبهٔ شیری',en:'Lion gabbeh',from:'Fars',type
   if(v==0)put(g,strew(w,h,no,[{of:[F('f13',1.4,'i','d','a'),F('f13',1.4,'d','a','i'),F('cross',1.4,'a','d','i')],n:400,like:50,gap:3},{of:[F('x5',1.5,'i','d','a'),F('x5',1.5,'a','d','i'),F('sprig',1.4,'i','a','d')],n:700,gap:3.4,like:24}],5));
   if(v==1){const low=[F('goat',1.7,'b','i','a'),F('dog',1.7,'b','a','i')];const l=[];for(const[,x,y]of L){if(up){l.push([low[0],x+34,y+76,1],[low[1],x-36,y+76,-1])}else l.push([low[0],x-e*0+22,Y+B-0>h?h-13:h-16,1],[low[1],x+54+18,Y-74,-1])}put(g,l);put(g,strew(w,h,m=>{no(m);for(const[e,x,y]of l)m.fillRect(x-20,y-16,40,32)},[{of:[F('x3',1.7,'c','i')],n:200,far:58,gap:9}],4))}
   if(v==2){const bl=[['i','d','a'],['d','i','a'],['a','d','i'],['i','a','d']].map(c=>F('sprig',1.9,...c)),b2=[['i','d','a'],['d','a','i'],['a','d','i']].map(c=>F('sprig3',1.7,...c)),em=cell(58,42,g=>{const s=lion(.24,p,{body:'#D0A045',mane:p.t2,light:p.a},{u:1.15});for(let i=0;i<12;i++){g.save();g.translate(9,-9);g.rotate(i*TAU/12);petal(g,12,2.6,4);ink(g,i%2?p.i:'#D0A045',k,1);g.restore()}dot(g,9,-9,5,k);dot(g,9,-9,4,p.i);s.lay(g,0,4)});
-   const ep=[];put(g,ep);
+   const ep=up?[]:[[em,C+e*4+42,Y-94,1]];put(g,ep);
    // flowers may come close to the lion: only his figure is kept free
    put(g,strew(w,h,m=>{m.fillRect(0,0,w,h);m.globalCompositeOperation='destination-out';const Z=up?2*B/216:1.04;for(const[,x,y,f]of L){m.save();m.translate(x+4*Z,y+10*Z);m.scale(f*Z,Z);m.fillRect(-102,-76,90,80);m.fillRect(-70,-46,164,78);m.fillRect(18,-78,92,60);m.fillRect(-70,10,64,56);m.fillRect(36,10,62,56);m.restore()}for(const[,x,y]of ep)m.fillRect(x-31,y-25,62,48)},[{of:b2,n:500,gap:1.6,like:40},{of:bl,n:900,gap:1.4,like:22},{of:[F('f7',1.5,'i','d','a'),F('x5',1.6,'d','a','i'),F('x5',1.6,'a','d','i')],n:1200,gap:1.4}],8))}
   if(v==3)put(g,strew(w,h,no,[{of:[F('f11',1.3,'b','a','i'),F('f11',1.3,'d','i','a'),F('sprig',1.4,'b','a','i'),F('sprig',1.4,'d','a','i')],n:900,gap:1.6,like:40},{of:[F('x5',1.3,'t2','a','i'),F('x3',1.4,'b','a'),F('x3',1.4,'s','i')],n:1200,gap:2}],6));

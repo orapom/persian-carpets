@@ -172,7 +172,7 @@ footer .ft a { padding-block:6px; font-weight:600; color:var(--fg) }
 #wall figcaption a { color:var(--fg); font-weight:600 }
 #wall .pair { display:grid; grid-template-columns:7fr 5fr; gap:0 8px }
 #wall .pair:nth-child(even) { grid-template-columns:5fr 7fr }
-#wall .pair>:only-child { grid-column:1/-1 }
+.sheet2>:only-child, #wall .pair>:only-child { grid-column:1/-1 }
 @media(prefers-reduced-motion:no-preference) {
   .rgp .new { animation:tie .9s cubic-bezier(.3,.1,.2,1) }
 }
