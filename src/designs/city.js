@@ -103,12 +103,13 @@ const E={cord:z=>function*(g,O,q){cord(g,O,q,1,z)},line:(z,c,m)=>function*(g,O,q
 const dropOut=(x0,z,v)=>[[shift(contour((v==2?19:13)*z,(v==1?46:v==2?32:46)*z,3,.3,1.4),x0+18*z,0),3],[shift(contour((v==2?34:28)*z,(v==2?25:21)*z,3,.3,1.3),x0+66*z,0),4],[shift(contour(15*z,13*z,3,.3,1.6),x0+106*z,0),2]];
 
 /* ================================================================ 1 Isfahan: spirals of Shah Abbas */
-designs['isfahan-spirals']={fa:'شاه‌عباسی اصفهان',en:'Isfahan Shah Abbasi',from:'Isfahan',tone:['ivory','blue','rose','turquoise'],
+designs['isfahan-spirals']={fa:'شاه‌عباسی اصفهان',en:'Isfahan Shah Abbasi',from:'Isfahan',tone:['ivory','blue','rose','turquoise','rose pink'],
  dyes:[{k:'#2A1A1C',f:'#6B1A22',g:'#E9DCC0',t:'#F2E8D2',u:'#DCCBA8',d:'#16294F',a:'#A8202E',b:'#1D3B70',c:'#C98B3A',s:'#4C6E55',t2:'#6E93AE',i:'#FBF4E2'},
   {k:'#070C22',f:'#13245E',g:'#17307A',t:'#213F93',u:'#102462',d:'#7A1424',a:'#E8CFA0',b:'#C23A3C',c:'#5FA5C4',s:'#C39A54',t2:'#4F8F7C',i:'#F6EBD2'},
   {k:'#2B0A14',f:'#7A1B33',g:'#B8405A',t:'#C95570',u:'#A2334C',d:'#1C2C52',a:'#F2DDB4',b:'#23406F',c:'#E8A25C',s:'#EBC98A',t2:'#5F8E78',i:'#FFF3DC'},
-  {k:'#06262C',f:'#0B4B55',g:'#1B8C92',t:'#2AA0A4',u:'#137A80',d:'#0D2F4E',a:'#F4E3BC',b:'#B4373B',c:'#E5AE4E',s:'#C9DDB4',t2:'#0E4F63',i:'#FFF6DE'}],
- draw:lie(function*(g,w,h,p,o){const{cx,cy,v}=o,z=Z(o),a=[104,86,124,96][v]*z,b=[104,92,112,96][v]*z,R=min(a,b)*.47;flood(g,w,h,p);yield;
+  {k:'#06262C',f:'#0B4B55',g:'#1B8C92',t:'#2AA0A4',u:'#137A80',d:'#0D2F4E',a:'#F4E3BC',b:'#B4373B',c:'#E5AE4E',s:'#C9DDB4',t2:'#0E4F63',i:'#FFF6DE'},
+  {k:'#2B0A14',f:'#7A1B33',g:'#B8405A',t:'#C95570',u:'#A2334C',d:'#1C2C52',a:'#F2DDB4',b:'#23406F',c:'#E8A25C',s:'#EBC98A',t2:'#5F8E78',i:'#FFF3DC'}],
+ draw:lie(function*(g,w,h,p,o){const pink=o.v==4;if(pink)o={...o,v:2,seed:6};const{cx,cy,v}=o,z=Z(o),a=[104,86,124,96][v]*z,b=[104,92,112,96][v]*z,R=min(a,b)*.47;flood(g,w,h,p);yield;
   const TN=[1.7,1.5,1.9,1.55][v];
   const fil=field(ceil(a),ceil(b),k=>{k.fillStyle='#000';k.fillRect(0,0,a-1.5,b-1.5);k.globalCompositeOperation='destination-out';const c=(x,y,r)=>{k.beginPath();k.arc(x,y,r,0,TAU);k.fill()};
    for(const[x,y]of[[0,0],[a,b],[a,0],[0,b]]){c(x,y,R*.42);for(let i=0;i<8;i++){k.beginPath();k.moveTo(x,y);k.lineTo(x+cos(i*TAU/8)*R*.66,y+sin(i*TAU/8)*R*.66);k.lineWidth=R*.16;k.stroke()}}
@@ -122,7 +123,7 @@ designs['isfahan-spirals']={fa:'شاه‌عباسی اصفهان',en:'Isfahan Sh
   if(v==1){const c=cell(50*z,44*z,g=>{g.scale(z,z);quad(g,g=>horn(g,run(1,0,-1.15,13,.12),2.1,p.a,p));for(const s of[-1,1]){leaf(g,0,s*3,12,s*PI/2,.2,p,p.c);leaf(g,s*4,0,9,s>0?0:PI,.2,p,p.s)}rosette(g,0,0,5.6,8,p,0,1)});for(const[i,j,x,y]of nodes(cx,cy,w,h,a,b,R))c.lay(g,x+a/2,y,1,(i+j)&1?-1:1)}
   if(v==3){const c=cell(R*2.6,R*2.6,g=>quad(g,g=>sickle(g,R*.3,-R*.72,R*.72,PI*.3,1,p,p.c,p.b,.13)));for(const[i,j,x,y]of nodes(cx,cy,w,h,a,b,R))if(!((i+j)&1))c.lay(g,x,y)}yield;
   for(const[i,j,x,y]of nodes(cx,cy,w,h,a,b,R))((i+j)&1?A:B).lay(g,x,y,1,j<0?-1:1);yield;
-  if(v==0||v==2){const r=o.L*1.36,O=v?polar(r,t=>.86+.14*(1-abs(sin(t*4)))**1.3):polar(r,t=>.9+.1*abs(cos(t*8))**.7),I=v?polar(r*.86,t=>.9+.1*abs(cos(t*8))**.7):polar(r*.84,t=>.9+.1*abs(cos(t*6))**.7),q=on(p,p.d,{a:v?p.a:'#E9CE96',b:v?p.g:'#B8303A',s:p.c,t2:p.t2}),q2=on(p,v?'#6E142E':'#A8202E',{a:'#F0DDB6',b:p.d,s:'#D9B06A',t2:'#6E93AE'});
+  if(v==0||v==2){const r=o.L*1.36,O=v?polar(r,t=>.86+.14*(1-abs(sin(t*4)))**1.3):polar(r,t=>.9+.1*abs(cos(t*8))**.7),I=v?polar(r*.86,t=>.9+.1*abs(cos(t*8))**.7):polar(r*.84,t=>.9+.1*abs(cos(t*6))**.7),q=on(p,p.d,{a:v?p.a:'#E9CE96',b:v?p.g:'#B8303A',s:p.c,t2:p.t2}),q2=on(p,pink?T(p.g,-.05):v?'#6E142E':'#A8202E',{a:'#F0DDB6',b:p.d,s:'#D9B06A',t2:'#6E93AE'});
    g.save();g.translate(cx,cy);crest(g,O,17*z,9*z,p,p.b,p.c);bed(g,O,q);yield*wreath(g,shift(O,0,0,.925),15*z,5.4*z,q);line3(g,O,q,.9);bed(g,I,q2);g.restore();yield*grow(g,cx,cy,w,h,q2,[I,5],null,{seed:4,scale:.75*z});g.save();g.translate(cx,cy);cord(g,I,q,1,.7);g.restore();yield}
  })};
 
@@ -176,22 +177,24 @@ designs['kashan-mohtasham']={fa:'محتشم کاشان',en:'Mohtasham Kashan',fr
  })};
 
 /* ================================================================ 4 Nain: ivory and pale blue, drawn in white silk */
-designs['nain-silk']={fa:'نائین گل‌ابریشم',en:'Nain, silk outlines',from:'Nain',tone:['ivory','blue','navy','beige'],
+designs['nain-silk']={fa:'نائین گل‌ابریشم',en:'Nain, silk outlines',from:'Nain',tone:['ivory','blue','navy','beige','sky blue'],
  dyes:[{k:'#33475F',f:'#2B4668',g:'#EFE8D6',t:'#F7F2E5',u:'#E2D9C3',d:'#2F5580',a:'#6F9CC0',b:'#2C4C78',c:'#C3A67C',s:'#8FA8A4',t2:'#B7CBD6',i:'#FFFFFF'},
   {k:'#F2ECDC',f:'#2F5876',g:'#8FB6CC',t:'#A0C3D6',u:'#7FA8C0',d:'#F1EADA',a:'#264A74',b:'#5C88AC',c:'#C9A877',s:'#3E6A8A',t2:'#5F8E92',i:'#FFFFFF'},
   {k:'#E8DCC0',f:'#14264A',g:'#1A3260',t:'#254174',u:'#132750',d:'#8FB3CA',a:'#F2EAD8',b:'#A8896A',c:'#33588A',s:'#6E8FA8',t2:'#41688E',i:'#FFFFFF'},
-  {k:'#4A3A30',f:'#54432F',g:'#CDB896',t:'#D9C7A9',u:'#BDA67F',d:'#7FA6BC',a:'#F3EAD6',b:'#4B7391',c:'#8E5B45',s:'#6E7F6C',t2:'#93AEB6',i:'#FFFFFF'}],
- draw:lie(function*(g,w,h,p,o){if(o.v==2)p={...p,a:'#7FA9C8'}; // the ivory of this pot is for the border
+  {k:'#4A3A30',f:'#54432F',g:'#CDB896',t:'#D9C7A9',u:'#BDA67F',d:'#7FA6BC',a:'#F3EAD6',b:'#4B7391',c:'#8E5B45',s:'#6E7F6C',t2:'#93AEB6',i:'#FFFFFF'},
+  {k:'#F2ECDC',f:'#2F5876',g:'#8FB6CC',t:'#A0C3D6',u:'#7FA8C0',d:'#F1EADA',a:'#264A74',b:'#5C88AC',c:'#C9A877',s:'#3E6A8A',t2:'#5F8E92',i:'#FFFFFF'}],
+ draw:lie(function*(g,w,h,p,o){const pale=o.v==4;if(pale)o={...o,v:1,seed:5}; // the blue one with an almost bare field: light vines and few flowers
+  if(o.v==2)p={...p,a:'#7FA9C8'}; // the ivory of this pot is for the border
   const{cx,cy,v}=o,z=Z(o),L=o.L,R=[L*1.52,L*1.3,L*1.72,L*1.35][v],
    dk=[on(p,p.d,{k:'#F2EBDA',a:'#A9C8DA',b:'#D2B88C',c:'#5C88AC',s:'#8FB2C0',t2:'#6E9AB6'}),on(p,p.d,{k:'#3A5470',a:'#6F9CC0',b:'#264A74',s:'#8FA8A4',c:'#C9A877',t2:'#A8C2CE'}),on(p,p.d,{k:'#1A3260',a:'#F0E8D6',b:'#2B4F80',s:'#33588A',c:'#C6A880',t2:'#5E88A6'}),on(p,p.d,{k:'#F4ECDA',a:'#2F587A',b:'#EADFC6',s:'#4B7391',c:'#A8714E',t2:'#A9C4CE'})][v],
    lt=on(p,['#D9E4E6','#5F8DAE','#EDE5D2','#EFE6D2'][v],v==1?{k:'#F2ECDC',a:'#EFE6D2',b:'#264A74',s:'#A9C8DA',c:'#D2B88C'}:{k:'#3A5068',a:'#6F9CC0',b:'#2C4C78',s:'#8FA8A4',c:'#C3A67C',t2:'#A9C2CE'});
   flood(g,w,h,p);yield;
   const N=[16,12,24,8][v],O=[polar(R,t=>.9+.1*abs(cos(t*8))**.6),polar(R,t=>.86+.14*(1-abs(sin(t*6)))**1.3),polar(R,t=>.93+.07*abs(cos(t*12))**.6),tip(contour(L*1.75,L*1.12,6,.32,1.28),22,0,26)][v],sc=s=>shift(O,0,0,s);
   // slender eslimi scrolls over the finest flowers
-  const items=[],x0=box(O)[2],e=[p.b,p.i,p.a,p.b][v],S=(x,y,a,n,b,c)=>{const P=run(x,y,a,n*z,b/z,1.008);items.push(['w',P,c||e,.9]);for(let i=9;i<P.length-8;i+=11){const m=P[i],q=atan2(P[i+1][1]-m[1],P[i+1][0]-m[0]),s=i/11&1?1:-1;items.push(['e',m[0],m[1],17*z,q+s*.35,1.7*z,c||e,s*.05])}const E1=P[P.length-1];items.push(['p',E1[0],E1[1],9.5*z,P.an,(items.length)%3])};
+  const items=[],x0=box(O)[2],e=[p.b,pale?p.b:p.i,p.a,p.b][v],S=(x,y,a,n,b,c)=>{const P=run(x,y,a,n*z,b/z,1.008);items.push(['w',P,c||e,.9]);for(let i=9;i<P.length-8;i+=11){const m=P[i],q=atan2(P[i+1][1]-m[1],P[i+1][0]-m[0]),s=i/11&1?1:-1;items.push(['e',m[0],m[1],17*z,q+s*.35,1.7*z,c||e,s*.05])}const E1=P[P.length-1];items.push(['p',E1[0],E1[1],9.5*z,P.an,(items.length)%3])};
   const step=[112,96,128,104][v]*z;for(let k=0,x=x0+16*z;k<6;k++,x+=step){S(x,0,1.25,62,k&1?-.05:.05,k&1?p.c:e);S(x+step*.5,18*z,-.1+PI/2,46,k&1?.055:-.055,k&1?e:p.c);if(v!=1)S(x-step*.2,96*z,-.5,40,.05,p.b)}
   // on light blue the lines are dark, the vines and petals ivory
-  yield*scene(g,cx,cy,w,h,v==1?on(p,p.g,{k:'#2A4C74',a:'#FBF4E4',b:'#264A74',s:'#F6EFDF',t2:'#3E6A8A'}):p,null,[[O,12]],items,{seed:5+v,scale:[.62,.7,.66,.74][v]*z,big:.5});
+  yield*scene(g,cx,cy,w,h,v==1&&!pale?on(p,p.g,{k:'#2A4C74',a:'#FBF4E4',b:'#264A74',s:'#F6EFDF',t2:'#3E6A8A'}):p,null,[[O,12]],items,{seed:5+v,scale:[.62,.7,.66,.74][v]*z,big:.5});
   g.save();g.translate(cx,cy);crest(g,O,[13,17,11,16][v]*z,[7,9,6,8][v]*z,p,e,p.c);g.restore();
   const w1=[.93,14,4.8,{v:0,w:1}];
   yield*nest(g,cx,cy,w,h,v==3?[{O,q:dk,m:9,s:.62,e:E.line(1,p.a,p.b)},{O:sc(.76),q:lt,m:8,s:.6,e:E.cord(.7)},{O:sc(.5),q:dk,m:7,s:.55,e:E.cord(.6)}]
@@ -267,19 +270,20 @@ designs['ardabil-sun']={fa:'خورشید اردبیل',en:'Ardabil sunburst',fro
   const C=polar(R*.6,t=>.93+.07*abs(cos(t*N/2)));bed(g,C,on(p,p.d));g.restore();yield*grow(g,cx,cy,w,h,on(p,p.d,{a:'#EBCB86',s:'#C9A860',b:'#C24A3C'}),[C,6],null,{seed:5,scale:.7*z});g.save();g.translate(cx,cy);cord(g,C,q,1,.7);g.restore();yield}};
 
 /* ================================================================ 7 Tabriz: mahi, the fish in the pond */
-designs['tabriz-mahi']={fa:'ماهی تبریز',en:'Tabriz mahi',from:'Tabriz',tone:['beige','navy','turquoise','brown'],
- dyes:[{k:'#2A1C18',f:'#5E2C26',g:'#DCC9A6',t:'#E6D7BA',u:'#CDB88F',d:'#22355E',a:'#A5443C',b:'#2C4A78',c:'#C08A5A',s:'#6C7F5E',t2:'#8AA3AE',i:'#FAF0DC'},
+designs['tabriz-mahi']={fa:'ماهی تبریز',en:'Tabriz mahi',from:'Tabriz',tone:['beige','navy','turquoise','brown','sand','indigo','teal','nut brown'],
+ dyes:[...Array(2)].flatMap(()=>[{k:'#2A1C18',f:'#5E2C26',g:'#DCC9A6',t:'#E6D7BA',u:'#CDB88F',d:'#22355E',a:'#A5443C',b:'#2C4A78',c:'#C08A5A',s:'#6C7F5E',t2:'#8AA3AE',i:'#FAF0DC'},
   {k:'#070B1B',f:'#17244C',g:'#1B2E60',t:'#263D78',u:'#13234C',d:'#8C2A32',a:'#E2C89C',b:'#B8504A',c:'#7D9FC0',s:'#9C9468',t2:'#5B7FA6',i:'#F5EAD4'},
   {k:'#04191B',f:'#0D4244',g:'#17605E',t:'#227472',u:'#104E4D',d:'#D9C6A0',a:'#EFD9AE',b:'#C46A4A',c:'#8FC2B4',s:'#C2A660',t2:'#4E9A90',i:'#FBF2DC'},
-  {k:'#1D0F0A',f:'#4E2A1C',g:'#7A4A30',t:'#8D5B3E',u:'#673B25',d:'#1F3A4C',a:'#EFD5A6',b:'#A23230',c:'#D79A5C',s:'#B7AE78',t2:'#6E94A0',i:'#FBF0D8'}],
- draw:lie(function*(g,w,h,p,o){const{cx,cy,v}=o,z=max(.8,Z(o)),n=[1,.86,1.2,.95][v]*z;
+  {k:'#1D0F0A',f:'#4E2A1C',g:'#7A4A30',t:'#8D5B3E',u:'#673B25',d:'#1F3A4C',a:'#EFD5A6',b:'#A23230',c:'#D79A5C',s:'#B7AE78',t2:'#6E94A0',i:'#FBF0D8'}]),
+ // 5 to 8 are laid out as 1 to 4, but closer: four toothed leaves fold over every rosette, and leaves fill the ground between
+ draw:lie(function*(g,w,h,p,o){const close=o.v>3;if(close)o={...o,v:o.v-4};const{cx,cy,v}=o,z=max(.8,Z(o)),n=[1,.86,1.2,.95][v]*z;
   const her=(q,s)=>{const a=45*s,b=45*s,big=cell(a*2.5,b*2.5,g=>{ // the lozenge, its rosette and four fish
-     const A=a*.62,B=b*.62;for(const e of[0,1,2,3])at(g,0,0,e*PI/2+PI/4,1,1,g=>{horn(g,bez([a*.5,-a*.3],[a*.65,-a*.13],[a*.65,a*.13],[a*.5,a*.3],24),a*.052,q.a,q,.8)});
+     const A=a*.62,B=b*.62;for(const e of[0,1,2,3])at(g,0,0,e*PI/2+PI/4,1,1,g=>{close?sickle(g,a*.63,-a*.36,a*.72,PI/2,-1,q,q.a,q.b,.12):horn(g,bez([a*.5,-a*.3],[a*.65,-a*.13],[a*.65,a*.13],[a*.5,a*.3],24),a*.052,q.a,q,.8)});
      for(const[l,c]of[[2.6,q.k],[1.3,q.s]]){dia(g,A,B);g.lineWidth=l;g.strokeStyle=c;g.stroke()}
-     for(let e=0;e<4;e++)at(g,0,0,e*PI/2,1,1,g=>{palmette(g,A*.98,0,a*.165,0,q,1);at(g,0,0,PI/4,1,1,g=>rosette(g,A*.707,0,a*.07,6,q,0,2))});rosette(g,0,0,a*.24,8,q,0,0);for(let i=0;i<4;i++){const t=PI/4+i*PI/2;leaf(g,cos(t)*a*.24,sin(t)*a*.24,a*.15,t,0,q,q.s)}}),
-    kn=cell(a*1.4,b*1.4,g=>{for(let i=0;i<4;i++){const t=i*PI/2+PI/4;leaf(g,0,0,a*.33,t,.3,q,i&1?q.s:q.t2)}rosette(g,0,0,a*.17,8,q,0,1)});
+     for(let e=0;e<4;e++)at(g,0,0,e*PI/2,1,1,g=>{palmette(g,A*.98,0,a*.165,0,q,1);if(close)for(const s of[-1,1])leaf(g,A*.72,0,a*.2,PI-s*.6,s*.7,q,q.t2);at(g,0,0,PI/4,1,1,g=>rosette(g,A*.707,0,a*.07,6,q,0,2))});rosette(g,0,0,a*.24,8,q,0,0);for(let i=0;i<4;i++){const t=PI/4+i*PI/2;leaf(g,cos(t)*a*.24,sin(t)*a*.24,a*.15,t,0,q,q.s)}}),
+    kn=cell(a*1.4,b*1.4,g=>{for(let i=0;i<4;i++){const t=i*PI/2+PI/4;if(close){leaf(g,0,0,a*.4,t+.35,.6,q,q.s);leaf(g,0,0,a*.4,t-.35,-.6,q,q.t2)}else leaf(g,0,0,a*.33,t,.3,q,i&1?q.s:q.t2)}rosette(g,0,0,a*.17,8,q,0,1)});
     // what swims between two fish: a flower with a leaf at either end
-    const eye=cell(a,a,g=>{g.rotate(-PI/4);for(const s of[0,1])at(g,0,0,s*PI,1,1,g=>{dot(g,a*.1,0,a*.022,q.c)});rosette(g,0,0,a*.05,5,q,0,1)});
+    const eye=cell(a,a,g=>{g.rotate(-PI/4);for(const s of[0,1])at(g,0,0,s*PI,1,1,g=>{if(!close)return dot(g,a*.1,0,a*.022,q.c);leaf(g,a*.05,0,a*.2,0,.25,q,q.c);for(const e of[-1,1])leaf(g,a*.03,e*a*.03,a*.13,e*.9,e*.6,q,q.s)});close?rosette(g,0,0,a*.085,6,q,0,1):rosette(g,0,0,a*.05,5,q,0,1)});
     return(g,x0,y0,x1,y1)=>{for(let j=floor(y0/b)-1;j*b<y1+b;j++)for(let i=floor(x0/a)-1;i*a<x1+a;i++)eye.lay(g,(i+.5)*a,(j+.5)*b,(i+j)&1?-1:1);for(let j=floor(y0/b)-1;j*b<y1+b;j++)for(let i=floor(x0/a)-1;i*a<x1+a;i++)if((i+j)&1)kn.lay(g,i*a,j*b);for(let j=floor(y0/b)-1;j*b<y1+b;j++)for(let i=floor(x0/a)-1;i*a<x1+a;i++)if(!((i+j)&1)&&!(i&1))big.lay(g,i*a,j*b);else if(!((i+j)&1))big.lay(g,i*a,j*b)}};
   const hx=(a,b,c)=>[[a,0],[c,b],[-c,b],[-a,0],[-c,-b],[c,-b]],lz=(a,b)=>[[a,0],[0,b],[-a,0],[0,-b]],put=function*(O,q,s,sd){g.save();g.translate(cx,cy);if(O){bed(g,O,q,sd);trace(g,O);g.clip()}const f=her(q,s);yield;const b=O?box(O):[-cx,-cy,w-cx,h-cy];f(g,max(-cx,b[0]),max(-cy,b[1]),min(w-cx,b[2]),min(h-cy,b[3]));g.restore();yield};
   flood(g,w,h,p);yield*put(0,p,n);

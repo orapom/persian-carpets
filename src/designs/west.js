@@ -128,7 +128,7 @@ dyes:[{k:'#2A1A12',f:'#5A3A1C',g:'#A87F4C',t:'#B58D5A',u:'#9A7241',d:'#4A2C1C',a
 {k:'#151525',f:'#5C3C20',g:'#D9C39A',t:'#E2CFAA',u:'#CDB588',d:'#1E2233',a:'#C4553F',b:'#6E8FB0',c:'#D59A86',s:'#7A5A78',t2:'#8A7A4A',i:'#EFE4C8'},
 {k:'#2B1A14',f:'#6A4620',g:'#C9A468',t:'#D3B07A',u:'#BD9759',d:'#5A3826',a:'#8E2A24',b:'#7FA6B8',c:'#3A5A7C',s:'#6E7A5A',t2:'#8A6A4A',i:'#EAE1CB'},
 {k:'#1E1614',f:'#66461A',g:'#D3B06E',t:'#DBBB7E',u:'#C8A35F',d:'#3E241C',a:'#A5262E',b:'#2E6F98',c:'#D98060',s:'#2F6F78',t2:'#6E3A5C',i:'#EFE3C6'}],
-draw:function*(g,w,h,p,o){yield*lay(g,w,h,o,0,[
+draw:function*(g,w,h,p,o){const starry=o.v==4;if(starry)o={...o,v:2,seed:6};yield*lay(g,w,h,o,0,[
  /* ivory hexagons with turtles */
  function*(x0,x1){g.fillStyle=p.g;g.fillRect(x0,-135,x1-x0,270);under(g,x0,-135,x1-x0,270,p,3,.5);g.fillStyle=T(p.g,.07);g.fillRect(302,-135,26,270);
   const hexa=(col,q)=>cell(214,150,g=>{const O=[[92,0],[58,-62],[0,-62]],F=full(O);rim(g,mv(F,0,0,1.09,1.12),[[2.6,p.k],[1.4,p.a]]);pg(g,F,p.i,p.k,3);
@@ -153,7 +153,7 @@ draw:function*(g,w,h,p,o){yield*lay(g,w,h,o,0,[
   yield*edges(g,x0,x1,-135,135,[li(21,T(p.g,-.16)),li(1.4,p.k),[8,p.d,18,(g,P,w)=>px(g,'tw',0,0,1,C(0,p.b,p.c,p.a,p.b))],li(1,p.k),[15,p.i,64,(g,P,w)=>{for(const s of[1,-1]){ln(g,[[-32,s*5.5],[-16,s*5.5],[-4,-s*5.5],[4,-s*5.5],[16,s*5.5],[32,s*5.5]].map(([x,y])=>[x,y]),p.k,2.6);ln(g,[[-32,s*5.5],[-16,s*5.5],[-4,-s*5.5],[4,-s*5.5],[16,s*5.5],[32,s*5.5]],s>0?p.a:p.b,1.5)}px(g,'hx',-32,0,1.3,C(p.k,p.a,p.i,p.d));px(g,'hx',32,0,1.3,C(p.k,p.a,p.i,p.d));px(g,'hx',0,0,1.3,C(p.k,p.b,p.i,p.a));}],li(1,p.k),seeds(7,p.a,[p.i,p.c],p.k,10),li(1.4,p.k)])},
  /* a chain of seven lozenges in a camel frame */
  function*(x0,x1){g.fillStyle=p.g;g.fillRect(x0,-135,x1-x0,270);for(const[x,l,d]of[[-70,50,-.04],[150,34,-.05],[205,12,-.03],[330,60,-.045],[470,26,.03],[620,70,-.04]]){g.fillStyle=T(p.g,d);g.fillRect(x,-135,l,270)}under(g,x0,-135,x1-x0,270,p,3,.6);yield;
-  const F=o.full,Xm=F?53:225,St=F?106:150,R=rng(4),fc=[C(p.k,p.d,p.i,p.a),C(p.k,p.a,p.i,p.k),C(p.k,p.c,p.i,p.a),C(p.k,p.i,p.a,p.c)];let n=0;for(let x=ceil(x0/22)*22;x<x1;x+=22)for(const b of[-1,1])for(let j=0;j<3;j++){const y=b*((F?75:80)-j*20+((x/22)&1?5:-3)),q=fc[(n++*7+j)%4],X=x+(j&1?9:0),e=abs(((X+53)%106+106)%106-53);if(F&&(abs(X)>150||e/52+abs(y)/70<1.17||abs(X)+abs(y)>x1-45.6+89-60))continue;if(abs(X-Xm)>(F?24:30)||abs(abs(y)-62)>19)px(g,'st',x+(j&1?9:0),y,1.35,q)}
+  const F=o.full,Xm=F?53:225,St=F?106:150,R=rng(4),fc=[C(p.k,p.d,p.i,p.a),C(p.k,p.a,p.i,p.k),C(p.k,p.c,p.i,p.a),C(p.k,p.i,p.a,p.c)];const dx=starry?17:22;let n=0;for(let x=ceil(x0/dx)*dx;x<x1;x+=dx)for(const b of[-1,1])for(let j=0;j<3;j++){const y=b*((F?starry?73:75:80)-j*20+((x/dx)&1?5:-3)),q=fc[(n++*7+j)%4],X=x+(j&1?9:0),e=abs(((X+53)%106+106)%106-53);if(F&&(abs(X)>(starry?158:150)||e/52+abs(y)/70<(starry?1.14:1.17)||!starry&&abs(X)+abs(y)>x1-45.6+89-60))continue;if(starry||abs(X-Xm)>(F?24:30)||abs(abs(y)-62)>19)px(g,'st',x+(j&1?9:0),y,starry?1.1:1.35,q)}
   const loz=k=>cell(160,170,g=>{const P=st(full(F?[[52,0],[0,-70]]:[[74,0],[0,-74]]),F?4:5.3);pg(g,mv(P,0,0,1.02,1.02),k%2?T(p.g,-.05):T(p.t,.02),p.k,5);rim(g,P,[[8,p.k],[6.4,p.a],[3.2,p.g],[1.4,p.a]]);const I=st(full(F?[[41,0],[0,-55]]:[[60,0],[0,-60]]),F?4:5.3);rim(g,I,[[3,p.k],[1.8,p.a]]);if(F)g.scale(.72,.86);
    const B=p.b,w=3.6,d=(P)=>{ln(g,P,p.k,w+1.8,'square');ln(g,P,B,w,'square')};
    if(k==0){d([[-42,0],[42,0]]);for(const x of[-30,-18,-6,6,18,30])for(const b of[-1,1]){const l=(44-abs(x))*.72;d([[x,0],[x,b*l]]);d([[x,b*l],[x+(x<0?1:-1)*5,b*l]])}ln(g,[[-42,0],[42,0]],B,w)}
@@ -162,9 +162,9 @@ draw:function*(g,w,h,p,o){yield*lay(g,w,h,o,0,[
   const Z=[loz(1),loz(0),loz(2)];yield;for(let i=F?-1:ceil(x0/150)-1;F?i<2:i*150<x1+80;i++){Z[[1,0,1,2,0][abs(i)%5]].lay(g,i*St,0)}
   for(let i=F?-1:ceil(x0/150)-1;F?i<1:i*150<x1+80;i++)px(g,'dm',(i+.5)*St,0,F?1.5:2,C(p.k,p.c,p.i,p.a));yield;
   // two small people stand by the chain, as long as the rug is long; a striped triangle fills every corner
-  for(const b of[-1,1])px(g,'man',Xm,b*66,F?1.6:1.95,{k:p.k,1:p.k,2:p.d,3:p.i,4:'#E3C6A0',5:p.k},1,1,PI/2);
-  for(const[X,s]of F?[[x0+45.6,1],[x1-45.6,-1]]:[[x0,1],[x1,-1]])for(const b of[-1,1]){const P=st([[X+s*46,b*90],[X,b*44]],3.8);P.push([X-s*4,b*44],[X-s*4,b*94],[X+s*46,b*94]);pg(g,P,p.i,p.k,8);rim(g,P,[[5.4,p.a],[1.6,p.k]]);inn(g,P,p.i,g=>{for(let i=-2;i<14;i++)ln(g,[[X+s*(i*10-50),b*40],[X+s*(i*10+4),b*94]],'#CF8478',4.4)});rim(g,P,[[1.2,p.k]])}yield;
-  yield*(F?ring:edges)(g,x0,x1,-135,135,[[23,T(p.g,.015)],li(1.2,p.k),li(2.6,p.a),li(1,p.k),[13,p.k,24,(g,P,w)=>{const D=st([[-11,0],[0,-5.6],[11,0],[0,5.6],[-11,0]],1.6);pg(g,D,p.s,0);pg(g,mv(D,0,0,.5,.5),p.i);dot(g,-12,-4,1,p.b);dot(g,-12,4,1,p.b);dot(g,12,-4,1,p.b);dot(g,12,4,1,p.b)}],li(1,p.k),li(2.6,p.a),li(1.2,p.k)],(g,w)=>px(g,'st',0,0,1.15,C(p.k,p.s,p.i,p.b)))},
+  if(!starry){for(const b of[-1,1])px(g,'man',Xm,b*66,F?1.6:1.95,{k:p.k,1:p.k,2:p.d,3:p.i,4:'#E3C6A0',5:p.k},1,1,PI/2);
+  for(const[X,s]of F?[[x0+45.6,1],[x1-45.6,-1]]:[[x0,1],[x1,-1]])for(const b of[-1,1]){const P=st([[X+s*46,b*90],[X,b*44]],3.8);P.push([X-s*4,b*44],[X-s*4,b*94],[X+s*46,b*94]);pg(g,P,p.i,p.k,8);rim(g,P,[[5.4,p.a],[1.6,p.k]]);inn(g,P,p.i,g=>{for(let i=-2;i<14;i++)ln(g,[[X+s*(i*10-50),b*40],[X+s*(i*10+4),b*94]],'#CF8478',4.4)});rim(g,P,[[1.2,p.k]])}}yield;
+  yield*(F?ring:edges)(g,x0,x1,-135,135,[[23,T(p.g,.015)],li(1.2,p.k),li(2.6,p.a),li(1,p.k),[13,p.k,24,(g,P,w)=>{const D=st([[-11,0],[0,-5.6],[11,0],[0,5.6],[-11,0]],1.6);pg(g,D,p.s,0);pg(g,mv(D,0,0,.5,.5),p.i);if(!starry)for(const s of[-12,12])for(const t of[-4,4])dot(g,s,t,1,p.b)},starry?{mid:g=>{for(const t of[-4,4])dot(g,0,t,1,p.b)}}:{}],li(1,p.k),li(2.6,p.a),li(1.2,p.k)],(g,w)=>px(g,'st',0,0,1.15,C(p.k,p.s,p.i,p.b)))},
  /* three hooked lozenges on plain straw */
  function*(x0,x1){g.fillStyle=p.g;g.fillRect(x0,-135,x1-x0,270);for(const[x,l,d]of[[40,90,.02],[180,40,-.025],[300,24,.03],[390,80,-.02],[560,50,.025]]){g.fillStyle=T(p.g,d);g.fillRect(x,-135,l,270)}under(g,x0,-135,x1-x0,270,{t:T(p.g,.03),u:T(p.g,-.035)},3,.9);yield;
   const loz=(f,hk,inn1,inn2)=>cell(236,190,g=>{const q=[[92,0],[0,-70]],P=st(full(q),5);for(const a of[-1,1])for(const b of[-1,1])for(let i=0;i<=8;i++){const t=(i+.5)/9,x=a*92*(1-t),y=b*70*t;at(g,x,y,0,g=>{const P=[[0,0],[a*9,b*9]];ln(g,[[0,0],[a*8,b*8]],p.s,2.6);ln(g,[[a*8,b*8],[a*14,b*8]],p.s,2.4,'square');ln(g,[[a*8,b*8],[a*8,b*13]],p.s,2.4,'square')})}
@@ -179,6 +179,7 @@ draw:function*(g,w,h,p,o){yield*lay(g,w,h,o,0,[
 ][o.v])}};
 
 /* ================= Qaradagh ================= */
+{const d=designs['sarab'];for(const[i,c]of[[2,'golden camel']]){d.tone.push(c);d.dyes.push(d.dyes[i]);d.like.push(d.like[i])}}
 designs['qaradagh']={fa:'قره‌داغ',en:'Qaradagh',from:'Arasbaran',type:'qaradagh',like:['https://peterpap.com/product/karadagh-runner-5/','https://www.steelmanrugs.com/runners/antique-persian-karadagh-runner-139295','https://peterpap.com/product/karadagh-rug/',null],tone:['navy','navy','yellow','red'],
 dyes:[{k:'#0E1226',f:'#1E2C52',g:'#223460',t:'#2C4274',u:'#1A2950',d:'#7A2A25',a:'#B23A2E',b:'#D9A43A',c:'#8FB6C8',s:'#5E8571',t2:'#7A4A34',i:'#ECE3CE'},
 {k:'#0D1322',f:'#1C2742',g:'#1C2742',t:'#2C3A58',u:'#151E36',d:'#6E2630',a:'#C5453C',b:'#5E8571',c:'#7FA8C8',s:'#C9B183',t2:'#8A9A7C',i:'#E9E0CB'},
@@ -515,7 +516,7 @@ dyes:[{k:'#0A0B16',f:'#15172A',g:'#15172A',t:'#232640',u:'#0E1020',d:'#9C2A26',a
 {k:'#1A1C18',f:'#33372F',g:'#3E423A',t:'#4A4E45',u:'#343830',d:'#1A2032',a:'#A8322A',b:'#CC6A50',c:'#D9A83F',s:'#6E9078',t2:'#D9A0A0',i:'#E3D9C0'},
 {k:'#10131F',f:'#1F2743',g:'#1F2743',t:'#2B3454',u:'#171E36',d:'#7A2420',a:'#A8352B',b:'#C79A3C',c:'#6A7A4A',s:'#4F7C60',t2:'#7E5A40',i:'#E8DEC4'},
 {k:'#0A0A14',f:'#17182A',g:'#17182A',t:'#232540',u:'#0F101E',d:'#8E1F2B',a:'#D2532F',b:'#5E8C84',c:'#C89A2E',s:'#64803E',t2:'#6E5A68',i:'#E8DCB8'}],
-draw:function*(g,w,h,p,o){yield*lay(g,w,h,o,o.v==2,[
+draw:function*(g,w,h,p,o){const out=o.v==5;if(out)o={...o,v:2,seed:6};yield*lay(g,w,h,o,o.v==2,[
  /* the grand herati of 1860 */
  function*(x0,x1){g.fillStyle=p.g;g.fillRect(x0,-135,x1-x0,270);under(g,x0,-135,x1-x0,270,p,3,.6);const A=184,B=116;
   const art=g=>{const a=58,b=42;for(const[z,l]of[[4.6,p.k],[3,p.t2],[1,p.a]])for(const n of[1])ln(g,[[a,0],[0,-b],[-a,0],[0,b],[a,0],[0,-b]],l,z);for(const s of[-1,1])for(const t of[-1,1]){curve(g,s*30,t*20,s*52,t*52,s*A/2,t*B/2,p.t2,p.k,1.8);
@@ -557,16 +558,16 @@ draw:function*(g,w,h,p,o){yield*lay(g,w,h,o,o.v==2,[
   const cs=[p.a,p.b,p.c,p.t2,p.s,'#A9C0C8',p.i],F=o.full,N=F?50:52,M=F?52:46;
   const sh=(c,k,u=1)=>cell(N*1.3*u,M*1.45*u,g=>{g.scale(u,u);const S=T(p.i,-.25,1.3),e=k?p.k:T(p.s,-.02);for(const[z,l]of[[4.6,p.k],[2.6,k?p.s:S]]){ln(g,[[0,24],[0,-8]],l,z);ln(g,[[0,20],[-9,20],[-9,14],[-19,14],[-19,6]],l,z,'square');ln(g,[[0,20],[9,20],[9,14],[19,14],[19,6]],l,z,'square');ln(g,[[0,8],[-13,8],[-13,-1]],l,z*.8);ln(g,[[0,8],[13,8],[13,-1]],l,z*.8)}const f=(x,y,r)=>{const O=st(full([[r,0],[r,-r*.4],[r*.4,-r],[0,-r]]),r*.2);pg(g,mv(O,x,y),c,p.k,3);pg(g,mv(O,x,y,.55,.55),T(c,okl(c)[0]>.7?-.17:.13),null);dot(g,x,y,1.7,p.k)};f(0,-14,8.6);f(-13,-3,7.6);f(13,-3,7.6);for(const s of[-1,1])px(g,'dd',s*19,4,1.1,{1:c,2:p.k})});
   const Z=cs.map(c=>sh(c,0));yield;for(let j=F?-1:ceil(y0/M)-1;F?j<2:j*M<y1+M;j++)for(let i=ceil(x0/N)-1;i*N<x1+N;i++)if(!F||abs(i*N+(j&1?N/2:0))<x1-74)Z[(((i*3+j*5+((i*j)%3))%7)+7)%7].lay(g,i*N+(j&1?N/2:0),j*M+(F?-1:4));yield;
-  const W=[p.a,p.s,p.c,p.d,p.b].map(c=>sh(c,1,.72)),top=[li(1.4,p.k),[8,p.d,36,(g)=>{for(const s of[-1,1]){leaf(g,s*4,0,9,s>0?0:PI,.3,p,p.s);px(g,'fl',s*18,0,.95,C(0,p.a,p.i,p.c))}px(g,'dd',0,0,1.2,C(0,p.b,p.i))}],li(1,p.k),[33,p.i,190,(g,P)=>{W.forEach((z,i)=>z.lay(g,-76+i*38,1.5))}],li(1,p.k),vine(8,p.a,p.k,[p.i,p.c,p.s],p.k,15),li(1.4,p.k)];
+  const W=[p.a,p.s,p.c,p.d,p.b].map(c=>sh(c,1,.72)),top=[li(1.4,p.k),[8,p.d,36,(g)=>{for(const s of[-1,1]){leaf(g,s*4,0,9,s>0?0:PI,.3,p,p.s);if(!out)px(g,'fl',s*18,0,.95,C(0,p.a,p.i,p.c))}px(g,'dd',0,0,1.2,C(0,p.b,p.i))},out?{mid:g=>px(g,'fl',0,0,.95,C(0,p.a,p.i,p.c))}:{}],li(1,p.k),[33,p.i,190,(g,P)=>{W.forEach((z,i)=>z.lay(g,-76+i*38,1.5))}],li(1,p.k),vine(8,p.a,p.k,[p.i,p.c,p.s],p.k,15),li(1.4,p.k)];
   if(F){// four borders: the shrubs stand upright above and below, and grow outwards at the ends
    yield*ring(g,x0,x1,y0,y1,top.map(b=>b[0]==33?li(33,p.i):b),(g,w)=>w==33?px(g,'st',0,0,2.6,C(p.k,p.c,p.a,p.i)):w>7&&px(g,'fl',0,0,.95,C(0,p.a,p.i,p.c)));
    for(const a of[x0+26.9,x1-26.9])for(const b of[y0+26.9,y1-26.9]){wheel(g,a,b,12,8,p.a,p.s,p.c,p.k);for(let i=0;i<4;i++)px(g,'dd',a+(i&1?11:-11),b+(i&2?11:-11),1.2,C(p.k,p.c,p.i))}
    const m=26.9,A=2*(x1-43.4),B=2*(y1-43.4),na=round(A/38),nb=round(B/38),pc=na&1?2.5:2;
-   for(let k=0;k<na;k++){const e=abs(k-(na-1)/2),x=(k-(na-1)/2)*A/na;if(abs(e-pc)>.9)W[k%5].lay(g,x,y0+m+1);W[(k+2)%5].lay(g,x,y1-m+1)}for(let k=0;k<nb;k++)for(const s of[-1,1])at(g,s*(x1-m),(k-(nb-1)/2)*B/nb,s*PI/2,g=>W[(k+(s>0?1:3))%5].lay(g,0,1));
+   for(let k=0;k<na;k++){const e=abs(k-(na-1)/2),x=(k-(na-1)/2)*A/na;if(out||abs(e-pc)>.9)W[k%5].lay(g,x,y0+m+1);at(g,x,y1-m,out?PI:0,g=>W[(k+2)%5].lay(g,0,1))}for(let k=0;k<nb;k++)for(const s of[-1,1])at(g,s*(x1-m),(k-(nb-1)/2)*B/nb,s*PI/2,g=>W[(k+(s>0?1:3))%5].lay(g,0,1));
    o={...o,pair:pc*A/na}}else{
   g.save();g.translate(0,y0);yield*strip(g,x0,x1,top);g.restore();const bt=[...top].reverse();g.save();g.translate(0,y1-wid(top));yield*strip(g,x0,x1,bt);g.restore()}
   // in the upper border, on both sides, two small beasts look at each other
-  for(const s of[-1,1])at(g,s*(o.pair||247),y0+26.9,0,g=>{g.fillStyle=p.i;g.fillRect(-37,-16.2,74,32.4);for(const z of[-1,1]){px(g,'goat',z*20,2.5,1.9,C(p.k,z<0?p.c:p.b,z<0?p.a:p.c),-z,1);px(g,'dd',z*33,-10,1.3,C(p.k,p.a,p.i))}px(g,'tw',0,3,1.9,C(p.k,p.a,p.c,p.i,p.s));px(g,'fl',0,-11,1.2,C(p.k,p.a,p.c,p.i))})},
+  if(!out)for(const s of[-1,1])at(g,s*(o.pair||247),y0+26.9,0,g=>{g.fillStyle=p.i;g.fillRect(-37,-16.2,74,32.4);for(const z of[-1,1]){px(g,'goat',z*20,2.5,1.9,C(p.k,z<0?p.c:p.b,z<0?p.a:p.c),-z,1);px(g,'dd',z*33,-10,1.3,C(p.k,p.a,p.i))}px(g,'tw',0,3,1.9,C(p.k,p.a,p.c,p.i,p.s));px(g,'fl',0,-11,1.2,C(p.k,p.a,p.c,p.i))})},
  /* the red panel with its pole and hooks */
  function*(x0,x1){g.fillStyle=p.g;g.fillRect(x0,-135,x1-x0,270);under(g,x0,-135,x1-x0,270,p,3,.8);const q=[[262,0],[212,-46],[242,-88],[242,-100],[0,-100]],F=full(q);
   pg(g,st(F,6),p.a,p.k,12);rim(g,st(F,6),[[9.4,p.i],[6.4,p.k],[4.4,p.b],[1.8,p.k]]);inn(g,st(F,6),0,g=>under(g,-270,-100,540,200,{t:T(p.a,.05),u:T(p.a,-.05)},3,.8));yield;
@@ -613,13 +614,14 @@ draw:function*(g,w,h,p,o){yield*lay(g,w,h,o,o.v==2,[
 ][o.v])}};
 
 /* ================= Sauj Bulagh ================= */
+{const d=designs['kurdistan-old'];for(const[i,c]of[[2,'dark grey']]){d.tone.push(c);d.dyes.push(d.dyes[i]);d.like.push(d.like[i])}}
 designs['sauj-bulagh']={fa:'ساوجبلاغ مهاباد',en:'Sauj Bulagh',from:'Mahabad',type:'sauj-bulagh',like:[1,2,3,4,5].map(()=>'https://www.jozan.net/oriental-rugs-textiles/persian-rugs/sauj-bulag-rugs/'),tone:['coral','brown','red','navy','chocolate'],
 dyes:[{k:'#1E1010',f:'#6A1E1C',g:'#B5523F',t:'#C26350',u:'#A34636',d:'#7A2222',a:'#C93E3C',b:'#2C5C96',c:'#D59A44',s:'#5C8A78',t2:'#6E3A5C',i:'#EADFC8'},
 {k:'#1C0E0A',f:'#4E2419',g:'#4E2419',t:'#5E3024',u:'#401B12',d:'#3C5A4A',a:'#C03A34',b:'#3A6496',c:'#D0A040',s:'#6E8E7A',t2:'#D9929A',i:'#EADFC8'},
 {k:'#180C0A',f:'#4A1614',g:'#2E1A17',t:'#3E2420',u:'#22110F',d:'#7A1C20',a:'#D24545',b:'#3A78B8',c:'#D9A648',s:'#6E8A5A',t2:'#8E2430',i:'#EFE4CC'},
 {k:'#120F1C',f:'#1F1B2B',g:'#1F1B2B',t:'#2E2940',u:'#161320',d:'#A03A2C',a:'#CC5638',b:'#7FA6C0',c:'#D0A548',s:'#4E7C74',t2:'#6E3A5C',i:'#EADFC8'},
 {k:'#1A1018',f:'#3A281F',g:'#3A281F',t:'#483328',u:'#2E1F18',d:'#C2413A',a:'#CC3E42',b:'#2C5C96',c:'#D09A3E',s:'#6E9A84',t2:'#A81E48',i:'#F0E5CE'}],
-draw:function*(g,w,h,p,o){yield*lay(g,w,h,o,o.v==3,[
+draw:function*(g,w,h,p,o){const close=o.v==5;if(close)o={...o,v:2,seed:6};yield*lay(g,w,h,o,o.v==3,[
  /* a net of hooked diamonds, no two the same */
  function*(x0,x1){const A=62,B=66,V='#8A2036',O2='#D9763A',PK='#DE9AA0',BR='#7A3A28',LB='#8DB4C8',NV='#22305C',Q=[[p.b,p.a],[BR,p.c],[NV,p.i],[p.s,PK],[V,LB],['#D88A84',p.t2],[O2,p.k],[p.i,p.a],[p.t2,p.c],[p.a,NV],[p.c,p.b],[LB,V]];g.fillStyle=p.g;g.fillRect(x0,-135,x1-x0,270);
   const Z=Q.map(([f,c],n)=>()=>cell(A*1.04,B*1.04,g=>{const D=[[A/2,0],[0,-B/2],[-A/2,0],[0,B/2]],e=Q[(n+5)%12][1];pg(g,D,f,p.k,1.6);rim(g,mv(D,0,0,.88,.88),[[1.7,e]]);const L=(P,w=3.6)=>{ln(g,P,p.k,w+1.6,'square');ln(g,P,c,w,'square')};
@@ -642,14 +644,15 @@ draw:function*(g,w,h,p,o){yield*lay(g,w,h,o,o.v==3,[
   const cs=[[p.a,p.b,p.t2],[p.a,p.c,p.t2],[p.a,p.t2,p.i],[p.i,p.a,p.b],[p.s,p.c,p.a],[p.b,p.a,p.i]],Z=cs.map(c=>cell(62,62,g=>flame(g,21,...c)));yield;
   const N=58,ord=[0,1,2,0,3,1,0,2,5,1,0,4],clear=(x,y)=>![-190,178,362,546,730].some(X=>{const u=(x-X+y)*.7071,v=abs(x-X-y)*.7071;return u>18&&u<140&&v<34}),all=WH(o);
   // a whole carpet is laid out from its middle: every blossom stands whole, and the right half answers the left
-  if(all)for(const s of[1,-1])for(const b of[-1,1])for(const[x,y,k,u]of[[25,72,4,1],[46,36,2,1],[70,75,5,.72],[172,72,1,1]])Z[k].lay(g,s*x,b*y,s*u,b*u);
+  if(all&&close){for(const b of[-1,1]){for(const s of[1,-1])for(const[x,y,k]of[[50,72,4],[167,72,1],[25,36,2],[80,36,1]])Z[k].lay(g,s*x,b*y,s,b);at(g,0,b*72,b*PI/2,g=>Z[5].lay(g,0,0,.9,.9))}}
+  else if(all)for(const s of[1,-1])for(const b of[-1,1])for(const[x,y,k,u]of[[25,72,4,1],[46,36,2,1],[70,75,5,.72],[172,72,1,1]])Z[k].lay(g,s*x,b*y,s*u,b*u);
   else for(let i=ceil(x0/N)-1;i*N<x1+N;i++)for(const b of[-1,1]){if(clear(i*N,72))Z[ord[((i%12)+12)%12]].lay(g,i*N,b*72,1,b);if(clear(i*N+N/2,36))Z[ord[((i*5+7)%12+12)%12]].lay(g,i*N+N/2,b*36,1,b)}yield;
   // the tree on the axis and its feathered arms
   ln(g,[[x0,0],[x1,0]],p.k,6);ln(g,[[x0,0],[x1,0]],p.b,3.6);ln(g,[[x0,0],[x1,0]],p.a,1.4);
   const arms=(X,c1,c2)=>{for(const b of[-1,1])at(g,X,0,b*PI/4,g=>{const n=11,l=112;for(let i=0;i<n;i++)for(const s of[-1,1]){const x=8+i*9.6,z=(17-i*.75);pg(g,[[x,0],[x+z*.55,s*z],[x+z*.55+7,s*z],[x+8,0]],i&1?c1:c2,p.k,1.8)}ln(g,[[0,0],[l+8,0]],p.k,5);ln(g,[[0,0],[l+8,0]],p.i,2.4);px(g,'dm',l+12,0,2,C(p.k,p.i,p.a,p.b))})};
   if(all)for(const s of[1,-1])at(g,0,0,0,()=>arms(-190,p.s,p.c),s,1);
   else for(const[X,a,b]of[[178,p.s,p.c],[362,p.b,p.i],[546,p.s,p.c],[730,p.b,p.i],[-190,p.s,p.c]])if(X<x1&&X>x0-60)arms(X,a,b);
-  const axis=[[p.a,p.b,p.i],[p.i,p.a,p.b],[p.a,p.c,p.b]];if(all){for(const s of[1,-1])at(g,s*92,0,0,g=>flame(g,25,...axis[1]),s,1);dot(g,0,0,19,p.g);wheel(g,0,0,17,8,p.a,p.c,p.b,p.k)}else for(let i=-2;i<9;i++){const X=88+i*92;if(X>x1+40)break;at(g,X,0,0,g=>flame(g,i&1?21:27,...axis[(i+3)%3]))}
+  const axis=[[p.a,p.b,p.i],[p.i,p.a,p.b],[p.a,p.c,p.b]];if(all){for(const s of[1,-1])at(g,s*92,0,0,g=>flame(g,25,...axis[1]),s,1);if(close)at(g,0,0,-PI/2,g=>flame(g,22,...axis[2]));else{dot(g,0,0,19,p.g);wheel(g,0,0,17,8,p.a,p.c,p.b,p.k)}}else for(let i=-2;i<9;i++){const X=88+i*92;if(X>x1+40)break;at(g,X,0,0,g=>flame(g,i&1?21:27,...axis[(i+3)%3]))}
   if(all)for(const x of[-142,-46,46,142])px(g,'st',x,0,1.5,C(p.k,p.i,p.a,p.b));else for(let i=ceil(x0/92)-1;i*92<x1;i++)px(g,'st',i*92+134,0,1.5,C(p.k,p.i,p.a,p.b));yield;
   yield*edges(g,x0,x1,-135,135,[li(1.6,p.b),li(1,p.k),vine(8,'#A89A48',p.k,[p.a,p.b,p.i],p.k,16),li(1.2,p.k),[19,p.d,126,(g,P,w)=>[p.i,p.c,'#DE9AA0'].forEach((c,i)=>{const x=-42+i*42;saw(g,x-14,7,22,-.68,4.4,c,T(c,-.08),p.k,4);px(g,'s',x+14,0,1.35,C(p.k,p.b,0));px(g,'dd',x+4,6,1.2,C(0,p.c,p.a));px(g,'dd',x-12,-6,1.2,C(0,p.i,p.a))})],li(1.2,p.k),vine(8,p.i,p.k,[p.a,p.b,p.b],p.k,16),li(1.4,p.k)])},
  /* the grand herati under one yellow medallion */
@@ -727,29 +730,32 @@ const sitter=(g,p)=>{const B='#80491F',B2='#633514',B3='#9C6230',S='#D9BB8E',S2=
   sh([[-7,-37],[-5,-33,-1,-34],[4,-37,9,-34],[12,-34,13.4,-37],[14,-28,8,-23],[3,-19,-2,-23],[-8,-28,-7,-37]],H,1);for(const x of[-3,0,3,6,9])li([[x,-30],[x+.4,-26.5]],B2,.8);
   li([[-1,-31.4],[4,-29.6,8,-31.4]],'#A6331F',1.7);li([[4.4,-44],[7,-39,6.6,-37.4],[4.6,-36.4]],S2,1.1);li([[5,-44.4],[7.6,-39.4]],p.k,.7);
   for(const x of[-1,9.4]){g.beginPath();g.ellipse(x,-42.4,2.9,1.7,0,0,TAU);g.fillStyle=p.i;g.fill();g.strokeStyle=p.k;g.lineWidth=.8;g.stroke();dot(g,x+.9,-42.4,1.25,p.k);li([[x-3.4,-45.6],[x,-47.6,x+3.2,-45.8]],B2,1.2)}};
+{const d=designs['sauj-bulagh'];for(const[i,c]of[[2,'dark brown']]){d.tone.push(c);d.dyes.push(d.dyes[i]);d.like.push(d.like[i])}}
 designs['silk-heriz']={fa:'هریس ابریشمی',en:'Silk Heriz',from:'Heris',type:'silk-heriz',like:['https://www.azerbaijanrugs.com/guide/heriz/antique_heriz_rug47.htm','https://www.antiquerugstudio.com/heriz-silk/24974','https://www.azerbaijanrugs.com/guide/heriz/antique_heriz_rug34.htm','https://www.claremontrug.com/antique-oriental-rugs-carpets/persian/neutral/heriz-silk-northwest-persian-6383'],tone:['gold','ivory','ivory','copper'],
 dyes:[{k:'#1E1418',f:'#6E2A22',g:'#D3A85A',t:'#DDB76E',u:'#C79B4C',d:'#24304A',a:'#B23C2E',b:'#24304A',c:'#EADBB4',s:'#4E5A44',t2:'#7E8A62',i:'#F0E4C2'},
 {k:'#1E1418',f:'#22304A',g:'#DCC79C',t:'#E5D3AE',u:'#D0B98A',d:'#22304A',a:'#A6331F',b:'#4E7C96',c:'#B9824A',s:'#7E5A38',t2:'#8A9A86',i:'#F2E6CA'},
 {k:'#22161A',f:'#7A3420',g:'#E7DCC1',t:'#EEE5CE',u:'#DACDAE',d:'#A65636',a:'#A9472F',b:'#1F5672',c:'#C9A05A',s:'#5E7A5A',t2:'#7FA3AE',i:'#F2E9D2'},
 {k:'#1E1014',f:'#742A1C',g:'#A9472F',t:'#B5563E',u:'#9A3E28',d:'#1F5672',a:'#C2A263',b:'#22304A',c:'#E0A08A',s:'#6E7A4E',t2:'#8A6A3A',i:'#EFE2C4'}],
-draw:function*(g,w,h,p,o){yield*lay(g,w,h,o,o.v==0||o.v==1,[
+draw:function*(g,w,h,p,o){const mute=o.v==4;if(mute)o={...o,v:0,seed:4};yield*lay(g,w,h,o,o.v==0||o.v==1,[
  /* vase-carpet blossoms on a thin black lattice */
- function*(x0,x1,y0,y1){g.fillStyle=p.g;g.fillRect(x0,y0,x1-x0,y1-y0);under(g,x0,y0,x1-x0,y1-y0,p,3,.7);const A=212,B=152,q={...p,a:p.a,b:p.c,c:p.b,d:p.b,s:p.s};
+ function*(x0,x1,y0,y1){g.fillStyle=p.g;g.fillRect(x0,y0,x1-x0,y1-y0);under(g,x0,y0,x1-x0,y1-y0,p,3,.7);const A=mute&&o.full?266:212,B=152,q={...p,a:p.a,b:p.c,c:p.b,d:p.b,s:p.s};
   const leafy=(g,x,y)=>{const S=st(full([[25,0],[25,-12],[13,-24],[0,-24]]),4);for(let i=0;i<8;i++)leaf(g,x+cos(i*PI/4)*18,y+sin(i*PI/4)*18,17,i*PI/4,.4,q,p.s);pg(g,mv(S,x,y,.86,.86),p.b,p.k,2.6);rim(g,mv(S,x,y,.68,.68),[[1.2,p.c]]);wheel(g,x,y,11,8,p.a,p.a,p.c,p.k)};
   const sunf=(g,x,y,r)=>{for(let i=0;i<16;i++)at(g,x,y,i*TAU/16,g=>{petal(g,r,r*.17,r*.5);ink(g,i&1?p.a:p.c,p.k,1.4)});dot(g,x,y,r*.66,p.k);for(let i=0;i<12;i++){const t=i*TAU/12;g.beginPath();g.arc(x+cos(t)*r*.52,y+sin(t)*r*.52,r*.11,0,TAU);g.fillStyle=p.g;g.fill()}rosette(g,x,y,r*.4,8,q,0,0)};
   const big=(g,x,y,r,v,a=-PI/2)=>{for(let i=0;i<9;i++)at(g,x,y+r*.12,a+(i-4)*.52,g=>{heart(g,r*1.12,r*.21,r*.2);ink(g,v?p.c:p.a,p.k,2)});palmette(g,x,y,r*.86,a,v?{...q,a:p.b,b:p.a}:{...q,a:p.c,b:p.a},0)};
   const S=(g,P)=>{ln(g,P,p.k,1.7)};
-  const art=g=>{S(g,[[0,-B/2],[0,B/2]]);S(g,[[A/2,-B/2],[A/2,B/2]]);S(g,[[-A/2,0],[A/2,0]]);S(g,[[-A/2,B/2],[A/2,B/2]]);S(g,[[0,B/2],[A/2,0],[0,-B/2],[-A/2,0],[0,B/2]]);
+  // only: 1 the lattice alone, 2 the blossoms alone, so that no line of a neighbour runs over them
+  const art=(g,only)=>{if(only!=2){S(g,[[0,-B/2],[0,B/2]]);S(g,[[A/2,-B/2],[A/2,B/2]]);S(g,[[-A/2,0],[A/2,0]]);S(g,[[-A/2,B/2],[A/2,B/2]]);S(g,[[0,B/2],[A/2,0],[0,-B/2],[-A/2,0],[0,B/2]])}if(only==1)return;
     for(const s of[-1,1])for(const t of[-1,1]){const X=s*A/4,Y=t*B/4;rosette(g,X,Y,11,10,q,0,t>0?0:2);for(const z of[-1,1]){leaf(g,X+z*9,Y-z*s*t*8,15,atan2(-z*s*t*B/2,z*A/2),.6,q,p.s)}rosette(g,s*A*.12,t*B*.36,6,8,q,0,1);rosette(g,s*A*.38,t*B*.13,6.4,8,q,0,0);rosette(g,s*A*.38,t*B*.38,5,6,q,0,2);leaf(g,s*A*.12,t*B*.12,13,s>0?-.6*t:PI+.6*t,.6,q,p.t2);rosette(g,s*A*.13,t*B*.13,5,6,q,0,1);leaf(g,s*A*.3,t*B*.4,13,s>0?.5*t:PI-.5*t,-.6,q,p.t2);leaf(g,s*4,t*B*.3,14,-PI/2+s*.8,s*.7,q,p.s);leaf(g,s*(A/2-4),t*B*.3,14,-PI/2-s*.8,-s*.7,q,p.s)}
-    big(g,A/2,4,30,0);sunf(g,0,0,25);leafy(g,A/2,B/2);big(g,0,B/2+3,25,1)},c=wrap(A,B,art);yield;const fl=four4(A,B,filler(A,B,art,{...q,a:T(p.g,-.17),b:T(p.g,.09),c:T(p.a,.03)},{seed:9,scale:.8,big:0,fill:.5}));yield;
+    big(g,A/2,4,30,0);sunf(g,0,0,25);leafy(g,A/2,B/2);big(g,0,B/2+3,25,1)},c=wrap(A,B,g=>art(g,mute?2:0)),web=mute&&wrap(A,B,g=>art(g,1));yield;const fl=four4(A,B,filler(A,B,art,{...q,a:T(p.g,-.17),b:T(p.g,.09),c:T(p.a,.03)},{seed:9,scale:.8,big:0,fill:.5}));yield;
   if(o.full){// a little smaller, so that all blossoms stand whole between the borders
-    inside(g,x0,x1,y0,y1,43);const z=.88;g.scale(z,z);tile(g,fl,A,B,-200,200,-110,110,106,0);tile(g,c,A,B,-200,200,-110,110,106,0);g.restore()}
+    inside(g,x0,x1,y0,y1,43);const z=.88;g.scale(z,z);tile(g,fl,A,B,-200,200,-110,110,A/2,0);if(web)tile(g,web,A,B,-200,200,-110,110,A/2,0);tile(g,c,A,B,-200,200,-110,110,A/2,0);g.restore()}
   else{tile(g,fl,A,B,x0,x1,y0,y1,106,0);tile(g,c,A,B,x0,x1,y0,y1,106,0)}yield;
-  const car=(g,x,W,H)=>{const O=mv(contour(W,H,3,.36,1.5),x,0);pg(g,O,p.c,p.k,2.6);rim(g,O,[[1,p.g]]);for(const s of[-1,1])px(g,'dd',x+s*W*.8,0,.9,C(0,p.a,p.g))};
+  const car=(g,x,W,H)=>{const O=mv(contour(W,H,3,.36,1.5),x,0);pg(g,O,p.c,p.k,2.6);rim(g,O,[[1,p.g]]);if(mute){for(const s of[-1,1])for(const t of[-.5,.5])scroll(g,x,0,s>0?t:PI-t,22,-t*.2,p.k,1.3);px(g,'dd',x,0,1.2,C(0,p.a,p.g))}for(const s of[-1,1])px(g,'dd',x+s*W*(mute?.72:.8),0,mute?1:.9,C(0,p.a,p.g))};
   const st1=[6,p.k,14,(g)=>{px(g,'fl',-3.5,0,.6,C(0,p.c,p.a));px(g,'fl',3.5,0,.6,C(0,p.a,p.c))}];
   const ros=g=>wheel(g,0,0,10,8,p.g,T(p.g,-.06),p.a,p.k);
   if(o.full)yield*ring(g,x0,x1,y0,y1,[li(2,p.a),st1,li(1,p.g),[26,'#6E2A22',110,(g,P,w)=>{car(g,0,37,9.6);for(const s of[-1,1])for(const t of[-1,1])leaf(g,s*41,t*7,9,s>0?0:PI,.5,q,p.t2)},{flex:1,mid:ros}],li(1,p.g),st1,li(1.4,p.k)],(g,w)=>w>20?ros(g):w>5&&px(g,'fl',0,0,.6,C(0,p.c,p.a)));
   else yield*edges(g,x0,x1,y0,y1,[li(2,p.a),st1,li(1,p.g),[26,'#6E2A22',118,(g,P,w)=>{car(g,0,37,9.6);for(const x of[-59,59]){wheel(g,x,0,10,8,p.g,T(p.g,-.06),p.a,p.k)}for(const s of[-1,1])for(const t of[-1,1])leaf(g,s*42,t*7,9,s>0?0:PI,.5,q,p.t2)}],li(1,p.g),st1,li(1.4,p.k)]);
+  if(mute)return; // the fifth has neither name nor verse, only blossoms and scrolls
   // the maker's words on the axis, and the ghazal of Hafez in the border, read from right to left
   const Xs=o.full?0:212,O=mv(contour(37,23,3,.34,1.5),Xs,2);pg(g,O,p.c,p.k,6);rim(g,O,[[3.4,p.a],[1,p.k]]);word(g,'silk-heriz-sabbagh',Xs,2,44,23,p.k);yield;
   const V=['silk-heriz-v1','silk-heriz-v2','silk-heriz-v3','silk-heriz-v4'];
@@ -830,4 +836,5 @@ draw:function*(g,w,h,p,o){yield*lay(g,w,h,o,o.v==0||o.v==1,[
 ][o.v])}};
 }
 }
+{const d=designs['silk-heriz'];for(const[i,c]of[[0,'golden yellow']]){d.tone.push(c);d.dyes.push(d.dyes[i]);d.like.push(d.like[i])}}
 export default designs;

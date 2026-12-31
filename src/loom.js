@@ -1325,7 +1325,7 @@ export function* carpet(design, o = {}) {
     rosette(g, 0, 0, r * .3, 12, p, 0, 1);
     g.restore();
   }
-  yield* surround(g, W, H, p, o.frame || 0, z, v);
+  yield* surround(g, W, H, p, o.frame || 0, z, o.as ?? v);
   yield* weave(c, { grain: o.grain, d: k / 2, seed: 11 + v * 7 + round(units), knot: o.knot || max(1, round(max(width, height) / 960)), fuzz: o.fuzz || max(1, round(max(width, height) / 3840)) });
   return c;
 }
@@ -1404,7 +1404,7 @@ function* composed(design, o) {
   if (f) {
     g.save();
     g.translate(HEM, HEM);
-    yield* surround(g, w - 2 * HEM, h - 2 * HEM, p, s.frame, z, v, 1);
+    yield* surround(g, w - 2 * HEM, h - 2 * HEM, p, s.frame, z, o.as ?? v, 1);
     g.restore();
     K = k;
   }

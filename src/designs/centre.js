@@ -431,9 +431,11 @@ const sara=[
   const nv=o=>({w:28,f:N,r:23,n:2,o,m:0,u,un:.6,fn:(b,i)=>{if(i){cv(b,'M-9 7C-2 9 6 4 4-3C2-9-6-7-5-2',V,2.4,k,1);leaf(b,-9,6,11,-1.4,.6,p,'#C8452F');leaf(b,4,4,10,.5,-.6,p,'#C8452F')}else sun(b,0,0,9.6,[[1,8,o?'#D98A5A':'#D98E8E'],[.6,6,V]],'#C8452F',N,k)}});
   const E=yield*bord(g,S,BX,[teeth(6,V,k),nv(0),bS(3,'#C8452F'),sheker(82,'#E8DBBC','#4E6A4A',V,[[N,0,[V,'#C8452F']],['#B0342A',0,[V,p.t2]],[N,0,[V,p.t2]]],k,u,74),bS(3,'#C8452F'),nv(1),teeth(6,V,k),bS(30,N)],k);twin(g,S,E)},
  /* plump light botehs close together on indigo */
- function*(g,S,p){const k=p.k,V=p.i,R=p.b,A=p.a,u=.95,a=33,b=34,BX=S.x+300;ground(g,S,[p.u,p.g,p.t,p.g,p.u],p,{un:.5,ab:.14,x0:S.x+90,x1:S.x+360});
-  const B=[0,1,2].map(i=>kc(38,46,u,g=>{const P='M-1 16C-10 16-14 10-13 3C-12-4-7-7-5-12C-2-18 4-21 9.4-19C14.6-17 15.4-10.6 11.6-7.6C11.6-11 10-13.4 7-12.8C3.6-12 3.8-8 6.4-4C9 0 11 3 10 8C8.6 13 4 16-1 16Z';sh(g,P,T(A,-.03),k,1);g.save();g.translate(-.5,1.6);g.scale(.74,.76);sh(g,P,A,'#8C4A2A',.7);g.restore();for(const[x,y]of[[-1.6,9.4],[-6.6,3.6],[4,4],[-2,-2]])da(g,x,y,2.6,5,[R,'#8C4A2A',R][i],p.g,0);for(const[x,y]of[[-6,8.6],[3.6,9],[-1.6,4]])dot(g,x,y,.9,i%2?p.s:'#8C4A2A');}));yield;
-  rows(g,S,S.x+198,S.y,a,b,(x,y,r,c,q)=>S.whole&&abs(r)>7||layR(g,B[(abs(r)*2+abs(c))%3],x,y,q,r&1?-1:1),BX);yield;
+ function*(g,S,p,ball){const k=p.k,V=p.i,R=p.b,A=p.a,u=.95,a=33,b=ball?31:34,BX=S.x+300;ground(g,S,[p.u,p.g,p.t,p.g,p.u],p,{un:.5,ab:.14,x0:S.x+90,x1:S.x+360});
+  // ball: the boteh rolled up round, its tip only a small knob
+  const B=ball?[0,1,2].map(i=>kc(36,38,u,g=>{const P='M0 13C-9 13-15 7-14-1C-13-8-6-10-2-15C3-17 5-12 4-10C11-9 15-3 14 3C12 10 8 13 0 13Z';sh(g,P,T(A,-.04),k,.9);g.save();g.scale(.84,.84);sh(g,P,A);g.restore();for(const[x,y]of[[0,6],[-7,1],[6,0],[-1,-5]])da(g,x,y,2.9,5,[R,'#8C4A2A',R][i],p.g,0);for(const[x,y]of[[-4,8],[4.5,6.5],[-6,-4],[3,-6]])dot(g,x,y,.9,i%2?p.s:'#8C4A2A');for(const s of[-1,0,1])ln(g,[[0,13],[s*5,17]],R,1.3)}))
+   :[0,1,2].map(i=>kc(38,46,u,g=>{const P='M-1 16C-10 16-14 10-13 3C-12-4-7-7-5-12C-2-18 4-21 9.4-19C14.6-17 15.4-10.6 11.6-7.6C11.6-11 10-13.4 7-12.8C3.6-12 3.8-8 6.4-4C9 0 11 3 10 8C8.6 13 4 16-1 16Z';sh(g,P,T(A,-.03),k,1);g.save();g.translate(-.5,1.6);g.scale(.74,.76);sh(g,P,A,'#8C4A2A',.7);g.restore();for(const[x,y]of[[-1.6,9.4],[-6.6,3.6],[4,4],[-2,-2]])da(g,x,y,2.6,5,[R,'#8C4A2A',R][i],p.g,0);for(const[x,y]of[[-6,8.6],[3.6,9],[-1.6,4]])dot(g,x,y,.9,i%2?p.s:'#8C4A2A');}));yield;
+  rows(g,S,S.x+198,S.y,a,b,(x,y,r,c,q)=>S.whole&&abs(r)>(ball?8:7)||layR(g,B[(abs(r)*2+abs(c))%3],x,y,q,r&1?-1:1),BX);yield;
   const nv=o=>({w:28,f:p.d,r:21,n:2,o,u,un:.6,fn:(b,i)=>{if(i){for(let e=0;e<4;e++){b.save();b.rotate(e*PI/2+PI/4);leaf(b,0,0,9.5,0,0,p,R);b.restore()}dot(b,0,0,2,A)}else sun(b,0,0,9.2,[[1,8,'#CC7A3E'],[.6,6,A]],R,k,k)}});const dl=bDot(5,R,[A],R,0,u,5);
   const E=yield*bord(g,S,BX,[dl,nv(0),dl,{w:62,f:'#DCCBA4',r:44,n:2,u,un:.3,fn:(b,i)=>{oc(b,0,0,13,R,k,1.2);oc(b,0,0,9.5,T(R,-.08));sun(b,0,0,9,[[1,8,A],[.55,6,'#CC7A3E']],p.g,A,k);for(const s of[-1,1]){ln(b,[[s*4,s*21],[s*14,s*17],[s*14,s*8],[s*22,s*4]],p.g,1.7);da(b,s*23,s*4,4,5,'#C98A80',R,k);leaf(b,s*14,s*15,11,s>0?.3:PI+.3,.5,p,R);leaf(b,-s*8,s*20,11,s>0?PI-.3:-.3,.5,p,p.g);bot(b,-s*21,s*13,17,s>0?0:PI,s*(i?1:-1),[i?p.g:R,0,[A]],k,{w:.7})}}},dl,nv(1),dl,bS(30,p.d)],k);twin(g,S,E)},
  /* the long red runner, seen across its whole width */
@@ -448,7 +450,8 @@ designs['saraband']={fa:'سرابند',en:'Saraband',from:'Saraband, Shazand',ty
   {k:'#150E14',f:'#761D18',g:'#A8322A',t:'#BC483C',u:'#8C251F',d:'#22284A',a:'#E3D3B0',b:'#22284A',c:'#D98E8E',s:'#5E8054',t2:'#C99A48',i:'#EBDFC2'},
   {k:'#0A0E1C',f:'#17274A',g:'#1B2E58',t:'#2C4676',u:'#152444',d:'#131E3C',a:'#D2BA8A',b:'#A8432C',c:'#5B7AA4',s:'#7A7E50',t2:'#CC7A3E',i:'#E6D8B8'},
   {k:'#160C12',f:'#7A1E1C',g:'#B03A34',t:'#C24C44',u:'#942B27',d:'#23294A',a:'#E2D6BD',b:'#23294A',c:'#4A6A94',s:'#6E8463',t2:'#C9A04E',i:'#EADFC6'}],
- draw:function*(g,w,h,p,o){yield*on(g,w,h,near(o,o.v==3?.7:0),S=>sara[o.v](g,S,p))}};
+ draw:function*(g,w,h,p,o){yield*on(g,w,h,near(o,o.v==3?.7:0),S=>sara[o.v==4?2:o.v](g,S,p,o.v==4))}};
+{const d=designs['saraband'];for(const[i,c]of[[2,'indigo']]){d.tone.push(c);d.dyes.push(d.dyes[i]);d.like.push(d.like[i])}}
 /* ================================================================ Silk Kashan */
 /* animals: thick strokes for body, neck, legs, all outlined together. They look to the right; the feet stand at y=20 */
 const BEAST={
@@ -860,10 +863,15 @@ const bunch=(g,x,y,s,rot,c,k,o={})=>at(g,x,y,rot,s,s,g=>{const L=o.leaf||['#4E7A
 const NT='https://en.naintrading.com/oriental-carpets/hamadan-rugs-c-31';
 const enj=[
  /* dark blue herati, acanthus corners in coral */
- function*(g,S,p){const k=p.k,V=p.i,CO='#DD8268',IY='#EFE2B4',u=1.1,BX=S.x+330;ground(g,S,[p.g],p,{un:.6,ab:.1});
+ function*(g,S,p,leafy){const k=p.k,V=p.i,CO='#DD8268',IY='#EFE2B4',u=1.1,BX=S.x+330;ground(g,S,[p.g],p,{un:.6,ab:.1});
   const a=42,b=42;layAll(g,S,herati(a,b,u,['#C9857A','#D9C08E','#8E9A7A','#9AA684','#B98A6A','#D9C08E','#C9857A'],k,{lk:.6}),a,b);yield;
   // the corner: great leaves that curl inwards from the angle
   const co=cell(236,176,g=>{g.translate(-116,-86);const O=contour(178,122,5,.42,1.45);g.save();g.beginPath();g.rect(0,0,240,180);g.clip();
+     if(leafy){// great leaves that curl inwards from the angle
+      const lf=(x,y,l,r,bd,w)=>{sick(g,x,y,l,r,bd,w+3.4,k,0,{tooth:.3});sick(g,x,y,l-1,r,bd,w+2.4,IY,0,{tooth:.3});sick(g,x+1,y+1,l-7,r,bd,w-1,CO,0,{tooth:.34,v:'#8E3A34',vw:1.5})};
+      sh(g,'M0 0L128 0C120 22 100 30 88 44C70 58 60 66 46 84C34 100 20 108 0 116Z',IY,k,1.4);sh(g,'M0 0L118 0C110 18 92 26 80 38C64 52 54 60 40 78C28 92 16 100 0 106Z',CO);
+      lf(70,-6,132,.42,-.95,17);lf(-4,62,104,1.0,.95,15);lf(48,22,84,.95,-.95,13);lf(20,44,86,.52,1.05,13);
+      for(let i=0;i<6;i++)at(g,10,10,.12+i*.27,1,1,g=>{pe(g,72-(i%2)*14,6.5,12,i&1?'#B9584A':'#EBA48C','#8E3A34',.8)});ci(g,0,0,20,IY,k,1.3);sun(g,2,2,16,[[1,8,'#5B7693'],[.62,8,IY,.5]],CO,k,k);for(const[x,y]of[[104,7],[7,92],[62,46]])da(g,x,y,4.4,6,IY,'#8E3A34','#8E3A34');g.restore();return}
      // a quarter of the medallion, with the acanthus fan in its angle
      pg(g,O,k,k,1.6);pg(g,O,IY);for(const[z,c]of[[.89,'#C9574A'],[.84,'#D9B04A'],[.78,CO],[.46,IY],[.41,'#5E8A8C']])pg(g,O.map(([x,y])=>[x*z,y*z]),c,k,.7);
      for(let i=0;i<7;i++){const t=.07+i*.238,x=cos(t),y=sin(t);rosette(g,x*108,y*74,i%2?5:7,8,{...p,a:V,b:'#C9574A'},0,0);if(i%2)continue;const a=atan2(y*74,x*108);for(const s of[-1,1])leaf(g,x*108-s*sin(a)*7,y*74+s*cos(a)*7,16,a+s*1.25,s*.5,p,'#8E3A34')}
@@ -902,7 +910,8 @@ designs['enjelas']={fa:'انجلاس',en:'Enjelas',from:'Enjelas, Hamadan',type:
   {k:'#1C1018',f:'#6E2028',g:'#A93A40',t:'#BC5054',u:'#8C2C32',d:'#23233F',a:'#E8B8A8',b:'#23233F',c:'#8FB0C4',s:'#6E8A5E',t2:'#C9A878',i:'#EFE4CC'},
   {k:'#1A0E10',f:'#7A1C18',g:'#B8322C',t:'#CB4A40',u:'#982622',d:'#232B4C',a:'#E3D7BC',b:'#232B4C',c:'#5E7C99',s:'#5E6E3E',t2:'#D9A04A',i:'#EEE2C4'},
   {k:'#160E12',f:'#80251A',g:'#C8402F',t:'#D85A46',u:'#A83224',d:'#25305A',a:'#E3D7BC',b:'#25305A',c:'#8FB0C4',s:'#7D7A4A',t2:'#E09A3E',i:'#F0E4C8'}],
- draw:function*(g,w,h,p,o){yield*on(g,w,h,o,S=>enj[o.v](g,S,p))}};
+ draw:function*(g,w,h,p,o){yield*on(g,w,h,o,S=>enj[o.v%4](g,S,p,o.v==4))}};
+{const d=designs['enjelas'];for(const[i,c]of[[0,'deep blue']]){d.tone.push(c);d.dyes.push(d.dyes[i]);d.like.push(d.like[i])}}
 /* ================================================================ Mehraban */
 const JD='https://jdt.ut.ac.ir/article_105505_99db65edcbb289a31186f26b8cc55b51.pdf';
 /* a garland of leaves and flowers along a line; F draws the flowers in turn */

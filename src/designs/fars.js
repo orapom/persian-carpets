@@ -338,7 +338,9 @@ const arms=(g,R,list,sym,lw,c,k)=>{const go=(w,f)=>{for(let e=0;e<4;e++){g.save(
 const EMB=[[[0,.2],[0,.62],[.32,.62],[.32,.36]],[[0,.44],[-.13,.44]]];
 /* the same arms in a wide medallion: stretched to A along and Z across, the line of even width */
 const spin=(g,A,Z,list,lw,c,k)=>{const go=(w,f)=>{for(let e=0;e<4;e++)for(const l of list)line(g,l.map(([x,y])=>{for(let i=0;i<e;i++)[x,y]=[-y,x];return[x*A,y*Z]}),w,f)};if(k)go(lw+1.8,k);go(lw,c)};
-const emblem=(g,R,p,o)=>{const lw=o.lw||R*.1;arms(g,R,R>70?EMB.slice(0,1):EMB,'rot',lw,o.arm,p.k);if(R>70)arms(g,R,EMB.slice(0,1),'rot',lw*.28,o.vein||p.k);ds(g,R*.27,R*.27,4,[[0,p.k],[1,o.arm],[1+lw*.45,p.k],[2+lw*.45,o.core]]);if(o.heart)o.heart.lay(g,0,0)};
+/* the same as a crab: four limbs folded inwards, a claw at either side, a forked head above and below */
+const CRAB=[[[.14,.12],[.52,.12],[.52,.4],[.29,.4],[.29,.27]],[[0,.2],[0,.7],[.13,.7]],[[.52,.12],[.7,.12],[.7,0]]];
+const emblem=(g,R,p,o)=>{const lw=o.lw||R*.1;if(o.crab){arms(g,R,CRAB,'mir',lw,o.arm,p.k);if(R>70)arms(g,R,CRAB.slice(0,1),'mir',lw*.28,o.vein||p.k)}else{arms(g,R,R>70?EMB.slice(0,1):EMB,'rot',lw,o.arm,p.k);if(R>70)arms(g,R,EMB.slice(0,1),'rot',lw*.28,o.vein||p.k)}ds(g,R*.27,R*.27,4,[[0,p.k],[1,o.arm],[1+lw*.45,p.k],[2+lw*.45,o.core]]);if(o.heart)o.heart.lay(g,0,0)};
 /* latch hooks standing on the four sides of a stepped diamond a×b */
 const latch=(g,a,b,n,l,w,c,k)=>{const go=(W,f)=>{for(let e=0;e<4;e++){g.save();g.scale(e&1?-1:1,e&2?-1:1);for(let i=0;i<n;i++){const t=(i+.5)/n,x=a*t,y=-b*(1-t);line(g,[[x-w,y+w],[x+l*.62,y-l*.62],[x+l*.62-l*.55,y-l*.62-l*.1]],W,f)}g.restore()}};if(k)go(w+1.8,k);go(w,c)};
 
@@ -423,7 +425,7 @@ designs['qashqai-emblem']={fa:'ترنج قشقایی',en:'Qashqai emblem medalli
   {k:'#17111A',f:'#161F3A',g:'#E9DEC6',t:'#F1E8D4',u:'#D6C8AA',d:'#1D2843',a:'#D0A046',b:'#8A2522',c:'#4A6C98',s:'#55704D',t2:'#C8713A',i:'#E9DEC6'},
   {k:'#1B0F12',f:'#5E1518',g:'#9C2C27',t:'#AE3A30',u:'#7E1F1E',d:'#1D2843',a:'#D0A046',b:'#A8322B',c:'#52779C',s:'#55704D',t2:'#C9793F',i:'#E9DEC6'},
   {k:'#12101A',f:'#141D38',g:'#22305A',t:'#2C3C66',u:'#17203A',d:'#1D2843',a:'#D0A046',b:'#9C2C27',c:'#5B80A4',s:'#55704D',t2:'#C9793F',i:'#E9DEC6'}],
- draw:function*(g,w,h,p,o){const v=o.v,r=rug(w,h,o,v==3),{X,Y,up,z}=r,D=o.L*1.42,all=(g,fn)=>{g.save();g.translate(X,Y);if(up)g.transform(0,1,1,0,0,0);fn(g);g.restore()};
+ draw:function*(g,w,h,p,o){const crab=o.v>3,v=crab?(o.v-4)*2:o.v,r=rug(w,h,o,v==3),{X,Y,up,z}=r,D=o.L*1.42,all=(g,fn)=>{g.save();g.translate(X,Y);if(up)g.transform(0,1,1,0,0,0);fn(g);g.restore()};
   const F=(n,u,...c)=>fig(n,u,p,...c.map(e=>p[e]||e));
   const edge=[[[3,'line',[p.d]],[7,'zig',[p.i,p.b,p.d]],[1.6,'line',[p.k]],[26,'vine',[p.i,p.d]],[1.6,'line',[p.k]],[7,'slant',[p.b,p.i,p.c,p.a]],[1.6,'line',[p.k]]],
    [[8,'dots',[p.i,p.b,p.c]],[1.4,'line',[p.k]],[6,'zig',[p.a,p.d]],[1.4,'line',[p.k]],[30,'vine',[p.b,p.i]],[1.4,'line',[p.k]],[6,'zig',[p.a,p.d]],[1.4,'line',[p.k]],[8,'dots',[p.d,p.i,p.t2]],[1.4,'line',[p.k]]],
@@ -439,8 +441,9 @@ abrash(g,0,0,w,h,p.d,up,.02);yield;
    const L=leaves(p,30,[p.a,p.s,p.c,p.b]);
    put(g,sow(w,h,b=>{cut(b,O,X,Y,5,1);cut(b,M,X,Y,13)},[{of:fl,n:700,far:36},{of:L,n:1500,flip:1,gap:.6,like:34},{of:sm,n:900,gap:1},{of:ti,n:2600,gap:.6}],4));yield;
    all(g,g=>{ds(g,A,H,n,[[-10,p.k],[-8.6,p.a],[-5,p.k],[-3.8,p.b],[0,p.k],[1.4,p.i],[5,p.c],[7.4,p.i]]);
+    if(crab){const u=o.L*1.6,lw=u*.082;arms(g,u,CRAB,'mir',lw,p.d,p.k);arms(g,u,CRAB.slice(0,1),'mir',lw*.3,p.a);ds(g,u*.3,u*.3,6,[[0,p.k],[1.4,p.b],[8,p.k],[9.4,p.a],[13,p.d]]);return}
     const lw=EW;spin(g,EA,EZ,EMB.slice(0,1),lw,p.d,p.k);spin(g,EA,EZ,EMB.slice(0,1),lw*.3,p.a);ds(g,EC,EC,6,[[0,p.k],[1.4,p.b],[8,p.k],[9.4,p.a],[13,p.d]])});yield;
-   const ban=cnv(ceil(w*.5),ceil(h*.5));{const b=ctx(ban);b.scale(.5,.5);cut(b,M,X,Y,17,1);b.globalCompositeOperation='destination-out';b.translate(X,Y);if(up)b.transform(0,1,1,0,0,0);spin(b,EA,EZ,EMB.slice(0,1),EW+5,'#000');dia(b,EC*1.14,EC*1.14);b.fill()}
+   const ban=cnv(ceil(w*.5),ceil(h*.5));{const b=ctx(ban);b.scale(.5,.5);cut(b,M,X,Y,17,1);b.globalCompositeOperation='destination-out';b.translate(X,Y);if(up)b.transform(0,1,1,0,0,0);const u=o.L*1.6;crab?arms(b,u,CRAB,'mir',u*.082+5,'#000'):spin(b,EA,EZ,EMB.slice(0,1),EW+5,'#000');dia(b,crab?u*.34:EC*1.14,crab?u*.34:EC*1.14);b.fill()}
    const f2=[F('f11',1.2,'b','a','i'),F('f11',1.2,'c','i','b')],s2=[F('f7',1.15,'b','i','a'),F('f7',1.15,'c','a','b'),F('sprig',1.15,'b','a','i'),F('sprig',1.15,'a','b','i')],t2=[F('x5',1.15,'b','a','k'),F('x5',1.15,'s','i','b'),F('x3',1.15,'c','i'),F('x3',1.15,'a','b')];
    put(g,strew(w,h,b=>b.drawImage(ban,0,0,ban.width*2,ban.height*2),[{of:f2,n:500,far:40},{of:L,n:900,flip:1,gap:.6,like:40},{of:s2,n:700,gap:1.2},{of:t2,n:2200,gap:.8}],9));
   }
@@ -465,7 +468,7 @@ abrash(g,0,0,w,h,p.d,up,.02);yield;
    const bo=[['b','i','a'],['i','b','a'],['a','b','i'],['s','a','b'],['c','i','b']].map(c=>boteh(9.4,1.15,p,...c.map(e=>p[e]))),hn=[F('hen',1.3,'i','b','a'),F('hen',1.3,'b','i','a'),F('hen',1.3,'a','b','b'),F('hen',1.3,'c','i','a')],s3=[F('f7',1.15,'b','a','i'),F('f7',1.15,'i','b','a'),F('f5',1.15,'a','b','i')],s4=[F('x5',1.15,'i','b','a'),F('x3',1.15,'a','b'),F('x3',1.15,'b','i'),F('x3',1.15,'c','i')];yield;
    put(g,sow(w,h,q=>{cut(q,Q,X,Y,4,1);for(const i of[-1,0,1]){const[x,y]=r.at(i*D,0);cut(q,M,x,y,9)}},[{of:[...bo,...hn],n:1700,gap:1.6,like:34},{of:s3,n:900},{of:s4,n:2600,gap:.8}],21));yield;
    const G=[[p.i,p.b,p.d,p.a],[p.b,p.i,p.d,p.a],[p.i,p.b,p.d,p.a]],ht=F('f7',1.5,'a','b','i'),q1=F('x5',1.3,'c','a','b'),q2=F('f5',1.3,'c','a','i'),q3=F('x3',1.3,'a','k');
-   const med=([gr,rim,arm,co],k)=>cell(a*2+30,b*2+30,g=>{ds(g,a,b,10,[[-8,p.k],[-6.6,p.i],[-4,p.k],[-3,p.a],[0,p.k],[1.4,rim],[5.4,p.k],[6.6,gr]]);emblem(g,min(a,b)*.92,p,{arm,core:rim,vein:p.a,heart:ht,lw:min(a,b)*.105});const R=min(a,b)*.92;for(let e=0;e<4;e++)for(const[q,x,y]of[[q2,.16,.42],[q1,-.4,.52],[q3,-.13,.76]]){let X=x,Y=y;for(let i=0;i<e;i++)[X,Y]=[-Y,X];q.lay(g,X*R,Y*R)}for(const e of[-1,1]){g.save();g.scale(e,1);box(g,a*.98,-5,13,10,p.k);box(g,a*.98,-3.4,13,6.8,p.a);g.restore()}});
+   const med=([gr,rim,arm,co],k)=>cell(a*2+30,b*2+30,g=>{ds(g,a,b,10,[[-8,p.k],[-6.6,p.i],[-4,p.k],[-3,p.a],[0,p.k],[1.4,rim],[5.4,p.k],[6.6,gr]]);emblem(g,min(a,b)*.92,p,{arm,core:rim,vein:p.a,heart:ht,lw:min(a,b)*.105,crab});const R=min(a,b)*.92;if(crab)for(const s of[-1,1])for(const e of[-1,1]){q2.lay(g,s*a*.33,e*b*.42);q1.lay(g,s*a*.6,e*b*.2);q3.lay(g,s*a*.14,e*b*.66)}else for(let e=0;e<4;e++)for(const[q,x,y]of[[q2,.16,.42],[q1,-.4,.52],[q3,-.13,.76]]){let X=x,Y=y;for(let i=0;i<e;i++)[X,Y]=[-Y,X];q.lay(g,X*R,Y*R)}for(const e of[-1,1]){g.save();g.scale(e,1);box(g,a*.98,-5,13,10,p.k);box(g,a*.98,-3.4,13,6.8,p.a);g.restore()}});
    for(const i of[-1,0,1]){const[x,y]=r.at(i*D,0);med(G[i+1],i).lay(g,x,y);yield}
   }
   if(v==3){ // the emblem as an all-over repeat, dark field as a soft octagon, ivory corners
@@ -534,6 +537,7 @@ designs['shekarlu']={fa:'شکرلو',en:'Shekarlu',from:'Semirom',type:'shekarlu
   if(v==3&&!o.whole){const E=o.L*2.62;g.save();for(const e of[-1,1]){g.save();g.transform(...(up?[1,0,0,e,X,Y+e*E]:[0,1,e,0,X+e*E,Y]));let y=0;const kl=[[9,'zig',[p.a,p.b]],[2,'line',[p.k]],[14,'dots',[p.d,p.a,p.b]],[2,'line',[p.k]],[9,'slant',[p.s,p.i,p.b,p.i]],[2,'line',[p.k]],[14,'dots',[p.b,p.i,p.s]],[2,'line',[p.k]],[9,'zig',[p.i,p.c]],[2,'line',[p.k]]];for(const[q,k,c]of[[2,'line',[p.k]],[7,'check',[p.i,p.d]],[2,'line',[p.k]],[26,'poly',[p.i]],[2,'line',[p.k]],...kl,[20,'line',[p.b]],[2,'line',[p.k]],...kl,[20,'line',[p.b]],[2,'line',[p.k]],...kl,...kl,...kl,...kl,...kl,...kl]){if(y>r.L/2-E+60)break;strip(g,2*max(w,h),y,q+.4,p,k,c);y+=q}g.restore()}g.restore()}
   yield}};
 
+{const d=designs['qashqai-emblem'];for(const[i,c]of[[0,'ivory and red'],[2,'red and indigo']]){d.tone.push(c);d.dyes.push(d.dyes[i]);d.like.push(d.like[i])}}
 /* ================================================================ Khamseh */
 designs['khamseh']={fa:'خمسه',en:'Khamseh',from:'Eastern Fars',type:'khamseh',like:['https://collection.powerhouse.com.au/object/441895','https://georgiamuseum.org/online-exhibitions/beyond-utility-rugs-of-southwest-persia/','https://www.bbolour.com/south-persian','https://hagopmanoyan.com/product/khamseh-carpet-107/'],tone:['navy','blue','navy','red'],
  dyes:[
@@ -541,7 +545,7 @@ designs['khamseh']={fa:'خمسه',en:'Khamseh',from:'Eastern Fars',type:'khamseh
   {k:'#13111A',f:'#1B2D4A',g:'#E4D8BE',t:'#EDE3CC',u:'#CFC0A0',d:'#1A2138',a:'#B98E3E',b:'#872823',c:'#3F6A96',s:'#4E6B4C',t2:'#7A5128',i:'#E4D8BE'},
   {k:'#0E0D16',f:'#191B30',g:'#1A2138',t:'#252D4A',u:'#121728',d:'#5E1A1C',a:'#D08A72',b:'#872823',c:'#B65A4E',s:'#56714E',t2:'#7E8A5A',i:'#E4D8BE'},
   {k:'#170C12',f:'#5C1A16',g:'#A0342A',t:'#B04237',u:'#862820',d:'#1A2138',a:'#B98E3E',b:'#8E2A24',c:'#4B6C88',s:'#3F2434',t2:'#46301F',i:'#E4D8BE'}],
- draw:function*(g,w,h,p,o){const v=o.v,r=rug(w,h,o,v==3),{X,Y,up}=r,F=(n,u,...c)=>fig(n,u,p,...c.map(e=>p[e]||e));
+ draw:function*(g,w,h,p,o){const wide=o.v==5,v=wide?1:o.v,r=rug(w,h,o,v==3),{X,Y,up}=r,F=(n,u,...c)=>fig(n,u,p,...c.map(e=>p[e]||e));
   const edge=[[[3,'line',[p.t2]],[7,'dots',[p.d,p.a,p.i]],[1.4,'line',[p.k]],[28,'vine',[p.b,p.i]],[1.4,'line',[p.k]],[6,'zig',[p.i,p.d]],[1.4,'line',[p.k]],[13,'bar',[p.b,p.i,p.c,p.a]],[1.4,'line',[p.k]]],
    [[3,'line',[p.b]],[6,'zig',[p.b,p.i]],[1.4,'line',[p.k]],[27,'vine',[p.d,p.a]],[1.4,'line',[p.k]],[7,'zig',[p.a,p.b]],[1.4,'line',[p.k]]],
    [[3,'line',[p.b]],[7,'slant',[p.b,p.i,p.s,p.i]],[1.4,'line',[p.k]],[28,'vine',[p.i,p.s,[F('f9',1.27,'b','a','i'),F('f9',1.27,'c','i','b'),F('f9',1.27,'d','a','i')]]],[1.4,'line',[p.k]],[7,'dots',[p.b,p.i,p.a]],[1.4,'line',[p.k]]],
@@ -561,10 +565,13 @@ designs['khamseh']={fa:'خمسه',en:'Khamseh',from:'Eastern Fars',type:'khamseh
    for(const i of[-1,0,1]){const[x,y]=r.at(i*D,0);g.save();g.translate(x,y);if(up)g.transform(0,1,1,0,0,0);ms[i?0:1].lay(g,0,0);g.restore();g.save();if(!up){g.translate(x-a,y-b);put(g,S)}g.restore();yield}
   }
   if(v==1){ // white cane, colour, colour, white; a vivid blue medallion laid on the cloth
-   const n=B>200?21:9,W=2*B/n;const Z=W/30,mo=(c,...l)=>l.map(([A,Bb,C],i)=>i%2?F('f9',1.15*Z,A,Bb,C):boteh(7.4*Z,1,p,p[A],p[Bb],p[C])),
+   const n=wide?15:B>200?21:9,W=2*B/n;const Z=W/30,mo=(c,...l)=>l.map(([A,Bb,C],i)=>i%2?F('f9',1.15*Z,A,Bb,C):boteh(7.4*Z,1,p,p[A],p[Bb],p[C])),
     on={[p.i]:mo(p.i,['b','a','i'],['c','i','b'],['s','a','i'],['b','i','a']),[p.b]:mo(p.b,['i','c','a'],['a','d','i'],['a','d','i'],['i','c','b']),[p.d]:mo(p.d,['a','b','i'],['i','b','a'],['i','b','a'],['b','a','i']),[p.s]:mo(p.s,['i','b','a'],['b','i','a'],['a','b','i'],['i','d','a']),[p.t2]:mo(p.t2,['i','d','a'],['a','d','i'],['a','b','i'],['i','b','a'])};
-   for(let j=0;j<n;j++){const white=(j%3==1),c=white?p.i:[p.b,p.d,p.s,p.b,p.t2,p.d][((j/3|0)*2+(j%3?1:0))%6],s=-B+j*W,zz=white?p.b:p.i,z2=white?p.c:p.a,P=W*5.2;
-     const t=cell(P+1,W+1,g=>{box(g,-P/2-1,-W/2-.5,P+3,W+1,c);const a=W*.36,z=[];for(let i=-3;i<=3;i++)z.push([i*P/4,i%2?a:-a]);line(g,z,2.9,p.k,'butt');line(g,z,1.7,zz,'butt');
+   for(let j=0;j<n;j++){const white=(j%3==1),c=white?p.i:[p.b,p.d,p.s,p.b,p.t2,p.d][((j/3|0)*2+(j%3?1:0))%6],s=-B+j*W,zz=white?p.b:p.i,z2=white?p.c:p.a,P=W*(wide?1.9:5.2);
+     const t=cell(P+1,W+1,g=>{box(g,-P/2-1,-W/2-.5,P+3,W+1,c);
+       if(wide){// a thin zigzag and one small diamond in every bend
+        const a=W*.24,z=[];for(let i=-2;i<=2;i++)z.push([i*P/2,i%2?a:-a]);line(g,z,1.7,zz,'butt');for(const[x,y]of[[P/2,-a*.35],[0,a*.35],[-P/2,-a*.35]]){g.save();g.translate(x,y);dia(g,2.7,2.7);ink(g,z2,p.k,.9);g.restore()}return box(g,-P/2-1,-W/2-.5,P+3,1.3,p.k)}
+       const a=W*.36,z=[];for(let i=-3;i<=3;i++)z.push([i*P/4,i%2?a:-a]);line(g,z,2.9,p.k,'butt');line(g,z,1.7,zz,'butt');
        // in every bend a boteh or a flower, a small diamond on either side
        for(let i=-2;i<=2;i++){const x=i*P/4,s=i%2?-1:1;on[c][(i+4)%4].lay(g,x,s*W*.13);for(const e of[-1,1]){g.save();g.translate(x+e*W*.42,s*W*.3);dia(g,2.4*Z,2.4*Z);ink(g,z2,p.k,.9);g.restore()}}box(g,-P/2-1,-W/2-.5,P+3,1.3,p.k)});
      const off=(j*53%17)/17*P,m=ceil(r.L/2/P)+1;for(let i=-m;i<=m;i++){g.save();if(up){g.translate(X+s+W/2,Y+i*P+off);g.rotate(PI/2)}else g.translate(X+i*P+off,Y+s+W/2);t.lay(g,0,0);g.restore()}if(j%4==3)yield}
@@ -1192,6 +1199,7 @@ five('nazem',(g,w,h,p,o)=>nazem5(g,w,h,p,o,{...p,...IZ},{...p,...NZ}),'https://w
 five('shekarlu',shek5,'https://georgiamuseum.org/online-exhibitions/beyond-utility-rugs-of-southwest-persia/','navy',{k:'#15121A',f:'#1E2A40',g:'#2B3A54',t:'#384A68',u:'#202C42',d:'#2B3A54',a:'#D2A448',b:'#A33B2C',c:'#5B80A0',s:'#5D7552',t2:'#5A3A2A',i:'#EADFC8'});
 five('firuzabad',firuz5,'https://goljaam.icsa.ir/article-1-532-fa.pdf','navy',{k:'#14121A',f:'#1A2340',g:'#232C4B',t:'#303B5E',u:'#1A2139',d:'#232C4B',a:'#C89A3F',b:'#8C2328',c:'#547AA0',s:'#5B7048',t2:'#B0603F',i:'#EBE3D2'});
 five('khamseh',kham5,'https://knightsantiques.co.uk/stock.asp?c=Persian-Tribal-Village-Workshop-Rugs&t=category','blue',{k:'#10111C',f:'#1A2440',g:'#24304F',t:'#33436A',u:'#1A243E',d:'#1D2844',a:'#CFA24A',b:'#872823',c:'#5F84A4',s:'#55704D',t2:'#CF8F5B',i:'#E4D8BE'});
+{const d=designs['khamseh'];d.tone.push('many-coloured');d.dyes.push(d.dyes[1]);d.like.push(d.like[1])}
 five('arab-khamseh',arab5,'https://rugrabbit.com/node/243678','copper',{k:'#150E10',f:'#5A2517',g:'#24345C',t:'#314472',u:'#1A2746',d:'#B5583C',a:'#BE9138',b:'#8E2F27',c:'#6C8CB0',s:'#3C6A55',t2:'#5A3428',i:'#E6DCC8'});
 five('neyriz',ney5,'https://knightsantiques.co.uk/stock.asp?c=Persian-Tribal-Village-Workshop-Rugs&t=category','navy',{k:'#12131F',f:'#1A2542',g:'#222F52',t:'#2D3B62',u:'#1A2440',d:'#222F52',a:'#C2963F',b:'#A12C2F',c:'#7E9FBC',s:'#5E7350',t2:'#5B3B29',i:'#E9DDC3'});
 five('luri-fars',luri5,'https://knightsantiques.co.uk/807737/antique-luri-tribal-carpet-outstanding-example-with-many-tribal-elements-circa-1880/','navy',{k:'#100E16',f:'#162038',g:'#1F2B48',t:'#2A3858',u:'#172036',d:'#1F2B48',a:'#CC9A41',b:'#9C332A',c:'#5C82A4',s:'#5A7452',t2:'#7A5638',i:'#E6DBC4'})}
