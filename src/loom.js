@@ -1287,20 +1287,22 @@ export const D={
    units: length of the longer side in units; fewer units bring you nearer to the same drawing.
    frame, L, W, heart, shift, fold: see compose.js, which knows the best values for every design.
    inset: the drawing brings its own border on four sides; it is laid inside the overcast edge, which would cover its rim.
+   bare: no cord and no hem from here: the drawing has the true outline of its carpet, with its own selvages; what it leaves empty
+   stays clear, and `edge` of the design draws the fringes there after the pile is made.
    knot: pixels to a knot; left out, it follows from the size, about 960 knots along the longer side at any size.
    fuzz: how many pixels a dye may run into its neighbour; left out, one at 3840, so that edges are equally fine from near and far.
    The finished canvas is the last value of the generator. */
 export function* carpet(design, o = {}) {
   if (o.set) return yield* composed(design, o);
   const v = o.v || 0, width = o.width || 3840, height = o.height || 2560;
-  const units = o.units || o.exact || 1100, k = max(width, height) / units, z = o.exact ? 1 : units / 1100, hem = o.inset ? HEM * z : 0;
+  const units = o.units || o.exact || 1100, k = max(width, height) / units, z = o.exact ? 1 : units / 1100, hem = o.inset && !o.bare ? HEM * z : 0;
   const c = cnv(width, height), g = ctx(c), W = width / k, H = height / k, w = W - 2 * hem, h = H - 2 * hem, p = { ...design.dyes[v] };
   // the centre, and the measures a design is set out from: L the heart of the carpet, W half of its medallion; full says that the whole carpet is shown, not a piece
   const at = { cx: w / 2 + (o.shift || 0), cy: h / 2, L: o.L || 165, W: o.W || 350, R: 264, seed: 4 + v, v, e: 1, full: o.full };
   K = k;
   g.scale(k, k);
   g.fillStyle = p.g;
-  g.fillRect(0, 0, W, H);
+  if (!o.bare) g.fillRect(0, 0, W, H);
   for (const side of o.fold ? [0, 1] : [0]) {
     g.save();
     if (hem) {
@@ -1325,8 +1327,25 @@ export function* carpet(design, o = {}) {
     rosette(g, 0, 0, r * .3, 12, p, 0, 1);
     g.restore();
   }
-  yield* surround(g, W, H, p, o.frame || 0, z, o.as ?? v);
+  if (!o.bare) yield* surround(g, W, H, p, o.frame || 0, z, o.as ?? v);
+  let shape;
+  if (o.bare) {                                   // what the drawing leaves empty stays empty: the ground under the wool is only lent
+    shape = cnv(width, height);
+    ctx(shape).drawImage(c, 0, 0);
+    g.globalCompositeOperation = 'destination-over';
+    g.fillRect(0, 0, W, H);
+    g.globalCompositeOperation = 'source-over';
+    yield;
+  }
   yield* weave(c, { grain: o.grain, d: k / 2, seed: 11 + v * 7 + round(units), knot: o.knot || max(1, round(max(width, height) / 960)), fuzz: o.fuzz || max(1, round(max(width, height) / 3840)) });
+  if (o.bare) {
+    g.save();
+    g.setTransform(1, 0, 0, 1, 0, 0);
+    g.globalCompositeOperation = 'destination-in';
+    g.drawImage(shape, 0, 0);
+    g.restore();
+    if (design.edge) { K = k; g.save(); g.setTransform(k, 0, 0, k, 0, 0); yield* design.edge(g, W, H, p, at); g.restore(); }      // fringes, cords and ends, thread by thread, without the pile
+  }
   return c;
 }
 /* A design that is drawn as an endless length of carpet, made into a whole one: its field in the middle, its own border turned

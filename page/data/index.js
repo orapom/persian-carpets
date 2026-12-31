@@ -1365,5 +1365,15 @@ window.GUIDE={
 ["sickle-mirrored","classics","sickle-leaf","برگ‌داسی کرمان","Sickle-leaf carpet of Kerman","کرمان (محتمل)","Kerman (probable)",[[1,"فیروزه‌ای تیره","deep turquoise","turq","#04738A","#07485C","#C99B45","#8D2138"],[2,"آبی نفتی","petrol blue","turq","#04738A","#07485C","#C99B45","#8D2138"]]],
 ["joshaqani-shrubs","classics","joshaqani","جوشقانی (بوته‌های شکسته)","Joshaqani, angular flowering shrubs","جوشقان، میان کاشان و اصفهان","Joshaqan, between Kashan and Isfahan",[[1,"آبی نفتی","petrol blue","turq","#14090B","#0B4356","#C08A3C","#B3162E"]]]
 ],
+"new":[
+"isfahan-haghighi-1",
+"isfahan-ahmad-1",
+"isfahan-davari-1",
+"nain-habibian-1",
+"kashan-dabir-1",
+"kashan-manchester-1",
+"kerman-shawl-1",
+"kerman-american-1"
+],
 "woven":1
 };

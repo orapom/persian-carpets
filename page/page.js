@@ -24,6 +24,7 @@ const W={
   csub:n=>`اینجا ${n} فرش پهن است. هر کدام از جایی آمده و داستانی دارد؛ بگرد، بزرگشان کن و یاد بگیر چطور بشناسی‌شان.`, noRug:'هنوز فرشش را نداریم', large:'دیدن بزرگ', next:'فرش بعدی',
   prev:'فرش قبلی', zin:'نزدیک‌تر', zout:'دورتر', fcol:'رنگ و وضع فرش', gWall:'فرش‌ها', gLearn:'خواندن فرش', gWords:'واژه‌ها', gNav:'بخش‌های راهنما', gFind:'نام فرش، شهر یا ایل', whole:'فرش کامل', region:'منطقه', kind:'گونه',
   layout:'نقشه', motif:'نقش', colour:'رنگ', period:'زمان', any:'همه', without:x=>`برداشتن «${x}»`, clear:'پاک‌کردن همه', again:'دوباره',
+  newT:'تازه‌ترین فرش‌ها', newS:'آخرین فرش‌هایی که بافته شده‌اند.', allT:'همهٔ فرش‌ها',
   sumT:(a,b)=>`${a} نوع${b=='۰'?'، بی‌فرش':`، ${b} فرش`}`, gNone:'چیزی با این ترکیب پیدا نشد', gNoneS:'یکی از این‌ها را بردار تا دوباره فرش ببینی:', minus:(x,n)=>`بی «${x}»: ${n}`,
   aboutR:'دربارهٔ این منطقه', othT:'نوع‌هایی که هنوز فرششان را نداریم', untyped:'فرش‌های دیگر', untypedS:'این نوع هنوز در دانشنامه نیست.', nearT:'فرش واقعیِ نزدیک به این، نه الگوی آن', woven:' نقش نوشته‌های بافته از قلم نوتو نستعلیق است، با پروانهٔ آزاد قلم (OFL).', place:'جا', weavers:'بافندگان',
   when:'زمان بافت', also:'نام‌های دیگر', partOf:'شاخه‌ای از', kids:'شاخه‌هایش', story:'داستانش', recog:'چطور بشناسی‌اش', layT:'نقشه', motT:'نقش‌ها', bordT:'حاشیه', colT:'رنگ‌ها',
@@ -60,7 +61,7 @@ const W={
   csub:n=>`${n} carpets are laid out here. Each comes from somewhere and has a story: look around, open one large, and learn how to tell them apart.`, noRug:'no carpet of it yet',
   large:'See it large', next:'Next carpet', prev:'Previous carpet', zin:'Nearer', zout:'Farther', fcol:'Colour and state', gWall:'Carpets', gLearn:'Reading a carpet', gWords:'Words', gNav:'Parts of the guide',
   gFind:'Carpet, town or tribe', whole:'Whole carpets', region:'Region', kind:'Kind', layout:'Layout', motif:'Motif', colour:'Colour', period:'Period', any:'All', without:x=>`Remove “${x}”`, clear:'Clear all',
-  again:'Try again', sumT:(a,b)=>`${a} ${a=='1'?'type':'types'}, ${b=='0'?'no carpet yet':b+(b=='1'?' carpet':' carpets')}`, gNone:'Nothing fits this combination',
+  newT:'Newest carpets', newS:'The last ones that were woven.', allT:'All carpets', again:'Try again', sumT:(a,b)=>`${a} ${a=='1'?'type':'types'}, ${b=='0'?'no carpet yet':b+(b=='1'?' carpet':' carpets')}`, gNone:'Nothing fits this combination',
   gNoneS:'Take one of these away to see carpets again:', minus:(x,n)=>`Without “${x}”: ${n}`, aboutR:'About this region', othT:'Types we have no carpet of yet', untyped:'Other carpets',
   untypedS:'This type is not in the encyclopedia yet.', nearT:'A real carpet near this one, not its model', woven:' The outlines of woven writing come from the font Noto Nastaliq, under the Open Font Licence (OFL).', place:'Place', weavers:'Weavers', when:'Woven', also:'Other names', partOf:'A branch of', kids:'Its branches', story:'Its story',
   recog:'How to recognise it', layT:'Layout', motT:'Motifs', bordT:'Borders', colT:'Colours', dyeT:'Where the colours come from', strT:'How it is made', ground:'ground', main:'main',
@@ -182,20 +183,20 @@ let rushing=0;async function rush(h){hot.push(h);if(rushing)return;rushing=1;try
 const MIDDLE=new Set('birjand-5 boteh-1 boteh-2 boteh-3 boteh-4 boteh-5 chodor-4 enjelas-1 enjelas-2 enjelas-3 enjelas-4 enjelas-5 ferdows-arab-4 ferdows-arab-5 firuzabad-3 garden-carpets-1 garden-carpets-2 garden-carpets-3 garden-carpets-4 gonbadi-1 gonbadi-2 gonbadi-4 gonbadi-5 heriz-1 heriz-2 heriz-3 heriz-4 heriz-5 joshaqani-1 joshaqani-2 joshaqani-3 joshaqani-4 joshaqani-5 kashan-1 kashan-2 kashan-3 kashan-4 kashan-5 kashan-silk-1 kashan-silk-2 kashan-silk-3 kashan-silk-4 kheshti-1 kheshti-2 kheshti-3 kheshti-4 kheshti-5 khotan-1 khotan-2 khotan-3 khotan-4 khotan-5 kizil-ayak-4 kizil-ayak-5 kizil-ayak-7 kordi-sofreh-5 lion-gabbeh-3 mahal-1 mahal-2 mahal-3 mahal-4 mahal-5 mehraban-hamadan-1 mehraban-hamadan-3 mehraban-hamadan-4 mihrab-5 mud-5 qom-jamshidi-1 qom-jamshidi-2 qom-jamshidi-3 qom-jamshidi-4 qom-silk-book-1 qom-silk-book-2 qom-silk-book-3 qom-silk-book-4 qom-silk-book-5 salor-1 salor-2 salor-3 salor-4 saraband-1 saraband-2 saraband-3 saraband-5 saryk-3 sickle-leaf-2 sickle-leaf-3 sickle-leaf-4 silk-heriz-1 silk-heriz-5 sultanabad-1 sultanabad-2 sultanabad-3 sultanabad-4 sultanabad-5 tuyserkan-1 tuyserkan-2 tuyserkan-3 tuyserkan-4 vist-1 vist-4 ziegler-1 ziegler-2 ziegler-3 ziegler-4'.split(' ')),PART={'khotan-2':[.7,.5,.4],'khotan-5':[.3,.5,.4],'salor-3':[.735,.5,.38],'salor-2':[.5,.367,.5],'mihrab-5':[.27,.4,.48],'kordi-sofreh-5':[.27,.45,.42],'ferdows-arab-4':[.5,.495,.74],'lion-gabbeh-3':[.51,.55,.56]};
 let whole=mem.get('whole',false)===true;root.classList.toggle('whole',whole);
 const rugJob=(o,el)=>{const b=[el.offsetWidth,el.offsetHeight],d=D2();return{key:[o.k,...b,d,whole].join(),async make(alive,hand){return b[0]?HANDS[hand](whole?{...jobOf(o),entire:1,w:b[0],h:b[0]*2/3,d}:MIDDLE.has(o.k)?{...jobOf(o),part:PART[o.k]||[.5,.5,.5],w:b[0],h:b[1],d}:{...jobOf(o),wall:1,w:b[0],h:b[1],d},.9,alive):null}}};
-let eyes=[];const blind=()=>{eyes.forEach(e=>e.disconnect());eyes=[];wants.clear()};
+const WALL=':is(#wall,#newest)';let eyes=[];const blind=()=>{eyes.forEach(e=>e.disconnect());eyes=[];wants.clear()};
 function eye(root,margin,job){const o=new IntersectionObserver(es=>es.forEach(e=>{e.isIntersecting?want(e.target,job(e.target)):(drop(e.target))}),{root,rootMargin:margin});eyes.push(o);return o}
 const letGo=box=>box&&box.querySelectorAll('.rgp').forEach(drop);
-function watchWall(){const e=eye(null,'900px 0px',el=>rugJob(RUGK[el.dataset.k],el));document.querySelectorAll('#wall .rgp').forEach(x=>e.observe(x))}
+function watchWall(){const e=eye(null,'900px 0px',el=>rugJob(RUGK[el.dataset.k],el));document.querySelectorAll(WALL+' .rgp').forEach(x=>e.observe(x))}
 document.addEventListener('load',e=>{const p=e.target.closest?.('.rgp');if(p&&!p._was){p._was=1;e.target.className='new'}},true);
 document.addEventListener('error',e=>{if(e.target.closest?.('.rgp'))e.target.remove()},true);
 
 /* ============================================================ one carpet, very large */
 document.body.insertAdjacentHTML('beforeend','<dialog id="rug" aria-labelledby="rugh"></dialog>');
-const big=$('#rug');let at=0,bigN=0,shownR=[],bigR=[];
+const big=$('#rug');let at=0,bigN=0,shownR=[],bigR=[],newR=[];
 function openRug(k,list=shownR){bigR=list;at=Math.max(0,bigR.findIndex(o=>o.k==k));
  big.innerHTML=`<div class="rgp"></div><div class="cp"><h2 id="rugh" tabindex="-1"></h2><p id="rugp"></p><p id="rugd"></p><div><button data-go2="-1" aria-label="${w('prev')}" title="${w('prev')}">${CHEV(-1)}</button><button data-go2="1" aria-label="${w('next')}" title="${w('next')}">${CHEV(1)}</button><button data-z="-1" aria-label="${w('zout')}" title="${w('zout')}">${SIGN('')}</button><button data-z="1" aria-label="${w('zin')}" title="${w('zin')}">${SIGN('M12 5v14')}</button><button data-x>${w('close')}</button></div></div>`;big.showModal();showRug();$('#rugh').focus()}
 function showRug(){const o=bigR[at],box=big.querySelector('.rgp'),n=++bigN,alive=()=>n==bigN&&big.open;big.style.setProperty('--pile',o.p.f);$('#rugh').textContent=rn(o);rugMore(o);
- const W1=Math.min(box.offsetWidth,box.offsetHeight*1.5),small=whole&&[...document.querySelectorAll('#wall .rgp')].find(e=>e.dataset.k==o.k)?._shot;empty(box);box._was=1;if(small)unpack(small).then(c=>alive()&&!box.querySelector('canvas')&&layRug(box,c));
+ const W1=Math.min(box.offsetWidth,box.offsetHeight*1.5),small=whole&&[...document.querySelectorAll(WALL+' .rgp')].find(e=>e.dataset.k==o.k)?._shot;empty(box);box._was=1;if(small)unpack(small).then(c=>alive()&&!box.querySelector('canvas')&&layRug(box,c));
  const rd=Math.min(DPR(),Math.sqrt(5e6/(W1*W1*2/3)));restZ(box,o);hot.length=0;setTimeout(()=>alive()&&rush({alive,make:a=>HANDS[1]({...jobOf(o),entire:1,w:W1,h:W1*2/3,d:rd,knot:Math.max(1,Math.round(W1*rd/1440))},0,a),done:b=>layRug(box,onCanvas(b)),fail:()=>{box.innerHTML=first(o)}}),60)}
 /* the opened carpet from nearer: two fingers, a wheel, a double tap or the buttons; a drag moves it. With the first step nearer the
    whole carpet is woven again, as fine as at the head of a page; where that fails, the full picture comes instead. Nobody gets nearer
@@ -249,7 +250,7 @@ big.addEventListener('click',async e=>{const a=e.target.closest('a[download]');i
  try{const r=await fetch(a.href);if(!r.ok)throw 0;const u=URL.createObjectURL(await r.blob()),b=document.createElement('a');b.href=u;b.download=a.download;b.click();setTimeout(()=>URL.revokeObjectURL(u),6e4)}catch{open(a.href,'_blank','noopener')}a._busy=0;a.textContent=was});
 big.addEventListener('click',e=>{const b=e.target.closest('[data-go2]'),t=e.target.closest('[data-take]');if(t)takeRug(t);else if(b)stepRug(+b.dataset.go2);else if(e.target==big||e.target.closest('[data-x]'))big.close();else if(e.target.closest('a:not([target])')){big._go=1;big.close()}});
 big.addEventListener('keydown',e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d&&!e.metaKey&&!e.ctrlKey&&!e.altKey){e.preventDefault();stepRug(L=='fa'?-d:d)}});
-big.addEventListener('close',()=>{bigN++;big.querySelector('.rgp')?.replaceChildren();if(big._go){big._go=0;return}const b=bigR==shownR&&[...document.querySelectorAll('#wall [data-rug]')].find(x=>x.dataset.rug==bigR[at]?.k);if(b){const r=b.getBoundingClientRect();if(r.bottom<120||r.top>innerHeight-80)b.scrollIntoView({block:'center'});b.focus({preventScroll:true})}else $('#find')?.focus({preventScroll:true})});
+big.addEventListener('close',()=>{bigN++;big.querySelector('.rgp')?.replaceChildren();if(big._go){big._go=0;return}const b=(bigR==shownR||bigR==newR)&&[...document.querySelectorAll(WALL+' [data-rug]')].find(x=>x.dataset.rug==bigR[at]?.k&&!x.closest('.newest')==(bigR!=newR));if(b){const r=b.getBoundingClientRect();if(r.bottom<120||r.top>innerHeight-80)b.scrollIntoView({block:'center'});b.focus({preventScroll:true})}else $('#find')?.focus({preventScroll:true})});
 
 /* ============================================================ filters, and where we are */
 const FK=['region','kind','layout','motif','colour','period'],blank=()=>({q:'',region:'',kind:'',layout:'',motif:'',colour:'',period:''});
@@ -265,8 +266,8 @@ const wordsOf=S=>gn(S.q).split(' ').filter(Boolean),found=S=>{const q=wordsOf(S)
 const BARS={wall:{get S(){return gS},n:S=>found(S).length,go:(k)=>{address(k!='q');wallNow()}}};
 const facets=m=>{const S=BARS[m].S;return FK.map(k=>`<button data-fc="${k}" aria-expanded="false" aria-controls="gp-${m}" class="${S[k]?'on':''}">${S[k]?`<span class="sr">${w(k)}: </span>${esc(optName(k,S[k]))}`:w(k)}${CHEV(1)}</button>`).join('')+`<button data-whole aria-pressed="${whole}">${w('whole')}</button>`};
 // near pieces or whole carpets on the wall; what the reader was looking at stays in its place
-function setWhole(){const y0=($('.gbar')?.getBoundingClientRect().bottom||0),f=[...document.querySelectorAll('#wall figure')].find(e=>e.getBoundingClientRect().bottom>y0+40),y=f?.getBoundingClientRect().top;
- whole=!whole;mem.set('whole',whole);root.classList.toggle('whole',whole);letGo($('#wall'));blind();document.querySelectorAll('#wall .rgp').forEach(empty);
+function setWhole(){const y0=($('.gbar')?.getBoundingClientRect().bottom||0),f=[...document.querySelectorAll(WALL+' figure')].find(e=>e.getBoundingClientRect().bottom>y0+40),y=f?.getBoundingClientRect().top;
+ whole=!whole;mem.set('whole',whole);root.classList.toggle('whole',whole);letGo($('#wall'));letGo($('#newest'));blind();document.querySelectorAll(WALL+' .rgp').forEach(empty);
  document.querySelectorAll('[data-whole]').forEach(b=>b.setAttribute('aria-pressed',whole));if(f&&y<innerHeight)scrollBy({top:f.getBoundingClientRect().top-y,behavior:'instant'});watchWall()}
 const barG=m=>`<div class="gbar" data-bar="${m}"><label class="gq">${LENS}<span class="sr">${w('gFind')}</span><input type="search" value="${esc(BARS[m].S.q)}" placeholder="${w('gFind')}" autocomplete="off" spellcheck="false" enterkeyhint="search"></label><div class="fl gf" role="group" aria-label="${w('fcol')}">${facets(m)}</div><div class="gp" id="gp-${m}" role="group" hidden></div></div>`;
 const chips=m=>{const S=BARS[m].S,a=['q',...FK].filter(k=>S[k]);return a.map(k=>{const n=k=='q'?`«${S.q}»`:optName(k,S[k]);return`<button class="chip" data-drop="${k}" aria-label="${esc(W[L].without(n))}">${esc(n)}${CROSS}</button>`}).join('')+(a.length>1?`<button class="u" data-drop="*">${w('clear')}</button>`:'')};
@@ -308,8 +309,10 @@ function resG(){const a=found(gS),flat=!!gS.colour,n=a.reduce((n,x)=>n+x.rugs.le
   if(flat||!r){const f=own.flatMap(x=>x.rugs);shownR.push(...f);h+=`<div class="flat">${sheets(f,1)}</div>`}else for(const x of own){shownR.push(...x.rugs);h+=roomG(x.it.t,x.rugs)}
   if(oth.length)h+=`<div class="oth"><h3>${w('othT')}</h3><ul role="list">${oth.map(({it:{t}})=>`<li><a href="#/carpets/${t.i}"><i style="--sw:${t.c[0][1]}"></i><span>${ex(t.n)}</span></a></li>`).join('')}</ul></div>`;h+='</section>'}
  return sum+h}
+// the newest carpets lie above everything, then a woven strip, then the list with its filters; who comes with a filter gets the list at once
+const newG=()=>{newR=FK.some(k=>gS[k])||gS.q?[]:GD.new.map(k=>RUGK[k]);return newR.length?`<section class="wing newest" id="newest"><header><h2>${w('newT')}</h2><p>${w('newS')}</p></header><div class="flat">${sheets(newR,1)}</div></section><div class="divide"><h2>${w('allT')}</h2></div>`:''};
 function wallNow(){const y=$('#wall').getBoundingClientRect().top,h=$('.gbar').getBoundingClientRect().bottom;letGo($('#wall'));blind();$('#wall').innerHTML=resG();if(y<h)scrollBy(0,$('#wall').getBoundingClientRect().top-h);watchWall();say($('#gsum p').textContent)}
-const vWall=()=>{gS=readF(here().q);const o=RUGK[GD.first.gallery]||RUGL[0];return`<section class="band top hall gh" style="--pile:${o.p.f};--fs:9vw">${pc(o)}${gnav('gWall')}<h1 tabindex="-1">${w('carpets')}</h1><p>${W[L].csub(num(RUGL.length))}</p></section>${barG('wall')}<div id="wall">${resG()}</div>`};
+const vWall=()=>{gS=readF(here().q);const o=RUGK[GD.first.gallery]||RUGL[0];return`<section class="band top hall gh" style="--pile:${o.p.f};--fs:9vw">${pc(o)}${gnav('gWall')}<h1 tabindex="-1">${w('carpets')}</h1><p>${W[L].csub(num(RUGL.length))}</p></section>${newG()}${barG('wall')}<div id="wall">${resG()}</div>`};
 
 /* ============================================================ one type */
 const KNOT={symmetric:'<path class="yb" d="M24 40Q24 55 40 55H54M96 40Q96 55 80 55H66"/><path class="wp" d="M34 2h12v92H34zM74 2h12v92H74z"/><path class="y" d="M24 42Q24 26 40 26H80Q96 26 96 42M52 55Q56 57 56 88M68 55Q64 57 64 88"/>',asymmetric:'<path class="yb" d="M24 40Q24 55 40 55H54M60 30Q66 40 78 42 98 44 98 58"/><path class="wp" d="M34 2h12v92H34zM74 2h12v92H74z"/><path class="y" d="M24 42Q24 26 40 26H52Q59 26 62 34M52 55Q57 57 57 88M98 55V88"/>',flatweave:'<path class="wp" d="M12 2h9v92h-9zM34 2h9v92h-9zM56 2h9v92h-9zM78 2h9v92h-9zM100 2h9v92h-9z"/><path class="y" d="M4 14H28M50 14H72M94 14H116M28 26H50M72 26H94M4 38H28M50 38H72M94 38H116M28 50H50M72 50H94"/><path class="y y2" d="M4 62H28M50 62H72M94 62H116M28 74H50M72 74H94M4 86H28M50 86H72M94 86H116"/>'};
@@ -388,7 +391,7 @@ function render(keep){letGo($('#main'));blind();shownR=[];chrome();const m=$('#m
  if(h.b=='words'&&h.c){const e=document.querySelector(`[data-word="${CSS.escape(h.c)}"]`);if(e){e.classList.add('on');if(was!=gAt){e.scrollIntoView({block:'center'});e.firstElementChild.focus({preventScroll:true})}}}}
 addEventListener('scroll',()=>{over();if(!here().b&&gAt==location.hash)gY=[gAt,scrollY]},{passive:true});
 addEventListener('hashchange',()=>render());
-let rs,vw=innerWidth,sz=innerWidth+'x'+innerHeight;addEventListener('resize',()=>{if(sz==innerWidth+'x'+innerHeight)return;sz=innerWidth+'x'+innerHeight;clearTimeout(rs);rs=setTimeout(()=>{if(big.open)showRug();if(innerWidth==vw)return;const cross=(vw<=760)!=(innerWidth<=760);vw=innerWidth;if(cross&&!big.open)return render(1);bandH=$('#main').firstElementChild.offsetHeight;hang();over();namesOn();letGo($('#wall'));blind();watchWall()},260)});
+let rs,vw=innerWidth,sz=innerWidth+'x'+innerHeight;addEventListener('resize',()=>{if(sz==innerWidth+'x'+innerHeight)return;sz=innerWidth+'x'+innerHeight;clearTimeout(rs);rs=setTimeout(()=>{if(big.open)showRug();if(innerWidth==vw)return;const cross=(vw<=760)!=(innerWidth<=760);vw=innerWidth;if(cross&&!big.open)return render(1);bandH=$('#main').firstElementChild.offsetHeight;hang();over();namesOn();letGo($('#wall'));letGo($('#newest'));blind();watchWall()},260)});
 
 /* ============================================================ search: every carpet, by name, type, town, tribe, motif and other names */
 const dlg=$('#dlg');let hits=[],sel=0,leaving=false;const leave=h=>{leaving=true;dlg.close();location.hash==h?render():location.hash=h};
@@ -424,7 +427,7 @@ addEventListener('keydown',e=>{if((e.metaKey||e.ctrlKey)&&e.code=='KeyK'){e.prev
 /* ============================================================ what a press does */
 document.addEventListener('click',e=>{const q=s=>e.target.closest?.(s);let b;if(big.open||dlg.open)return;
  if(!q('.gbar'))closeP();
- if(b=q('#wall [data-rug]'))openRug(b.dataset.rug);
+ if(b=q(WALL+' [data-rug]'))openRug(b.dataset.rug,b.closest('.newest')?newR:shownR);
  else if(q('[data-whole]'))setWhole();else if(b=q('[data-fc]'))openP(b);else if(b=q('[data-op]')){const p=b.closest('.gp'),m=barOf(b).dataset.bar,k=p.dataset.k,S=BARS[m].S;setF(m,k,S[k]==b.dataset.op?'':b.dataset.op,k)}
  else if(b=q('[data-drop]')){setF('wall',b.dataset.drop,'',FK.includes(b.dataset.drop)?b.dataset.drop:'q')}
  else if((b=q('.term'))&&!e.metaKey&&!e.ctrlKey){e.preventDefault();const x=GD.w.find(x=>x[0]==b.dataset.w);note(b,L=='fa'?x[1]:x[2],`<b>${esc(L=='fa'?x[1]:x[2])}</b><p>${esc(L=='fa'?x[3]:x[4])}</p>${wordF(x)}<a class="u" href="#/carpets/words/${x[0]}">${w('allW2')}</a>`)}
