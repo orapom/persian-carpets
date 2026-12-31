@@ -46857,6 +46857,279 @@
     {"title": "Gabbeh, Wikipedia (Tanavoli, Eiland)", "url": "https://en.wikipedia.org/wiki/Gabbeh"}
    ],
    "confidence": "high"
+  },
+  {
+   "id": "dervish-portrait",
+   "fa": "قالیچهٔ درویشی (نورعلی‌شاه)",
+   "en": "Dervish portrait rugs",
+   "aliases": ["Nur Ali Shah rugs", "Noor Ali Shah", "Darvish rug", "قالیچهٔ نورعلی‌شاه", "قالیچهٔ درویش"],
+   "kind": "design",
+   "part_of": null,
+   "region": "many",
+   "place": null,
+   "weavers": {"fa": "کارگاه‌های کاشان، کرمان و راور", "en": "Workshops of Kashan, Kerman and Ravar"},
+   "period": {
+    "from": 1880,
+    "to": 1930,
+    "fa": "پایان سدهٔ نوزدهم تا دهه‌های نخست سدهٔ بیستم؛ نمونه‌های دیرتر هم هست.",
+    "en": "Late 19th century to the first decades of the 20th; later pieces exist too."
+   },
+   "short": {
+    "fa": "قالیچه‌های کوچک با چهرهٔ درویشی جوان بر پوست جانور، با کلاه بلند و کشکول.",
+    "en": "Small rugs with a young dervish seated on an animal skin, with tall cap and begging bowl."
+   },
+   "about": {
+    "fa": "در پایان دورهٔ قاجار چهرهٔ یک درویش جوان بر قالیچه‌های کوچک کاشان و کرمان بارها بافته شد. فروشندگان و فهرست‌ها او را بیشتر نورعلی‌شاه می‌شناسند، پیر نامدار نعمت‌اللهی که در پایان سدهٔ هجدهم می‌زیست؛ یکی از آنان این نام را تنها با تردید می‌آورد و در برخی قالیچه‌ها پیکر نامی ندارد. نشانه‌ها همیشه یکی است: گیسوی بلند، کلاه نوک‌تیز، پوست پلنگ یا ببر، عصا یا تبرزین و کشکولی پیش پا. همین چهره بر کارهای لاکی، مینا و نقاشی آن روزگار هم آمده است و قالی آن را از آنجا گرفته. در کاشان او در محرابی گلی می‌نشیند و شعری در قاب‌ها گرد او می‌گردد؛ در کرمان درختی پرگل با پرندگان بر سرش خم می‌شود. اندازهٔ کوچک نشان می‌دهد که قالیچه را به دیوار می‌آویختند. در موزه‌ها نمونه‌ای نیافتیم و آنچه می‌دانیم از فروشندگان و حراج‌هاست.",
+    "en": "At the end of the Qajar period the figure of a young dervish was woven again and again on small rugs of Kashan and Kerman. Dealers and catalogues mostly call him Nur Ali Shah, the famous Ne'matollahi master of the late 18th century; one of them gives the name only with doubt, and on some rugs the figure has no name. The signs are always the same: long hair, a pointed cap, the skin of a leopard or tiger, a staff or axe, and a begging bowl before him. The same portrait is found on lacquer, enamel and paintings of the time, and the rugs took it from there. In Kashan he sits in a rose niche while verse runs round him in cartouches; in Kerman a flowering tree with birds bends over his head. The small size shows that the rug was hung on a wall. We found no piece in a museum; what we know comes from dealers and auctions."
+   },
+   "recognise": {
+    "fa": ["درویش جوان نشسته با گیسوی بلند", "کلاه نوک‌تیز نمدی یا ترک‌دار", "پوست پلنگ یا ببر زیر پا", "کشکول، عصا یا تبرزین", "اندازهٔ کوچک"],
+    "en": ["A young seated dervish with long hair", "A pointed cap of felt or in gores", "Leopard or tiger skin beneath him", "Begging bowl, staff or axe", "Small size"]
+   },
+   "layout": ["pictorial", "prayer", "directional"],
+   "motifs": ["portrait", "inscription", "mihrab", "bird", "tree", "cartouche"],
+   "borders": {
+    "fa": "کتیبه‌های شعر با قاب‌های چهارپر در میان، یا سرمه‌ای با نوار سرخ پیچان و پیچک ریز",
+    "en": "Verse cartouches with quatrefoils between them, or navy with a swinging red ribbon and fine tendrils"
+   },
+   "colours": [
+    {"name": {"fa": "سرخ گلی", "en": "rose red"}, "hex": "#B0444E", "share": "ground"},
+    {"name": {"fa": "لاکی", "en": "crimson"}, "hex": "#A62C46", "share": "ground"},
+    {"name": {"fa": "کرم", "en": "ivory"}, "hex": "#EADBBA", "share": "main"},
+    {"name": {"fa": "سرمه‌ای", "en": "navy"}, "hex": "#1C2444", "share": "main"},
+    {"name": {"fa": "آبی", "en": "blue"}, "hex": "#5F84A4", "share": "accent"},
+    {"name": {"fa": "صورتی", "en": "pink"}, "hex": "#E3A9A0", "share": "accent"}
+   ],
+   "dyes": {"fa": "فروشنده‌ای رنگ نمونهٔ کرمان را طبیعی می‌نویسد؛ آزمایشی منتشر نشده است.", "en": "A dealer calls the dyes of the Kerman piece natural; no analysis is published."},
+   "structure": {
+    "knot": "asymmetric",
+    "density": null,
+    "warp": "cotton",
+    "weft": "cotton",
+    "pile": "fine wool",
+    "notes": {"fa": "گره نامتقارن و چلهٔ پنبه‌ای برای یک نمونهٔ کاشان نوشته شده است.", "en": "Asymmetric knot and cotton foundation are recorded for one Kashan piece."}
+   },
+   "sizes": {"fa": "بیشتر کوچک، مانند ۷۹ در ۵۸ و ۶۶ در ۵۶ سانتی‌متر؛ گاه تا ۲۱۹ در ۱۴۰", "en": "Mostly small, such as 79 by 58 and 66 by 56 cm; at times up to 219 by 140"},
+   "similar": [
+    {
+     "id": "kerman-pictorial",
+     "how": {"fa": "کرمان تصویری شاهان و صحنه‌های فرنگی را هم می‌آورد و بزرگ‌تر است.", "en": "Kerman pictorial carpets also show kings and European scenes, and are larger."}
+    },
+    {"id": "pictorial", "how": {"fa": "نام عمومی همهٔ قالی‌های تصویری است.", "en": "The general name for all carpets with pictures."}}
+   ],
+   "looks": [
+    {
+     "name": {"fa": "نورعلی‌شاه در محراب گلی کاشان", "en": "Nur Ali Shah in a rose niche, Kashan"},
+     "example": {
+      "title": "Antique Persian Mohtasham Kashan pictorial rug, no. 21169, 58 × 79 cm",
+      "date": "early 20th century",
+      "where": "Galerie Shabab, New York",
+      "url": "https://galerieshabab.com/rugs/antique-persian-mohtasham-kashan-pictorial-rug-21169"
+     }
+    },
+    {
+     "name": {"fa": "درویش زیر درخت، کرمان", "en": "Dervish under a tree, Kerman"},
+     "example": {"title": "Kirman mat (154), 66 × 56 cm", "date": "c. 1900", "where": "Hagop Manoyan", "url": "https://hagopmanoyan.com/product/kirman-mat-154-sold/"}
+    }
+   ],
+   "sources": [
+    {"title": "Galerie Shabab, no. 21169", "url": "https://galerieshabab.com/rugs/antique-persian-mohtasham-kashan-pictorial-rug-21169"},
+    {"title": "Hagop Manoyan, Kirman mat 154", "url": "https://hagopmanoyan.com/product/kirman-mat-154-sold/"},
+    {"title": "Heirloom, Sufi Mohtasham Kashan with Nur Ali Shah", "url": "https://www.heirloombk.com/products/antique-kashan-mohtasham-2-x-31"},
+    {"title": "Kew Auctions, lot 370", "url": "https://kewauctions.com/auction/227-antiquities-and-islamic/lot-370-a-pictorial/"}
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "judaic-persian",
+   "fa": "قالی یهودیان ایران",
+   "en": "Jewish carpets of Persia",
+   "aliases": ["Judaica Kashan", "Persian Jewish carpets", "Hebrew inscribed rugs", "قالی عبری", "قالی یهودی کاشان"],
+   "kind": "design",
+   "part_of": null,
+   "region": "many",
+   "place": null,
+   "weavers": {"fa": "کارگاه‌های یهودی و غیریهودی کاشان، و نیز کرمان", "en": "Jewish and other workshops of Kashan, also of Kerman"},
+   "period": {"from": 1850, "to": 1930, "fa": "میانهٔ سدهٔ نوزدهم تا حدود ۱۹۳۰؛ در دورهٔ ما هم بافته شده است.", "en": "Mid-19th century to about 1930; woven in our day too."},
+   "short": {
+    "fa": "قالی‌هایی با داستان‌های تورات، نشان‌های یهودی و نوشتهٔ عبری که در ایران بافته شده‌اند.",
+    "en": "Carpets woven in Persia with stories of the Bible, Jewish symbols and Hebrew writing."
+   },
+   "about": {
+    "fa": "یهودیان ایران در کاشان، اصفهان و کرمان سده‌ها زیسته‌اند و قالی‌هایی برای خانه و کنیسه داشته‌اند که نشانه‌های خودشان را دارد. نامدارترینشان قالی ابریشمی موزهٔ بت تصدک در تورنتو است. به گفتهٔ آنتون فلتون، در کتاب «قالی‌های یهودی»، ناصرالدین‌شاه آن را به پزشک یهودی خود، حکیم نورمحمود، بخشید. در آن هارون و موسی در دو سوی معبد ایستاده‌اند، و قالی مجموعهٔ بن‌افرایم همان نقشه را با نشان‌های دوازده سبط و داستان نوح، اسحاق، یوسف و موسی در حاشیه بازمی‌گوید. نمونه‌ای کهن‌تر سلیمان و ملکهٔ سبا را نشان می‌دهد و بیست‌ونه قاب در حاشیه دارد. در قالیچه‌ای با تاریخ ۵۶۸۷ عبری، برابر ۱۹۲۷، موسی پابرهنه بر کوه ایستاده و شمعدان هفت‌شاخه در حاشیه تکرار می‌شود. نوشته‌ها آیه، نام و گاه تاریخ با حروف‌اند. همهٔ قالی‌های عبری ایرانی نیستند: کارگاه‌های اورشلیم هم به شیوهٔ کاشان می‌بافتند، پس نوشتهٔ عبری به‌تنهایی جای بافت را نشان نمی‌دهد.",
+    "en": "Jews have lived for centuries in Kashan, Isfahan and Kerman, and had carpets for home and synagogue that carry their own signs. The most famous is the silk carpet of the Beth Tzedec Museum in Toronto. According to Anton Felton's book Jewish Carpets, Naser al-Din Shah gave it to his Jewish physician, Hakim Nur Mahmud. In it Aaron and Moses stand on either side of the Temple, and the carpet of the Ben Ephraim collection tells the same design again, with the signs of the twelve tribes, and Noah, Isaac, Joseph and the child Moses in the border. An older piece shows Solomon and the Queen of Sheba within a border of twenty-nine panels. On a rug dated 5687, that is 1927, Moses stands barefoot on the mountain and the seven-branched lampstand returns in the border. The writing gives scripture, names and sometimes a date in letters. Not every carpet with Hebrew is Persian: workshops in Jerusalem also wove in the manner of Kashan, so the writing alone does not tell the place."
+   },
+   "recognise": {
+    "fa": ["نوشتهٔ عبری در کتیبه‌ها", "موسی با لوح‌ها، هارون با سینه‌بند", "معبد، شمعدان هفت‌شاخه، شیرها", "صحنه‌های تورات در قاب‌های حاشیه", "گاه تاریخ با حروف عبری"],
+    "en": [
+     "Hebrew writing in cartouches",
+     "Moses with the tablets, Aaron with the breastplate",
+     "Temple, seven-branched lampstand, lions",
+     "Stories of the Bible in panels of the border",
+     "At times a date in Hebrew letters"
+    ]
+   },
+   "layout": ["pictorial", "directional"],
+   "motifs": ["inscription", "portrait", "temple", "lion", "cartouche", "tree"],
+   "borders": {"fa": "قاب‌هایی با داستان‌های تورات، یا شمعدان‌ها و گل‌ها", "en": "Panels with stories of the Bible, or lampstands and flowers"},
+   "colours": [
+    {"name": {"fa": "مسی", "en": "copper"}, "hex": "#C98A5A", "share": "ground"},
+    {"name": {"fa": "آلویی", "en": "plum"}, "hex": "#7E2444", "share": "main"},
+    {"name": {"fa": "کرم", "en": "ivory"}, "hex": "#EADDBC", "share": "main"},
+    {"name": {"fa": "سرمه‌ای", "en": "navy"}, "hex": "#26304E", "share": "main"},
+    {"name": {"fa": "آبی", "en": "blue"}, "hex": "#5F84A0", "share": "accent"},
+    {"name": {"fa": "طلایی", "en": "gold"}, "hex": "#C9A25E", "share": "accent"}
+   ],
+   "dyes": {
+    "fa": "گزارش جداگانه‌ای نیافتیم. رنگ‌ها از عکس یک قالی در نور نمایشگاه خوانده شده است.",
+    "en": "We found no separate report. The colours are read from a photograph of one carpet in exhibition light."
+   },
+   "structure": {
+    "knot": "asymmetric",
+    "density": null,
+    "warp": "cotton or silk",
+    "weft": "cotton or silk",
+    "pile": "wool or silk",
+    "notes": {
+     "fa": "گره از شیوهٔ معمول کاشان گرفته شده و برای این گروه جداگانه گزارش نشده است.",
+     "en": "The knot is the usual one of Kashan; it is not reported separately for this group."
+    }
+   },
+   "sizes": {"fa": "قالیچهٔ آویختنی تا قالی، نمونهٔ ۱۹۲۷ برابر ۲۴۰ در ۱۴۰", "en": "From hanging rugs to carpets; the one of 1927 is 240 by 140 cm"},
+   "similar": [
+    {"id": "inscribed", "how": {"fa": "قالی کتیبه‌دار بیشتر شعر فارسی یا آیهٔ قرآن دارد.", "en": "Inscribed carpets mostly carry Persian verse or Quran text."}},
+    {"id": "pictorial", "how": {"fa": "نام عمومی همهٔ قالی‌های تصویری است.", "en": "The general name for all carpets with pictures."}}
+   ],
+   "looks": [
+    {
+     "name": {"fa": "هارون و موسی در دو سوی معبد", "en": "Aaron and Moses with the Temple"},
+     "example": {
+      "title": "Ben Ephraim Kashan wall carpet, silk",
+      "date": "early 20th century",
+      "where": "Ben Ephraim Family Collection, Tel Aviv; shown at Yeshiva University Museum",
+      "url": "https://richardmcbee.com/writings/persian-jews-at-yeshiva-university-museum/"
+     }
+    },
+    {
+     "name": {"fa": "موسی با لوح‌ها بر کوه", "en": "Moses with the tablets on the mountain"},
+     "example": {
+      "title": "Kashan pictorial rug, Moses holding the Tablets of the Law, 240 × 140 cm",
+      "date": "5687 (1927)",
+      "where": "Sotheby's New York 2016, sale N09589, lot 175",
+      "url": "https://www.sothebys.com/en/auctions/ecatalogue/2016/important-judaica-n09589/lot.175.html"
+     }
+    }
+   ],
+   "sources": [
+    {"title": "Persian Jews at Yeshiva University Museum, Richard McBee", "url": "https://richardmcbee.com/writings/persian-jews-at-yeshiva-university-museum/"},
+    {"title": "Sotheby's, Important Judaica 2016, lot 175", "url": "https://www.sothebys.com/en/auctions/ecatalogue/2016/important-judaica-n09589/lot.175.html"},
+    {"title": "Weaving the Threads of Jewish History, Jewish Action", "url": "https://jewishaction.com/the-arts/weaving-threads-jewish-history/"},
+    {"title": "A Gift from the Shah to His Jewish Doctor, ESRA Magazine", "url": "https://magazine.esra.org.il/posts/entry/a-gift-from-the-shah-to-his-jewish-doctor.html"}
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "safi-khani",
+   "fa": "صفی‌خانی",
+   "en": "Safi-Khani",
+   "aliases": ["Safikhani", "Safi Khani", "صفی خانی", "رحیم‌لو", "Rahimlu", "یارحیمی"],
+   "kind": "tribal",
+   "part_of": "qashqai",
+   "region": "fars",
+   "place": {"fa": "قشلاق در حوالی فراشبند، ییلاق در سرحد فارس", "en": "Winter lands near Farashband, summer lands in the northern uplands of Fars", "lat": 28.86, "lon": 52.09},
+   "weavers": {"fa": "زنان طایفهٔ صفی‌خانی و رحیم‌لو که بعدها تیره‌ای از آن شد", "en": "Women of the Safi-Khani tribe and of the Rahimlu, who later became a clan of it"},
+   "period": {
+    "from": 1870,
+    "to": 1970,
+    "fa": "نمونه‌های شناخته‌شده بیشتر از پایان سدهٔ نوزدهم و نیمهٔ نخست سدهٔ بیستم",
+    "en": "Known pieces mostly from the late nineteenth and the first half of the twentieth century"
+   },
+   "short": {
+    "fa": "طایفه‌ای قشقایی که بافندگانش هر دو شیوه را می‌شناختند: قالیچهٔ آزاد اشکالی و زمینهٔ منظم پر از گل‌های شاخه‌دار.",
+    "en": "A Qashqai tribe whose weavers knew both manners: free eshkali rugs and ordered fields of branching lilies."
+   },
+   "about": {
+    "fa": "گمان می‌رود صفی‌خانی‌ها از لرستان آمده باشند. سیروس پرهام آنان را از معدود طایفه‌های بافندهٔ قشقایی می‌شمارد و کارشان را هم‌زمان در دو مکتب می‌گذارد. در کنار شش‌بلوکی و رحیم‌لو به شیوهٔ اشکالی می‌بافتند که در آن هر نقش ریز با دیگری فرق دارد؛ و مانند کشکولی و ایگدر طرح‌های منظم و قرینه هم داشتند. در آغاز سدهٔ گذشته پاره‌ای از بافندگان صفی‌خانی و کشکولی نقشی به نام «گل شاه‌عباسی» را برگزیدند که تا حدود پنجاه سال پیش گهگاه بافته می‌شد. قالیچه‌ای که به نام آنان چاپ شده زمینه‌ای تیره و شش‌گوش دارد پر از گل بر ساقه‌های شاخه‌شاخه، لوزی کوچک و عاجی در میانه و لچک‌های سرخ. رحیم‌لو که زمانی طایفه‌ای جدا بود اکنون تیره‌ای از صفی‌خانی است؛ قالیچه‌ای که از آن نشان داده‌اند سه لوزی پیوسته با نشان قشقایی دارد، میان شاخه‌های پرمانند. این طایفه هویت جداگانهٔ خود را از دست داده و بافته‌های تازه‌اش از کار همسایگان بازشناختنی نیست؛ پس برچسب فروشنده را باید با احتیاط پذیرفت.",
+    "en": "The Safi-Khani are thought to have come from Lorestan. Cyrus Parham counts them among the few weaving tribes of the Qashqai, and places their work in two schools at once. With the Shesh Boluki and the Rahimlu they wove in the eshkali manner, where each small figure differs from the next; with the Kashkuli and the Igdir they also followed ordered, symmetrical designs. Early in the last century some of their weavers, and some of the Kashkuli, took up a design called the Shah Abbasi flower, which was made now and then until about fifty years ago. The rug published under their name has a dark hexagonal field full of lilies on branching stems, one small ivory lozenge in the middle, and red corners. The Rahimlu, once a tribe of their own, have become a clan of the Safi-Khani; the rug shown for them has three joined diamonds with the Qashqai device among feathered boughs. The tribe has since lost its separate identity, and recent work can no longer be told from that of its neighbours, so a dealer's label deserves some caution."
+   },
+   "recognise": {
+    "fa": [
+     "زمینهٔ تیره و شش‌گوش پر از گل‌های پنجه‌ای بر ساقهٔ شکسته",
+     "لوزی کوچک و عاجی با دل شش‌گوش",
+     "لچک‌های سرخ با گل‌های روشن",
+     "حاشیهٔ تیره با حلقه‌های برگ و گل‌های سرخ یک‌درمیان",
+     "سه لوزی نشان‌دار میان شاخه‌های پرمانند در کار رحیم‌لو"
+    ],
+    "en": [
+     "A dark hexagonal field full of leaf-like lilies on broken stems",
+     "A small ivory lozenge with a six-cornered heart",
+     "Red corners with pale flowers",
+     "A dark border with rings of leaves and red blossoms by turns",
+     "Three diamonds with the device among feathered boughs in Rahimlu work"
+    ]
+   },
+   "layout": ["medallion-corners", "multi-medallion", "allover"],
+   "motifs": ["shah-abbasi", "qashqai-emblem", "diamond", "rosette", "tree"],
+   "borders": {
+    "fa": "تیره، با حلقه‌های برگ میان دو کمانک و گل‌های سرخ یک‌درمیان، در میان نوارهای موج‌دار سرخ؛ در قالیچهٔ رحیم‌لو عاجی با برگ‌های جفت.",
+    "en": "Dark, with rings of leaves in brackets and red blossoms by turns, between red wavy stripes; ivory with paired leaves in the Rahimlu rug."
+   },
+   "colours": [
+    {"name": {"fa": "سرمه‌ای سیاه", "en": "blue-black"}, "hex": "#1E1628", "share": "ground"},
+    {"name": {"fa": "روناسی", "en": "madder red"}, "hex": "#C0282C", "share": "main"},
+    {"name": {"fa": "عاجی", "en": "ivory"}, "hex": "#F0E4C2", "share": "accent"},
+    {"name": {"fa": "زرد طلایی", "en": "golden yellow"}, "hex": "#D99A48", "share": "accent"}
+   ],
+   "dyes": {"fa": "جداگانه ثبت نشده است.", "en": "No separate record."},
+   "structure": {
+    "knot": null,
+    "density": null,
+    "warp": "wool",
+    "weft": "wool",
+    "pile": "wool",
+    "notes": {"fa": "منابع خوانده‌شده نوع گره را نگفته‌اند.", "en": "The sources read do not give the knot."}
+   },
+   "sizes": {"fa": "قالیچه؛ اندازهٔ نمونه‌های چاپ‌شده گفته نشده است.", "en": "Rugs; the published pieces give no measure."},
+   "similar": [
+    {"id": "kashkuli", "how": {"fa": "کار کشکولی ظریف‌تر و منظم‌تر است.", "en": "Kashkuli work is finer and more regular."}},
+    {"id": "shesh-boluki", "how": {"fa": "قالیچهٔ شش‌بلوکی به شیوهٔ آزاد اشکالی وفادار می‌ماند.", "en": "Shesh Boluki rugs keep to the free eshkali manner."}}
+   ],
+   "looks": [
+    {
+     "name": {"fa": "گل‌های شاخه‌دار گرد لوزی کوچک", "en": "Lilies round a small lozenge"},
+     "example": {
+      "title": "Safi-Khani rug",
+      "date": null,
+      "where": "Golcheh Farsh, after Cyrus Parham",
+      "url": "https://golchehcarpet.com/%D8%A8%D8%A7-%D8%A8%D9%87%D8%AA%D8%B1%DB%8C%D9%86-%D9%82%D8%A7%D9%84%DB%8C%D8%A8%D8%A7%D9%81%D8%A7%D9%86-%D8%A7%DB%8C%D9%84-%D9%82%D8%B4%D9%82%D8%A7%DB%8C%DB%8C-%D8%A2%D8%B4%D9%86%D8%A7-%D8%B4%D9%88/"
+     }
+    },
+    {
+     "name": {"fa": "رحیم‌لو با سه لوزی", "en": "Rahimlu, three diamonds"},
+     "example": {
+      "title": "Rahimlu rug",
+      "date": null,
+      "where": "Golcheh Farsh, after Cyrus Parham",
+      "url": "https://golchehcarpet.com/%D8%A8%D8%A7-%D8%A8%D9%87%D8%AA%D8%B1%DB%8C%D9%86-%D9%82%D8%A7%D9%84%DB%8C%D8%A8%D8%A7%D9%81%D8%A7%D9%86-%D8%A7%DB%8C%D9%84-%D9%82%D8%B4%D9%82%D8%A7%DB%8C%DB%8C-%D8%A2%D8%B4%D9%86%D8%A7-%D8%B4%D9%88/"
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "بهترین قالی‌بافان ایل قشقایی (برگرفته از پرهام)، گلچه فرش",
+     "url": "https://golchehcarpet.com/%D8%A8%D8%A7-%D8%A8%D9%87%D8%AA%D8%B1%DB%8C%D9%86-%D9%82%D8%A7%D9%84%DB%8C%D8%A8%D8%A7%D9%81%D8%A7%D9%86-%D8%A7%DB%8C%D9%84-%D9%82%D8%B4%D9%82%D8%A7%DB%8C%DB%8C-%D8%A2%D8%B4%D9%86%D8%A7-%D8%B4%D9%88/"
+    },
+    {
+     "title": "بررسی نقش‌های قالی قشقایی (برگرفته از پرهام)، گلچه فرش",
+     "url": "https://golchehcarpet.com/%D8%A8%D8%B1%D8%B1%D8%B3%DB%8C-%D9%86%D9%82%D8%B4-%D9%87%D8%A7%DB%8C-%D9%82%D8%A7%D9%84%DB%8C-%D9%82%D8%B4%D9%82%D8%A7%DB%8C%DB%8C/"
+    },
+    {
+     "title": "قالی قشقایی؛ نگین دستبافته‌های فارس",
+     "url": "https://irancarpet.ir/%D9%82%D8%A7%D9%84%DB%8C-%D9%82%D8%B4%D9%82%D8%A7%DB%8C%DB%8C%D8%9B-%D9%86%DA%AF%DB%8C%D9%86-%D8%AF%D8%B3%D8%AA%D8%A8%D8%A7%D9%81%D8%AA%D9%87%E2%80%8C%D9%87%D8%A7%DB%8C-%D9%81%D8%A7%D8%B1%D8%B3/"
+    },
+    {"title": "Qashqai rug, Percarin (names the weaving clans)", "url": "https://percarin.com/persian-carpet-styles/traditional/qashqai-rug"}
+   ],
+   "confidence": "low"
   }
  ]
 }

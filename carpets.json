@@ -24449,6 +24449,2893 @@
    ]
   },
   {
+   "id": "isfahan-haghighi",
+   "name": {"en": "Haghighi of Isfahan", "fa": "حقیقی اصفهان"},
+   "school": "iran-1",
+   "type_id": "isfahan-haghighi",
+   "place": {"en": "Isfahan", "fa": "اصفهان"},
+   "type": {"en": "city", "fa": "شهری"},
+   "structure": {"en": "medallion and corners", "fa": "لچک‌ترنج"},
+   "motifs": [
+    {"en": "Toranj, medallion", "fa": "ترنج"},
+    {"en": "Eslimi, arabesque", "fa": "اسلیمی"},
+    {"en": "Palmette", "fa": "گل نیم‌رخ (پالمت)"},
+    {"en": "Khesht, panel", "fa": "خشت"},
+    {"en": "Lozenge", "fa": "لوزی"},
+    {"en": "Bird", "fa": "مرغ و پرنده"},
+    {"en": "Rose", "fa": "گل سرخ"},
+    {"en": "Vine", "fa": "تاک پیچان"},
+    {"en": "Writing", "fa": "نوشته"}
+   ],
+   "period": {"en": "Woven from the early 20th century until today; both models are recent", "fa": "بافته‌شده از آغاز سدهٔ بیستم تا امروز؛ هر دو الگو از کارهای تازه‌اند"},
+   "about": {
+    "en": "The Haghighi family of Isfahan is known for two inventions that show here: a field laid out in square tiles, as on the floor of a basin, over which medallion and arabesques run on undisturbed, and a lattice of rope with a flowering branch and a bird in every lozenge.",
+    "fa": "خاندان حقیقی در اصفهان به دو نوآوری شناخته می‌شود که هر دو اینجا دیده می‌شود: زمینه‌ای از خشت‌های چهارگوش کاشی، مانند کف حوض، که ترنج و اسلیمی بی‌اعتنا به درزها از روی آن می‌گذرد؛ و شبکه‌ای از طناب که در هر لوزی آن شاخه‌ای گل و پرنده‌ای نشسته است."
+   },
+   "sources": [
+    "https://carpet-collector.com/product/the-iconic-tile-design-by-mohammad-haghighi/",
+    "https://carpet-collector.com/product/geometric-gol-bolbol-by-nasrollah-haghighi/",
+    "https://carpet-collector.com/list-of-isfahan-weavers/",
+    "https://ahmadcarpets.com/isfahan/"
+   ],
+   "confidence": "medium",
+   "variants": [
+    {
+     "n": 1,
+     "tone": {"en": "grey", "fa": "خاکستری"},
+     "differs": {
+      "en": "Grey tiles in two shades with a round petalled medallion, navy corners behind a lobed edge, a navy arabesque border between two rows of yellow tiles, and a grey end strip with the maker's name. The carpet lies on its side.",
+      "fa": "کاشی‌های خاکستری در دو سایه با ترنج گرد گلبرگی، لچک‌های سرمه‌ای پشت لبهٔ کنگره‌دار، حاشیهٔ اسلیمی سرمه‌ای میان دو ردیف کاشی زرد، و نوار خاکستری با نام بافنده. قالی به پهلو خوابیده است."
+     },
+     "after": {
+      "en": "Drawn after the carpet on this page",
+      "fa": "کشیده‌شده از روی قالیِ این صفحه",
+      "url": "https://carpet-collector.com/product/the-iconic-tile-design-by-mohammad-haghighi/"
+     },
+     "pile": "#2B2A55",
+     "palette": [
+      {"role": "outline", "hex": "#150E22"},
+      {"role": "field", "hex": "#CCC7CF"},
+      {"role": "second ground", "hex": "#1D1F56"},
+      {"role": "first motif colour", "hex": "#D9A441"},
+      {"role": "second motif colour", "hex": "#A83A26"},
+      {"role": "third motif colour", "hex": "#6E7FA8"},
+      {"role": "stems and leaves", "hex": "#54633A"},
+      {"role": "second leaf", "hex": "#7E5A2A"},
+      {"role": "highlights", "hex": "#F5EFDF"}
+     ],
+     "image": "images/isfahan-haghighi/isfahan-haghighi-1.webp",
+     "small": "images/small/isfahan-haghighi-1.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 1498044
+    },
+    {
+     "n": 2,
+     "tone": {"en": "ivory", "fa": "کرم"},
+     "differs": {
+      "en": "Ivory lozenges in a rope lattice, each with roses and a bird, and a green border of grapevine and birds. The real one stands upright; here the field is laid out broad.",
+      "fa": "لوزی‌های کرم در شبکهٔ طنابی، در هر یک گل سرخ و پرنده‌ای، با حاشیهٔ سبز تاک و پرنده. نمونهٔ واقعی ایستاده است و اینجا زمینه پهن چیده شده."
+     },
+     "after": {
+      "en": "Drawn after the carpet on this page",
+      "fa": "کشیده‌شده از روی قالیِ این صفحه",
+      "url": "https://carpet-collector.com/product/geometric-gol-bolbol-by-nasrollah-haghighi/"
+     },
+     "pile": "#4C5A44",
+     "palette": [
+      {"role": "outline", "hex": "#1E1013"},
+      {"role": "field", "hex": "#EBDDB4"},
+      {"role": "second ground", "hex": "#4E5F4A"},
+      {"role": "first motif colour", "hex": "#E8C38A"},
+      {"role": "second motif colour", "hex": "#9E2F3C"},
+      {"role": "third motif colour", "hex": "#3F6FA6"},
+      {"role": "stems and leaves", "hex": "#2F5E46"},
+      {"role": "second leaf", "hex": "#5F7E4A"},
+      {"role": "highlights", "hex": "#FBF1D8"}
+     ],
+     "image": "images/isfahan-haghighi/isfahan-haghighi-2.webp",
+     "small": "images/small/isfahan-haghighi-2.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 1569062
+    }
+   ]
+  },
+  {
+   "id": "isfahan-ahmad",
+   "name": {"en": "Isfahan Ahmad", "fa": "احمد اصفهان"},
+   "school": "iran-1",
+   "type_id": "isfahan-ahmad",
+   "place": {"en": "Isfahan", "fa": "اصفهان"},
+   "type": {"en": "city", "fa": "شهری"},
+   "structure": {"en": "directional", "fa": "یک‌سویه"},
+   "motifs": [
+    {"en": "Mihrab, niche", "fa": "محراب"},
+    {"en": "Vase", "fa": "گلدان"},
+    {"en": "Toranj, medallion", "fa": "ترنج"},
+    {"en": "Eslimi, arabesque", "fa": "اسلیمی"},
+    {"en": "Human figure", "fa": "پیکرهٔ آدمی"},
+    {"en": "Cartouche", "fa": "قاب ترنجی"},
+    {"en": "Writing", "fa": "نوشته"}
+   ],
+   "period": {"en": "Late 19th to early 20th century", "fa": "پایان سدهٔ نوزدهم تا آغاز سدهٔ بیستم"},
+   "about": {
+    "en": "Two sides of the workshop of Agha Ahmad: the dark niche garden, crowded with small flowers, where medallions float above a blue vase; and the portrait rug, in which Shah Abbas sits among four other Safavid kings on a ground of orange arabesque, and heroes and queens look out of the border between verses. The verses here are from the first chapter of Sa'di's Golestan; which lines the real border carries could not be read in full.",
+    "fa": "دو روی کارگاه آقا احمد: یکی باغ تاریک محرابی، انباشته از گل‌های ریز، که در آن ترنج‌ها بالای گلدانی آبی شناورند؛ و دیگری قالیچهٔ چهره‌دار، که شاه عباس را میان چهار شاه دیگر صفوی بر زمینهٔ اسلیمی نارنجی نشان می‌دهد و پهلوانان و شهبانوان از میان بیت‌های حاشیه بیرون می‌نگرند. بیت‌های اینجا از باب یکم گلستان سعدی است؛ همهٔ بیت‌های حاشیهٔ واقعی خوانده نشد."
+   },
+   "sources": [
+    "https://carpet-collector.com/product/isfahan-ahmad-type-at-its-best/",
+    "https://commons.wikimedia.org/wiki/File:A_pictorial_Isfahan_rug,_signed_Ahmad_Esfahani,_central_Persia,_circa_1900.jpg",
+    "https://ahmadcarpets.com/isfahan/",
+    "https://ganjoor.net/saadi/golestan/gbab1/sh2"
+   ],
+   "confidence": "medium",
+   "variants": [
+    {
+     "n": 1,
+     "tone": {"en": "navy", "fa": "سرمه‌ای"},
+     "differs": {
+      "en": "A black-navy niche with a blue vase and three wine medallions, cusps in blue, cream and olive, and a border of white scrolls and wine cartouches. The niche points to the right.",
+      "fa": "محراب سرمه‌ای سیاه با گلدان آبی و سه ترنج شرابی، دالبرهای آبی و کرم و زیتونی، و حاشیه‌ای از پیچک سفید و قاب شرابی. سر محراب رو به راست است."
+     },
+     "after": {"en": "Drawn after the carpet on this page", "fa": "کشیده‌شده از روی قالیِ این صفحه", "url": "https://carpet-collector.com/product/isfahan-ahmad-type-at-its-best/"},
+     "pile": "#1C1A38",
+     "palette": [
+      {"role": "outline", "hex": "#0B0912"},
+      {"role": "field", "hex": "#17162F"},
+      {"role": "second ground", "hex": "#3A6A94"},
+      {"role": "first motif colour", "hex": "#EBC9A4"},
+      {"role": "second motif colour", "hex": "#9A2C48"},
+      {"role": "third motif colour", "hex": "#4F82AC"},
+      {"role": "stems and leaves", "hex": "#8E8A4E"},
+      {"role": "second leaf", "hex": "#C86A48"},
+      {"role": "highlights", "hex": "#F0E2BE"}
+     ],
+     "image": "images/isfahan-ahmad/isfahan-ahmad-1.webp",
+     "small": "images/small/isfahan-ahmad-1.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 1636576
+    },
+    {
+     "n": 2,
+     "tone": {"en": "wine", "fa": "شرابی"},
+     "differs": {
+      "en": "Shah Abbas with checked turban and great moustache in a ring of verses, Shah Ismail, Tahmasp, Soleyman and Soltan Hossein in four smaller rounds, and small busts in the border.",
+      "fa": "شاه عباس با دستار خانه‌خانه و سبیل بلند در حلقه‌ای از شعر، شاه اسماعیل، طهماسب، سلیمان و سلطان حسین در چهار قاب کوچک‌تر، و نیم‌تنه‌های کوچک در حاشیه."
+     },
+     "after": {
+      "en": "Drawn after the carpet on this page",
+      "fa": "کشیده‌شده از روی قالیِ این صفحه",
+      "url": "https://commons.wikimedia.org/wiki/File:A_pictorial_Isfahan_rug,_signed_Ahmad_Esfahani,_central_Persia,_circa_1900.jpg"
+     },
+     "pile": "#6A1826",
+     "palette": [
+      {"role": "outline", "hex": "#170B0C"},
+      {"role": "field", "hex": "#6A1826"},
+      {"role": "second ground", "hex": "#4A1A1A"},
+      {"role": "first motif colour", "hex": "#E8D3A2"},
+      {"role": "second motif colour", "hex": "#C46A3A"},
+      {"role": "third motif colour", "hex": "#7E7A3A"},
+      {"role": "stems and leaves", "hex": "#C46A3A"},
+      {"role": "second leaf", "hex": "#8A8A4A"},
+      {"role": "highlights", "hex": "#F0E2BE"}
+     ],
+     "image": "images/isfahan-ahmad/isfahan-ahmad-2.webp",
+     "small": "images/small/isfahan-ahmad-2.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 1444436
+    }
+   ]
+  },
+  {
+   "id": "isfahan-davari",
+   "name": {"en": "Davari of Isfahan", "fa": "داوری اصفهان"},
+   "school": "iran-1",
+   "type_id": "isfahan-davari",
+   "place": {"en": "Isfahan", "fa": "اصفهان"},
+   "type": {"en": "city", "fa": "شهری"},
+   "structure": {"en": "medallion and corners", "fa": "لچک‌ترنج"},
+   "motifs": [
+    {"en": "Eslimi, arabesque", "fa": "اسلیمی"},
+    {"en": "Vase", "fa": "گلدان"},
+    {"en": "Rose", "fa": "گل سرخ"},
+    {"en": "Toranj, medallion", "fa": "ترنج"},
+    {"en": "Bird", "fa": "مرغ و پرنده"},
+    {"en": "Great leaf", "fa": "برگ درشت"},
+    {"en": "Writing", "fa": "نوشته"}
+   ],
+   "period": {"en": "Late 20th century until today", "fa": "پایان سدهٔ بیستم تا امروز"},
+   "about": {
+    "en": "Two rugs of the Davari workshop. In the one the medallion has come apart into dark arabesques that climb out of a blue vase over peach pink, past roundels of roses, cranes and small birds. In the other a petrol medallion lies on ice white, and roses in light blue frames stand in the border as round a mirror.",
+    "fa": "دو قالیچه از کارگاه داوری. در یکی ترنج از هم باز شده و به اسلیمی‌های تیره‌ای بدل شده که از گلدانی آبی بر زمینهٔ هلویی بالا می‌روند و از کنار قاب‌های گل سرخ، درناها و پرندگان کوچک می‌گذرند. در دیگری ترنجی نفتی بر سفید یخی نشسته و گل‌های سرخ در قاب‌های آبی روشن، مانند قاب آینه، در حاشیه ایستاده‌اند."
+   },
+   "sources": [
+    "https://carpet-collector.com/product/davari-turqouise-dream-copy/",
+    "https://www.bukowskis.com/en/auctions/657/299-a-fine-signed-davari-isfahan-rug-c-233-x-148-cm",
+    "https://carpet-collector.com/list-of-isfahan-weavers/"
+   ],
+   "confidence": "low",
+   "variants": [
+    {
+     "n": 1,
+     "tone": {"en": "peach", "fa": "هلویی"},
+     "differs": {
+      "en": "Vase and navy arabesques on peach, six roundels of roses, birds, and a navy border of feather leaves. The top points to the right.",
+      "fa": "گلدان و اسلیمی سرمه‌ای بر هلویی، شش قاب گرد گل سرخ، پرندگان، و حاشیهٔ سرمه‌ای با برگ‌های پرمانند. بالای نقش رو به راست است."
+     },
+     "after": {"en": "Drawn after the carpet on this page", "fa": "کشیده‌شده از روی قالیِ این صفحه", "url": "https://carpet-collector.com/product/davari-turqouise-dream-copy/"},
+     "pile": "#8E4A3E",
+     "palette": [
+      {"role": "outline", "hex": "#12121F"},
+      {"role": "field", "hex": "#DC9A80"},
+      {"role": "second ground", "hex": "#1B2148"},
+      {"role": "first motif colour", "hex": "#F0E2CC"},
+      {"role": "second motif colour", "hex": "#A03848"},
+      {"role": "third motif colour", "hex": "#7FA9CB"},
+      {"role": "stems and leaves", "hex": "#5E6E5A"},
+      {"role": "second leaf", "hex": "#8A7A5E"},
+      {"role": "highlights", "hex": "#FBF3E2"}
+     ],
+     "image": "images/isfahan-davari/isfahan-davari-1.webp",
+     "small": "images/small/isfahan-davari-1.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 1595524
+    },
+    {
+     "n": 2,
+     "tone": {"en": "sky blue", "fa": "آبی آسمانی"},
+     "differs": {
+      "en": "A round petrol medallion with a peach heart on ice white, corners parted off by a festoon of leaves and roses, bouquets leaning in from the border. Its photograph could not be opened; it follows the written description.",
+      "fa": "ترنج گرد نفتی با دل هلویی بر سفید یخی، لچک‌هایی که رشته‌ای از برگ و گل سرخ جدایشان می‌کند، و دسته‌گل‌هایی که از حاشیه سر می‌کشند. عکس نمونه باز نشد و این نقش از روی شرح آن است."
+     },
+     "after": {
+      "en": "Drawn after the carpet on this page",
+      "fa": "کشیده‌شده از روی قالیِ این صفحه",
+      "url": "https://www.bukowskis.com/en/auctions/657/299-a-fine-signed-davari-isfahan-rug-c-233-x-148-cm"
+     },
+     "pile": "#3A5F7E",
+     "palette": [
+      {"role": "outline", "hex": "#141A2A"},
+      {"role": "field", "hex": "#DDE6E6"},
+      {"role": "second ground", "hex": "#22507D"},
+      {"role": "first motif colour", "hex": "#F1E8D8"},
+      {"role": "second motif colour", "hex": "#C9707A"},
+      {"role": "third motif colour", "hex": "#7FA9CB"},
+      {"role": "stems and leaves", "hex": "#6A8A6A"},
+      {"role": "second leaf", "hex": "#A87B5D"},
+      {"role": "highlights", "hex": "#FCF7EC"}
+     ],
+     "image": "images/isfahan-davari/isfahan-davari-2.webp",
+     "small": "images/small/isfahan-davari-2.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 1686552
+    }
+   ]
+  },
+  {
+   "id": "nain-habibian",
+   "name": {"en": "Habibian of Nain", "fa": "حبیبیان نایین"},
+   "school": "iran-1",
+   "type_id": "nain-habibian",
+   "place": {"en": "Nain", "fa": "نایین"},
+   "type": {"en": "city", "fa": "شهری"},
+   "structure": {"en": "medallion and corners", "fa": "لچک‌ترنج"},
+   "motifs": [
+    {"en": "Khesht, panel", "fa": "خشت"},
+    {"en": "Lozenge", "fa": "لوزی"},
+    {"en": "Dragon and mythical beasts", "fa": "اژدها و جانوران افسانه‌ای"},
+    {"en": "Dome", "fa": "گنبد"},
+    {"en": "Eslimi, arabesque", "fa": "اسلیمی"},
+    {"en": "Palmette", "fa": "گل نیم‌رخ (پالمت)"},
+    {"en": "Writing", "fa": "نوشته"}
+   ],
+   "period": {"en": "Middle to second half of the 20th century", "fa": "میانه تا نیمهٔ دوم سدهٔ بیستم"},
+   "about": {
+    "en": "Two sides of the Habibian workshop in Nain: the rare field of lozenge tiles, each filled with its own net of tiny flowers, with the small dragons in medallion and corners that collectors take for the family's mark; and the great dome in blues, beige and ivory.",
+    "fa": "دو روی کارگاه حبیبیان در نایین: یکی زمینهٔ کمیاب خشت‌های لوزی که هر کدام توری از گل‌های ریز دارد، با اژدرهای کوچکی در ترنج و لچک که گردآورندگان آن را نشان این خاندان می‌دانند؛ و دیگری گنبد بزرگ در آبی، بژ و کرم."
+   },
+   "sources": [
+    "https://carpet-collector.com/product/habibians-dragon-mosaic/",
+    "https://carpet-collector.com/product/gombad-habibian/",
+    "https://carpet-collector.com/the-habibian-family/",
+    "https://www.jozan.net/oriental-rugs-textiles/persian-rugs/nain-rugs/habibian/"
+   ],
+   "confidence": "medium",
+   "variants": [
+    {
+     "n": 1,
+     "tone": {"en": "stone grey", "fa": "خاکستری سنگی"},
+     "differs": {
+      "en": "Lozenge tiles in grey, blue and green, an oval ringed by dragons, lions and deer, dragons along the edge of the corners, a pale border.",
+      "fa": "خشت‌های لوزی خاکستری، آبی و سبز، ترنجی بیضی با حلقهٔ اژدر و شیر و آهو، اژدرهایی بر لبهٔ لچک‌ها، و حاشیهٔ روشن."
+     },
+     "after": {"en": "Drawn after the carpet on this page", "fa": "کشیده‌شده از روی قالیِ این صفحه", "url": "https://carpet-collector.com/product/habibians-dragon-mosaic/"},
+     "pile": "#6E7F92",
+     "palette": [
+      {"role": "outline", "hex": "#23262F"},
+      {"role": "field", "hex": "#E6DDC2"},
+      {"role": "second ground", "hex": "#CDB9A2"},
+      {"role": "first motif colour", "hex": "#F4EFE0"},
+      {"role": "second motif colour", "hex": "#4F7FA8"},
+      {"role": "third motif colour", "hex": "#6A2A36"},
+      {"role": "stems and leaves", "hex": "#6E7A62"},
+      {"role": "second leaf", "hex": "#8A7A62"},
+      {"role": "highlights", "hex": "#FBF8EC"}
+     ],
+     "image": "images/nain-habibian/nain-habibian-1.webp",
+     "small": "images/small/nain-habibian-1.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 1792280
+    },
+    {
+     "n": 2,
+     "tone": {"en": "ivory", "fa": "کرم"},
+     "differs": {
+      "en": "A dome of overlapping cells in blues and beige, four floating cartouches in the corners, a beige border between stripes of joined lozenges.",
+      "fa": "گنبدی از خانه‌های بر هم نشستهٔ آبی و بژ، چهار قاب شناور در گوشه‌ها، و حاشیهٔ بژ میان نوارهای لوزی به‌هم‌پیوسته."
+     },
+     "after": {"en": "Drawn after the carpet on this page", "fa": "کشیده‌شده از روی قالیِ این صفحه", "url": "https://carpet-collector.com/product/gombad-habibian/"},
+     "pile": "#5A6488",
+     "palette": [
+      {"role": "outline", "hex": "#171B33"},
+      {"role": "field", "hex": "#EBE1B6"},
+      {"role": "second ground", "hex": "#C4AC94"},
+      {"role": "first motif colour", "hex": "#F2EAD2"},
+      {"role": "second motif colour", "hex": "#2C3C78"},
+      {"role": "third motif colour", "hex": "#7A3A40"},
+      {"role": "stems and leaves", "hex": "#5C6884"},
+      {"role": "second leaf", "hex": "#8A7466"},
+      {"role": "highlights", "hex": "#FBF6E2"}
+     ],
+     "image": "images/nain-habibian/nain-habibian-2.webp",
+     "small": "images/small/nain-habibian-2.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 1782674
+    }
+   ]
+  },
+  {
+   "id": "kashan-dabir",
+   "name": {"en": "Dabir Kashan", "fa": "دبیر کاشان"},
+   "school": "iran-1",
+   "type_id": "kashan-dabir",
+   "place": {"en": "Kashan", "fa": "کاشان"},
+   "type": {"en": "city", "fa": "شهری"},
+   "structure": {"en": "medallion and corners", "fa": "لچک‌ترنج"},
+   "motifs": [
+    {"en": "flowering branch", "fa": "شاخه‌گل"},
+    {"en": "Bird", "fa": "مرغ و پرنده"},
+    {"en": "Toranj, medallion", "fa": "ترنج"},
+    {"en": "Lachak, corner piece", "fa": "لچک"},
+    {"en": "Eslimi, arabesque", "fa": "اسلیمی"},
+    {"en": "Vase", "fa": "گلدان"},
+    {"en": "flowering bush", "fa": "بوتهٔ گل"},
+    {"en": "Palmette", "fa": "گل نیم‌رخ (پالمت)"}
+   ],
+   "period": {"en": "About 1910 to the middle of the 20th century", "fa": "حدود ۱۹۱۰ تا میانهٔ سدهٔ بیستم"},
+   "about": {
+    "en": "Two carpets given to the workshop of Dabir ol-Sanaye in Kashan. The one has a straw-yellow field thick with fine growth, dark boughs with birds over it, and a border of shrubs and little trees on light blue. The other has no medallion: broad wine arabesques edged with gold swing over navy, between them vases and pale green leaves. The real one is almost square; here it is laid out broad.",
+    "fa": "دو قالی منسوب به کارگاه دبیرالصنایع در کاشان. یکی زمینهٔ زرد کاهی دارد، انباشته از رویش ریز، با شاخه‌های تیره و پرندگان بر آن و حاشیه‌ای از بوته و درختچه بر آبی روشن. دیگری ترنج ندارد: اسلیمی‌های پهن شرابی با لبهٔ طلایی بر سرمه‌ای می‌چرخند و میانشان گلدان و برگ سبز روشن نشسته است. نمونهٔ واقعی نزدیک به مربع است و اینجا پهن چیده شده."
+   },
+   "sources": [
+    "https://www.jozan.net/oriental-rugs-textiles/persian-rugs/kashan-rugs/dabir-kashan/",
+    "https://www.incc.ir/news/IDincc/5705/معرفی_طراحان_بنام_فرش_دستباف_کاشان",
+    "https://fa.wikipedia.org/wiki/قالی_کاشان"
+   ],
+   "confidence": "medium",
+   "variants": [
+    {
+     "n": 1,
+     "tone": {"en": "yellow", "fa": "زرد کاهی"},
+     "differs": {
+      "en": "Yellow field with boughs and birds, a navy and crimson medallion, crimson bands round the corners, a light blue garden border.",
+      "fa": "زمینهٔ زرد با شاخه و پرنده، ترنج سرمه‌ای و لاکی، نوار لاکی گرد لچک‌ها، و حاشیهٔ باغچه‌ای آبی روشن."
+     },
+     "after": {
+      "en": "Drawn after the carpet on this page",
+      "fa": "کشیده‌شده از روی قالیِ این صفحه",
+      "url": "https://www.jozan.net/oriental-rugs-textiles/persian-rugs/kashan-rugs/dabir-kashan/"
+     },
+     "pile": "#8E6A2A",
+     "palette": [
+      {"role": "outline", "hex": "#1E1712"},
+      {"role": "field", "hex": "#DCC47C"},
+      {"role": "second ground", "hex": "#8E2B2E"},
+      {"role": "first motif colour", "hex": "#EAD9A8"},
+      {"role": "second motif colour", "hex": "#A83238"},
+      {"role": "third motif colour", "hex": "#4F78A0"},
+      {"role": "stems and leaves", "hex": "#5E6E44"},
+      {"role": "second leaf", "hex": "#7F8F78"},
+      {"role": "highlights", "hex": "#F5EACB"}
+     ],
+     "image": "images/kashan-dabir/kashan-dabir-1.webp",
+     "small": "images/small/kashan-dabir-1.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 1822124
+    },
+    {
+     "n": 2,
+     "tone": {"en": "navy", "fa": "سرمه‌ای"},
+     "differs": {
+      "en": "Great wine arabesques without a medallion on navy, a navy border of rosettes held by curved leaves.",
+      "fa": "اسلیمی‌های بزرگ شرابی بی‌ترنج بر سرمه‌ای، با حاشیهٔ سرمه‌ای گل‌های گرد در آغوش برگ‌های خمیده."
+     },
+     "after": {
+      "en": "Drawn after the carpet on this page",
+      "fa": "کشیده‌شده از روی قالیِ این صفحه",
+      "url": "https://www.jozan.net/oriental-rugs-textiles/persian-rugs/kashan-rugs/dabir-kashan/"
+     },
+     "pile": "#1D1D30",
+     "palette": [
+      {"role": "outline", "hex": "#0D0B14"},
+      {"role": "field", "hex": "#1B1C36"},
+      {"role": "second ground", "hex": "#6E1E30"},
+      {"role": "first motif colour", "hex": "#E8C9A0"},
+      {"role": "second motif colour", "hex": "#B8412E"},
+      {"role": "third motif colour", "hex": "#CB6B39"},
+      {"role": "stems and leaves", "hex": "#7F8F78"},
+      {"role": "second leaf", "hex": "#4F7F78"},
+      {"role": "highlights", "hex": "#F3E4C2"}
+     ],
+     "image": "images/kashan-dabir/kashan-dabir-2.webp",
+     "small": "images/small/kashan-dabir-2.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 1795612
+    }
+   ]
+  },
+  {
+   "id": "kashan-manchester",
+   "name": {"en": "Manchester Kashan", "fa": "کاشان منچستر"},
+   "school": "iran-1",
+   "type_id": "kashan-manchester",
+   "place": {"en": "Kashan", "fa": "کاشان"},
+   "type": {"en": "city", "fa": "شهری"},
+   "structure": {"en": "medallion", "fa": "ترنج‌دار"},
+   "motifs": [
+    {"en": "Flower spray", "fa": "دسته‌گل و بوته"},
+    {"en": "Toranj, medallion", "fa": "ترنج"},
+    {"en": "Palmette", "fa": "گل نیم‌رخ (پالمت)"},
+    {"en": "Vase", "fa": "گلدان"},
+    {"en": "Rosette", "fa": "گل چندپر"}
+   ],
+   "period": {"en": "About 1900 to 1930", "fa": "حدود ۱۹۰۰ تا ۱۹۳۰"},
+   "about": {
+    "en": "Kashans of soft merino yarn spun in Manchester. A warm red ground is left open between loose sprays; the medallion is light, in the one carpet nothing but flowers and blue leaves without an edge. The thin purple line outside the border recalls the purple silk selvage by which these carpets are told.",
+    "fa": "کاشان‌هایی از نخ نرم مرینوس که در منچستر ریسیده می‌شد. زمینهٔ سرخ گرم میان شاخه‌های جدا باز می‌ماند و ترنج سبک است؛ در یکی از دو قالی جز گل و برگ آبی بی‌لبه نیست. خط نازک بنفش بیرون حاشیه یادآور شیرازهٔ ابریشمی بنفشی است که این قالی‌ها را به آن می‌شناسند."
+   },
+   "sources": [
+    "https://www.jozan.net/oriental-rugs-textiles/persian-rugs/kashan-rugs/manchester-kashan/",
+    "https://www.claremontrug.com/antique-oriental-rugs-carpets/persian/deep-red/manchester-kashan-antique-persian-rug-11121",
+    "https://www.abc-oriental-rug.com/kashan-oriental-rugs.html"
+   ],
+   "confidence": "medium",
+   "variants": [
+    {
+     "n": 1,
+     "tone": {"en": "brick red", "fa": "سرخ آجری"},
+     "differs": {
+      "en": "A lozenge medallion made only of flowers and leaves on brick red, loose sprays, navy border of palmettes turned up and down.",
+      "fa": "ترنجی لوزی که تنها از گل و برگ ساخته شده بر سرخ آجری، شاخه‌های جدا، و حاشیهٔ سرمه‌ای با شاه‌عباسی‌های یک‌درمیان وارونه."
+     },
+     "after": {
+      "en": "Drawn after the carpet on this page",
+      "fa": "کشیده‌شده از روی قالیِ این صفحه",
+      "url": "https://www.jozan.net/oriental-rugs-textiles/persian-rugs/kashan-rugs/manchester-kashan/"
+     },
+     "pile": "#8E3222",
+     "palette": [
+      {"role": "outline", "hex": "#1A1013"},
+      {"role": "field", "hex": "#B4432E"},
+      {"role": "second ground", "hex": "#1D2A55"},
+      {"role": "first motif colour", "hex": "#D3A98C"},
+      {"role": "second motif colour", "hex": "#24407A"},
+      {"role": "third motif colour", "hex": "#6E8FAA"},
+      {"role": "stems and leaves", "hex": "#747B5C"},
+      {"role": "second leaf", "hex": "#3F6488"},
+      {"role": "highlights", "hex": "#EAD9BE"}
+     ],
+     "image": "images/kashan-manchester/kashan-manchester-1.webp",
+     "small": "images/small/kashan-manchester-1.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 1668350
+    },
+    {
+     "n": 2,
+     "tone": {"en": "crimson", "fa": "لاکی"},
+     "differs": {
+      "en": "A round medallion and navy corners on crimson, with a vase of flowers on either side and sprays between.",
+      "fa": "ترنج گرد و لچک سرمه‌ای بر لاکی، با گلدانی پرگل در دو سو و شاخه‌هایی در میان."
+     },
+     "after": {
+      "en": "Drawn after the carpet on this page",
+      "fa": "کشیده‌شده از روی قالیِ این صفحه",
+      "url": "https://www.claremontrug.com/antique-oriental-rugs-carpets/persian/deep-red/manchester-kashan-antique-persian-rug-11121"
+     },
+     "pile": "#7A1626",
+     "palette": [
+      {"role": "outline", "hex": "#160C14"},
+      {"role": "field", "hex": "#A01E30"},
+      {"role": "second ground", "hex": "#1B2A50"},
+      {"role": "first motif colour", "hex": "#E3C08A"},
+      {"role": "second motif colour", "hex": "#1F4470"},
+      {"role": "third motif colour", "hex": "#D98F7A"},
+      {"role": "stems and leaves", "hex": "#3E6A6E"},
+      {"role": "second leaf", "hex": "#6E7A4A"},
+      {"role": "highlights", "hex": "#F2E2BE"}
+     ],
+     "image": "images/kashan-manchester/kashan-manchester-2.webp",
+     "small": "images/small/kashan-manchester-2.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 1728114
+    }
+   ]
+  },
+  {
+   "id": "kerman-shawl",
+   "name": {"en": "Kerman shawl design", "fa": "کرمان ترمه‌ای"},
+   "school": "iran-1",
+   "type_id": "kerman-shawl",
+   "place": {"en": "Kerman", "fa": "کرمان"},
+   "type": {"en": "city", "fa": "شهری"},
+   "structure": {"en": "repeat in rows", "fa": "واگیره‌ای"},
+   "motifs": [
+    {"en": "Boteh, paisley", "fa": "بته‌جقه"},
+    {"en": "Cypress", "fa": "سرو"},
+    {"en": "Flower spray", "fa": "دسته‌گل و بوته"},
+    {"en": "Cartouche", "fa": "قاب ترنجی"},
+    {"en": "Writing", "fa": "نوشته"}
+   ],
+   "period": {"en": "Second half of the 19th century to the early 20th", "fa": "نیمهٔ دوم سدهٔ نوزدهم تا آغاز سدهٔ بیستم"},
+   "about": {
+    "en": "The rows of the Kerman shawl, moved to the carpet: botehs of one size in brick order, every tip bent to the same side, a small flowering cypress inside each, red buds between them and fine tendrils over the whole ground.",
+    "fa": "ردیف‌های شال کرمان که به قالی کوچ کرده‌اند: بته‌هایی هم‌اندازه با چیدمان آجری که سر همه به یک سو خم است، درون هر کدام سرو کوچک پرگلی، میانشان غنچه‌های سرخ، و پیچک‌های ریز بر سراسر زمینه."
+   },
+   "sources": [
+    "https://www.claremontrug.com/antique-oriental-rugs-carpets/persian/neutral/laver-kirman-antique-persian-rug-1657",
+    "https://www.claremontrug.com/antique-oriental-rugs-carpets/persian/neutral/laver-kirman-persian-antique-rug-10623",
+    "https://fa.wikipedia.org/wiki/قالی_کرمان"
+   ],
+   "confidence": "medium",
+   "variants": [
+    {
+     "n": 1,
+     "tone": {"en": "pale green", "fa": "سبز کم‌رنگ"},
+     "differs": {
+      "en": "Large botehs in four rows with red cones between them; in the border, botehs in pairs that form a heart round a red bud.",
+      "fa": "بته‌های بزرگ در چهار ردیف با غنچه‌های سرخ در میان؛ در حاشیه بته‌های جفتی که گرد غنچه‌ای سرخ شکل دل می‌سازند."
+     },
+     "after": {
+      "en": "Drawn after the carpet on this page",
+      "fa": "کشیده‌شده از روی قالیِ این صفحه",
+      "url": "https://www.claremontrug.com/antique-oriental-rugs-carpets/persian/neutral/laver-kirman-antique-persian-rug-1657"
+     },
+     "pile": "#7E9A7A",
+     "palette": [
+      {"role": "outline", "hex": "#1A1A22"},
+      {"role": "field", "hex": "#D3D3A4"},
+      {"role": "second ground", "hex": "#2F5E54"},
+      {"role": "first motif colour", "hex": "#EFE4BE"},
+      {"role": "second motif colour", "hex": "#B03A48"},
+      {"role": "third motif colour", "hex": "#4B7590"},
+      {"role": "stems and leaves", "hex": "#2F6A58"},
+      {"role": "second leaf", "hex": "#7E9A5A"},
+      {"role": "highlights", "hex": "#F5ECCB"}
+     ],
+     "image": "images/kerman-shawl/kerman-shawl-1.webp",
+     "small": "images/small/kerman-shawl-1.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 2142878
+    },
+    {
+     "n": 2,
+     "tone": {"en": "cream", "fa": "کرم"},
+     "differs": {
+      "en": "Small botehs in six rows within seven borders, tan with sprigs and pale green with a flowering hedge, and a red cartouche with the master's name.",
+      "fa": "بته‌های ریز در شش ردیف میان هفت حاشیه، خرمایی با شاخک‌های گل و سبز روشن با پرچین پرگل، و قابی سرخ با نام استاد."
+     },
+     "after": {
+      "en": "Drawn after the carpet on this page",
+      "fa": "کشیده‌شده از روی قالیِ این صفحه",
+      "url": "https://www.claremontrug.com/antique-oriental-rugs-carpets/persian/neutral/laver-kirman-persian-antique-rug-10623"
+     },
+     "pile": "#7A6A4E",
+     "palette": [
+      {"role": "outline", "hex": "#17161F"},
+      {"role": "field", "hex": "#D8CBA0"},
+      {"role": "second ground", "hex": "#4B5F72"},
+      {"role": "first motif colour", "hex": "#EDE0B8"},
+      {"role": "second motif colour", "hex": "#A83A48"},
+      {"role": "third motif colour", "hex": "#4B6A86"},
+      {"role": "stems and leaves", "hex": "#40665C"},
+      {"role": "second leaf", "hex": "#8A8A54"},
+      {"role": "highlights", "hex": "#F5EACB"}
+     ],
+     "image": "images/kerman-shawl/kerman-shawl-2.webp",
+     "small": "images/small/kerman-shawl-2.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 1975806
+    }
+   ]
+  },
+  {
+   "id": "kerman-american",
+   "name": {"en": "American Kerman", "fa": "کرمان آمریکایی"},
+   "school": "iran-1",
+   "type_id": "kerman-american",
+   "place": {"en": "Kerman", "fa": "کرمان"},
+   "type": {"en": "city", "fa": "شهری"},
+   "structure": {"en": "medallion", "fa": "ترنج‌دار"},
+   "motifs": [
+    {"en": "Rose", "fa": "گل سرخ"},
+    {"en": "bouquet", "fa": "دسته‌گل"},
+    {"en": "acanthus leaf", "fa": "برگ کنگر"},
+    {"en": "open ground", "fa": "کف‌ساده"},
+    {"en": "flowering branch", "fa": "شاخه‌گل"},
+    {"en": "Toranj, medallion", "fa": "ترنج"},
+    {"en": "Cartouche", "fa": "قاب ترنجی"}
+   ],
+   "period": {"en": "1920s to 1970s", "fa": "دههٔ ۱۹۲۰ تا دههٔ ۱۹۷۰"},
+   "about": {
+    "en": "Kerman as the American houses wanted it: a light ground, shaded roses in loose bouquets, and scrolls taken from French carpets that break the straight line of the border.",
+    "fa": "کرمان به دلخواه خانه‌های آمریکایی: زمینهٔ روشن، گل‌های سرخ سایه‌دار در دسته‌های جدا، و پیچک‌هایی برگرفته از قالی فرانسوی که خط راست حاشیه را می‌شکنند."
+   },
+   "sources": [
+    "https://www.shopblueparakeetrugs.com/products/10x19-ivory-french-blue-and-pink-vintage-persian-kerman-rug-vegetable-dyed-wool-handmade-4672",
+    "https://www.uniqrugs.com/oriental-rugs/kerman-rafsanjan-389x304-p-165885",
+    "https://www.abc-oriental-rug.com/kerman-oriental-rug.html",
+    "https://fa.wikipedia.org/wiki/قالی_کرمان"
+   ],
+   "confidence": "medium",
+   "variants": [
+    {
+     "n": 1,
+     "tone": {"en": "cream", "fa": "کرم"},
+     "differs": {
+      "en": "Bouquets strewn over open cream, French blue border broken by pink and cream scrolls. Its photograph could not be opened; it follows the written description.",
+      "fa": "دسته‌گل‌های پراکنده بر کرم باز، با حاشیهٔ آبی فرانسوی که پیچک‌های صورتی و کرم آن را می‌شکنند. عکس نمونه باز نشد و این نقش از روی شرح آن است."
+     },
+     "after": {
+      "en": "Drawn after the carpet on this page",
+      "fa": "کشیده‌شده از روی قالیِ این صفحه",
+      "url": "https://www.shopblueparakeetrugs.com/products/10x19-ivory-french-blue-and-pink-vintage-persian-kerman-rug-vegetable-dyed-wool-handmade-4672"
+     },
+     "pile": "#5B7FA6",
+     "palette": [
+      {"role": "outline", "hex": "#33262A"},
+      {"role": "field", "hex": "#EFE3CC"},
+      {"role": "second ground", "hex": "#5B7FA6"},
+      {"role": "first motif colour", "hex": "#F2DCCB"},
+      {"role": "second motif colour", "hex": "#D88A7E"},
+      {"role": "third motif colour", "hex": "#5B7FA6"},
+      {"role": "stems and leaves", "hex": "#7E8A62"},
+      {"role": "second leaf", "hex": "#A89A68"},
+      {"role": "highlights", "hex": "#FBF3E4"}
+     ],
+     "image": "images/kerman-american/kerman-american-1.webp",
+     "small": "images/small/kerman-american-1.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 1559448
+    },
+    {
+     "n": 2,
+     "tone": {"en": "cream and wine", "fa": "کرم و شرابی"},
+     "differs": {
+      "en": "Flowering boughs round a small blue medallion, in a many-sided wine frame with light blue cartouches.",
+      "fa": "شاخه‌های پرگل گرد ترنج کوچک آبی، در قابی چندپهلو و شرابی با کتیبه‌های آبی روشن."
+     },
+     "after": {"en": "Drawn after the carpet on this page", "fa": "کشیده‌شده از روی قالیِ این صفحه", "url": "https://www.uniqrugs.com/oriental-rugs/kerman-rafsanjan-389x304-p-165885"},
+     "pile": "#5A2430",
+     "palette": [
+      {"role": "outline", "hex": "#2A2023"},
+      {"role": "field", "hex": "#EDE2C8"},
+      {"role": "second ground", "hex": "#4E7896"},
+      {"role": "first motif colour", "hex": "#F0DCC0"},
+      {"role": "second motif colour", "hex": "#CB6F72"},
+      {"role": "third motif colour", "hex": "#5B80A2"},
+      {"role": "stems and leaves", "hex": "#7A8058"},
+      {"role": "second leaf", "hex": "#9A8258"},
+      {"role": "highlights", "hex": "#FBF4E2"}
+     ],
+     "image": "images/kerman-american/kerman-american-2.webp",
+     "small": "images/small/kerman-american-2.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 1668844
+    }
+   ]
+  },
+  {
+   "id": "safavid-hunting",
+   "name": {"en": "Safavid hunting carpet", "fa": "شکارگاه صفوی"},
+   "school": "iran-1",
+   "type_id": "safavid-hunting",
+   "place": {"en": "Kashan and perhaps Tabriz", "fa": "کاشان و شاید تبریز"},
+   "type": {"en": "court", "fa": "درباری"},
+   "structure": {"en": "medallion and corners", "fa": "لچک‌ترنج"},
+   "motifs": [
+    {"en": "Hunting scene", "fa": "شکارگاه"},
+    {"en": "Human figure", "fa": "پیکرهٔ آدمی"},
+    {"en": "Animals", "fa": "جانوران"},
+    {"en": "Dragon and mythical beasts", "fa": "اژدها و جانوران افسانه‌ای"},
+    {"en": "Cloud band", "fa": "ابرک"},
+    {"en": "Toranj, medallion", "fa": "ترنج"},
+    {"en": "Bird", "fa": "مرغ و پرنده"},
+    {"en": "Writing", "fa": "نوشته"}
+   ],
+   "period": {"en": "16th century", "fa": "سدهٔ شانزدهم"},
+   "about": {
+    "en": "Two great hunting carpets of the Safavid court, drawn after those in Vienna and Milan: riders with bow, sword and spear race round a still medallion. The couplet in the second names Ghiyath al-Din Jami; its date has been read as 929 or 949, and the later one, which the museum prefers, stands here. The real carpets are far longer and hold many more figures.",
+    "fa": "دو شکارگاه بزرگ دربار صفوی، کشیده‌شده از روی قالی‌های وین و میلان: سواران با کمان و شمشیر و نیزه گرد ترنجی آرام می‌تازند. بیت قالی دوم نام غیاث‌الدین جامی را دارد؛ تاریخ آن را ۹۲۹ یا ۹۴۹ خوانده‌اند و اینجا دومی آمده که موزه درست‌تر می‌داند. قالی‌های واقعی بسیار بلندترند و پیکره‌های بیشتری دارند."
+   },
+   "sources": [
+    "https://sammlung.mak.at/en/collect/hunting-carpet_98330",
+    "https://commons.wikimedia.org/wiki/Category:Hunting_Carpet_(Museo_Poldi_Pezzoli)",
+    "https://ghomrug.com/en/safavid-hunting-carpets/",
+    "https://persiancarpet.blogfa.com/post/158"
+   ],
+   "confidence": "high",
+   "variants": [
+    {
+     "n": 1,
+     "tone": {"en": "salmon", "fa": "سالمونی"},
+     "differs": {
+      "en": "Salmon field, green medallion with dragons and phoenixes, crimson border of winged peris, after the silk carpet in Vienna.",
+      "fa": "زمینهٔ سالمونی، ترنج سبز با اژدها و سیمرغ، و حاشیهٔ لاکی پری‌های بالدار، از روی قالی ابریشمی وین."
+     },
+     "after": {"en": "Drawn after the carpet on this page", "fa": "کشیده‌شده از روی قالیِ این صفحه", "url": "https://sammlung.mak.at/en/collect/hunting-carpet_98330"},
+     "pile": "#8A2632",
+     "palette": [
+      {"role": "outline", "hex": "#241418"},
+      {"role": "field", "hex": "#CF9A78"},
+      {"role": "second ground", "hex": "#8A2632"},
+      {"role": "first motif colour", "hex": "#EFE0C0"},
+      {"role": "second motif colour", "hex": "#A8283A"},
+      {"role": "third motif colour", "hex": "#33507E"},
+      {"role": "stems and leaves", "hex": "#5D7B5B"},
+      {"role": "second leaf", "hex": "#8A8A54"},
+      {"role": "highlights", "hex": "#FBF1DA"}
+     ],
+     "image": "images/safavid-hunting/safavid-hunting-1.webp",
+     "small": "images/small/safavid-hunting-1.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 1607518
+    },
+    {
+     "n": 2,
+     "tone": {"en": "dark blue", "fa": "سرمه‌ای"},
+     "differs": {
+      "en": "Dark blue field, red pointed medallion with cranes and the maker's couplet, border of pointed ovals, after the carpet in Milan.",
+      "fa": "زمینهٔ سرمه‌ای، ترنج سرخ نوک‌دار با درناها و بیت سازنده، و حاشیهٔ بیضی‌های نوک‌دار، از روی قالی میلان."
+     },
+     "after": {
+      "en": "Drawn after the carpet on this page",
+      "fa": "کشیده‌شده از روی قالیِ این صفحه",
+      "url": "https://commons.wikimedia.org/wiki/Category:Hunting_Carpet_(Museo_Poldi_Pezzoli)"
+     },
+     "pile": "#1F2750",
+     "palette": [
+      {"role": "outline", "hex": "#0E0E1C"},
+      {"role": "field", "hex": "#1F2750"},
+      {"role": "second ground", "hex": "#A03428"},
+      {"role": "first motif colour", "hex": "#EADCC0"},
+      {"role": "second motif colour", "hex": "#B8463A"},
+      {"role": "third motif colour", "hex": "#C9A060"},
+      {"role": "stems and leaves", "hex": "#8E9A6E"},
+      {"role": "second leaf", "hex": "#6E8FB0"},
+      {"role": "highlights", "hex": "#FBF1DA"}
+     ],
+     "image": "images/safavid-hunting/safavid-hunting-2.webp",
+     "small": "images/small/safavid-hunting-2.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 1770554
+    }
+   ]
+  },
+  {
+   "id": "kerman-pictorial",
+   "name": {"en": "Kerman pictorial carpet", "fa": "کرمان تصویری"},
+   "school": "iran-1",
+   "type_id": "kerman-pictorial",
+   "place": {"en": "Kerman", "fa": "کرمان"},
+   "type": {"en": "pictorial", "fa": "تصویری"},
+   "structure": {"en": "scene", "fa": "منظره"},
+   "motifs": [
+    {"en": "Human figure", "fa": "پیکرهٔ آدمی"},
+    {"en": "Lion", "fa": "شیر"},
+    {"en": "Tree", "fa": "درخت"},
+    {"en": "Vase", "fa": "گلدان"},
+    {"en": "Boteh, paisley", "fa": "بته‌جقه"},
+    {"en": "Cartouche", "fa": "قاب ترنجی"},
+    {"en": "Writing", "fa": "نوشته"}
+   ],
+   "period": {"en": "Late 19th and early 20th century; the second model is dated 1327 AH (1909)", "fa": "پایان سدهٔ نوزدهم و آغاز سدهٔ بیستم؛ الگوی دوم تاریخ ۱۳۲۷ قمری دارد"},
+   "about": {
+    "en": "Kerman wove whole pictures. In one, Nader Shah sits on his throne between crowned youths and bearded courtiers. In the other a garden party after Antoine Watteau is told again in Kerman wool, with a lady in white, a man in a rose cloak, a lute and a flute. Both real rugs stand upright; here the scenes are laid out broad.",
+    "fa": "کرمان تابلوی کامل می‌بافت. در یکی نادرشاه میان جوانان تاج‌دار و درباریان ریش‌دار بر تخت نشسته است. در دیگری جشنی در باغ، به پیروی از آنتوان واتو، با پشم کرمان بازگو شده است: بانویی سپیدپوش، مردی با شنل گلی، عودی و نی‌ای. هر دو نمونهٔ واقعی ایستاده‌اند و اینجا صحنه‌ها پهن چیده شده‌اند."
+   },
+   "sources": [
+    "https://www.essiecarpets.com/product/ravar-kerman-3/",
+    "https://www.hhgallery.co.uk/rugs-carpets/antique-pictorial-kerman-ravar-rug",
+    "https://collections.vam.ac.uk/item/O75721/carpet-unknown/",
+    "https://www.bukowskis.com/en/auctions/657/308-a-pair-of-antique-kerman-raver-rugs-c-215-220-x-135-139-cm"
+   ],
+   "confidence": "high",
+   "variants": [
+    {
+     "n": 1,
+     "tone": {"en": "cream", "fa": "کرم"},
+     "differs": {
+      "en": "Nader Shah on the throne with his court on cream, a border of lions among flowering bushes.",
+      "fa": "نادرشاه بر تخت با درباریانش بر زمینهٔ کرم، و حاشیهٔ شیرها میان بوته‌های پرگل."
+     },
+     "after": {"en": "Drawn after the carpet on this page", "fa": "کشیده‌شده از روی قالیِ این صفحه", "url": "https://www.essiecarpets.com/product/ravar-kerman-3/"},
+     "pile": "#7E2440",
+     "palette": [
+      {"role": "outline", "hex": "#1C1418"},
+      {"role": "field", "hex": "#EDE1CB"},
+      {"role": "second ground", "hex": "#7E2440"},
+      {"role": "first motif colour", "hex": "#F1E4CC"},
+      {"role": "second motif colour", "hex": "#9A2F4C"},
+      {"role": "third motif colour", "hex": "#5F8C9C"},
+      {"role": "stems and leaves", "hex": "#6E7A4E"},
+      {"role": "second leaf", "hex": "#A08A54"},
+      {"role": "highlights", "hex": "#FBF3E2"}
+     ],
+     "image": "images/kerman-pictorial/kerman-pictorial-1.webp",
+     "small": "images/small/kerman-pictorial-1.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 1482272
+    },
+    {
+     "n": 2,
+     "tone": {"en": "slate blue", "fa": "سرمه‌ای خاکستری"},
+     "differs": {
+      "en": "Garden party after Watteau in a wine oval, corners full of shawl leaves, a cartouche with the workshop and the year.",
+      "fa": "جشن در باغ به پیروی از واتو در قاب کشیدهٔ شرابی، گوشه‌های پر از بته، و کتیبه‌ای با نام کارخانه و سال."
+     },
+     "after": {"en": "Drawn after the carpet on this page", "fa": "کشیده‌شده از روی قالیِ این صفحه", "url": "https://collections.vam.ac.uk/item/O75721/carpet-unknown/"},
+     "pile": "#3A3E50",
+     "palette": [
+      {"role": "outline", "hex": "#17121A"},
+      {"role": "field", "hex": "#41485A"},
+      {"role": "second ground", "hex": "#6A1F34"},
+      {"role": "first motif colour", "hex": "#E6D9BC"},
+      {"role": "second motif colour", "hex": "#A83F5A"},
+      {"role": "third motif colour", "hex": "#7E9AAC"},
+      {"role": "stems and leaves", "hex": "#6E8A6A"},
+      {"role": "second leaf", "hex": "#A89A5E"},
+      {"role": "highlights", "hex": "#F4EAD2"}
+     ],
+     "image": "images/kerman-pictorial/kerman-pictorial-2.webp",
+     "small": "images/small/kerman-pictorial-2.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 1445342
+    }
+   ]
+  },
+  {
+   "id": "dervish-portrait",
+   "name": {"en": "Dervish portrait rug", "fa": "قالیچهٔ درویشی"},
+   "school": "iran-1",
+   "type_id": "dervish-portrait",
+   "place": {"en": "Kashan and Kerman", "fa": "کاشان و کرمان"},
+   "type": {"en": "pictorial", "fa": "تصویری"},
+   "structure": {"en": "scene", "fa": "منظره"},
+   "motifs": [
+    {"en": "Human figure", "fa": "پیکرهٔ آدمی"},
+    {"en": "Mihrab, niche", "fa": "محراب"},
+    {"en": "Tree", "fa": "درخت"},
+    {"en": "Bird", "fa": "مرغ و پرنده"},
+    {"en": "Animals", "fa": "جانوران"},
+    {"en": "Cartouche", "fa": "قاب ترنجی"},
+    {"en": "Writing", "fa": "نوشته"}
+   ],
+   "period": {"en": "About 1880 to 1930", "fa": "حدود ۱۸۸۰ تا ۱۹۳۰"},
+   "about": {
+    "en": "Small rugs that show the young dervish Nur Ali Shah on the skin of a leopard or a tiger, with tall cap, staff or axe and begging bowl. The Kashan one sets him in a rose niche within a border of verse; the real verse was not published, so a ghazal of Hafez in praise of dervishes stands here. In the Kerman one a flowering tree bends over him.",
+    "fa": "قالیچه‌هایی کوچک که نورعلی‌شاه، درویش جوان، را بر پوست پلنگ یا ببر نشان می‌دهد، با کلاه بلند، عصا یا تبرزین و کشکول. نمونهٔ کاشان او را در محرابی گلی و میان حاشیه‌ای از شعر می‌نشاند؛ شعر نمونهٔ واقعی منتشر نشده و از این رو غزلی از حافظ در ستایش درویشان آمده است. در نمونهٔ کرمان درختی پرگل بر سر او خم شده است."
+   },
+   "sources": [
+    "https://galerieshabab.com/rugs/antique-persian-mohtasham-kashan-pictorial-rug-21169",
+    "https://hagopmanoyan.com/product/kirman-mat-154-sold/",
+    "https://www.heirloombk.com/products/antique-kashan-mohtasham-2-x-31",
+    "https://ganjoor.net/hafez/ghazal/sh49"
+   ],
+   "confidence": "medium",
+   "variants": [
+    {
+     "n": 1,
+     "tone": {"en": "rose red", "fa": "سرخ گلی"},
+     "differs": {
+      "en": "Nur Ali Shah in blue with a white felt cap in a rose niche, ivory spandrels, twelve half-lines of Hafez in cartouches with quatrefoils between them. The photograph could not be opened; it follows the written description.",
+      "fa": "نورعلی‌شاه با جامهٔ آبی و کلاه نمدی سفید در محراب گلی، لچک‌های کرم، و دوازده مصراع حافظ در کتیبه‌ها با قاب‌های چهارپر در میان. عکس نمونه باز نشد و این نقش از روی شرح آن است."
+     },
+     "after": {
+      "en": "Drawn after the carpet on this page",
+      "fa": "کشیده‌شده از روی قالیِ این صفحه",
+      "url": "https://galerieshabab.com/rugs/antique-persian-mohtasham-kashan-pictorial-rug-21169"
+     },
+     "pile": "#A03A48",
+     "palette": [
+      {"role": "outline", "hex": "#1D0F14"},
+      {"role": "field", "hex": "#B0444E"},
+      {"role": "second ground", "hex": "#1F2B4E"},
+      {"role": "first motif colour", "hex": "#EFE0C0"},
+      {"role": "second motif colour", "hex": "#B0444E"},
+      {"role": "third motif colour", "hex": "#5F84A4"},
+      {"role": "stems and leaves", "hex": "#5E7050"},
+      {"role": "second leaf", "hex": "#8A8A58"},
+      {"role": "highlights", "hex": "#FBF1DC"}
+     ],
+     "image": "images/dervish-portrait/dervish-portrait-1.webp",
+     "small": "images/small/dervish-portrait-1.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 1694030
+    },
+    {
+     "n": 2,
+     "tone": {"en": "crimson", "fa": "لاکی"},
+     "differs": {
+      "en": "A dervish in a pink and blue striped robe with an axe, under a tree with birds; navy border with a swinging red ribbon.",
+      "fa": "درویشی با جامهٔ راه‌راه صورتی و آبی و تبرزین، زیر درختی با پرندگان؛ حاشیهٔ سرمه‌ای با نوار سرخ پیچان."
+     },
+     "after": {"en": "Drawn after the carpet on this page", "fa": "کشیده‌شده از روی قالیِ این صفحه", "url": "https://hagopmanoyan.com/product/kirman-mat-154-sold/"},
+     "pile": "#96263E",
+     "palette": [
+      {"role": "outline", "hex": "#1A1118"},
+      {"role": "field", "hex": "#A62C46"},
+      {"role": "second ground", "hex": "#1C2444"},
+      {"role": "first motif colour", "hex": "#E9BFA6"},
+      {"role": "second motif colour", "hex": "#A62C46"},
+      {"role": "third motif colour", "hex": "#5F8CB0"},
+      {"role": "stems and leaves", "hex": "#C9B07E"},
+      {"role": "second leaf", "hex": "#5F8CB0"},
+      {"role": "highlights", "hex": "#F6E6CC"}
+     ],
+     "image": "images/dervish-portrait/dervish-portrait-2.webp",
+     "small": "images/small/dervish-portrait-2.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 1352186
+    }
+   ]
+  },
+  {
+   "id": "judaic-persian",
+   "name": {"en": "Jewish carpet of Persia", "fa": "قالی یهودی ایران"},
+   "school": "iran-1",
+   "type_id": "judaic-persian",
+   "place": {"en": "Kashan", "fa": "کاشان"},
+   "type": {"en": "pictorial", "fa": "تصویری"},
+   "structure": {"en": "scene", "fa": "منظره"},
+   "motifs": [
+    {"en": "Human figure", "fa": "پیکرهٔ آدمی"},
+    {"en": "Lion", "fa": "شیر"},
+    {"en": "Cypress", "fa": "سرو"},
+    {"en": "Cartouche", "fa": "قاب ترنجی"},
+    {"en": "Star", "fa": "ستاره"},
+    {"en": "Flower spray", "fa": "دسته‌گل و بوته"},
+    {"en": "Writing", "fa": "نوشته"}
+   ],
+   "period": {"en": "About 1850 to 1930; one model is dated 5687 (1927)", "fa": "حدود ۱۸۵۰ تا ۱۹۳۰؛ یکی از الگوها تاریخ ۵۶۸۷ عبری (۱۹۲۷) دارد"},
+   "about": {
+    "en": "Fine Kashan carpets made for Jewish homes and synagogues of Persia. In the one, Aaron with the breastplate and Moses with the tablets stand on either side of the Temple, the signs of the twelve tribes above them and stories of the Bible in the border. In the other Moses stands barefoot on the mountain, with lines from Deuteronomy about him and lampstands in the border. The writing is from the verses that could be read or are named in the catalogue; the rest of the real inscriptions is left out.",
+    "fa": "قالی‌های ظریف کاشان که برای خانه‌ها و کنیسه‌های یهودیان ایران بافته می‌شد. در یکی هارون با سینه‌بند و موسی با لوح‌ها در دو سوی معبد ایستاده‌اند، نشان‌های دوازده سبط بالای سرشان است و داستان‌های تورات در حاشیه. در دیگری موسی پابرهنه بر کوه ایستاده، گرداگردش سطرهایی از سفر تثنیه و در حاشیه شمعدان‌ها. نوشته‌ها از آیه‌هایی است که خوانده شد یا در فهرست حراج نام برده شده؛ بازماندهٔ کتیبه‌های واقعی نیامده است."
+   },
+   "sources": [
+    "https://richardmcbee.com/writings/persian-jews-at-yeshiva-university-museum/",
+    "https://www.sothebys.com/en/auctions/ecatalogue/2016/important-judaica-n09589/lot.175.html",
+    "https://jewishaction.com/the-arts/weaving-threads-jewish-history/",
+    "https://magazine.esra.org.il/posts/entry/a-gift-from-the-shah-to-his-jewish-doctor.html"
+   ],
+   "confidence": "medium",
+   "variants": [
+    {
+     "n": 1,
+     "tone": {"en": "copper and plum", "fa": "مسی و آلویی"},
+     "differs": {
+      "en": "Aaron, the Temple and Moses in three rooms, with the ark, cherubs and lions below; an ivory border of the ark of Noah, the ram and the altar, the child in the reeds and the camp. The real one stands upright, with the Temple above the figures.",
+      "fa": "هارون، معبد و موسی در سه اتاق، با صندوق عهد، کروبیان و شیرها در پایین؛ حاشیهٔ کرم با کشتی نوح، قوچ و قربانگاه، کودک در نیزار و اردوگاه. نمونهٔ واقعی ایستاده است و معبد بالای پیکرها جای دارد."
+     },
+     "after": {
+      "en": "Drawn after the carpet on this page",
+      "fa": "کشیده‌شده از روی قالیِ این صفحه",
+      "url": "https://richardmcbee.com/writings/persian-jews-at-yeshiva-university-museum/"
+     },
+     "pile": "#6A1E3A",
+     "palette": [
+      {"role": "outline", "hex": "#1A1016"},
+      {"role": "field", "hex": "#C98A5A"},
+      {"role": "second ground", "hex": "#6A1E3A"},
+      {"role": "first motif colour", "hex": "#EADDBC"},
+      {"role": "second motif colour", "hex": "#7E2444"},
+      {"role": "third motif colour", "hex": "#4F7490"},
+      {"role": "stems and leaves", "hex": "#5E6E48"},
+      {"role": "second leaf", "hex": "#A08A54"},
+      {"role": "highlights", "hex": "#FBF2DA"}
+     ],
+     "image": "images/judaic-persian/judaic-persian-1.webp",
+     "small": "images/small/judaic-persian-1.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 1762648
+    },
+    {
+     "n": 2,
+     "tone": {"en": "pale blue", "fa": "آبی کم‌رنگ"},
+     "differs": {
+      "en": "Moses alone on the peaks with the tablets, six cartouches of scripture, crimson border of lampstands and flowers, and the year in Hebrew letters. No photograph was open to us; colours and landscape are our reading of the catalogue text.",
+      "fa": "موسی تنها بر قله‌ها با لوح‌ها، شش کتیبه از متن مقدس، حاشیهٔ لاکی شمعدان و گل، و سال به حروف عبری. عکسی در دسترس ما نبود؛ رنگ‌ها و منظره برداشت ما از متن فهرست حراج است."
+     },
+     "after": {
+      "en": "Drawn after the carpet on this page",
+      "fa": "کشیده‌شده از روی قالیِ این صفحه",
+      "url": "https://www.sothebys.com/en/auctions/ecatalogue/2016/important-judaica-n09589/lot.175.html"
+     },
+     "pile": "#7A1C2C",
+     "palette": [
+      {"role": "outline", "hex": "#1A1218"},
+      {"role": "field", "hex": "#DCE0D2"},
+      {"role": "second ground", "hex": "#7A1C2C"},
+      {"role": "first motif colour", "hex": "#F1E5C8"},
+      {"role": "second motif colour", "hex": "#A02C3C"},
+      {"role": "third motif colour", "hex": "#4A6F94"},
+      {"role": "stems and leaves", "hex": "#5E7050"},
+      {"role": "second leaf", "hex": "#A08A54"},
+      {"role": "highlights", "hex": "#FBF2DA"}
+     ],
+     "image": "images/judaic-persian/judaic-persian-2.webp",
+     "small": "images/small/judaic-persian-2.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 1679398
+    }
+   ]
+  },
+  {
+   "id": "darreh-shuri",
+   "name": {"en": "Darreh-Shuri, bag and camels", "fa": "دره‌شوری (خورجین و گبهٔ شتر)"},
+   "school": "iran-2",
+   "type_id": "darreh-shuri",
+   "place": {"en": "Mahur Milati and the summer lands near Semirom, Fars", "fa": "ماهور میلاتی و سردسیر سمیرم، فارس"},
+   "type": {"en": "tribal", "fa": "ایلی"},
+   "structure": {"en": "repeat in rows", "fa": "واگیره‌ای"},
+   "motifs": [
+    {"en": "Khorjin, saddlebag", "fa": "خورجین"},
+    {"en": "Gabbeh", "fa": "گبه"},
+    {"en": "Animals", "fa": "جانوران"},
+    {"en": "Tree", "fa": "درخت"},
+    {"en": "Cypress", "fa": "سرو"},
+    {"en": "Bird", "fa": "مرغ و پرنده"},
+    {"en": "Octagon", "fa": "هشت‌ضلعی"},
+    {"en": "Zigzag, saw teeth", "fa": "جناغی و دندانه"}
+   ],
+   "period": {"en": "Bags from about 1900; gabbehs from the 19th century to the present", "fa": "خورجین‌ها از حدود ۱۹۰۰؛ گبه‌ها از سدهٔ نوزدهم تا امروز"},
+   "about": {
+    "en": "Two works for which the Darreh-Shuri are known. One is a saddlebag laid open: warps of two colours, dark blue and white, float over and under to make a net of triangles, and plaited cords close its two mouths. The other is a gabbeh in which camels with fan-shaped loads walk above flowering trees whose blossoms are patched together from small squares.",
+    "fa": "دو کار که دره‌شوری‌ها را به آن می‌شناسند. یکی خورجینی گشوده است: چله‌های دورنگ، سرمه‌ای و سفید، از رو و زیر می‌گذرند و توری از سه‌گوش می‌سازند و بندهای بافته دو دهانه را می‌بندند. دیگری گبه‌ای است که در آن شترهایی با بار بادبزنی بالای درختان گلدار راه می‌روند؛ گل‌ها از خانه‌های کوچک رنگارنگ وصله شده‌اند."
+   },
+   "sources": [
+    "https://ne-rugsociety.org/spbag-exhibit/qashqai-bag-plate-3/",
+    "https://ne-rugsociety.org/spbag-exhibit/qashqai-bag-27/",
+    "https://zollanvari.com/gabbehs",
+    "https://rjohnhowe.wordpress.com/2008/05/16/tom-cook-on-nomadic-and-workshop-weaving-from-fars-province-in-iran-under-construction/"
+   ],
+   "confidence": "medium",
+   "variants": [
+    {
+     "n": 1,
+     "tone": {"en": "ivory", "fa": "عاجی"},
+     "differs": {
+      "en": "An open khorjin: two faces with a net of nested triangles, rows of buds at their ends, slanting plaid stripes at the sides and cords with loops across the middle.",
+      "fa": "خورجینی گشوده: دو رو با توری از سه‌گوش‌های تودرتو، ردیف غنچه در دو سر، راه‌های کج چندرنگ در کناره‌ها و بندهای حلقه‌دار در میان."
+     },
+     "after": {"en": "Drawn after the carpet on this page", "fa": "کشیده‌شده از روی قالیِ این صفحه", "url": "https://ne-rugsociety.org/spbag-exhibit/qashqai-bag-plate-3/"},
+     "pile": "#1F2740",
+     "palette": [
+      {"role": "outline", "hex": "#1A1714"},
+      {"role": "field", "hex": "#232A40"},
+      {"role": "second ground", "hex": "#2C4A68"},
+      {"role": "first motif colour", "hex": "#EADFC8"},
+      {"role": "second motif colour", "hex": "#C23A28"},
+      {"role": "third motif colour", "hex": "#C2843A"},
+      {"role": "stems and leaves", "hex": "#7E7A48"},
+      {"role": "second leaf", "hex": "#7A4326"},
+      {"role": "highlights", "hex": "#F0E8D6"}
+     ],
+     "image": "images/darreh-shuri/darreh-shuri-1.webp",
+     "small": "images/small/darreh-shuri-1.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 2276624
+    },
+    {
+     "n": 2,
+     "tone": {"en": "blue", "fa": "آبی"},
+     "differs": {
+      "en": "A gabbeh: a file of red and white camels, two trees of coloured patches with hens at their feet, feathered trees, and borders of eight-cornered flowers and insects. On the real one the trees stand at the two ends of a long rug; here they stand side by side.",
+      "fa": "گبه: صف شترهای سرخ و سفید، دو درخت با گل‌های وصله‌ای و مرغانی در پای آن‌ها، درختچه‌های پرمانند، و حاشیه‌هایی از گل هشت‌گوش و حشره. در نمونهٔ واقعی درخت‌ها در دو سر گبه‌ای دراز ایستاده‌اند؛ اینجا کنار هم‌اند."
+     },
+     "after": {"en": "Drawn after the carpet on this page", "fa": "کشیده‌شده از روی قالیِ این صفحه", "url": "https://zollanvari.com/gabbehs"},
+     "pile": "#22344A",
+     "palette": [
+      {"role": "outline", "hex": "#1C1416"},
+      {"role": "field", "hex": "#2C4660"},
+      {"role": "second ground", "hex": "#26386A"},
+      {"role": "first motif colour", "hex": "#D9929A"},
+      {"role": "second motif colour", "hex": "#C8262C"},
+      {"role": "third motif colour", "hex": "#DE6A22"},
+      {"role": "stems and leaves", "hex": "#8E8A4E"},
+      {"role": "second leaf", "hex": "#6E1F28"},
+      {"role": "highlights", "hex": "#EFE4CC"}
+     ],
+     "image": "images/darreh-shuri/darreh-shuri-2.webp",
+     "small": "images/small/darreh-shuri-2.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 1829064
+    }
+   ]
+  },
+  {
+   "id": "amaleh",
+   "name": {"en": "Amaleh, lion kilim and Chegini rug", "fa": "عمله (گلیم شیری و قالیچهٔ چگنی)"},
+   "school": "iran-2",
+   "type_id": "amaleh",
+   "place": {"en": "Firuzabad and Khonj, Fars", "fa": "فیروزآباد و خنج، فارس"},
+   "type": {"en": "tribal", "fa": "ایلی"},
+   "structure": {"en": "medallions in a row", "fa": "ترنج‌های ردیفی"},
+   "motifs": [
+    {"en": "Kilim", "fa": "گلیم"},
+    {"en": "Lion", "fa": "شیر"},
+    {"en": "Hexagon", "fa": "شش‌ضلعی"},
+    {"en": "Comb", "fa": "شانه"},
+    {"en": "Toranj, medallion", "fa": "ترنج"},
+    {"en": "Stepped outline", "fa": "پله‌ای"},
+    {"en": "Boteh, paisley", "fa": "بته‌جقه"},
+    {"en": "Tree", "fa": "درخت"}
+   ],
+   "period": {"en": "First half of the 20th century, after older models", "fa": "نیمهٔ نخست سدهٔ بیستم، بر پایهٔ نمونه‌های کهن‌تر"},
+   "about": {
+    "en": "Two clans of the Amaleh, two manners. In the kilim perhaps woven by the Ardkapan a single white lion fills the red field, its mane laid like slanting bricks, its coat written over with small signs. The rug of the Chegini has two stepped medallions with a white four-armed device, broad-leaved trees that lie along the carpet, and a file of botehs round the brick-red field.",
+    "fa": "دو تیره از عمله با دو شیوه. در گلیمی که شاید کار اردکپان باشد، یک شیر سفید سراسر زمینهٔ سرخ را گرفته است؛ یالش چون آجرچینی کج است و بر تنش نشانه‌های ریز نوشته‌اند. قالیچهٔ چگنی دو ترنج پله‌ای با نشانی سفید و چهاربازو دارد، درختانی پهن‌برگ که در درازای فرش خوابیده‌اند، و صفی از بته گرداگرد زمینهٔ آجری."
+   },
+   "sources": [
+    "https://www.essiecarpets.com/product/kilim-qashqai-12/",
+    "https://golchehcarpet.com/%D8%A8%D8%A7-%D8%A8%D9%87%D8%AA%D8%B1%DB%8C%D9%86-%D9%82%D8%A7%D9%84%DB%8C%D8%A8%D8%A7%D9%81%D8%A7%D9%86-%D8%A7%DB%8C%D9%84-%D9%82%D8%B4%D9%82%D8%A7%DB%8C%DB%8C-%D8%A2%D8%B4%D9%86%D8%A7-%D8%B4%D9%88/"
+   ],
+   "confidence": "low",
+   "variants": [
+    {
+     "n": 1,
+     "tone": {"en": "crimson", "fa": "زرشکی"},
+     "differs": {
+      "en": "A slit-woven kilim: one great lion, a hooked hexagon above its back, and a blue border of small panels with combs between toothed bands.",
+      "fa": "گلیمی چاک‌دار: یک شیر بزرگ، شش‌گوشی قلاب‌دار بالای پشت آن، و حاشیه‌ای آبی از قاب‌های کوچک شانه‌دار میان نوارهای دندانه‌ای."
+     },
+     "after": {"en": "Drawn after the carpet on this page", "fa": "کشیده‌شده از روی قالیِ این صفحه", "url": "https://www.essiecarpets.com/product/kilim-qashqai-12/"},
+     "pile": "#7E1E30",
+     "palette": [
+      {"role": "outline", "hex": "#2B1B1C"},
+      {"role": "field", "hex": "#9E2A40"},
+      {"role": "second ground", "hex": "#22466E"},
+      {"role": "first motif colour", "hex": "#D8A878"},
+      {"role": "second motif colour", "hex": "#B03A3C"},
+      {"role": "third motif colour", "hex": "#E0A85C"},
+      {"role": "stems and leaves", "hex": "#6E9464"},
+      {"role": "second leaf", "hex": "#3A2020"},
+      {"role": "highlights", "hex": "#EFE6CF"}
+     ],
+     "image": "images/amaleh/amaleh-1.webp",
+     "small": "images/small/amaleh-1.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 1441390
+    },
+    {
+     "n": 2,
+     "tone": {"en": "brick", "fa": "آجری"},
+     "differs": {
+      "en": "A pile rug: two dark stepped medallions on brick red, trees with dark leaves edged in ochre, and a narrow navy border with a broken stem.",
+      "fa": "قالیچه‌ای پرزدار: دو ترنج پله‌ای تیره بر زمینهٔ آجری، درختانی با برگ‌های تیره و لبهٔ اخرایی، و حاشیه‌ای باریک و سرمه‌ای با ساقهٔ شکسته."
+     },
+     "after": {
+      "en": "Drawn after the carpet on this page",
+      "fa": "کشیده‌شده از روی قالیِ این صفحه",
+      "url": "https://golchehcarpet.com/%D8%A8%D8%A7-%D8%A8%D9%87%D8%AA%D8%B1%DB%8C%D9%86-%D9%82%D8%A7%D9%84%DB%8C%D8%A8%D8%A7%D9%81%D8%A7%D9%86-%D8%A7%DB%8C%D9%84-%D9%82%D8%B4%D9%82%D8%A7%DB%8C%DB%8C-%D8%A2%D8%B4%D9%86%D8%A7-%D8%B4%D9%88/"
+     },
+     "pile": "#6A2618",
+     "palette": [
+      {"role": "outline", "hex": "#1C1418"},
+      {"role": "field", "hex": "#A8472C"},
+      {"role": "second ground", "hex": "#1E2238"},
+      {"role": "first motif colour", "hex": "#E2A668"},
+      {"role": "second motif colour", "hex": "#C2562E"},
+      {"role": "third motif colour", "hex": "#D98A3C"},
+      {"role": "stems and leaves", "hex": "#7A6A3A"},
+      {"role": "second leaf", "hex": "#5A2018"},
+      {"role": "highlights", "hex": "#F0DDB4"}
+     ],
+     "image": "images/amaleh/amaleh-2.webp",
+     "small": "images/small/amaleh-2.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 1597672
+    }
+   ]
+  },
+  {
+   "id": "shesh-boluki",
+   "name": {"en": "Shesh Boluki, fowl and flower rows", "fa": "شش‌بلوکی (مرغ گردن‌دراز و گل‌های ردیفی)"},
+   "school": "iran-2",
+   "type_id": "shesh-boluki",
+   "place": {"en": "Fars", "fa": "فارس"},
+   "type": {"en": "tribal", "fa": "ایلی"},
+   "structure": {"en": "medallion and corners", "fa": "لچک‌ترنج"},
+   "motifs": [
+    {"en": "Toranj, medallion", "fa": "ترنج"},
+    {"en": "Lachak, corner piece", "fa": "لچک"},
+    {"en": "Lozenge", "fa": "لوزی"},
+    {"en": "Stepped outline", "fa": "پله‌ای"},
+    {"en": "Latch hook", "fa": "قلاب"},
+    {"en": "Bird", "fa": "مرغ و پرنده"},
+    {"en": "Rosette", "fa": "گل چندپر"},
+    {"en": "Boteh, paisley", "fa": "بته‌جقه"},
+    {"en": "Star", "fa": "ستاره"},
+    {"en": "Tree", "fa": "درخت"}
+   ],
+   "period": {"en": "In the manner of the last quarter of the 19th century", "fa": "به شیوهٔ ربع پایانی سدهٔ نوزدهم"},
+   "about": {
+    "en": "Two rugs of the largest weaving tribe of the Qashqai. In the first, two red diamonds are strung on lesser ones across an ivory field, and between them the weaver scattered crowned flowers, feathers, small birds and three red fowl with long necks: medallion and border are symmetrical, the rest is free. In the second a stepped ivory medallion lies in a deep blue field where flowers and eight-pointed stars run in slanting rows; the great hooked device returns in the four red corners.",
+    "fa": "دو قالیچه از پربافنده‌ترین طایفهٔ قشقایی. در نخستین، دو لوزی سرخ با لوزی‌های کوچک‌تر بر زمینه‌ای عاجی به رشته کشیده شده‌اند و بافنده میان آن‌ها گل‌های تاج‌دار، پر، پرنده‌های ریز و سه مرغ سرخ گردن‌دراز پراکنده است: ترنج و حاشیه قرینه است و بقیه آزاد. در دومی ترنجی پله‌ای و عاجی در زمینه‌ای آبی سیر نشسته است؛ گل‌ها و ستاره‌های هشت‌پر ردیف‌های کج می‌سازند و نشان بزرگ قلاب‌دار در چهار لچک سرخ بازمی‌گردد."
+   },
+   "sources": [
+    "https://claremontrug.com/antique-oriental-rugs-carpets/rug/?id=7457",
+    "https://claremontrug.com/antique-oriental-rugs-carpets/persian/blue/qashqai-shishboluki-persian-antique-tribal-rug-6617",
+    "https://golchehcarpet.com/%D8%A8%D8%A7-%D8%A8%D9%87%D8%AA%D8%B1%DB%8C%D9%86-%D9%82%D8%A7%D9%84%DB%8C%D8%A8%D8%A7%D9%81%D8%A7%D9%86-%D8%A7%DB%8C%D9%84-%D9%82%D8%B4%D9%82%D8%A7%DB%8C%DB%8C-%D8%A2%D8%B4%D9%86%D8%A7-%D8%B4%D9%88/"
+   ],
+   "confidence": "medium",
+   "variants": [
+    {
+     "n": 1,
+     "tone": {"en": "ivory", "fa": "عاجی"},
+     "differs": {
+      "en": "Two joined red diamonds with the hooked device on ivory, toothed edges, three long-necked fowl, and borders of botehs and square flowers.",
+      "fa": "دو لوزی سرخ به‌هم‌پیوسته با نشان قلاب‌دار بر عاجی، لبه‌های دندانه‌ای، سه مرغ گردن‌دراز، و حاشیه‌هایی از بته و گل چهارگوش."
+     },
+     "after": {"en": "Drawn after the carpet on this page", "fa": "کشیده‌شده از روی قالیِ این صفحه", "url": "https://claremontrug.com/antique-oriental-rugs-carpets/rug/?id=7457"},
+     "pile": "#1B2C52",
+     "palette": [
+      {"role": "outline", "hex": "#1B1A26"},
+      {"role": "field", "hex": "#D9CBA6"},
+      {"role": "second ground", "hex": "#1D3F68"},
+      {"role": "first motif colour", "hex": "#D9986C"},
+      {"role": "second motif colour", "hex": "#AE2230"},
+      {"role": "third motif colour", "hex": "#C08C34"},
+      {"role": "stems and leaves", "hex": "#4A3426"},
+      {"role": "second leaf", "hex": "#5B7BA6"},
+      {"role": "highlights", "hex": "#EFE4C8"}
+     ],
+     "image": "images/shesh-boluki/shesh-boluki-1.webp",
+     "small": "images/small/shesh-boluki-1.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 1916982
+    },
+    {
+     "n": 2,
+     "tone": {"en": "blue", "fa": "آبی"},
+     "differs": {
+      "en": "One stepped ivory medallion on deep blue among slanting rows of flowers and stars, with the device in each red corner.",
+      "fa": "یک ترنج پله‌ای عاجی بر آبی سیر، میان ردیف‌های کج گل و ستاره، با نشانی در هر لچک سرخ."
+     },
+     "after": {
+      "en": "Drawn after the carpet on this page",
+      "fa": "کشیده‌شده از روی قالیِ این صفحه",
+      "url": "https://claremontrug.com/antique-oriental-rugs-carpets/persian/blue/qashqai-shishboluki-persian-antique-tribal-rug-6617"
+     },
+     "pile": "#16304A",
+     "palette": [
+      {"role": "outline", "hex": "#1B1720"},
+      {"role": "field", "hex": "#1C4460"},
+      {"role": "second ground", "hex": "#1C4460"},
+      {"role": "first motif colour", "hex": "#E0B584"},
+      {"role": "second motif colour", "hex": "#A2302A"},
+      {"role": "third motif colour", "hex": "#C49A48"},
+      {"role": "stems and leaves", "hex": "#4A2E24"},
+      {"role": "second leaf", "hex": "#4C7A94"},
+      {"role": "highlights", "hex": "#EBDCB6"}
+     ],
+     "image": "images/shesh-boluki/shesh-boluki-2.webp",
+     "small": "images/small/shesh-boluki-2.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 2028240
+    }
+   ]
+  },
+  {
+   "id": "arab-jinni",
+   "name": {"en": "Arab Jinni, people and sun lions", "fa": "عرب جنی (آدمک‌ها و شیر و خورشید)"},
+   "school": "iran-2",
+   "type_id": "arab-jinni",
+   "place": {"en": "The Morghab plain, Fars", "fa": "دشت مرغاب، فارس"},
+   "type": {"en": "tribal", "fa": "ایلی"},
+   "structure": {"en": "all-over", "fa": "سراسری"},
+   "motifs": [
+    {"en": "Human figure", "fa": "پیکرهٔ آدمی"},
+    {"en": "Lion", "fa": "شیر"},
+    {"en": "Sun", "fa": "خورشید"},
+    {"en": "Animals", "fa": "جانوران"},
+    {"en": "Bird", "fa": "مرغ و پرنده"},
+    {"en": "Octagon", "fa": "هشت‌ضلعی"},
+    {"en": "Tree", "fa": "درخت"}
+   ],
+   "period": {"en": "In the manner of the late 19th and early 20th centuries", "fa": "به شیوهٔ پایان سدهٔ نوزدهم و آغاز سدهٔ بیستم"},
+   "about": {
+    "en": "A rare group of rugs without medallion or centre, where people look straight at the viewer: long white faces whose brows run into the nose, striped coats and skirts, hands on hips or raised. Between them walk lions with a second, human face above the back, goats, birds and peacocks. In the darker rug a tall figure with four arms, wrapped in a brown cloth, returns three times; nobody knows for certain whom it shows.",
+    "fa": "گروهی کمیاب از قالیچه‌ها که ترنج و میانه‌ای ندارند و آدمک‌ها در آن‌ها راست به بیننده نگاه می‌کنند: چهره‌های سفید و کشیده با ابروهایی که به بینی می‌پیوندند، نیم‌تنه و دامن راه‌راه، دست بر کمر یا رو به بالا. میان آن‌ها شیرهایی با چهرهٔ دوم آدمی بر پشت، بز، پرنده و طاووس راه می‌روند. در قالیچهٔ تیره‌تر پیکره‌ای بلند و چهاردست، پیچیده در پارچه‌ای قهوه‌ای، سه بار تکرار شده است؛ کسی به‌یقین نمی‌داند این کیست."
+   },
+   "sources": [
+    "https://goljaam.icsa.ir/article-1-435-fa.pdf",
+    "https://golchehcarpet.com/%D9%86%D9%82%D8%B4-%D8%AC%D9%86-%D8%B1%D9%88%DB%8C-%D9%81%D8%B1%D8%B4/",
+    "https://www.rugtracker.com/2020/05/rugs-from-fars-region.html"
+   ],
+   "confidence": "medium",
+   "variants": [
+    {
+     "n": 1,
+     "tone": {"en": "deep blue", "fa": "سرمه‌ای"},
+     "differs": {
+      "en": "Columns of people and of beasts by turns on dark blue strewn with small squares; border of eight-cornered stars and hooked leaves on ivory.",
+      "fa": "ستون‌های آدمک و جانور یک‌درمیان بر سرمه‌ایِ پر از خانه‌های ریز؛ حاشیه‌ای از ستارهٔ هشت‌گوش و برگ قلاب‌دار بر عاجی."
+     },
+     "after": {"en": "Drawn after the carpet on this page", "fa": "کشیده‌شده از روی قالیِ این صفحه", "url": "https://www.rugtracker.com/2020/05/rugs-from-fars-region.html"},
+     "pile": "#201A3A",
+     "palette": [
+      {"role": "outline", "hex": "#17131F"},
+      {"role": "field", "hex": "#262246"},
+      {"role": "second ground", "hex": "#2C479A"},
+      {"role": "first motif colour", "hex": "#D9A060"},
+      {"role": "second motif colour", "hex": "#A8202C"},
+      {"role": "third motif colour", "hex": "#D29A3E"},
+      {"role": "stems and leaves", "hex": "#3E6A4C"},
+      {"role": "second leaf", "hex": "#5C3A6E"},
+      {"role": "highlights", "hex": "#F0E6CC"}
+     ],
+     "image": "images/arab-jinni/arab-jinni-1.webp",
+     "small": "images/small/arab-jinni-1.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 1664170
+    },
+    {
+     "n": 2,
+     "tone": {"en": "black", "fa": "سیاه"},
+     "differs": {
+      "en": "The four-armed figure among attendants, sun lions and peacocks on black, with piled chevrons and six-cornered shells; border of small blossoms on green.",
+      "fa": "پیکرهٔ چهاردست میان همراهان، شیرهای خورشیدی و طاووس‌ها بر سیاه، با جناغی‌های روی‌هم و لاک‌های شش‌گوش؛ حاشیه‌ای از شکوفه‌های کوچک بر سبز."
+     },
+     "after": {"en": "Drawn after the carpet on this page", "fa": "کشیده‌شده از روی قالیِ این صفحه", "url": "https://www.rugtracker.com/2020/05/rugs-from-fars-region.html"},
+     "pile": "#2A1A16",
+     "palette": [
+      {"role": "outline", "hex": "#17110F"},
+      {"role": "field", "hex": "#1D1614"},
+      {"role": "second ground", "hex": "#2E3F78"},
+      {"role": "first motif colour", "hex": "#D07A4A"},
+      {"role": "second motif colour", "hex": "#A02C24"},
+      {"role": "third motif colour", "hex": "#D8A04A"},
+      {"role": "stems and leaves", "hex": "#4E4A2E"},
+      {"role": "second leaf", "hex": "#6FA3BC"},
+      {"role": "highlights", "hex": "#F0E6CC"}
+     ],
+     "image": "images/arab-jinni/arab-jinni-2.webp",
+     "small": "images/small/arab-jinni-2.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 1546436
+    }
+   ]
+  },
+  {
+   "id": "baharlu",
+   "name": {"en": "Baharlu, garden of birds", "fa": "بهارلو (باغ پرندگان)"},
+   "school": "iran-2",
+   "type_id": "baharlu",
+   "place": {"en": "Darab and eastern Fars", "fa": "داراب و شرق فارس"},
+   "type": {"en": "tribal", "fa": "ایلی"},
+   "structure": {"en": "medallions in a row", "fa": "ترنج‌های ردیفی"},
+   "motifs": [
+    {"en": "Toranj, medallion", "fa": "ترنج"},
+    {"en": "Lozenge", "fa": "لوزی"},
+    {"en": "Stepped outline", "fa": "پله‌ای"},
+    {"en": "Bird", "fa": "مرغ و پرنده"},
+    {"en": "Pomegranate", "fa": "انار"},
+    {"en": "Tree", "fa": "درخت"},
+    {"en": "Star", "fa": "ستاره"},
+    {"en": "Octagon", "fa": "هشت‌ضلعی"},
+    {"en": "Checkerboard", "fa": "شطرنجی"},
+    {"en": "Boteh, paisley", "fa": "بته‌جقه"}
+   ],
+   "period": {"en": "In the manner of the second half of the 19th century", "fa": "به شیوهٔ نیمهٔ دوم سدهٔ نوزدهم"},
+   "about": {
+    "en": "Birds are everywhere in the work of the Baharlu. In one rug three diamonds, all of the same ivory, are strung on poles across a night-blue garden where pomegranate trees stand between pairs of open-beaked birds and long-legged fowl; stripes fill the corners. In the other a scalloped round lies in a field drawn in at the waist by a broad red band, and stars walk along the ivory border.",
+    "fa": "پرنده در کار بهارلوها همه‌جا هست. در یک قالیچه سه لوزی، هر سه به یک رنگ عاجی، بر میله‌هایی در باغی به رنگ شب کشیده شده‌اند؛ درخت‌های انار میان جفت‌های مرغ نوک‌باز و مرغ لنگ‌دراز ایستاده‌اند و راه‌ها گوشه‌ها را پر کرده‌اند. در دیگری ترنجی گرد و پَرپَر در زمینه‌ای نشسته است که نواری پهن و سرخ کمر آن را تنگ کرده، و ستاره‌ها در حاشیهٔ عاجی راه می‌روند."
+   },
+   "sources": [
+    "https://www.brianmacdonaldantiquerugs.co.uk/1082920/antique-khamseh-confederacy-rug-baharlu-subtribe-fars-province-southwest-persia/",
+    "https://www.knightsantiques.co.uk/430308/antique-south-west-persian-khamseh-rug-baharlu-sub-tribe-star-border-circa-1900/",
+    "https://golchehcarpet.com/1157-2/",
+    "https://golchehcarpet.com/%D8%A8%D8%A7%D8%BA-%D9%BE%D8%B1%D9%86%D8%AF%DA%AF%D8%A7%D9%86-%D8%A7%DB%8C%D9%84-%D8%A8%D9%87%D8%A7%D8%B1%D9%84%D9%88/",
+    "https://hali.com/news/anatomy-of-an-object-a-baharluainalu-carpet/"
+   ],
+   "confidence": "medium",
+   "variants": [
+    {
+     "n": 1,
+     "tone": {"en": "night blue", "fa": "سرمه‌ای تیره"},
+     "differs": {
+      "en": "Three ivory diamonds on poles among trees and birds, striped corners, and a red border of rosettes with botehs in brackets between chequered chains.",
+      "fa": "سه لوزی عاجی بر میله، میان درخت و پرنده، با گوشه‌های راه‌راه و حاشیه‌ای سرخ از گل چندپر و بته میان زنجیره‌های شطرنجی."
+     },
+     "after": {
+      "en": "Drawn after the carpet on this page",
+      "fa": "کشیده‌شده از روی قالیِ این صفحه",
+      "url": "https://www.brianmacdonaldantiquerugs.co.uk/1082920/antique-khamseh-confederacy-rug-baharlu-subtribe-fars-province-southwest-persia/"
+     },
+     "pile": "#1A1C36",
+     "palette": [
+      {"role": "outline", "hex": "#17131C"},
+      {"role": "field", "hex": "#1D2140"},
+      {"role": "second ground", "hex": "#36507E"},
+      {"role": "first motif colour", "hex": "#D48A72"},
+      {"role": "second motif colour", "hex": "#B0302C"},
+      {"role": "third motif colour", "hex": "#D2A143"},
+      {"role": "stems and leaves", "hex": "#5F7E54"},
+      {"role": "second leaf", "hex": "#7FA3BC"},
+      {"role": "highlights", "hex": "#EFE3C8"}
+     ],
+     "image": "images/baharlu/baharlu-1.webp",
+     "small": "images/small/baharlu-1.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 1792588
+    },
+    {
+     "n": 2,
+     "tone": {"en": "indigo", "fa": "نیلی"},
+     "differs": {
+      "en": "One round scalloped medallion with eight spokes, a field drawn in by a red band, and a border of eight-pointed stars on ivory.",
+      "fa": "یک ترنج گرد و پَرپَر با هشت پره، زمینه‌ای با کمر تنگ در نواری سرخ، و حاشیه‌ای از ستارهٔ هشت‌پر بر عاجی."
+     },
+     "after": {
+      "en": "Drawn after the carpet on this page",
+      "fa": "کشیده‌شده از روی قالیِ این صفحه",
+      "url": "https://www.knightsantiques.co.uk/430308/antique-south-west-persian-khamseh-rug-baharlu-sub-tribe-star-border-circa-1900/"
+     },
+     "pile": "#1B2450",
+     "palette": [
+      {"role": "outline", "hex": "#191318"},
+      {"role": "field", "hex": "#22305E"},
+      {"role": "second ground", "hex": "#22305E"},
+      {"role": "first motif colour", "hex": "#C27C5E"},
+      {"role": "second motif colour", "hex": "#A03426"},
+      {"role": "third motif colour", "hex": "#D0A24C"},
+      {"role": "stems and leaves", "hex": "#4C6A56"},
+      {"role": "second leaf", "hex": "#6D93B0"},
+      {"role": "highlights", "hex": "#ECE0C6"}
+     ],
+     "image": "images/baharlu/baharlu-2.webp",
+     "small": "images/small/baharlu-2.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 1866858
+    }
+   ]
+  },
+  {
+   "id": "abadeh",
+   "name": {"en": "Abadeh, Heybatlu and vases", "fa": "آباده (هیبت‌لو و گلدانی)"},
+   "school": "iran-2",
+   "type_id": "abadeh",
+   "place": {"en": "Abadeh, northern Fars", "fa": "آباده، شمال فارس"},
+   "type": {"en": "town", "fa": "شهر کوچک"},
+   "structure": {"en": "medallion and corners", "fa": "لچک‌ترنج"},
+   "motifs": [
+    {"en": "Toranj, medallion", "fa": "ترنج"},
+    {"en": "Lachak, corner piece", "fa": "لچک"},
+    {"en": "Octagon", "fa": "هشت‌ضلعی"},
+    {"en": "Rosette", "fa": "گل چندپر"},
+    {"en": "Vase", "fa": "گلدان"},
+    {"en": "Bird", "fa": "مرغ و پرنده"},
+    {"en": "Rose", "fa": "گل سرخ"},
+    {"en": "Tree", "fa": "درخت"},
+    {"en": "Boteh, paisley", "fa": "بته‌جقه"}
+   ],
+   "period": {"en": "In the manner of about 1900 to 1920", "fa": "به شیوهٔ حدود ۱۹۰۰ تا ۱۹۲۰"},
+   "about": {
+    "en": "The two designs that made the name of Abadeh. In the Heybatlu rug a white coiled device sits in a small red octagon and returns in the four red corners, while vases, thin trees and hundreds of tiny flowers fill the pointed navy field. In the other, vases stand in level rows on ivory; two birds face each other over the roses, and a tall lotus grows between every two vases.",
+    "fa": "دو نقشی که نام آباده را بلند کرده‌اند. در قالیچهٔ هیبت‌لو نشانی سفید و پیچان در هشت‌گوشی کوچک و سرخ نشسته و در چهار لچک سرخ بازگشته است و گلدان، درختچه‌های باریک و صدها گل ریز زمینهٔ سرمه‌ای و نوک‌تیز را پر کرده‌اند. در دیگری گلدان‌ها در ردیف‌های تراز بر عاجی ایستاده‌اند؛ دو مرغ بالای گل‌های سرخ روبه‌روی هم‌اند و میان هر دو گلدان نیلوفری بلند روییده است."
+   },
+   "sources": [
+    "https://knightsantiques.co.uk/983845/antique-abedeh-rug-with-tribal-design-outstanding-example-circa-1920/",
+    "https://www.knightsantiques.co.uk/528834/antique-abedeh-rug-with-zili-sultan-design-superb-soft-colours-circa-1900/",
+    "https://fa.wikipedia.org/wiki/%D9%82%D8%A7%D9%84%DB%8C_%D8%A2%D8%A8%D8%A7%D8%AF%D9%87",
+    "https://rug-wiki.com/styles/abadeh"
+   ],
+   "confidence": "medium",
+   "variants": [
+    {
+     "n": 1,
+     "tone": {"en": "navy and red", "fa": "سرمه‌ای و سرخ"},
+     "differs": {
+      "en": "Heybatlu: a small octagon with a white coiled device, the same in each corner, and a border of linked rosettes with leaves.",
+      "fa": "هیبت‌لو: هشت‌گوشی کوچک با نشان سفید پیچان که در هر لچک تکرار می‌شود، و حاشیه‌ای از گل‌های به‌هم‌پیوسته و برگ."
+     },
+     "after": {
+      "en": "Drawn after the carpet on this page",
+      "fa": "کشیده‌شده از روی قالیِ این صفحه",
+      "url": "https://knightsantiques.co.uk/983845/antique-abedeh-rug-with-tribal-design-outstanding-example-circa-1920/"
+     },
+     "pile": "#1A1E3A",
+     "palette": [
+      {"role": "outline", "hex": "#17121A"},
+      {"role": "field", "hex": "#1E2542"},
+      {"role": "second ground", "hex": "#26365E"},
+      {"role": "first motif colour", "hex": "#CE8466"},
+      {"role": "second motif colour", "hex": "#A2302C"},
+      {"role": "third motif colour", "hex": "#CF9A46"},
+      {"role": "stems and leaves", "hex": "#4F6B4E"},
+      {"role": "second leaf", "hex": "#5F8AA8"},
+      {"role": "highlights", "hex": "#EDE1C6"}
+     ],
+     "image": "images/abadeh/abadeh-1.webp",
+     "small": "images/small/abadeh-1.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 2008160
+    },
+    {
+     "n": 2,
+     "tone": {"en": "ivory", "fa": "عاجی"},
+     "differs": {
+      "en": "The vase pattern known as zel-e soltan: rows of vases with paired birds on ivory, inside narrow stripes of trefoils.",
+      "fa": "نقش گلدانی معروف به ظل‌السلطانی: ردیف گلدان‌ها با جفت مرغ بر عاجی، میان نوارهای باریک سه‌برگی."
+     },
+     "after": {
+      "en": "Drawn after the carpet on this page",
+      "fa": "کشیده‌شده از روی قالیِ این صفحه",
+      "url": "https://www.knightsantiques.co.uk/528834/antique-abedeh-rug-with-zili-sultan-design-superb-soft-colours-circa-1900/"
+     },
+     "pile": "#5C2A48",
+     "palette": [
+      {"role": "outline", "hex": "#2A1F1C"},
+      {"role": "field", "hex": "#E6D9B8"},
+      {"role": "second ground", "hex": "#2A3C6A"},
+      {"role": "first motif colour", "hex": "#D98C78"},
+      {"role": "second motif colour", "hex": "#B8504A"},
+      {"role": "third motif colour", "hex": "#CC9C54"},
+      {"role": "stems and leaves", "hex": "#3F5A44"},
+      {"role": "second leaf", "hex": "#6D8CAC"},
+      {"role": "highlights", "hex": "#EEE4CA"}
+     ],
+     "image": "images/abadeh/abadeh-2.webp",
+     "small": "images/small/abadeh-2.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 1731182
+    }
+   ]
+  },
+  {
+   "id": "chaleshtor",
+   "name": {"en": "Chaleshtor, petalled medallions", "fa": "چالشتر (ترنج‌های پَرپَر)"},
+   "school": "iran-2",
+   "type_id": "chaleshtor",
+   "place": {"en": "Chaleshtor, near Shahrekord", "fa": "چالشتر، نزدیک شهرکرد"},
+   "type": {"en": "town", "fa": "شهر کوچک"},
+   "structure": {"en": "medallion and corners", "fa": "لچک‌ترنج"},
+   "motifs": [
+    {"en": "Toranj, medallion", "fa": "ترنج"},
+    {"en": "Lachak, corner piece", "fa": "لچک"},
+    {"en": "Pendant", "fa": "سرترنج"},
+    {"en": "Rose", "fa": "گل سرخ"},
+    {"en": "Rosette", "fa": "گل چندپر"},
+    {"en": "Palmette", "fa": "گل نیم‌رخ (پالمت)"},
+    {"en": "Boteh, paisley", "fa": "بته‌جقه"},
+    {"en": "Star", "fa": "ستاره"}
+   ],
+   "period": {"en": "In the manner of the first half of the 20th century", "fa": "به شیوهٔ نیمهٔ نخست سدهٔ بیستم"},
+   "about": {
+    "en": "A many-petalled medallion lies like a pool in a strong red field crowded with flowers, leaves and curling stems, and the border keeps the red of the field. Two pendants stand on the long axis. The roses are large and frankly pink; in one carpet they form a wreath round a boteh in every ivory corner. The drawing looks towards Isfahan, the colour and the playful hand stay with the village.",
+    "fa": "ترنجی پَرپَر چون حوضی در زمینه‌ای سرخ و پررنگ نشسته که پر از گل و برگ و ساقهٔ پیچان است، و حاشیه همان سرخی زمینه را دارد. دو سرترنج بر محور دراز ایستاده‌اند. گل‌های سرخ درشت و آشکارا صورتی‌اند؛ در یک قالی در هر لچک عاجی حلقه‌ای گرد بته‌ای ساخته‌اند. نقش نگاهی به اصفهان دارد، ولی رنگ و دستِ بازیگوش از آنِ روستاست."
+   },
+   "sources": ["https://ahmadcarpets.com/48983/", "https://ahmadcarpets.com/39285/", "https://goljaam.icsa.ir/article-1-679-fa.pdf", "https://en.wikipedia.org/wiki/Bakhtiari_rug"],
+   "confidence": "medium",
+   "variants": [
+    {
+     "n": 1,
+     "tone": {"en": "madder red", "fa": "روناسی"},
+     "differs": {
+      "en": "Navy medallion with an ivory eight-pointed star of roses at its heart; ivory corners with wreaths of roses; navy narrow borders.",
+      "fa": "ترنج سرمه‌ای با ستاره‌ای هشت‌پر و عاجی از گل سرخ در دل آن؛ لچک‌های عاجی با حلقهٔ گل سرخ؛ حاشیه‌های باریک سرمه‌ای."
+     },
+     "after": {"en": "Drawn after the carpet on this page", "fa": "کشیده‌شده از روی قالیِ این صفحه", "url": "https://ahmadcarpets.com/48983/"},
+     "pile": "#5E121E",
+     "palette": [
+      {"role": "outline", "hex": "#1D1316"},
+      {"role": "field", "hex": "#A8242F"},
+      {"role": "second ground", "hex": "#1F2B47"},
+      {"role": "first motif colour", "hex": "#E07480"},
+      {"role": "second motif colour", "hex": "#C93A4C"},
+      {"role": "third motif colour", "hex": "#C29A4E"},
+      {"role": "stems and leaves", "hex": "#3A5B45"},
+      {"role": "second leaf", "hex": "#6E8CB0"},
+      {"role": "highlights", "hex": "#EFE2C8"}
+     ],
+     "image": "images/chaleshtor/chaleshtor-1.webp",
+     "small": "images/small/chaleshtor-1.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 1930466
+    },
+    {
+     "n": 2,
+     "tone": {"en": "crimson", "fa": "زرشکی"},
+     "differs": {
+      "en": "Ivory medallion with a dark four-lobed heart; navy corners with scrolls; ivory narrow borders.",
+      "fa": "ترنج عاجی با دلی تیره و چهارپره؛ لچک‌های سرمه‌ای با ساقه‌های پیچان؛ حاشیه‌های باریک عاجی."
+     },
+     "after": {"en": "Drawn after the carpet on this page", "fa": "کشیده‌شده از روی قالیِ این صفحه", "url": "https://ahmadcarpets.com/39285/"},
+     "pile": "#58101E",
+     "palette": [
+      {"role": "outline", "hex": "#1C1218"},
+      {"role": "field", "hex": "#A01E30"},
+      {"role": "second ground", "hex": "#1A233E"},
+      {"role": "first motif colour", "hex": "#E08484"},
+      {"role": "second motif colour", "hex": "#C43A4A"},
+      {"role": "third motif colour", "hex": "#CFA45A"},
+      {"role": "stems and leaves", "hex": "#3E5C48"},
+      {"role": "second leaf", "hex": "#6684AC"},
+      {"role": "highlights", "hex": "#EDE0C4"}
+     ],
+     "image": "images/chaleshtor/chaleshtor-2.webp",
+     "small": "images/small/chaleshtor-2.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 1785266
+    }
+   ]
+  },
+  {
+   "id": "saman",
+   "name": {"en": "Saman, panels and medallion", "fa": "سامان (خشتی و ترنجی)"},
+   "school": "iran-2",
+   "type_id": "saman",
+   "place": {"en": "Saman, north of Shahrekord", "fa": "سامان، شمال شهرکرد"},
+   "type": {"en": "town", "fa": "شهر کوچک"},
+   "structure": {"en": "compartments", "fa": "قابی"},
+   "motifs": [
+    {"en": "Khesht, panel", "fa": "خشت"},
+    {"en": "Vase", "fa": "گلدان"},
+    {"en": "Cypress", "fa": "سرو"},
+    {"en": "Weeping willow", "fa": "بید مجنون"},
+    {"en": "Rose", "fa": "گل سرخ"},
+    {"en": "Rosette", "fa": "گل چندپر"},
+    {"en": "Animals", "fa": "جانوران"},
+    {"en": "Toranj, medallion", "fa": "ترنج"},
+    {"en": "Lachak, corner piece", "fa": "لچک"}
+   ],
+   "period": {"en": "In the manner of the 20th century", "fa": "به شیوهٔ سدهٔ بیستم"},
+   "about": {
+    "en": "Two sides of Saman work, both in a red that leans to brown inside a wide ivory border. One carpet is a garden of fifteen beds: white deer in wreaths of roses, dark cypresses, flowering bushes, great botehs that bend like birds, and in the middle a niche with columns and drawn curtains. The other lays a medallion, half angular and half curved, over a net of flowering stems; a vase, weeping willows and cypresses stand in it.",
+    "fa": "دو روی کار سامان، هر دو با سرخی مایل به قهوه‌ای در حاشیه‌ای پهن و عاجی. یک قالی باغی است با پانزده خشت: آهوی سفید در حلقهٔ گل سرخ، سروهای تیره، بوته‌های پرگل، بته‌های بزرگی که چون پرنده خم شده‌اند، و در میانه طاقی با ستون و پردهٔ کنارزده. دیگری ترنجی نیمه‌شکسته و نیمه‌گردان را بر توری از ساقه‌های گلدار نشانده است؛ گلدان، بید مجنون و سرو در آن ایستاده‌اند."
+   },
+   "sources": [
+    "https://bid.sarasotaestateauction.com/online-auctions/sarasota-estate/rare-persian-hand-knotted-saman-bakhtiari-garden-panel-wool-rug-9537650",
+    "https://fa.wikipedia.org/wiki/قالی_شهرکرد",
+    "https://nejad.com/bakhtiari-rugs.html",
+    "https://malekshah.com/fa/blog/article/2221/%D8%A2%D8%B4%D9%86%D8%A7%DB%8C%DB%8C-%D8%A8%D8%A7-%D8%A7%D9%86%D9%88%D8%A7%D8%B9-%D9%81%D8%B1%D8%B4-%D8%AF%D8%B3%D8%AA%D8%A8%D8%A7%D9%81-%D8%A8%D8%AE%D8%AA%DB%8C%D8%A7%D8%B1%DB%8C"
+   ],
+   "confidence": "low",
+   "variants": [
+    {
+     "n": 1,
+     "tone": {"en": "ivory and red", "fa": "عاجی و سرخ"},
+     "differs": {"en": "Fifteen panels between bars of chevrons, set symmetrically round a niche with curtains.", "fa": "پانزده خشت میان نوارهای جناغی، قرینه گرد طاقی با پرده."},
+     "after": {
+      "en": "Drawn after the carpet on this page",
+      "fa": "کشیده‌شده از روی قالیِ این صفحه",
+      "url": "https://bid.sarasotaestateauction.com/online-auctions/sarasota-estate/rare-persian-hand-knotted-saman-bakhtiari-garden-panel-wool-rug-9537650"
+     },
+     "pile": "#5E1F1E",
+     "palette": [
+      {"role": "outline", "hex": "#1D1518"},
+      {"role": "field", "hex": "#8F3A32"},
+      {"role": "second ground", "hex": "#222C52"},
+      {"role": "first motif colour", "hex": "#E0988A"},
+      {"role": "second motif colour", "hex": "#A83234"},
+      {"role": "third motif colour", "hex": "#C99C48"},
+      {"role": "stems and leaves", "hex": "#46654F"},
+      {"role": "second leaf", "hex": "#5C7FA4"},
+      {"role": "highlights", "hex": "#EDE2C8"}
+     ],
+     "image": "images/saman/saman-1.webp",
+     "small": "images/small/saman-1.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 1769844
+    },
+    {
+     "n": 2,
+     "tone": {"en": "brownish red", "fa": "سرخ قهوه‌ای"},
+     "differs": {
+      "en": "A navy medallion with two pendants on a net of stems, stepped ivory corners with a cypress in each. It follows no single carpet; its parts are those recorded for Saman.",
+      "fa": "ترنجی سرمه‌ای با دو سرترنج بر توری از ساقه‌ها، لچک‌های پله‌ای عاجی با سروی در هر یک. از روی قالی معینی نیست؛ اجزای آن همان است که برای سامان نوشته‌اند."
+     },
+     "after": {
+      "en": "Varies the type from its documented motifs and follows no single carpet",
+      "fa": "بر پایهٔ نقش‌های ثبت‌شدهٔ این گونه کشیده شده و از روی قالی معینی نیست",
+      "url": null
+     },
+     "pile": "#54201E",
+     "palette": [
+      {"role": "outline", "hex": "#1C1416"},
+      {"role": "field", "hex": "#86382E"},
+      {"role": "second ground", "hex": "#1E2440"},
+      {"role": "first motif colour", "hex": "#DB9A82"},
+      {"role": "second motif colour", "hex": "#A23A34"},
+      {"role": "third motif colour", "hex": "#CDA04C"},
+      {"role": "stems and leaves", "hex": "#486850"},
+      {"role": "second leaf", "hex": "#6888A4"},
+      {"role": "highlights", "hex": "#EADFC4"}
+     ],
+     "image": "images/saman/saman-2.webp",
+     "small": "images/small/saman-2.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 1753720
+    }
+   ]
+  },
+  {
+   "id": "boldaji",
+   "name": {"en": "Boldaji, angular panels", "fa": "بلداجی (خشت‌های شکسته)"},
+   "school": "iran-2",
+   "type_id": "boldaji",
+   "place": {"en": "Boldaji, south-west of Borujen", "fa": "بلداجی، جنوب غربی بروجن"},
+   "type": {"en": "town", "fa": "شهر کوچک"},
+   "structure": {"en": "compartments", "fa": "قابی"},
+   "motifs": [
+    {"en": "Khesht, panel", "fa": "خشت"},
+    {"en": "Cypress", "fa": "سرو"},
+    {"en": "Tree", "fa": "درخت"},
+    {"en": "Vase", "fa": "گلدان"},
+    {"en": "Boteh, paisley", "fa": "بته‌جقه"},
+    {"en": "Rose", "fa": "گل سرخ"},
+    {"en": "Rosette", "fa": "گل چندپر"},
+    {"en": "Palmette", "fa": "گل نیم‌رخ (پالمت)"},
+    {"en": "Bird", "fa": "مرغ و پرنده"},
+    {"en": "Zigzag, saw teeth", "fa": "جناغی و دندانه"}
+   ],
+   "period": {"en": "In the manner of about 1900 to 1920, and of a later rug", "fa": "به شیوهٔ حدود ۱۹۰۰ تا ۱۹۲۰، و قالی‌ای جدیدتر"},
+   "about": {
+    "en": "Boldaji weavers worked from memory, and their gardens turned to geometry. In the older manner the beds are dark green, brown and black, divided by barber-pole bars; yellow and white cypresses with jagged edges, heavy comb-like trees and square flowers shine on them, and an ivory border sets blocky palmettes beside saw-toothed leaves. The later rug has five rows of small bright beds and a file of bird-like figures round them.",
+    "fa": "بافندگان بلداجی از یاد می‌بافتند و باغ‌هایشان هندسی شد. در شیوهٔ کهن‌تر خشت‌ها سبز سیر، قهوه‌ای و سیاه‌اند با نوارهای مارپیچ میان آن‌ها؛ سروهای زرد و سفید با لبهٔ دندانه‌ای، درخت‌های سنگین شانه‌مانند و گل‌های چهارگوش بر آن‌ها می‌درخشند و در حاشیهٔ عاجی گل‌های آجری کنار برگ‌های اره‌ای نشسته‌اند. قالی جدیدتر پنج ردیف خشت کوچک و روشن دارد و صفی از پیکره‌های پرنده‌وار گرداگرد آن‌ها."
+   },
+   "sources": [
+    "https://rugrabbit.com/node/248541",
+    "https://ahmadcarpets.com/49671/",
+    "https://www.bukowskis.com/en/auctions/657/292-an-antique-boldaji-carpet-chahar-mahal-and-bakhtiari-area-c-278-x-171-cm",
+    "https://goljaam.icsa.ir/article-1-679-fa.pdf"
+   ],
+   "confidence": "medium",
+   "variants": [
+    {
+     "n": 1,
+     "tone": {"en": "dark green and black", "fa": "سبز سیر و سیاه"},
+     "differs": {
+      "en": "Three rows of seven dark panels with comb trees, jagged cypresses, square flowers and flames; ivory border of blocky palmettes and saw leaves.",
+      "fa": "سه ردیف هفت‌تایی خشت تیره با درخت شانه‌ای، سرو دندانه‌دار، گل چهارگوش و شعله؛ حاشیهٔ عاجی با گل‌های آجری و برگ‌های اره‌ای."
+     },
+     "after": {"en": "Drawn after the carpet on this page", "fa": "کشیده‌شده از روی قالیِ این صفحه", "url": "https://rugrabbit.com/node/248541"},
+     "pile": "#16302A",
+     "palette": [
+      {"role": "outline", "hex": "#191519"},
+      {"role": "field", "hex": "#17382F"},
+      {"role": "second ground", "hex": "#20304E"},
+      {"role": "first motif colour", "hex": "#D9826E"},
+      {"role": "second motif colour", "hex": "#A2362E"},
+      {"role": "third motif colour", "hex": "#D2B05C"},
+      {"role": "stems and leaves", "hex": "#3E6048"},
+      {"role": "second leaf", "hex": "#5B7E9E"},
+      {"role": "highlights", "hex": "#EADDB8"}
+     ],
+     "image": "images/boldaji/boldaji-1.webp",
+     "small": "images/small/boldaji-1.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 2017538
+    },
+    {
+     "n": 2,
+     "tone": {"en": "ruby and ivory", "fa": "یاقوتی و عاجی"},
+     "differs": {
+      "en": "Five rows of small panels in ruby, ivory, navy and wine, with saw-edged botehs, plumed trees and rows of buds; bird-like figures in the border.",
+      "fa": "پنج ردیف خشت کوچک یاقوتی، عاجی، سرمه‌ای و شرابی با بته‌های دندانه‌ای، درخت‌های پَردار و ردیف غنچه‌ها؛ پیکره‌های پرنده‌وار در حاشیه."
+     },
+     "after": {"en": "Drawn after the carpet on this page", "fa": "کشیده‌شده از روی قالیِ این صفحه", "url": "https://ahmadcarpets.com/49671/"},
+     "pile": "#4A1424",
+     "palette": [
+      {"role": "outline", "hex": "#1D161C"},
+      {"role": "field", "hex": "#A81F3C"},
+      {"role": "second ground", "hex": "#1E2438"},
+      {"role": "first motif colour", "hex": "#E27C8C"},
+      {"role": "second motif colour", "hex": "#B02440"},
+      {"role": "third motif colour", "hex": "#DD8A50"},
+      {"role": "stems and leaves", "hex": "#2F5244"},
+      {"role": "second leaf", "hex": "#7E93A0"},
+      {"role": "highlights", "hex": "#EFE5CC"}
+     ],
+     "image": "images/boldaji/boldaji-2.webp",
+     "small": "images/small/boldaji-2.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 1635398
+    }
+   ]
+  },
+  {
+   "id": "bakhtiari-khan",
+   "name": {"en": "Bakhtiari khan carpets with their inscriptions", "fa": "قالی‌های خانی بختیاری با کتیبه"},
+   "school": "iran-2",
+   "type_id": "bakhtiari-khan",
+   "place": {"en": "Ardal and Saman, Chahar Mahal and Bakhtiari", "fa": "اردل و سامان، چهارمحال و بختیاری"},
+   "type": {"en": "village", "fa": "روستایی"},
+   "structure": {"en": "all-over", "fa": "سراسری"},
+   "motifs": [
+    {"en": "Writing", "fa": "نوشته"},
+    {"en": "Cartouche", "fa": "قاب ترنجی"},
+    {"en": "Palmette", "fa": "گل نیم‌رخ (پالمت)"},
+    {"en": "Rosette", "fa": "گل چندپر"},
+    {"en": "Lozenge", "fa": "لوزی"},
+    {"en": "Boteh, paisley", "fa": "بته‌جقه"},
+    {"en": "Toranj, medallion", "fa": "ترنج"},
+    {"en": "Vase", "fa": "گلدان"},
+    {"en": "Weeping willow", "fa": "بید مجنون"}
+   ],
+   "period": {"en": "About 1900 to 1925", "fa": "حدود ۱۹۰۰ تا ۱۹۲۵"},
+   "about": {
+    "en": "Two carpets ordered by khans and signed in the border. The first names Sultan Mohammad Khan, Sardar Ashja, and the village of Ardal: columns of square-hearted flowers, lozenges, bulbs and curled botehs climb a navy field inside a red border. The second names Amir Hossein Khan Bakhtiari and the master Nayeb Reza Samani, with the year 1329: a great roundel netted with red bands, willows on an ivory lozenge, and a dark urn in every corner. The words follow the published readings; on the real carpets the panel stands at the top of the short side.",
+    "fa": "دو قالی که خان‌ها سفارش داده‌اند و در حاشیه نام دارند. نخستین نام سلطان محمد خان سردار اشجع و آبادی اردل را می‌آورد: ستون‌هایی از گل‌های چهارگوش‌دل، لوزی، پیاز گل و بتهٔ پیچیده از زمینهٔ سرمه‌ای بالا می‌روند و حاشیه سرخ است. دومی نام امیرحسین خان بختیاری و استاد نایب رضا سامانی و سال ۱۳۲۹ را دارد: ترنجی گرد و بزرگ با توری از نوارهای سرخ، بید مجنون در لوزی عاجی، و گلدانی تیره در هر گوشه. نوشته‌ها از روی خوانش‌های چاپ‌شده است؛ در قالی‌های واقعی کتیبه بالای ضلع کوتاه نشسته است."
+   },
+   "sources": [
+    "https://hali.com/news/a-persian-weaving-legacy",
+    "https://www.lot-art.com/auction-lots/A-Bakhtiari-Saman-Khan-carpet-of-arabesque-design-made-for-Amir-Hossein-Khan-Ilkhan-Zafar-d/45-bakhtiari_saman-12.11.25-bonham",
+    "https://preetoriusstiftung.de/buchbesprechungen/textilien-teppiche/chahar-mahal-va-bakhtiari-village-workshop-and-nomadic-rugs-of-western-persia-3/"
+   ],
+   "confidence": "medium",
+   "variants": [
+    {
+     "n": 1,
+     "tone": {"en": "navy and red", "fa": "سرمه‌ای و سرخ"},
+     "differs": {
+      "en": "Columns of flowers all over the field; red border of dark lozenges; the inscription “By order of His Excellency Sultan Mohammad Khan, Sardar Ashja; work of Ardal”.",
+      "fa": "ستون‌های گل در سراسر زمینه؛ حاشیهٔ سرخ با لوزی‌های تیره؛ کتیبهٔ «حسب الفرمایش حضرت آقای سلطان محمد خان سردار اشجع، عمل اردل»."
+     },
+     "after": {"en": "Drawn after the carpet on this page", "fa": "کشیده‌شده از روی قالیِ این صفحه", "url": "https://hali.com/news/a-persian-weaving-legacy"},
+     "pile": "#1A1E40",
+     "palette": [
+      {"role": "outline", "hex": "#15121C"},
+      {"role": "field", "hex": "#1D2244"},
+      {"role": "second ground", "hex": "#24326A"},
+      {"role": "first motif colour", "hex": "#D9849A"},
+      {"role": "second motif colour", "hex": "#A8202E"},
+      {"role": "third motif colour", "hex": "#D8AE3E"},
+      {"role": "stems and leaves", "hex": "#35664E"},
+      {"role": "second leaf", "hex": "#4F86AE"},
+      {"role": "highlights", "hex": "#EFE6D0"}
+     ],
+     "image": "images/bakhtiari-khan/bakhtiari-khan-1.webp",
+     "small": "images/small/bakhtiari-khan-1.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 1887708
+    },
+    {
+     "n": 2,
+     "tone": {"en": "black and ivory", "fa": "سیاه و عاجی"},
+     "differs": {
+      "en": "A latticed roundel with three ivory lozenges; ivory border of dark fans and red bands; the inscription “Ordered by Agha Amir Hossein Khan Bakhtiari; work of Nayeb Reza Samani, 1329”.",
+      "fa": "ترنجی گرد و مشبک با سه لوزی عاجی؛ حاشیهٔ عاجی با بادبزن‌های تیره و نوارهای سرخ؛ کتیبهٔ «فرمایش آقا امیر حسین خان بختیاری، عمل نایب رضا سامانی، ۱۳۲۹»."
+     },
+     "after": {
+      "en": "Drawn after the carpet on this page",
+      "fa": "کشیده‌شده از روی قالیِ این صفحه",
+      "url": "https://www.lot-art.com/auction-lots/A-Bakhtiari-Saman-Khan-carpet-of-arabesque-design-made-for-Amir-Hossein-Khan-Ilkhan-Zafar-d/45-bakhtiari_saman-12.11.25-bonham"
+     },
+     "pile": "#2A1A26",
+     "palette": [
+      {"role": "outline", "hex": "#19131A"},
+      {"role": "field", "hex": "#1E1A26"},
+      {"role": "second ground", "hex": "#26305A"},
+      {"role": "first motif colour", "hex": "#D0808A"},
+      {"role": "second motif colour", "hex": "#96313A"},
+      {"role": "third motif colour", "hex": "#CDA047"},
+      {"role": "stems and leaves", "hex": "#3E5C48"},
+      {"role": "second leaf", "hex": "#7088A6"},
+      {"role": "highlights", "hex": "#EDE3CC"}
+     ],
+     "image": "images/bakhtiari-khan/bakhtiari-khan-2.webp",
+     "small": "images/small/bakhtiari-khan-2.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 1803602
+    }
+   ]
+  },
+  {
+   "id": "safi-khani",
+   "name": {"en": "Safi-Khani, lilies and three diamonds", "fa": "صفی‌خانی (گل‌های شاخه‌دار و سه لوزی)"},
+   "school": "iran-2",
+   "type_id": "safi-khani",
+   "place": {"en": "Farashband, Fars", "fa": "فراشبند، فارس"},
+   "type": {"en": "tribal", "fa": "ایلی"},
+   "structure": {"en": "medallion and corners", "fa": "لچک‌ترنج"},
+   "motifs": [
+    {"en": "Toranj, medallion", "fa": "ترنج"},
+    {"en": "Lachak, corner piece", "fa": "لچک"},
+    {"en": "Lozenge", "fa": "لوزی"},
+    {"en": "Stepped outline", "fa": "پله‌ای"},
+    {"en": "Rosette", "fa": "گل چندپر"},
+    {"en": "Palmette", "fa": "گل نیم‌رخ (پالمت)"},
+    {"en": "Tree", "fa": "درخت"},
+    {"en": "Octagon", "fa": "هشت‌ضلعی"}
+   ],
+   "period": {"en": "In the manner of the late 19th and early 20th centuries", "fa": "به شیوهٔ پایان سدهٔ نوزدهم و آغاز سدهٔ بیستم"},
+   "about": {
+    "en": "Two rugs from a Qashqai tribe that wove in two manners. In the ordered one, lilies cut like maple leaves stand at the forks of thin stems all over a dark, long hexagon; a small stepped lozenge of ivory holds the middle, and leaf rings and red blossoms take turns in the border. In the free one, woven by the Rahimlu who joined the tribe, three diamonds with the Qashqai device hang on a pole among feathered boughs, and red wedges push in from both sides.",
+    "fa": "دو قالیچه از طایفه‌ای قشقایی که به دو شیوه می‌بافت. در شیوهٔ منظم، گل‌هایی چون برگ افرا بر سر شاخه‌های نازک در سراسر شش‌گوشی تیره و کشیده ایستاده‌اند؛ لوزی کوچک و پله‌ای عاجی میانه را گرفته و در حاشیه حلقه‌های برگ و گل‌های سرخ یک‌درمیان آمده‌اند. در شیوهٔ آزاد، کار رحیم‌لوها که به این طایفه پیوستند، سه لوزی با نشان قشقایی بر میله‌ای میان شاخه‌های پرمانند آویخته‌اند و گوه‌های سرخ از دو سو پیش آمده‌اند."
+   },
+   "sources": [
+    "https://golchehcarpet.com/%D8%A8%D8%A7-%D8%A8%D9%87%D8%AA%D8%B1%DB%8C%D9%86-%D9%82%D8%A7%D9%84%DB%8C%D8%A8%D8%A7%D9%81%D8%A7%D9%86-%D8%A7%DB%8C%D9%84-%D9%82%D8%B4%D9%82%D8%A7%DB%8C%DB%8C-%D8%A2%D8%B4%D9%86%D8%A7-%D8%B4%D9%88/",
+    "https://golchehcarpet.com/%D8%A8%D8%B1%D8%B1%D8%B3%DB%8C-%D9%86%D9%82%D8%B4-%D9%87%D8%A7%DB%8C-%D9%82%D8%A7%D9%84%DB%8C-%D9%82%D8%B4%D9%82%D8%A7%DB%8C%DB%8C/",
+    "https://irancarpet.ir/%D9%82%D8%A7%D9%84%DB%8C-%D9%82%D8%B4%D9%82%D8%A7%DB%8C%DB%8C%D8%9B-%D9%86%DA%AF%DB%8C%D9%86-%D8%AF%D8%B3%D8%AA%D8%A8%D8%A7%D9%81%D8%AA%D9%87%E2%80%8C%D9%87%D8%A7%DB%8C-%D9%81%D8%A7%D8%B1%D8%B3/",
+    "https://percarin.com/persian-carpet-styles/traditional/qashqai-rug"
+   ],
+   "confidence": "low",
+   "variants": [
+    {
+     "n": 1,
+     "tone": {"en": "black and red", "fa": "سیاه و سرخ"},
+     "differs": {
+      "en": "Lilies on branching stems round one small ivory lozenge; dark border with leaf rings in brackets.",
+      "fa": "گل‌های شاخه‌دار گرد یک لوزی کوچک عاجی؛ حاشیهٔ تیره با حلقه‌های برگ میان کمانک‌ها."
+     },
+     "after": {
+      "en": "Drawn after the carpet on this page",
+      "fa": "کشیده‌شده از روی قالیِ این صفحه",
+      "url": "https://golchehcarpet.com/%D8%A8%D8%A7-%D8%A8%D9%87%D8%AA%D8%B1%DB%8C%D9%86-%D9%82%D8%A7%D9%84%DB%8C%D8%A8%D8%A7%D9%81%D8%A7%D9%86-%D8%A7%DB%8C%D9%84-%D9%82%D8%B4%D9%82%D8%A7%DB%8C%DB%8C-%D8%A2%D8%B4%D9%86%D8%A7-%D8%B4%D9%88/"
+     },
+     "pile": "#6E1620",
+     "palette": [
+      {"role": "outline", "hex": "#17101A"},
+      {"role": "field", "hex": "#1E1628"},
+      {"role": "second ground", "hex": "#24284E"},
+      {"role": "first motif colour", "hex": "#E09A78"},
+      {"role": "second motif colour", "hex": "#C0282C"},
+      {"role": "third motif colour", "hex": "#D99A48"},
+      {"role": "stems and leaves", "hex": "#5E7A52"},
+      {"role": "second leaf", "hex": "#7C92B0"},
+      {"role": "highlights", "hex": "#F0E4C2"}
+     ],
+     "image": "images/safi-khani/safi-khani-1.webp",
+     "small": "images/small/safi-khani-1.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 1784336
+    },
+    {
+     "n": 2,
+     "tone": {"en": "aubergine", "fa": "بادمجانی"},
+     "differs": {
+      "en": "The Rahimlu manner: three joined diamonds, ivory, red and ivory, with the device; feathered boughs, and an ivory border of paired leaves.",
+      "fa": "شیوهٔ رحیم‌لو: سه لوزی پیوسته، عاجی و سرخ و عاجی، با نشان قشقایی؛ شاخه‌های پرمانند و حاشیهٔ عاجی با برگ‌های جفت."
+     },
+     "after": {
+      "en": "Drawn after the carpet on this page",
+      "fa": "کشیده‌شده از روی قالیِ این صفحه",
+      "url": "https://golchehcarpet.com/%D8%A8%D8%A7-%D8%A8%D9%87%D8%AA%D8%B1%DB%8C%D9%86-%D9%82%D8%A7%D9%84%DB%8C%D8%A8%D8%A7%D9%81%D8%A7%D9%86-%D8%A7%DB%8C%D9%84-%D9%82%D8%B4%D9%82%D8%A7%DB%8C%DB%8C-%D8%A2%D8%B4%D9%86%D8%A7-%D8%B4%D9%88/"
+     },
+     "pile": "#5C1422",
+     "palette": [
+      {"role": "outline", "hex": "#180F18"},
+      {"role": "field", "hex": "#281830"},
+      {"role": "second ground", "hex": "#2A2450"},
+      {"role": "first motif colour", "hex": "#DE8C86"},
+      {"role": "second motif colour", "hex": "#B2222C"},
+      {"role": "third motif colour", "hex": "#D28E44"},
+      {"role": "stems and leaves", "hex": "#4E6A50"},
+      {"role": "second leaf", "hex": "#7486A8"},
+      {"role": "highlights", "hex": "#EEDFC4"}
+     ],
+     "image": "images/safi-khani/safi-khani-2.webp",
+     "small": "images/small/safi-khani-2.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 1879328
+    }
+   ]
+  },
+  {
+   "id": "haji-jalili",
+   "name": {"en": "Haji Jalili Tabriz", "fa": "حاجی جلیلی تبریز"},
+   "school": "iran-3",
+   "type_id": "haji-jalili",
+   "place": {"en": "Tabriz", "fa": "تبریز"},
+   "type": {"en": "city", "fa": "شهری"},
+   "structure": {"en": "medallion", "fa": "ترنج‌دار"},
+   "motifs": [
+    {"en": "Toranj, medallion", "fa": "ترنج"},
+    {"en": "Lachak, corner piece", "fa": "لچک"},
+    {"en": "Animals", "fa": "جانوران"},
+    {"en": "Bird", "fa": "مرغ و پرنده"},
+    {"en": "Tree of life", "fa": "درخت زندگی"},
+    {"en": "Mihrab, niche", "fa": "محراب"},
+    {"en": "Boteh, paisley", "fa": "بته‌جقه"},
+    {"en": "Shah Abbasi palmettes", "fa": "گل شاه‌عباسی"}
+   ],
+   "period": {"en": "About 1880 to the First World War", "fa": "حدود ۱۸۸۰ تا جنگ جهانی اول"},
+   "about": {
+    "en": "Most carpets that carry the name of Haji Jalili are unsigned; experts give it to very fine Tabriz work in copper, cream and grey-blue, with many narrow borders set one inside another. These two are drawn after a carpet with a dark medallion full of birds, sold in Vienna in 2022, and after the Tree of Life with its arch and its frame of botehs. Count the stripes before you come to the field.",
+    "fa": "بیشتر قالی‌هایی که نام حاجی جلیلی را دارند رقم ندارند؛ کارشناسان این نام را به تبریزهای بسیار ظریفی می‌دهند که مسی و کرم و خاکستری آبی‌اند و حاشیه‌های باریکِ پیاپی دارند. یکی از این دو به شیوهٔ قالی‌ای است با ترنج تیره و پر از پرنده که در سال ۲۰۲۲ در وین فروخته شد، و دیگری به شیوهٔ «درخت زندگی» با محراب و قابی از بته‌جقه. پیش از آن‌که به متن برسید، حاشیه‌ها را بشمارید."
+   },
+   "sources": [
+    "https://www.jozan.net/auction-prices/persian-rugs/tabriz/",
+    "https://commons.wikimedia.org/wiki/File:Hadji_Jallili_Tabriz_%E2%80%9CTree_of_Life%E2%80%9D,_11ft_7in_x_15ft_0in._Dated_1875.jpg",
+    "https://www.lyonandturnbull.com/auctions/five-centuries-816/lot/482",
+    "https://www.bukowskis.com/en/auctions/653/384-an-antique-haj-jalili-tabriz-carpet-ca-375-x-303-cm"
+   ],
+   "confidence": "medium",
+   "variants": [
+    {
+     "n": 1,
+     "tone": {"en": "copper", "fa": "مسی"},
+     "differs": {
+      "en": "A dark medallion with pheasants and phoenixes on a scalloped copper field where lions, deer and goats run; leopards and birds in the dark corners.",
+      "fa": "ترنج تیره با قرقاول و سیمرغ بر متن مسی و کنگره‌دار که شیر و آهو و بز در آن می‌دوند؛ پلنگ و پرنده در لچک‌های تیره."
+     },
+     "after": {"en": "Drawn after the carpet on this page", "fa": "کشیده‌شده از روی قالیِ این صفحه", "url": "https://www.jozan.net/auction-prices/persian-rugs/tabriz/"},
+     "pile": "#4A2A22",
+     "palette": [
+      {"role": "outline", "hex": "#21171A"},
+      {"role": "field", "hex": "#A8644B"},
+      {"role": "second ground", "hex": "#2B2832"},
+      {"role": "first motif colour", "hex": "#E8D8B8"},
+      {"role": "second motif colour", "hex": "#2B2B3A"},
+      {"role": "third motif colour", "hex": "#D9A78B"},
+      {"role": "stems and leaves", "hex": "#85805A"},
+      {"role": "second leaf", "hex": "#8FA3AB"},
+      {"role": "highlights", "hex": "#F3E9D3"}
+     ],
+     "image": "images/haji-jalili/haji-jalili-1.webp",
+     "small": "images/small/haji-jalili-1.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 1685694
+    },
+    {
+     "n": 2,
+     "tone": {"en": "navy", "fa": "سرمه‌ای"},
+     "differs": {
+      "en": "Trees rise from the foot of a navy arch round a great almond-shaped flower; cream spandrels with copper split leaves, and a frame of botehs. The carpet lies on its side, the arch to the right.",
+      "fa": "درختان از پای محرابی سرمه‌ای برمی‌خیزند و گلی بزرگ و بادامی را در میان می‌گیرند؛ لچک‌های کرم با اسلیمی مسی و قابی از بته‌جقه دارد. قالی به پهلو خوابیده و سر محراب به سوی راست است."
+     },
+     "after": {
+      "en": "Drawn after the carpet on this page",
+      "fa": "کشیده‌شده از روی قالیِ این صفحه",
+      "url": "https://commons.wikimedia.org/wiki/File:Hadji_Jallili_Tabriz_%E2%80%9CTree_of_Life%E2%80%9D,_11ft_7in_x_15ft_0in._Dated_1875.jpg"
+     },
+     "pile": "#1E2538",
+     "palette": [
+      {"role": "outline", "hex": "#12141F"},
+      {"role": "field", "hex": "#212B45"},
+      {"role": "second ground", "hex": "#171D30"},
+      {"role": "first motif colour", "hex": "#D9A98A"},
+      {"role": "second motif colour", "hex": "#A9523A"},
+      {"role": "third motif colour", "hex": "#E2CFA8"},
+      {"role": "stems and leaves", "hex": "#8E8A62"},
+      {"role": "second leaf", "hex": "#7F97A2"},
+      {"role": "highlights", "hex": "#F0E5CC"}
+     ],
+     "image": "images/haji-jalili/haji-jalili-2.webp",
+     "small": "images/small/haji-jalili-2.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 1888010
+    }
+   ]
+  },
+  {
+   "id": "tabriz-benlian",
+   "name": {"en": "Benlian Tabriz", "fa": "تبریز بن‌لیان"},
+   "school": "iran-3",
+   "type_id": "tabriz-benlian",
+   "place": {"en": "Tabriz", "fa": "تبریز"},
+   "type": {"en": "city", "fa": "شهری"},
+   "structure": {"en": "compartments", "fa": "قابی"},
+   "motifs": [
+    {"en": "Vase", "fa": "گلدان"},
+    {"en": "Palmette", "fa": "گل نیم‌رخ (پالمت)"},
+    {"en": "Cartouche", "fa": "قاب ترنجی"},
+    {"en": "Rosette", "fa": "گل چندپر"},
+    {"en": "Eslimi, arabesque", "fa": "اسلیمی"},
+    {"en": "Toranj, medallion", "fa": "ترنج"},
+    {"en": "Star", "fa": "ستاره"}
+   ],
+   "period": {
+    "en": "First half of the 20th century; dealers and auction houses disagree on the exact years",
+    "fa": "نیمهٔ نخست سدهٔ بیستم میلادی؛ فروشندگان و حراج‌خانه‌ها بر سر سال‌ها هم‌رأی نیستند"
+   },
+   "about": {
+    "en": "The Benlian workshop took Safavid drawing and gave it the colours of a fair: rose, turquoise, lapis, mustard and pistachio side by side. One of these two locks ogival compartments into each other like the old vase carpets; the other lays an ivory shape and a rose medallion one inside the other and binds them with blue bands. Look for the small ivory star in the lower left corner: with such a star the workshop marked its carpets. What stood in it could not be read, so ours holds a small flower.",
+    "fa": "کارگاه بن‌لیان طرح صفوی را گرفت و رنگ جشن به آن داد: گلی و فیروزه‌ای و لاجوردی و خردلی و مغزپسته‌ای کنار هم. یکی از این دو قاب‌های ترنجی را مانند قالی‌های گلدانی کهن در هم قفل می‌کند؛ دیگری زمینه‌ای عاجی و ترنجی گلی را در دل هم می‌نشاند و با نوارهای آبی به هم می‌بندد. در گوشهٔ پایین و چپ دنبال ستارهٔ کوچک عاجی بگردید: کارگاه قالی‌هایش را با چنین ستاره‌ای نشان می‌کرد. نوشتهٔ درون آن خوانده نشد، پس در ستارهٔ ما گلی کوچک نشسته است."
+   },
+   "sources": [
+    "https://www.jozan.net/auction-prices/persian-rugs/tabriz/",
+    "https://www.farnhamantiquecarpets.com/carpet/9096-antique-benlian-tabriz-carpet/",
+    "https://www.essiecarpets.com/product/persian-tabriz-benlian-carpet/",
+    "http://knightsantiques.co.uk/1202324/antique-benlian-tabriz-carpet-wonderful-soft-pastel-colours-circa-1920/"
+   ],
+   "confidence": "low",
+   "variants": [
+    {
+     "n": 1,
+     "tone": {"en": "many colours", "fa": "رنگارنگ"},
+     "differs": {
+      "en": "Ogival compartments in eight colours with vases, pineapples, flaming palmettes and rows of blossoms; a rose-red border where groups of small flowers part the great ones.",
+      "fa": "قاب‌های ترنجی در هشت رنگ با گلدان، آناناس، گل شعله‌سان و ردیف شکوفه‌ها؛ حاشیهٔ گلی که در آن دسته‌های گل ریز میان گل‌های درشت نشسته‌اند."
+     },
+     "after": {"en": "Drawn after the carpet on this page", "fa": "کشیده‌شده از روی قالیِ این صفحه", "url": "https://www.jozan.net/auction-prices/persian-rugs/tabriz/"},
+     "pile": "#7A2C34",
+     "palette": [
+      {"role": "outline", "hex": "#1B1420"},
+      {"role": "field", "hex": "#C6605C"},
+      {"role": "second ground", "hex": "#1F4A7C"},
+      {"role": "first motif colour", "hex": "#EFE2C6"},
+      {"role": "second motif colour", "hex": "#1F4F86"},
+      {"role": "third motif colour", "hex": "#D9B23E"},
+      {"role": "stems and leaves", "hex": "#6E7E3A"},
+      {"role": "second leaf", "hex": "#7DB2BC"},
+      {"role": "highlights", "hex": "#F6ECD6"}
+     ],
+     "image": "images/tabriz-benlian/tabriz-benlian-1.webp",
+     "small": "images/small/tabriz-benlian-1.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 1744886
+    },
+    {
+     "n": 2,
+     "tone": {"en": "ivory and rose", "fa": "عاجی و گلی"},
+     "differs": {
+      "en": "A four-lobed rose medallion on an ivory shape pointed at four ends, blue bands with red and olive split leaves, sky-blue corners and a slate-blue border.",
+      "fa": "ترنج گلی چهارپره بر زمینهٔ عاجی چهارنوک، نوارهای آبی با اسلیمی سرخ و زیتونی، لچک‌های آبی آسمانی و حاشیهٔ آبی دودی."
+     },
+     "after": {
+      "en": "Drawn after the carpet on this page",
+      "fa": "کشیده‌شده از روی قالیِ این صفحه",
+      "url": "https://www.farnhamantiquecarpets.com/carpet/9096-antique-benlian-tabriz-carpet/"
+     },
+     "pile": "#2A3F7A",
+     "palette": [
+      {"role": "outline", "hex": "#1A1836"},
+      {"role": "field", "hex": "#EFE8D8"},
+      {"role": "second ground", "hex": "#2C3F8C"},
+      {"role": "first motif colour", "hex": "#D9818F"},
+      {"role": "second motif colour", "hex": "#C6303C"},
+      {"role": "third motif colour", "hex": "#8FA6DA"},
+      {"role": "stems and leaves", "hex": "#8C8A2E"},
+      {"role": "second leaf", "hex": "#7C8FA6"},
+      {"role": "highlights", "hex": "#FAF4E6"}
+     ],
+     "image": "images/tabriz-benlian/tabriz-benlian-2.webp",
+     "small": "images/small/tabriz-benlian-2.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 1709366
+    }
+   ]
+  },
+  {
+   "id": "tabriz-pictorial",
+   "name": {"en": "Tabriz Four Seasons", "fa": "چهارفصل تبریز"},
+   "school": "iran-3",
+   "type_id": "tabriz-pictorial",
+   "place": {"en": "Tabriz", "fa": "تبریز"},
+   "type": {"en": "pictorial", "fa": "تصویری"},
+   "structure": {"en": "scene", "fa": "منظره"},
+   "motifs": [
+    {"en": "Human figure", "fa": "پیکرهٔ آدمی"},
+    {"en": "Tree", "fa": "درخت"},
+    {"en": "Animals", "fa": "جانوران"},
+    {"en": "Landscape", "fa": "منظره"},
+    {"en": "Monument", "fa": "بنای تاریخی"},
+    {"en": "Gol-farang, foreign flower", "fa": "گل‌فرنگ"},
+    {"en": "Vase", "fa": "گلدان"}
+   ],
+   "period": {"en": "From the end of the 19th century until today", "fa": "از پایان سدهٔ نوزدهم میلادی تا امروز"},
+   "about": {
+    "en": "A year on one carpet: ploughing under blossom, harvest, fruit and falling leaves, then snow and the hunter. In the middle a cup-bearer sits with a poet, and in the corners old kings look on from above the columns of Persepolis. The old Four Seasons carpets of Tabriz, woven from about 1900, are told like this; in our own time the idea has become a wall of small framed views. Find the same tree in all its four dresses.",
+    "fa": "سالی بر یک قالی: شخم زیر شکوفه، درو، میوه‌چینی و برگ‌ریزان، و سپس برف و شکارچی. در میان، ساقی کنار شاعر نشسته است و در گوشه‌ها شاهان کهن از بالای ستون‌های تخت جمشید نگاه می‌کنند. قالی‌های چهارفصل تبریز که از حدود ۱۹۰۰ میلادی بافته شده‌اند چنین روایت می‌شوند؛ در روزگار ما همین اندیشه به دیواری از چشم‌اندازهای کوچکِ قاب‌شده رسیده است. درخت را در هر چهار جامه‌اش پیدا کنید."
+   },
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Tabriz_Four_Seasons_carpet_ca_1900.jpg",
+    "https://commons.wikimedia.org/wiki/File:Four_Season_Tabriz_7x10_70_Raj.jpg",
+    "https://www.cpersia.com/mag/fa/%D9%82%D8%A7%D9%84%DB%8C-%D9%87%D8%A7%DB%8C-%D8%AA%D8%B5%D9%88%DB%8C%D8%B1%DB%8C-%D8%AA%D8%A7%D8%B1%DB%8C%D8%AE%DB%8C-%D8%AF%D8%B1-%D9%85%D9%88%D8%B2%D9%87-%D9%81%D8%B1%D8%B4-%D8%A7%DB%8C%D8%B1%D8%A7/"
+   ],
+   "confidence": "medium",
+   "variants": [
+    {
+     "n": 1,
+     "tone": {"en": "straw", "fa": "کاهی"},
+     "differs": {
+      "en": "Four scenes of the year round a poet and a cup-bearer in a wreath of roses; fluted columns at both sides, eight small views and four crowned heads in the navy frame.",
+      "fa": "چهار صحنهٔ سال گرد شاعر و ساقی در حلقه‌ای از گل سرخ؛ ستون‌های شیاردار در دو سو، هشت چشم‌انداز کوچک و چهار سر تاجدار در قاب سرمه‌ای."
+     },
+     "after": {
+      "en": "Drawn after the carpet on this page",
+      "fa": "کشیده‌شده از روی قالیِ این صفحه",
+      "url": "https://commons.wikimedia.org/wiki/File:Tabriz_Four_Seasons_carpet_ca_1900.jpg"
+     },
+     "pile": "#1E2036",
+     "palette": [
+      {"role": "outline", "hex": "#1A1720"},
+      {"role": "field", "hex": "#CDB681"},
+      {"role": "second ground", "hex": "#1E2036"},
+      {"role": "first motif colour", "hex": "#EADCC0"},
+      {"role": "second motif colour", "hex": "#A8413F"},
+      {"role": "third motif colour", "hex": "#3E7F9E"},
+      {"role": "stems and leaves", "hex": "#6E7A46"},
+      {"role": "second leaf", "hex": "#8FA070"},
+      {"role": "highlights", "hex": "#F3E9D3"}
+     ],
+     "image": "images/tabriz-pictorial/tabriz-pictorial-1.webp",
+     "small": "images/small/tabriz-pictorial-1.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 1265024
+    },
+    {
+     "n": 2,
+     "tone": {"en": "navy", "fa": "سرمه‌ای"},
+     "differs": {
+      "en": "Thirty-five framed panels: lakes, bridges, houses, mosques and ruins in every season, with seven bouquets among them, inside a border of roses.",
+      "fa": "سی‌وپنج قاب: دریاچه و پل و خانه و مسجد و ویرانه در همهٔ فصل‌ها، با هفت دسته‌گل در میانشان، در حاشیه‌ای از گل سرخ."
+     },
+     "after": {
+      "en": "Drawn after the carpet on this page",
+      "fa": "کشیده‌شده از روی قالیِ این صفحه",
+      "url": "https://commons.wikimedia.org/wiki/File:Four_Season_Tabriz_7x10_70_Raj.jpg"
+     },
+     "pile": "#23273F",
+     "palette": [
+      {"role": "outline", "hex": "#171624"},
+      {"role": "field", "hex": "#23273F"},
+      {"role": "second ground", "hex": "#6E2A34"},
+      {"role": "first motif colour", "hex": "#E6CE98"},
+      {"role": "second motif colour", "hex": "#A8413F"},
+      {"role": "third motif colour", "hex": "#7FA6B8"},
+      {"role": "stems and leaves", "hex": "#7C8A54"},
+      {"role": "second leaf", "hex": "#A3AE74"},
+      {"role": "highlights", "hex": "#F3E9D3"}
+     ],
+     "image": "images/tabriz-pictorial/tabriz-pictorial-2.webp",
+     "small": "images/small/tabriz-pictorial-2.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 1446182
+    }
+   ]
+  },
+  {
+   "id": "ahar",
+   "name": {"en": "Ahar", "fa": "اهر"},
+   "school": "iran-3",
+   "type_id": "ahar",
+   "place": {"en": "Ahar, East Azerbaijan", "fa": "اهر، آذربایجان شرقی"},
+   "type": {"en": "town", "fa": "شهر کوچک"},
+   "structure": {"en": "medallion and corners", "fa": "لچک‌ترنج"},
+   "motifs": [
+    {"en": "Toranj, medallion", "fa": "ترنج"},
+    {"en": "Lachak, corner piece", "fa": "لچک"},
+    {"en": "Star", "fa": "ستاره"},
+    {"en": "Palmette", "fa": "گل نیم‌رخ (پالمت)"},
+    {"en": "Great leaf", "fa": "برگ درشت"},
+    {"en": "Eslimi, arabesque", "fa": "اسلیمی"},
+    {"en": "Stepped outline", "fa": "پله‌ای"},
+    {"en": "Fish and melon border", "fa": "حاشیهٔ ماهی و طالبی"}
+   ],
+   "period": {"en": "20th century until today", "fa": "از سدهٔ بیستم میلادی تا امروز"},
+   "about": {
+    "en": "Ahar lies north of Heris and stands between two hands: the town draws petals almost round, the villages cut everything in straight lines. So one of these opens a flower of sixteen petals with toothed leaves about it, as in an Ahar carpet of the 1940s; the other is the Uch-dastak design of the village of Khuniq, an eight-pointed star with a lying rectangle in its heart, hanging combs on the long axis and a border of melons in lozenges and simple fish.",
+    "fa": "اهر در شمال هریس است و میان دو دست ایستاده: شهر گلبرگ‌ها را کمابیش گرد می‌کشد و روستا همه چیز را با خط راست می‌بُرد. پس یکی از این دو گلی شانزده‌پر می‌گشاید با برگ‌های دندانه‌دار در پیرامونش، مانند یک قالی اهر از دههٔ ۱۹۴۰؛ دیگری طرح «اوچ‌دستک» روستای خونیق است: ستاره‌ای هشت‌پر با مستطیلی خوابیده در دل آن، آویزهای شانه‌ای بر محور درازا و حاشیه‌ای از طالبی در لوزی و ماهی ساده."
+   },
+   "sources": [
+    "https://www.jozan.net/oriental-rugs-textiles/persian-rugs/ahar-rugs/",
+    "https://rugtherock.com/blogs/magazine/ahar-village-rugs-six-designs",
+    "https://goljaam.icsa.ir/article-1-206-fa.pdf"
+   ],
+   "confidence": "low",
+   "variants": [
+    {
+     "n": 1,
+     "tone": {"en": "brick rose", "fa": "گلی آجری"},
+     "differs": {
+      "en": "A flower of sixteen long petals in ivory, navy and rose, palmettes held by split leaves on both sides, scalloped ivory corners, round flowers and bent leaves in the navy border.",
+      "fa": "گلی با شانزده گلبرگ بلند به رنگ عاجی و سرمه‌ای و گلی، گل‌های نیم‌رخ در آغوش اسلیمی در دو سو، لچک عاجی کنگره‌دار، و گل گرد و برگ خمیده در حاشیهٔ سرمه‌ای."
+     },
+     "after": {"en": "Drawn after the carpet on this page", "fa": "کشیده‌شده از روی قالیِ این صفحه", "url": "https://www.jozan.net/oriental-rugs-textiles/persian-rugs/ahar-rugs/"},
+     "pile": "#25253F",
+     "palette": [
+      {"role": "outline", "hex": "#1A1218"},
+      {"role": "field", "hex": "#B5533F"},
+      {"role": "second ground", "hex": "#25253F"},
+      {"role": "first motif colour", "hex": "#E0D2B8"},
+      {"role": "second motif colour", "hex": "#25253F"},
+      {"role": "third motif colour", "hex": "#C98A5A"},
+      {"role": "stems and leaves", "hex": "#7A7448"},
+      {"role": "second leaf", "hex": "#6F7F92"},
+      {"role": "highlights", "hex": "#EDE2CB"}
+     ],
+     "image": "images/ahar/ahar-1.webp",
+     "small": "images/small/ahar-1.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 1555576
+    },
+    {
+     "n": 2,
+     "tone": {"en": "rose red", "fa": "سرخ گلی"},
+     "differs": {
+      "en": "A straight-lined star with a palmette in a square at each shoulder, combs hanging on both sides, small ivory corners in seven steps, melons and fish in the border.",
+      "fa": "ستاره‌ای راست‌خط با گلی در مربعِ هر شانه، آویزهای شانه‌ای در دو سو، لچک‌های کوچک عاجی با هفت پله، و طالبی و ماهی در حاشیه."
+     },
+     "after": {"en": "Drawn after the carpet on this page", "fa": "کشیده‌شده از روی قالیِ این صفحه", "url": "https://rugtherock.com/blogs/magazine/ahar-village-rugs-six-designs"},
+     "pile": "#1F2340",
+     "palette": [
+      {"role": "outline", "hex": "#17111A"},
+      {"role": "field", "hex": "#A8453F"},
+      {"role": "second ground", "hex": "#1F2340"},
+      {"role": "first motif colour", "hex": "#E6D7B6"},
+      {"role": "second motif colour", "hex": "#1F2340"},
+      {"role": "third motif colour", "hex": "#C39A55"},
+      {"role": "stems and leaves", "hex": "#6E6A40"},
+      {"role": "second leaf", "hex": "#6E8299"},
+      {"role": "highlights", "hex": "#F0E5CC"}
+     ],
+     "image": "images/ahar/ahar-2.webp",
+     "small": "images/small/ahar-2.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 1708556
+    }
+   ]
+  },
+  {
+   "id": "mehraban",
+   "name": {"en": "Mehraban of Sarab", "fa": "مهربان سراب"},
+   "school": "iran-3",
+   "type_id": "mehraban",
+   "place": {"en": "Mehraban, Sarab county, East Azerbaijan", "fa": "مهربان، شهرستان سراب، آذربایجان شرقی"},
+   "type": {"en": "town", "fa": "شهر کوچک"},
+   "structure": {"en": "medallion and corners", "fa": "لچک‌ترنج"},
+   "motifs": [
+    {"en": "Star", "fa": "ستاره"},
+    {"en": "Lozenge", "fa": "لوزی"},
+    {"en": "Samovar or turtle border", "fa": "حاشیهٔ سماوری (لاک‌پشتی)"},
+    {"en": "Great leaf", "fa": "برگ درشت"},
+    {"en": "Palmette", "fa": "گل نیم‌رخ (پالمت)"},
+    {"en": "Latch hook", "fa": "قلاب"},
+    {"en": "Rosette", "fa": "گل چندپر"}
+   ],
+   "period": {"en": "20th century until today", "fa": "از سدهٔ بیستم میلادی تا امروز"},
+   "about": {
+    "en": "Mehraban is a small town south of Heris where most people live from carpets: the women weave, the men sell. The hand is that of the Heris family, only coarser, with a long soft pile. One of these sets a black star in an ivory lozenge with a toothed edge; the other scatters great flowers over the red, the design weavers call afshan. By eye alone even experts can hardly tell it from Gorevan.",
+    "fa": "مهربان شهر کوچکی در جنوب هریس است که بیشتر مردمش از قالی می‌گذرانند: زنان می‌بافند و مردان می‌فروشند. دست همان دست خانوادهٔ هریس است، تنها درشت‌تر و با پرزی بلند و نرم. یکی از این دو ستاره‌ای سیاه را در لوزی عاجی با لبهٔ دندانه‌دار می‌نشاند؛ دیگری گل‌های درشت را بر زمینهٔ سرخ می‌پراکند که بافندگان به آن افشان می‌گویند. تنها با چشم، کارشناس هم به‌سختی آن را از گوراوان بازمی‌شناسد."
+   },
+   "sources": ["https://shahabrug.com/magnificent-mehraban-carpet/", "https://commons.wikimedia.org/wiki/File:فرش_نفیس_مهربان_تبریز.jpg", "https://rug-wiki.com/styles/mehraban"],
+   "confidence": "medium",
+   "variants": [
+    {
+     "n": 1,
+     "tone": {"en": "crimson", "fa": "قرمز لاکی"},
+     "differs": {
+      "en": "A black eight-pointed star with camel-coloured leaves in an ivory lozenge, dark blue blocks in the corners, great ivory hooks and a samovar border on black.",
+      "fa": "ستارهٔ سیاه هشت‌پر با برگ‌های شتری در لوزی عاجی، خشت‌های سرمه‌ای در گوشه‌ها، قلاب‌های درشت عاجی و حاشیهٔ سماوری بر سیاه."
+     },
+     "after": {"en": "Drawn after the carpet on this page", "fa": "کشیده‌شده از روی قالیِ این صفحه", "url": "https://shahabrug.com/magnificent-mehraban-carpet/"},
+     "pile": "#1C1618",
+     "palette": [
+      {"role": "outline", "hex": "#140D10"},
+      {"role": "field", "hex": "#A0223A"},
+      {"role": "second ground", "hex": "#1C1618"},
+      {"role": "first motif colour", "hex": "#E9DDBF"},
+      {"role": "second motif colour", "hex": "#24305A"},
+      {"role": "third motif colour", "hex": "#A07C4D"},
+      {"role": "stems and leaves", "hex": "#7A5A3A"},
+      {"role": "second leaf", "hex": "#5E7A8C"},
+      {"role": "highlights", "hex": "#F2E8D0"}
+     ],
+     "image": "images/mehraban/mehraban-1.webp",
+     "small": "images/small/mehraban-1.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 1494070
+    },
+    {
+     "n": 2,
+     "tone": {"en": "deep red", "fa": "سرخ تیره"},
+     "differs": {
+      "en": "Scattered palmettes, blunt-petalled roses and toothed leaves on red round a small black star with an eight-petalled flower; a samovar border on dark blue.",
+      "fa": "گل‌های نیم‌رخ و گل‌های پهن‌برگ و برگ‌های دندانه‌دار پراکنده بر سرخ، گرد ستاره‌ای کوچک و سیاه با گل هشت‌برگ؛ حاشیهٔ سماوری بر سرمه‌ای."
+     },
+     "after": {
+      "en": "Varies the type from its documented motifs and follows no single carpet",
+      "fa": "بر پایهٔ نقش‌های ثبت‌شدهٔ این گونه کشیده شده و از روی قالی معینی نیست",
+      "url": null
+     },
+     "pile": "#1F1A1E",
+     "palette": [
+      {"role": "outline", "hex": "#120D10"},
+      {"role": "field", "hex": "#96243A"},
+      {"role": "second ground", "hex": "#1F1A1E"},
+      {"role": "first motif colour", "hex": "#E9DDBF"},
+      {"role": "second motif colour", "hex": "#24305A"},
+      {"role": "third motif colour", "hex": "#B58A52"},
+      {"role": "stems and leaves", "hex": "#7E7A4A"},
+      {"role": "second leaf", "hex": "#6886A0"},
+      {"role": "highlights", "hex": "#F2E8D0"}
+     ],
+     "image": "images/mehraban/mehraban-2.webp",
+     "small": "images/small/mehraban-2.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 1741962
+    }
+   ]
+  },
+  {
+   "id": "ardabil",
+   "name": {"en": "Ardabil", "fa": "اردبیل"},
+   "school": "iran-3",
+   "type_id": "ardabil",
+   "place": {"en": "Ardabil", "fa": "اردبیل"},
+   "type": {"en": "city", "fa": "شهری"},
+   "structure": {"en": "medallions in a row", "fa": "ترنج‌های ردیفی"},
+   "motifs": [
+    {"en": "Octagon", "fa": "هشت‌ضلعی"},
+    {"en": "Star", "fa": "ستاره"},
+    {"en": "Ram’s horn", "fa": "شاخ قوچ"},
+    {"en": "Lozenge", "fa": "لوزی"},
+    {"en": "Tree", "fa": "درخت"},
+    {"en": "Zigzag, saw teeth", "fa": "جناغی و دندانه"}
+   ],
+   "period": {"en": "Mostly from the middle of the 20th century onward", "fa": "بیشتر از میانهٔ سدهٔ بیستم میلادی به این سو"},
+   "about": {
+    "en": "Not the great Safavid carpet of the shrine, but what the town and its villages weave now: long octagons in a row on ivory, eight-pointed stars whose every ray is half light and half dark, ram's horns and small stepped trees. The patterns are kin to those of Shirvan across the border, only drawn as with a ruler. Between the octagons stand poles with horns at both ends.",
+    "fa": "این نه قالی بزرگ صفوی آرامگاه، بلکه همان است که شهر و روستاهایش امروز می‌بافند: هشت‌ضلعی‌های کشیده در یک ردیف بر زمینهٔ عاجی، ستاره‌های هشت‌پر که هر پرشان نیمی روشن و نیمی تیره است، شاخ قوچ و درختچه‌های پله‌ای. نقش‌ها خویشاوند شیروان در آن سوی مرزند، تنها گویی با خط‌کش کشیده شده‌اند. میان هشت‌ضلعی‌ها میله‌هایی ایستاده‌اند که در دو سرشان شاخ دارند."
+   },
+   "sources": ["https://www.jozan.net/oriental-rugs-textiles/persian-rugs/ardebil-rugs/", "https://www.incc.ir/about/provinces/agentType/View/PropertyID/98"],
+   "confidence": "medium",
+   "variants": [
+    {
+     "n": 1,
+     "tone": {"en": "ivory, red and navy", "fa": "عاجی، سرخ و سرمه‌ای"},
+     "differs": {
+      "en": "Three octagons, navy, red and navy, with green poles between them, and a border of boxes, by turns a blue net and a dark red cross.",
+      "fa": "سه هشت‌ضلعی سرمه‌ای و سرخ و سرمه‌ای با میله‌های سبز در میانشان، و حاشیهٔ خانه‌خانه با تور آبی و چلیپای سرخ تیره به نوبت."
+     },
+     "after": {"en": "Drawn after the carpet on this page", "fa": "کشیده‌شده از روی قالیِ این صفحه", "url": "https://www.jozan.net/oriental-rugs-textiles/persian-rugs/ardebil-rugs/"},
+     "pile": "#1E2145",
+     "palette": [
+      {"role": "outline", "hex": "#17131C"},
+      {"role": "field", "hex": "#EADDBD"},
+      {"role": "second ground", "hex": "#1E2145"},
+      {"role": "first motif colour", "hex": "#A8323A"},
+      {"role": "second motif colour", "hex": "#1E2145"},
+      {"role": "third motif colour", "hex": "#6C9CC0"},
+      {"role": "stems and leaves", "hex": "#4E6B3E"},
+      {"role": "second leaf", "hex": "#5E8F5A"},
+      {"role": "highlights", "hex": "#F4EAD2"}
+     ],
+     "image": "images/ardabil/ardabil-1.webp",
+     "small": "images/small/ardabil-1.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 1515864
+    },
+    {
+     "n": 2,
+     "tone": {"en": "ivory, green and rose", "fa": "عاجی، سبز و گلی"},
+     "differs": {
+      "en": "Two larger octagons, rose in green and green in rose, broad zigzag bars, lozenges strewn over the ivory, and star flowers between yellow and navy stripes.",
+      "fa": "دو هشت‌ضلعی بزرگ‌تر، گلی در سبز و سبز در گلی، نوارهای پهن جناغی، لوزی‌های پراکنده بر عاجی، و گل‌ستاره‌ها میان نوارهای زرد و سرمه‌ای."
+     },
+     "after": {"en": "Drawn after the carpet on this page", "fa": "کشیده‌شده از روی قالیِ این صفحه", "url": "https://www.jozan.net/oriental-rugs-textiles/persian-rugs/ardebil-rugs/"},
+     "pile": "#4E5F34",
+     "palette": [
+      {"role": "outline", "hex": "#17151A"},
+      {"role": "field", "hex": "#ECDCAE"},
+      {"role": "second ground", "hex": "#1E2145"},
+      {"role": "first motif colour", "hex": "#B34B4D"},
+      {"role": "second motif colour", "hex": "#6F7F43"},
+      {"role": "third motif colour", "hex": "#D0B040"},
+      {"role": "stems and leaves", "hex": "#1E2145"},
+      {"role": "second leaf", "hex": "#8FA4C0"},
+      {"role": "highlights", "hex": "#F6ECD0"}
+     ],
+     "image": "images/ardabil/ardabil-2.webp",
+     "small": "images/small/ardabil-2.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 1702742
+    }
+   ]
+  },
+  {
+   "id": "hamadan",
+   "name": {"en": "Hamadan village rug", "fa": "قالیچهٔ همدان"},
+   "school": "iran-3",
+   "type_id": "hamadan",
+   "place": {"en": "Hamadan and the villages around it", "fa": "همدان و روستاهای پیرامون آن"},
+   "type": {"en": "village", "fa": "روستایی"},
+   "structure": {"en": "medallions in a row", "fa": "ترنج‌های ردیفی"},
+   "motifs": [
+    {"en": "Hexagon", "fa": "شش‌ضلعی"},
+    {"en": "Herati, mahi", "fa": "ماهی‌درهم (هراتی)"},
+    {"en": "Boteh, paisley", "fa": "بته‌جقه"},
+    {"en": "Camel ground", "fa": "زمینهٔ شتری"},
+    {"en": "Pole", "fa": "میلهٔ ترنج"},
+    {"en": "Rosette", "fa": "گل چندپر"},
+    {"en": "Animals", "fa": "جانوران"}
+   ],
+   "period": {"en": "Museum pieces date from the 19th century; still woven", "fa": "نمونه‌های موزه‌ای از سدهٔ نوزدهم میلادی‌اند؛ هنوز بافته می‌شود"},
+   "about": {
+    "en": "Hamadan is the market where hundreds of villages sold their rugs, so there is no single Hamadan pattern. One of these links three hexagons full of small herati on a pole; the other sets angular botehs in offset rows, white and light blue running through them on the slant, inside a wide camel border, after a rug that the Victoria and Albert Museum dates about 1800 to 1880. That rug is longer and narrower and has eighteen rows; ours has fewer. In its camel border all botehs stand the same way, whichever side they are on.",
+    "fa": "همدان بازاری است که صدها روستا قالیچه‌شان را در آن فروخته‌اند، پس نقشی یگانه به نام همدان نداریم. یکی از این دو سه شش‌ضلعی پر از ماهی‌درهم ریز را بر میله‌ای به هم می‌پیوندد؛ دیگری بته‌های شکسته را در ردیف‌های یک‌درمیان می‌نشاند که سفید و آبی روشن اریب از میانشان می‌گذرد، در حاشیهٔ پهن شتری، به شیوهٔ قالیچه‌ای که موزهٔ ویکتوریا و آلبرت آن را از حدود ۱۸۰۰ تا ۱۸۸۰ می‌داند. آن قالیچه بلندتر و باریک‌تر است و هجده ردیف دارد؛ ردیف‌های ما کمتر است. در حاشیهٔ شتری همهٔ بته‌ها رو به یک سو ایستاده‌اند، در هر ضلعی که باشند."
+   },
+   "sources": ["https://www.jozan.net/oriental-rugs-textiles/persian-rugs/hamadan-rugs/", "https://collections.vam.ac.uk/item/O138885/", "https://collections.vam.ac.uk/item/O117628/"],
+   "confidence": "high",
+   "variants": [
+    {
+     "n": 1,
+     "tone": {"en": "cream and dark blue", "fa": "کرم و سرمه‌ای"},
+     "differs": {
+      "en": "Three cream hexagons run into each other and leave dark blue wedges at the sides; a dark hexagon in the middle, a pole with birds' heads at both ends.",
+      "fa": "سه شش‌ضلعی کرم در هم می‌روند و در کناره‌ها گوه‌های سرمه‌ای می‌گذارند؛ شش‌ضلعی تیره‌ای در میان، و میله‌ای با سر پرنده در دو سر."
+     },
+     "after": {"en": "Drawn after the carpet on this page", "fa": "کشیده‌شده از روی قالیِ این صفحه", "url": "https://www.jozan.net/oriental-rugs-textiles/persian-rugs/hamadan-rugs/"},
+     "pile": "#232A45",
+     "palette": [
+      {"role": "outline", "hex": "#16141E"},
+      {"role": "field", "hex": "#E2D5BA"},
+      {"role": "second ground", "hex": "#232A45"},
+      {"role": "first motif colour", "hex": "#A8382C"},
+      {"role": "second motif colour", "hex": "#232A45"},
+      {"role": "third motif colour", "hex": "#CDA24E"},
+      {"role": "stems and leaves", "hex": "#5F7060"},
+      {"role": "second leaf", "hex": "#5E7FA6"},
+      {"role": "highlights", "hex": "#EFE5CF"}
+     ],
+     "image": "images/hamadan/hamadan-1.webp",
+     "small": "images/small/hamadan-1.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 1630022
+    },
+    {
+     "n": 2,
+     "tone": {"en": "red and camel", "fa": "سرخ و شتری"},
+     "differs": {
+      "en": "Offset rows of angular botehs on red, single botehs and a few small beasts on a plain camel border between ribbon stripes. The rug lies on its side.",
+      "fa": "ردیف‌های یک‌درمیان بتهٔ شکسته بر سرخ، و بته‌های تک با چند جانور کوچک بر حاشیهٔ سادهٔ شتری میان نوارهای تابیده. قالیچه به پهلو خوابیده است."
+     },
+     "after": {"en": "Drawn after the carpet on this page", "fa": "کشیده‌شده از روی قالیِ این صفحه", "url": "https://collections.vam.ac.uk/item/O138885/"},
+     "pile": "#5E4A2E",
+     "palette": [
+      {"role": "outline", "hex": "#17131A"},
+      {"role": "field", "hex": "#A5362C"},
+      {"role": "second ground", "hex": "#9A7E54"},
+      {"role": "first motif colour", "hex": "#E6DCC2"},
+      {"role": "second motif colour", "hex": "#2A3558"},
+      {"role": "third motif colour", "hex": "#CDA24E"},
+      {"role": "stems and leaves", "hex": "#56705A"},
+      {"role": "second leaf", "hex": "#7F9CB4"},
+      {"role": "highlights", "hex": "#F0E8D4"}
+     ],
+     "image": "images/hamadan/hamadan-2.webp",
+     "small": "images/small/hamadan-2.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 1689008
+    }
+   ]
+  },
+  {
+   "id": "bibikabad",
+   "name": {"en": "Bibikabad", "fa": "بی‌بیک‌آباد"},
+   "school": "iran-3",
+   "type_id": "bibikabad",
+   "place": {"en": "Bibikabad, a village in the Hamadan district", "fa": "بی‌بیک‌آباد، روستایی در ناحیهٔ همدان"},
+   "type": {"en": "village", "fa": "روستایی"},
+   "structure": {"en": "medallion and corners", "fa": "لچک‌ترنج"},
+   "motifs": [
+    {"en": "Toranj, medallion", "fa": "ترنج"},
+    {"en": "Lachak, corner piece", "fa": "لچک"},
+    {"en": "Herati, mahi", "fa": "ماهی‌درهم (هراتی)"},
+    {"en": "Anchor pendant", "fa": "لنگر"},
+    {"en": "Boteh, paisley", "fa": "بته‌جقه"},
+    {"en": "Lozenge", "fa": "لوزی"},
+    {"en": "Rosette", "fa": "گل چندپر"}
+   ],
+   "period": {"en": "The dated piece in the trade is from 1910", "fa": "نمونهٔ تاریخ‌دارِ بازار از ۱۹۱۰ میلادی است"},
+   "about": {
+    "en": "Most villages of Hamadan wove rugs and runners; Bibikabad is known for carpets as large as a hall. The usual ground is herati from edge to edge, but a long carpet of 1910 shows something calmer: an open yellow field, a lozenge drawn out like a spindle with an anchor at each tip, and corners that hang like curtains. The two kinds stand here side by side.",
+    "fa": "بیشتر روستاهای همدان قالیچه و کناره بافته‌اند؛ بی‌بیک‌آباد را به قالی‌هایی به بزرگی تالار می‌شناسند. زمینهٔ معمولش ماهی‌درهم سراسری است، ولی قالی بلندی از ۱۹۱۰ چیزی آرام‌تر نشان می‌دهد: متنی زرد و خالی، لوزی‌ای کشیده چون دوک با لنگری در هر نوک، و لچک‌هایی که مانند پرده آویخته‌اند. هر دو گونه اینجا کنار هم‌اند."
+   },
+   "sources": [
+    "https://www.jozan.net/oriental-rugs-textiles/persian-rugs/bibikabad-rugs/",
+    "https://thepersianknot.com/bibikabad-1084/",
+    "https://www.shopblueparakeetrugs.com/products/9-x-122-antique-persian-bibikabad-rug-2456"
+   ],
+   "confidence": "low",
+   "variants": [
+    {
+     "n": 1,
+     "tone": {"en": "pale yellow", "fa": "زرد کم‌رنگ"},
+     "differs": {
+      "en": "An open yellow field with a dark blue spindle medallion and anchors, dark curtains of small herati at the corners, and rosettes on red and light blue stripes.",
+      "fa": "متن زرد و باز با ترنج دوکی سرمه‌ای و لنگر، پرده‌های تیره از ماهی‌درهم ریز در گوشه‌ها، و گل‌های گرد بر نوارهای سرخ و آبی روشن."
+     },
+     "after": {"en": "Drawn after the carpet on this page", "fa": "کشیده‌شده از روی قالیِ این صفحه", "url": "https://www.jozan.net/oriental-rugs-textiles/persian-rugs/bibikabad-rugs/"},
+     "pile": "#22264A",
+     "palette": [
+      {"role": "outline", "hex": "#15131F"},
+      {"role": "field", "hex": "#E3D7A2"},
+      {"role": "second ground", "hex": "#22264A"},
+      {"role": "first motif colour", "hex": "#B0463C"},
+      {"role": "second motif colour", "hex": "#22264A"},
+      {"role": "third motif colour", "hex": "#C99A4A"},
+      {"role": "stems and leaves", "hex": "#64765A"},
+      {"role": "second leaf", "hex": "#6C92B4"},
+      {"role": "highlights", "hex": "#F0E8C8"}
+     ],
+     "image": "images/bibikabad/bibikabad-1.webp",
+     "small": "images/small/bibikabad-1.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 1934502
+    },
+    {
+     "n": 2,
+     "tone": {"en": "red", "fa": "سرخ"},
+     "differs": {
+      "en": "Large herati all over the red ground, a long ivory medallion with a red heart, green corners in steps and a row of botehs in the dark blue border.",
+      "fa": "ماهی‌درهم درشت در سراسر زمینهٔ سرخ، ترنج کشیدهٔ عاجی با دل سرخ، لچک‌های سبز پله‌ای و ردیف بته‌جقه در حاشیهٔ سرمه‌ای."
+     },
+     "after": {"en": "Drawn after the carpet on this page", "fa": "کشیده‌شده از روی قالیِ این صفحه", "url": "https://thepersianknot.com/bibikabad-1084/"},
+     "pile": "#6E2420",
+     "palette": [
+      {"role": "outline", "hex": "#17111A"},
+      {"role": "field", "hex": "#A03A2C"},
+      {"role": "second ground", "hex": "#22264A"},
+      {"role": "first motif colour", "hex": "#E6DCB8"},
+      {"role": "second motif colour", "hex": "#22264A"},
+      {"role": "third motif colour", "hex": "#CDA04C"},
+      {"role": "stems and leaves", "hex": "#64765A"},
+      {"role": "second leaf", "hex": "#7C9CBC"},
+      {"role": "highlights", "hex": "#F0E8CC"}
+     ],
+     "image": "images/bibikabad/bibikabad-2.webp",
+     "small": "images/small/bibikabad-2.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 1687816
+    }
+   ]
+  },
+  {
+   "id": "dargazin",
+   "name": {"en": "Dargazin", "fa": "درگزین"},
+   "school": "iran-3",
+   "type_id": "dargazin",
+   "place": {"en": "Dargazin, north-east of Hamadan", "fa": "درگزین، شمال شرقی همدان"},
+   "type": {"en": "village", "fa": "روستایی"},
+   "structure": {"en": "all-over", "fa": "سراسری"},
+   "motifs": [
+    {"en": "Flower spray", "fa": "دسته‌گل و بوته"},
+    {"en": "Boteh, paisley", "fa": "بته‌جقه"},
+    {"en": "Toranj, medallion", "fa": "ترنج"},
+    {"en": "Palmette", "fa": "گل نیم‌رخ (پالمت)"},
+    {"en": "Rosette", "fa": "گل چندپر"},
+    {"en": "flowering branch", "fa": "شاخه‌گل"}
+   ],
+   "period": {
+    "en": "The carpets followed here are of the 20th century; weaving in the district is reported since the 16th",
+    "fa": "قالیچه‌هایی که اینجا پی گرفته شده‌اند از سدهٔ بیستم‌اند؛ از بافندگی این ناحیه از سدهٔ شانزدهم میلادی یاد شده است"
+   },
+   "about": {
+    "en": "Among the angular villages of Hamadan, Dargazin is the one that grows flowers. Its sprays lie apart from each other on an open rose red, a manner learnt from the Sarouks made for America. One of these sets round bushes and pairs of botehs among them; the other hangs a navy medallion between gold branches. The real ones are mostly long runners; here the drawing is laid out on a broader sheet.",
+    "fa": "در میان روستاهای شکسته‌باف همدان، درگزین همان است که گل می‌پرورد. شاخه‌هایش جدا از هم بر زمینه‌ای سرخ گلی و باز آرمیده‌اند، شیوه‌ای که از ساروق‌های بافته‌شده برای آمریکا آموخته شد. یکی از این دو بوته‌های گرد و جفت‌های بته‌جقه را میانشان می‌نشاند؛ دیگری ترنجی سرمه‌ای را میان شاخه‌های طلایی می‌آویزد. نمونه‌های واقعی بیشتر کناره‌های بلندند؛ اینجا نقش بر پهنه‌ای عریض‌تر چیده شده است."
+   },
+   "sources": [
+    "https://www.puffinrugsmedia.com/product-page/antique-fine-persian-hamadan-dergazine-size-2-8-x6-7",
+    "https://www.hafezruggallery.com/product-page/persian-darjazin-runner-1",
+    "https://www.rugs.net/26-x-77-persian-darjazin-runner-rug/",
+    "https://babaksorientalcarpets.wordpress.com/2019/03/07/dergazine-rugs/"
+   ],
+   "confidence": "medium",
+   "variants": [
+    {
+     "n": 1,
+     "tone": {"en": "rose red", "fa": "سرخ گلی"},
+     "differs": {
+      "en": "Detached sprays on open red, a round bush on each side of a small blue star, two botehs with a bouquet at both ends.",
+      "fa": "شاخه‌های جدا بر سرخ باز، بوته‌ای گرد در دو سوی ستاره‌ای کوچک و آبی، و دو بته‌جقه با دسته‌گلی در دو سر."
+     },
+     "after": {
+      "en": "Drawn after the carpet on this page",
+      "fa": "کشیده‌شده از روی قالیِ این صفحه",
+      "url": "https://www.puffinrugsmedia.com/product-page/antique-fine-persian-hamadan-dergazine-size-2-8-x6-7"
+     },
+     "pile": "#1F2442",
+     "palette": [
+      {"role": "outline", "hex": "#170E1A"},
+      {"role": "field", "hex": "#A8213A"},
+      {"role": "second ground", "hex": "#1F2442"},
+      {"role": "first motif colour", "hex": "#E0A79C"},
+      {"role": "second motif colour", "hex": "#1F2442"},
+      {"role": "third motif colour", "hex": "#7E93A8"},
+      {"role": "stems and leaves", "hex": "#8C7C48"},
+      {"role": "second leaf", "hex": "#6E8296"},
+      {"role": "highlights", "hex": "#EBD6C0"}
+     ],
+     "image": "images/dargazin/dargazin-1.webp",
+     "small": "images/small/dargazin-1.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 1464814
+    },
+    {
+     "n": 2,
+     "tone": {"en": "bright red", "fa": "سرخ روشن"},
+     "differs": {
+      "en": "A pointed navy medallion in a ring of gold branches that meet in great blue flowers, small sprays close together outside it.",
+      "fa": "ترنج سرمه‌ای نوک‌دار در حلقه‌ای از شاخه‌های طلایی که در گل‌های درشت آبی به هم می‌رسند، و شاخه‌گل‌های ریز و انبوه در بیرون آن."
+     },
+     "after": {"en": "Drawn after the carpet on this page", "fa": "کشیده‌شده از روی قالیِ این صفحه", "url": "https://www.hafezruggallery.com/product-page/persian-darjazin-runner-1"},
+     "pile": "#1F2446",
+     "palette": [
+      {"role": "outline", "hex": "#190D16"},
+      {"role": "field", "hex": "#B3243C"},
+      {"role": "second ground", "hex": "#1F2446"},
+      {"role": "first motif colour", "hex": "#EADCB8"},
+      {"role": "second motif colour", "hex": "#2F5F86"},
+      {"role": "third motif colour", "hex": "#D9A05A"},
+      {"role": "stems and leaves", "hex": "#6E7A3E"},
+      {"role": "second leaf", "hex": "#4F7F9C"},
+      {"role": "highlights", "hex": "#F3E8CC"}
+     ],
+     "image": "images/dargazin/dargazin-2.webp",
+     "small": "images/small/dargazin-2.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 1610000
+    }
+   ]
+  },
+  {
+   "id": "borchalu",
+   "name": {"en": "Borchalu of Hamadan", "fa": "بزچلوی همدان"},
+   "school": "iran-3",
+   "type_id": "borchalu",
+   "place": {"en": "Around Komijan, east of Hamadan", "fa": "پیرامون کمیجان، شرق همدان"},
+   "type": {"en": "village", "fa": "روستایی"},
+   "structure": {"en": "medallion and corners", "fa": "لچک‌ترنج"},
+   "motifs": [
+    {"en": "Toranj, medallion", "fa": "ترنج"},
+    {"en": "Lachak, corner piece", "fa": "لچک"},
+    {"en": "Flower spray", "fa": "دسته‌گل و بوته"},
+    {"en": "Vase", "fa": "گلدان"},
+    {"en": "Animals", "fa": "جانوران"},
+    {"en": "Bird", "fa": "مرغ و پرنده"},
+    {"en": "Tree", "fa": "درخت"},
+    {"en": "Palmette", "fa": "گل نیم‌رخ (پالمت)"}
+   ],
+   "period": {"en": "About 1920 onward", "fa": "از حدود ۱۹۲۰ میلادی به این سو"},
+   "about": {
+    "en": "The Borchalu weave between two worlds: their neighbours in Hamadan draw with straight lines, those in Arak with a curved pen. So the flowers here are large and nearly round, but still look drawn by hand. In a rug of 1960 bouquets reach a cream medallion from every side; in one of 1920 there is no medallion, only great flowers and animals, and in each white corner a small tree spreads its boughs like a fan. The name has nothing to do with the Borchaly Kazaks of the Caucasus.",
+    "fa": "بزچلوها میان دو جهان می‌بافند: همسایگان همدانی‌شان با خط راست می‌کشند و همسایگان اراکی با قلم گردان. از این رو گل‌ها اینجا درشت و کمابیش گردند، ولی هنوز دست‌کشیده می‌نمایند. در قالیچه‌ای از ۱۹۶۰ دسته‌گل‌ها از هر سو به ترنجی کرم می‌رسند؛ در قالیچه‌ای از ۱۹۲۰ ترنجی نیست، تنها گل‌های درشت و جانوران‌اند، و در هر گوشهٔ سفید درختی کوچک شاخه‌هایش را مانند بادبزن گشوده است. این نام ربطی به قزاقی‌های بورچالوی قفقاز ندارد."
+   },
+   "sources": ["https://www.jozan.net/oriental-rugs-textiles/persian-rugs/borchalu-rugs/"],
+   "confidence": "medium",
+   "variants": [
+    {
+     "n": 1,
+     "tone": {"en": "red and cream", "fa": "سرخ و کرم"},
+     "differs": {
+      "en": "A cream medallion with a navy heart among bouquets, a vase at both ends, dark corners with long feathery leaves, a cream border of buds and bent leaves.",
+      "fa": "ترنج کرم با دل سرمه‌ای در میان دسته‌گل‌ها، گلدانی در دو سر، لچک‌های تیره با برگ‌های بلند پرمانند، و حاشیهٔ کرم با غنچه و برگ خمیده."
+     },
+     "after": {"en": "Drawn after the carpet on this page", "fa": "کشیده‌شده از روی قالیِ این صفحه", "url": "https://www.jozan.net/oriental-rugs-textiles/persian-rugs/borchalu-rugs/"},
+     "pile": "#252A45",
+     "palette": [
+      {"role": "outline", "hex": "#170E16"},
+      {"role": "field", "hex": "#A8303A"},
+      {"role": "second ground", "hex": "#252A45"},
+      {"role": "first motif colour", "hex": "#E6D3A6"},
+      {"role": "second motif colour", "hex": "#252A45"},
+      {"role": "third motif colour", "hex": "#D08445"},
+      {"role": "stems and leaves", "hex": "#6E7A46"},
+      {"role": "second leaf", "hex": "#8A9A5E"},
+      {"role": "highlights", "hex": "#F1E4C2"}
+     ],
+     "image": "images/borchalu/borchalu-1.webp",
+     "small": "images/small/borchalu-1.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 1609562
+    },
+    {
+     "n": 2,
+     "tone": {"en": "red and dark green-blue", "fa": "سرخ و سبزآبی تیره"},
+     "differs": {
+      "en": "Great flowers all over the red with stags and small birds, a tree like a fan in each white corner, a green-blue border with round red flowers.",
+      "fa": "گل‌های درشت در سراسر سرخ با گوزن و پرندهٔ کوچک، درختی چون بادبزن در هر لچک سفید، و حاشیهٔ سبزآبی با گل‌های گرد سرخ."
+     },
+     "after": {"en": "Drawn after the carpet on this page", "fa": "کشیده‌شده از روی قالیِ این صفحه", "url": "https://www.jozan.net/oriental-rugs-textiles/persian-rugs/borchalu-rugs/"},
+     "pile": "#1F3A48",
+     "palette": [
+      {"role": "outline", "hex": "#160E14"},
+      {"role": "field", "hex": "#B0352F"},
+      {"role": "second ground", "hex": "#1F3A48"},
+      {"role": "first motif colour", "hex": "#E2BE8E"},
+      {"role": "second motif colour", "hex": "#1F3A48"},
+      {"role": "third motif colour", "hex": "#D98A3E"},
+      {"role": "stems and leaves", "hex": "#5D7A4C"},
+      {"role": "second leaf", "hex": "#6E8E9C"},
+      {"role": "highlights", "hex": "#F0E8D4"}
+     ],
+     "image": "images/borchalu/borchalu-2.webp",
+     "small": "images/small/borchalu-2.webp",
+     "width": 3840,
+     "height": 2560,
+     "bytes": 1689032
+    }
+   ]
+  },
+  {
    "id": "khesti-garden",
    "name": {"en": "Bakhtiari garden panels", "fa": "باغچه‌های خشتی بختیاری"},
    "school": "classics",
