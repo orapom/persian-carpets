@@ -462,13 +462,17 @@ footer .ft a { padding-block:6px; font-weight:600; color:var(--fg) }
   .crumb .dup { display: none }
   .crumb:not(:has(a:not(.dup))) { visibility: hidden }
 }
-/* every carpet whole and lying down, on the wall and in the large view; on a phone at the head of a page too */
-#wall figure>button { height: auto; aspect-ratio: 3/2 }
-#wall .sheet2, #wall .room .sheet2:nth-of-type(even), #wall .pair, #wall .pair:nth-child(even) { grid-template-columns: repeat(2, minmax(0, 1fr)) }
-#wall .sheet2>:only-child, #wall .pair>:only-child { grid-column: auto }
+/* the wall shows near pieces; with the switch `whole` on, whole carpets lying down. The large view always shows the whole one,
+   and on a phone the head of a page too */
+.whole #wall figure>button { height: auto; aspect-ratio: 3/2 }
+.whole #wall .sheet2, .whole #wall .room .sheet2:nth-of-type(even), .whole #wall .pair, .whole #wall .pair:nth-child(even) { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+.whole #wall .sheet2>:only-child, .whole #wall .pair>:only-child { grid-column: auto }
+.gf [data-whole]::before { content: ""; width: 13px; height: 13px; border-radius: 2px; border: 2px solid currentColor }
+.gf [data-whole][aria-pressed=true]::before { background: currentColor; box-shadow: inset 0 0 0 2px var(--fg) }
 #rug .rgp :is(img, canvas) { object-fit: contain }
 @media (max-width: 760px) {
-  #wall .sheet2, #wall .room .sheet2:nth-of-type(even), #wall .pair, #wall .pair:nth-child(even) { grid-template-columns: minmax(0, 1fr) }
+  #wall .sheet2.sheet2, #wall .room .sheet2:nth-of-type(even), #wall .pair, #wall .pair:nth-child(even), .whole #wall .sheet2, .whole #wall .room .sheet2:nth-of-type(even), .whole #wall .pair, .whole #wall .pair:nth-child(even) { grid-template-columns: minmax(0, 1fr) }
+  .gf [data-whole] { order: -1 }
   .band > .pc { inset: auto 0 0; aspect-ratio: 3/2 }
   .band.top:has(> .pc) { padding-bottom: calc(66.67vw + 26px) }
   .pc.still.still::after { content: none }

@@ -20,7 +20,7 @@ const W={
   brand:GD.name[0], find:'جست‌وجوی فرش', other:'EN', otherL:'نمایش به انگلیسی', dark:'حالت تیره', light:'حالت روشن', skip:'رفتن به محتوا', none:'چیزی پیدا نشد. نام، شهر، ایل یا نقش دیگری بنویس.',
   found:n=>`${n} نتیجه`, close:'بستن', keys:'کلید Enter صفحهٔ فرش را باز می‌کند و Shift+Enter خود فرش را بزرگ نشان می‌دهد؛ Escape می‌بندد.', newtab:'در برگهٔ تازه', carpets:'نگارخانهٔ فرش',
   csub:n=>`اینجا ${n} فرش پهن است. هر کدام از جایی آمده و داستانی دارد؛ بگرد، بزرگشان کن و یاد بگیر چطور بشناسی‌شان.`, noRug:'هنوز فرشش را نداریم', large:'دیدن بزرگ', next:'فرش بعدی',
-  prev:'فرش قبلی', fcol:'رنگ و وضع فرش', gWall:'فرش‌ها', gLearn:'خواندن فرش', gWords:'واژه‌ها', gNav:'بخش‌های راهنما', gFind:'نام فرش، شهر یا ایل', region:'منطقه', kind:'گونه',
+  prev:'فرش قبلی', fcol:'رنگ و وضع فرش', gWall:'فرش‌ها', gLearn:'خواندن فرش', gWords:'واژه‌ها', gNav:'بخش‌های راهنما', gFind:'نام فرش، شهر یا ایل', whole:'فرش کامل', region:'منطقه', kind:'گونه',
   layout:'نقشه', motif:'نقش', colour:'رنگ', period:'زمان', any:'همه', without:x=>`برداشتن «${x}»`, clear:'پاک‌کردن همه', again:'دوباره',
   sumT:(a,b)=>`${a} نوع${b=='۰'?'، بی‌فرش':`، ${b} فرش`}`, gNone:'چیزی با این ترکیب پیدا نشد', gNoneS:'یکی از این‌ها را بردار تا دوباره فرش ببینی:', minus:(x,n)=>`بی «${x}»: ${n}`,
   aboutR:'دربارهٔ این منطقه', othT:'نوع‌هایی که هنوز فرششان را نداریم', untyped:'فرش‌های دیگر', untypedS:'نوع این فرش‌ها هنوز در راهنما نوشته نشده است.', place:'جا', weavers:'بافندگان',
@@ -57,7 +57,7 @@ const W={
   newtab:'in a new tab', carpets:'Carpet gallery',
   csub:n=>`${n} carpets are laid out here. Each comes from somewhere and has a story: look around, open one large, and learn how to tell them apart.`, noRug:'no carpet of it yet',
   large:'See it large', next:'Next carpet', prev:'Previous carpet', fcol:'Colour and state', gWall:'Carpets', gLearn:'Reading a carpet', gWords:'Words', gNav:'Parts of the guide',
-  gFind:'Carpet, town or tribe', region:'Region', kind:'Kind', layout:'Layout', motif:'Motif', colour:'Colour', period:'Period', any:'All', without:x=>`Remove “${x}”`, clear:'Clear all',
+  gFind:'Carpet, town or tribe', whole:'Whole carpets', region:'Region', kind:'Kind', layout:'Layout', motif:'Motif', colour:'Colour', period:'Period', any:'All', without:x=>`Remove “${x}”`, clear:'Clear all',
   again:'Try again', sumT:(a,b)=>`${a} ${a=='1'?'type':'types'}, ${b=='0'?'no carpet yet':b+(b=='1'?' carpet':' carpets')}`, gNone:'Nothing fits this combination',
   gNoneS:'Take one of these away to see carpets again:', minus:(x,n)=>`Without “${x}”: ${n}`, aboutR:'About this region', othT:'Types we have no carpet of yet', untyped:'Other carpets',
   untypedS:'The guide does not name the type of these yet.', place:'Place', weavers:'Weavers', when:'Woven', also:'Other names', partOf:'A branch of', kids:'Its branches', story:'Its story',
@@ -142,15 +142,15 @@ const HANDS=[0,1].map(()=>{let k=null,no=0,n=0,met=0;const wait=new Map(),stop=(
   if(k){const i=++n,x=await new Promise(f=>{const late=setTimeout(()=>{if(wait.has(i)&&!met)stop()},2e4);wait.set(i,v=>{clearTimeout(late);f(v)});k.postMessage([i,job,q&&'image/jpeg',q])});if(x||k)return x}
   try{const it=await(await import(HERE+'draw.js')).start(job),c=await new Promise(r=>spin(it,r,alive));return c&&(q?await asBlob(c,q):await createImageBitmap(c))}catch(e){return null}}});
 const jobOf=o=>({id:o.id,school:o.school,v:o.v}),PHONE='(max-width:760px)',on=q=>matchMedia(q).matches,
-// every carpet is shown whole, lying down, on the wall and in the large view
-first=o=>`<img src="images/small/${o.k}.webp" alt="" loading="lazy" decoding="async">`;
+// the wall shows a near piece of every carpet, or the whole of it when the reader asks; the large view always shows the whole
+first=(o,near)=>`<img src="images/${near?'wall':'small'}/${o.k}.webp" alt="" loading="lazy" decoding="async">`;
 
 /* --- the head of a page: one carpet, clear on the far side and dark under the words */
 const pc=o=>`<div class="pc${L=='fa'?' flip':''}" data-pc="${o.k}" aria-hidden="true"></div>`,kept=new Map();
 function headJob(o,w,h,d){const s=2,W1=Math.ceil(w/s),H1=Math.ceil(h/s);return{...jobOf(o),w:W1*s,h:H1*s,s,d,o:{cx:W1-H1*.45,cy:H1*.55,W:Math.min(W1*.56,H1*1.32),L:H1*.56,seed:5,e:-1},stops:[[0,1],[.34,.92],[.62,.1],[1,0]]}}
 async function hang(){const el=$('#main .pc');if(!el)return;const o=RUGK[el.dataset.pc],ph=on(PHONE),b=[el.offsetWidth,el.offsetHeight],d=DPR(),key=[o.k,...b,d,ph].join();if(!b[0]||!b[1]||el._k==key)return;el._k=key;if(ph){el.innerHTML=first(o);return}
  let c=kept.get(key);if(!c){const job=headJob(o,...b,d),x=await HANDS[1](job,0,()=>el.isConnected&&el._k==key);if(!el.isConnected||el._k!=key)return;
-  if(!x){el.classList.add('still');el.innerHTML=first(o);return}
+  if(!x){el.classList.add('still');el.innerHTML=first(o,1);return}
   c=onCanvas(x);c.style.width=job.w+'px';c.style.height=job.h+'px';if(L=='fa')c.style.left=c.style.right='auto';kept.set(key,c);if(kept.size>6)kept.delete(kept.keys().next().value)}
  el.replaceChildren(c);el.classList.add('seen')}
 // one clear sheet of bare pile, only its light and shade, laid over each title's own colour; plain colour shows until it is ready
@@ -163,7 +163,7 @@ const shots=store(72e6),wants=new Map(),hot=[];let pumping=0;
 function want(el,job){if(!job)return;const e=shots.get(job.key);e?lay2(el,e):(wants.set(el,job),pump())}
 const unpack=e=>createImageBitmap(e.blob).then(onCanvas),empty=el=>{for(const c of el.querySelectorAll('canvas'))c.width=0;el.replaceChildren()};
 function lay2(el,e){if(el._shot==e)return;drop(el);e.use++;el._shot=e;unpack(e).then(c=>{if(el._shot==e)el.replaceChildren(c)})}
-function drop(el){wants.delete(el);if(el._shot){el._shot.use--;el._shot=null;empty(el);if(el.dataset.k)el.innerHTML=first(RUGK[el.dataset.k])}}
+function drop(el){wants.delete(el);if(el._shot){el._shot.use--;el._shot=null;empty(el);if(el.dataset.k)el.innerHTML=first(RUGK[el.dataset.k],!whole)}}
 const visible=(el)=>{const r=el.getBoundingClientRect(),y=r.top+r.height/2,x=r.left+r.width/2;return Math.abs(y-innerHeight/2)+Math.abs(x-innerWidth/2)*.5+(r.bottom<0||r.top>innerHeight||r.right<0||r.left>innerWidth?1e4:0)};
 async function pump(){if(pumping)return;pumping=1;try{for(;;){
   let el=null,b=1e9;for(const[e]of wants){if(!e.isConnected){wants.delete(e);continue}const s=visible(e);if(s<b){b=s;el=e}}
@@ -172,7 +172,8 @@ async function pump(){if(pumping)return;pumping=1;try{for(;;){
   if(e&&wants.get(el)==job){wants.delete(el);lay2(el,e)}
   await new Promise(r=>setTimeout(r,0))}}finally{pumping=0}}
 let rushing=0;async function rush(h){hot.push(h);if(rushing)return;rushing=1;try{while(hot.length){const h=hot.pop();hot.length=0;if(!h.alive())continue;const c=await h.make(h.alive).catch(e=>console.error(e));if(c&&h.alive())h.done(c)}}finally{rushing=0}}
-const rugJob=(o,el)=>{if(on(PHONE))return null;const b=[el.offsetWidth,el.offsetHeight],d=D2();return{key:[o.k,...b,d].join(),async make(alive){return b[0]?HANDS[0]({...jobOf(o),entire:1,w:b[0],h:b[0]*2/3,d},.9,alive):null}}};
+let whole=mem.get('whole',false)===true;root.classList.toggle('whole',whole);
+const rugJob=(o,el)=>{if(whole&&on(PHONE))return null;const b=[el.offsetWidth,el.offsetHeight],d=D2();return{key:[o.k,...b,d,whole].join(),async make(alive){return b[0]?HANDS[0](whole?{...jobOf(o),entire:1,w:b[0],h:b[0]*2/3,d}:{...jobOf(o),wall:1,w:b[0],h:b[1],d},.9,alive):null}}};
 let eyes=[];const blind=()=>{eyes.forEach(e=>e.disconnect());eyes=[];wants.clear()};
 function eye(root,margin,job){const o=new IntersectionObserver(es=>es.forEach(e=>{e.isIntersecting?want(e.target,job(e.target)):(drop(e.target))}),{root,rootMargin:margin});eyes.push(o);return o}
 const letGo=box=>box&&box.querySelectorAll('.rgp').forEach(drop);
@@ -186,7 +187,7 @@ const big=$('#rug');let at=0,bigN=0,shownR=[],bigR=[];
 function openRug(k,list=shownR){bigR=list;at=Math.max(0,bigR.findIndex(o=>o.k==k));
  big.innerHTML=`<div class="rgp"></div><div class="cp"><h2 id="rugh" tabindex="-1"></h2><p id="rugp"></p><p id="rugd"></p><div><button data-go2="-1" aria-label="${w('prev')}" title="${w('prev')}">${CHEV(-1)}</button><button data-go2="1" aria-label="${w('next')}" title="${w('next')}">${CHEV(1)}</button><button data-x>${w('close')}</button></div></div>`;big.showModal();showRug();$('#rugh').focus()}
 function showRug(){const o=bigR[at],box=big.querySelector('.rgp'),n=++bigN,alive=()=>n==bigN&&big.open;big.style.setProperty('--pile',o.p.f);$('#rugh').textContent=rn(o);rugMore(o);
- const W1=Math.min(box.offsetWidth,box.offsetHeight*1.5),small=[...document.querySelectorAll('#wall .rgp')].find(e=>e.dataset.k==o.k)?._shot;empty(box);box._was=1;box.innerHTML=first(o);if(small)unpack(small).then(c=>alive()&&!box.querySelector('canvas')&&box.replaceChildren(c));
+ const W1=Math.min(box.offsetWidth,box.offsetHeight*1.5),small=whole&&[...document.querySelectorAll('#wall .rgp')].find(e=>e.dataset.k==o.k)?._shot;empty(box);box._was=1;box.innerHTML=first(o);if(small)unpack(small).then(c=>alive()&&!box.querySelector('canvas')&&box.replaceChildren(c));
  hot.length=0;setTimeout(()=>alive()&&rush({alive,make:a=>HANDS[1]({...jobOf(o),entire:1,w:W1,h:W1*2/3,d:Math.min(DPR(),Math.sqrt(5e6/(W1*W1*2/3)))},0,a),done:b=>box.replaceChildren(onCanvas(b))}),60)}
 const stepRug=d=>{at=mod(at+d,bigR.length);showRug()},fullOf=o=>LARGE+o.id+'/'+o.k+'.webp';
 /* its colour and type, the short text, what is special, the real carpet it follows, how sure we are, and the full picture to take */
@@ -213,7 +214,11 @@ function passes(it,S,q){const t=it.t;if(S.region&&t?.r!=S.region||S.kind&&t?.k!=
  let r=it.rugs;if(S.colour)r=r.filter(o=>o.fam==S.colour);return r.length||t&&!it.rugs.length&&(!S.colour||it.fams.has(S.colour))?r:null}
 const wordsOf=S=>gn(S.q).split(' ').filter(Boolean),found=S=>{const q=wordsOf(S),a=[];for(const it of GD.items){const r=passes(it,S,q);if(r)a.push({it,rugs:r})}return a};
 const BARS={wall:{get S(){return gS},n:S=>found(S).length,go:(k)=>{address(k!='q');wallNow()}}};
-const facets=m=>{const S=BARS[m].S;return FK.map(k=>`<button data-fc="${k}" aria-expanded="false" aria-controls="gp-${m}" class="${S[k]?'on':''}">${S[k]?`<span class="sr">${w(k)}: </span>${esc(optName(k,S[k]))}`:w(k)}${CHEV(1)}</button>`).join('')};
+const facets=m=>{const S=BARS[m].S;return FK.map(k=>`<button data-fc="${k}" aria-expanded="false" aria-controls="gp-${m}" class="${S[k]?'on':''}">${S[k]?`<span class="sr">${w(k)}: </span>${esc(optName(k,S[k]))}`:w(k)}${CHEV(1)}</button>`).join('')+`<button data-whole aria-pressed="${whole}">${w('whole')}</button>`};
+// near pieces or whole carpets on the wall; what the reader was looking at stays in its place
+function setWhole(){const y0=($('.gbar')?.getBoundingClientRect().bottom||0),f=[...document.querySelectorAll('#wall figure')].find(e=>e.getBoundingClientRect().bottom>y0+40),y=f?.getBoundingClientRect().top;
+ whole=!whole;mem.set('whole',whole);root.classList.toggle('whole',whole);letGo($('#wall'));blind();document.querySelectorAll('#wall .rgp').forEach(e=>{e.innerHTML=first(RUGK[e.dataset.k],!whole)});
+ document.querySelectorAll('[data-whole]').forEach(b=>b.setAttribute('aria-pressed',whole));if(f&&y<innerHeight)scrollBy({top:f.getBoundingClientRect().top-y,behavior:'instant'});watchWall()}
 const barG=m=>`<div class="gbar" data-bar="${m}"><label class="gq">${LENS}<span class="sr">${w('gFind')}</span><input type="search" value="${esc(BARS[m].S.q)}" placeholder="${w('gFind')}" autocomplete="off" spellcheck="false" enterkeyhint="search"></label><div class="fl gf" role="group" aria-label="${w('fcol')}">${facets(m)}</div><div class="gp" id="gp-${m}" role="group" hidden></div></div>`;
 const chips=m=>{const S=BARS[m].S,a=['q',...FK].filter(k=>S[k]);return a.map(k=>{const n=k=='q'?`«${S.q}»`:optName(k,S[k]);return`<button class="chip" data-drop="${k}" aria-label="${esc(W[L].without(n))}">${esc(n)}${CROSS}</button>`}).join('')+(a.length>1?`<button class="u" data-drop="*">${w('clear')}</button>`:'')};
 const barOf=e=>e.closest('[data-bar]'),closeP=(focus)=>document.querySelectorAll('.gp:not([hidden])').forEach(p=>{p.hidden=true;const b=p.parentNode.querySelector('[aria-expanded=true]');b?.setAttribute('aria-expanded','false');if(focus)b?.focus({preventScroll:true})});
@@ -243,7 +248,7 @@ const gl=s=>{const[m,r]=wordRx();return esc(s).replace(r,x=>{const k=m.get(x.toL
 
 
 /* ============================================================ the gallery */
-const figG=(o,flat)=>{const t=o.t,n=rn(o),one=t&&!flat&&(n==lx(t.n)||t.rugs.every(x=>x.id==o.id));return`<figure><button data-rug="${o.k}" aria-label="${w('large')}: ${esc(n)}${sep()}${toneW(o)}"><span class="rgp" data-k="${o.k}" style="--pile:${o.p.f}">${first(o)}</span></button><figcaption>${flat&&t?typeA(t,'u ty')+(n!=lx(t.n)?`<span>${n}</span>`:''):one?'':`<b>${n}</b>`}${one?`<b>${toneW(o)}</b>`:`<span>${toneW(o)}</span>`}</figcaption></figure>`};
+const figG=(o,flat)=>{const t=o.t,n=rn(o),one=t&&!flat&&(n==lx(t.n)||t.rugs.every(x=>x.id==o.id));return`<figure><button data-rug="${o.k}" aria-label="${w('large')}: ${esc(n)}${sep()}${toneW(o)}"><span class="rgp" data-k="${o.k}" style="--pile:${o.p.f}">${first(o,!whole)}</span></button><figcaption>${flat&&t?typeA(t,'u ty')+(n!=lx(t.n)?`<span>${n}</span>`:''):one?'':`<b>${n}</b>`}${one?`<b>${toneW(o)}</b>`:`<span>${toneW(o)}</span>`}</figcaption></figure>`};
 const sheets=(a,flat)=>two(a).map(x=>`<div class="${flat?'pair':'sheet2'}">${x.map(o=>figG(o,flat)).join('')}</div>`).join('');
 const roomG=(t,r)=>`<section class="room" style="${accS(t)}"><header><h3><a href="#/carpets/${t.i}">${wv(ex(t.n))}</a></h3><p>${[t.p&&t.r!='many'?esc(shortP(t)):'',lx(GD.kd[t.k])].filter(Boolean).join(' · ')}</p><p class="sh">${ex(t.s)}</p></header>${sheets(r)}</section>`;
 function resG(){const a=found(gS),flat=!!gS.colour,n=a.reduce((n,x)=>n+x.rugs.length,0);shownR=[];const sum=`<div id="gsum"><p>${W[L].sumT(num(a.filter(x=>x.it.t).length),num(n))}</p>${chips('wall')}</div>`;
@@ -355,7 +360,7 @@ function pick(){document.querySelectorAll('.hit').forEach((a,i)=>{a.setAttribute
  const x=hits[sel],o=x?.o,box=$('#cloth'),k=o?o.k:x?'t:'+x.t.i:'',f=o?o.p.f:x?deep((x.t.c.find(c=>c[2]==0)||x.t.c[0])[1]):'';if(f){dlg.style.setProperty('--pile',f);dlg.style.setProperty('--dye',f)}if(!box.offsetWidth||box.dataset.k==k)return;box.dataset.k=k;
  const name=x?`<span>${esc(o?rn(o):lx(x.t.n))}</span>`:'',show=()=>{if($('#cloth')?.dataset.k!=k)return;const c=strips.get(k);$('#cloth').innerHTML=name;if(c)$('#cloth').prepend(c)};
  clearTimeout(sw);if(!o){box.innerHTML=(x?`<div class="strp">${strips2(x.t)}</div>`:'')+name;return}if(strips.has(k))return show();
- sw=setTimeout(async()=>{const b=await HANDS[1]({...jobOf(o),w:300,h:760,s:2,d:D2(),o:{cx:75,cy:165,W:150,L:60,seed:5,e:-1}},0,()=>$('#cloth')?.dataset.k==k);if(b){strips.set(k,onCanvas(b));if(strips.size>24)strips.delete(strips.keys().next().value);show()}else if($('#cloth')?.dataset.k==k)$('#cloth').innerHTML=first(o)+name},120)}
+ sw=setTimeout(async()=>{const b=await HANDS[1]({...jobOf(o),w:300,h:760,s:2,d:D2(),o:{cx:75,cy:165,W:150,L:60,seed:5,e:-1}},0,()=>$('#cloth')?.dataset.k==k);if(b){strips.set(k,onCanvas(b));if(strips.size>24)strips.delete(strips.keys().next().value);show()}else if($('#cloth')?.dataset.k==k)$('#cloth').innerHTML=first(o,1)+name},120)}
 const largeOf=x=>{leaving=true;dlg.close();openRug(x.o.k,RUGL.filter(o=>x.t?o.t==x.t:o.id==x.o.id))},pageOf=x=>leave(x.t?'#/carpets/'+x.t.i:'#/');
 dlg.addEventListener('keydown',e=>{if(e.isComposing||!hits.length)return;const d={ArrowDown:1,ArrowUp:-1}[e.key];if(d){e.preventDefault();sel=mod(sel+d,hits.length);pick()}else if(e.key=='Enter'&&e.target.id=='q'){e.preventDefault();const x=hits[sel];e.shiftKey&&x.o?largeOf(x):pageOf(x)}});
 dlg.addEventListener('click',e=>{if(e.target==dlg)return dlg.close();const b=e.target.closest('[data-big]'),a=e.target.closest('#res a');if(b)largeOf(hits[+b.dataset.big]);else if(a&&!e.metaKey&&!e.ctrlKey){e.preventDefault();leave(a.getAttribute('href'))}});
@@ -366,7 +371,7 @@ addEventListener('keydown',e=>{if((e.metaKey||e.ctrlKey)&&e.code=='KeyK'){e.prev
 document.addEventListener('click',e=>{const q=s=>e.target.closest?.(s);let b;if(big.open||dlg.open)return;
  if(!q('.gbar'))closeP();
  if(b=q('#wall [data-rug]'))openRug(b.dataset.rug);
- else if(b=q('[data-fc]'))openP(b);else if(b=q('[data-op]')){const p=b.closest('.gp'),m=barOf(b).dataset.bar,k=p.dataset.k,S=BARS[m].S;setF(m,k,S[k]==b.dataset.op?'':b.dataset.op,k)}
+ else if(q('[data-whole]'))setWhole();else if(b=q('[data-fc]'))openP(b);else if(b=q('[data-op]')){const p=b.closest('.gp'),m=barOf(b).dataset.bar,k=p.dataset.k,S=BARS[m].S;setF(m,k,S[k]==b.dataset.op?'':b.dataset.op,k)}
  else if(b=q('[data-drop]')){setF('wall',b.dataset.drop,'',FK.includes(b.dataset.drop)?b.dataset.drop:'q')}
  else if((b=q('.term'))&&!e.metaKey&&!e.ctrlKey){e.preventDefault();const x=GD.w.find(x=>x[0]==b.dataset.w);note(b,L=='fa'?x[1]:x[2],`<b>${esc(L=='fa'?x[1]:x[2])}</b><p>${esc(L=='fa'?x[3]:x[4])}</p>${wordF(x)}<a class="u" href="#/carpets/words/${x[0]}">${w('allW2')}</a>`)}
  else if(b=q('[data-spot]')){const s=spots[+b.dataset.spot];note(b,shortP(s.t[0]),`<b>${esc(shortP(s.t[0]))}</b>${s.t.map(t=>typeA(t)).join(' ')}`)}
