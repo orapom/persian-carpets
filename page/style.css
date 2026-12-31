@@ -45,7 +45,6 @@ h1:focus, h2:focus, main:focus { outline:none }
 }
 .pc { position:absolute; pointer-events:none; overflow:hidden; overflow:clip }
 .pc canvas { position:absolute; inset:0; width:100%; height:100%; filter:brightness(var(--dim)) }
-.pc.flip canvas { scale:-1 1 }
 @keyframes tie { from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0 0 0 0)} }
 @keyframes drift { from{translate:0 26px}to{translate:0 -26px} }
 @keyframes sun { from{transform:translateX(-7%) skewX(-24deg)}to{transform:translateX(9%) skewX(-24deg)} }
@@ -98,7 +97,6 @@ dialog::backdrop { background:#0B0709B8 }
 #res p { font-size:14.5px; color:var(--mu); line-height:1.6 }
 #cloth { grid-column:2; grid-row:1/-1; position:relative; background:var(--pile); transition:background .25s; overflow:hidden }
 #cloth canvas { position:absolute; inset:0; width:100%; height:100%; object-fit:cover }
-[dir=rtl] #cloth canvas { scale:-1 1 }
 #cloth span { position:absolute; inset-inline:0; bottom:0; padding:16px 22px 20px; background:var(--pile); color:var(--cream); font-weight:900; font-size:25px; line-height:1.35 }
 @media(prefers-reduced-motion:no-preference) {
   .pc.seen canvas { animation:tie 1.1s cubic-bezier(.3,.1,.2,1) }

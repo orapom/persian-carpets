@@ -17,7 +17,7 @@ const schools = {};
 const design = async (id, school) => (await (schools[school] ??= import(`../src/designs/${school}.js`))).default[id];
 
 /* under the words the carpet is soft and dark; towards the far side it comes out clear */
-function* veil(g, w, h, p, k, { stops, down, dim }) {
+function* veil(g, w, h, p, k, { stops, down, back, dim }) {
   const V = g.canvas;
   let b = V;
   for (const n of [2, 4, 8]) {
@@ -27,7 +27,7 @@ function* veil(g, w, h, p, k, { stops, down, dim }) {
     b = c;
   }
   const run = (x, dye) => {
-    const G = down ? x.createLinearGradient(0, 0, 0, h) : x.createLinearGradient(0, 0, w, 0);
+    const G = down ? x.createLinearGradient(0, 0, 0, h) : back ? x.createLinearGradient(w, 0, 0, 0) : x.createLinearGradient(0, 0, w, 0);
     for (const [t, a] of stops) G.addColorStop(t, dye(a));
     return G;
   };
@@ -46,12 +46,12 @@ function* veil(g, w, h, p, k, { stops, down, dim }) {
   yield;
 }
 
-function* piece(it, { w, h, s, d, v, o, stops, down, dim }) {
+function* piece(it, { w, h, s, d, v, o, stops, down, back, dim }) {
   const c = cnv(Math.max(1, Math.round(w * d)), Math.max(1, Math.round(h * d))), g = ctx(c), k = s * d, p = it.dyes[v];
   zoom(k);
   g.scale(k, k);
   for (const _ of it.draw(g, w / s, h / s, p, { ...o, v })) { yield; zoom(k); }
-  if (stops) yield* veil(g, w / s, h / s, p, k, { stops, down, dim });
+  if (stops) yield* veil(g, w / s, h / s, p, k, { stops, down, back, dim });
   yield* weave(c, { d, seed: Math.round(w + h) });
   return c;
 }

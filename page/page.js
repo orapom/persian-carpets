@@ -146,10 +146,11 @@ const jobOf=o=>({id:o.id,school:o.school,v:o.v}),PHONE='(max-width:760px)',on=q=
 first=(o,near)=>`<img src="images/${near?'wall':'small'}/${o.k}.webp" alt="" loading="lazy" decoding="async">`;
 
 /* --- the head of a page: one carpet, clear on the far side and dark under the words */
-const pc=o=>`<div class="pc${L=='fa'?' flip':''}" data-pc="${o.k}" aria-hidden="true"></div>`,kept=new Map();
-function headJob(o,w,h,d){const s=2,W1=Math.ceil(w/s),H1=Math.ceil(h/s);return{...jobOf(o),w:W1*s,h:H1*s,s,d,o:{cx:W1-H1*.45,cy:H1*.55,W:Math.min(W1*.56,H1*1.32),L:H1*.56,seed:5,e:-1},stops:[[0,1],[.34,.92],[.62,.1],[1,0]]}}
-async function hang(){const el=$('#main .pc');if(!el)return;const o=RUGK[el.dataset.pc],ph=on(PHONE),b=[el.offsetWidth,el.offsetHeight],d=DPR(),key=[o.k,...b,d,ph].join();if(!b[0]||!b[1]||el._k==key)return;el._k=key;if(ph){el.innerHTML=first(o);return}
- let c=kept.get(key);if(!c){const job=headJob(o,...b,d),x=await HANDS[1](job,0,()=>el.isConnected&&el._k==key);if(!el.isConnected||el._k!=key)return;
+const pc=o=>`<div class="pc" data-pc="${o.k}" aria-hidden="true"></div>`,kept=new Map();
+// drawn for the side it hangs on and never turned over like a mirror image: some carpets carry writing
+function headJob(o,w,h,d,left){const s=2,W1=Math.ceil(w/s),H1=Math.ceil(h/s);return{...jobOf(o),w:W1*s,h:H1*s,s,d,back:left,o:{cx:left?H1*.45:W1-H1*.45,cy:H1*.55,W:Math.min(W1*.56,H1*1.32),L:H1*.56,seed:5,e:left?1:-1},stops:[[0,1],[.34,.92],[.62,.1],[1,0]]}}
+async function hang(){const el=$('#main .pc');if(!el)return;const o=RUGK[el.dataset.pc],ph=on(PHONE),b=[el.offsetWidth,el.offsetHeight],d=DPR(),key=[o.k,...b,d,ph,L].join();if(!b[0]||!b[1]||el._k==key)return;el._k=key;if(ph){el.innerHTML=first(o);return}
+ let c=kept.get(key);if(!c){const job=headJob(o,...b,d,L=='fa'),x=await HANDS[1](job,0,()=>el.isConnected&&el._k==key);if(!el.isConnected||el._k!=key)return;
   if(!x){el.classList.add('still');el.innerHTML=first(o,1);return}
   c=onCanvas(x);c.style.width=job.w+'px';c.style.height=job.h+'px';if(L=='fa')c.style.left=c.style.right='auto';kept.set(key,c);if(kept.size>6)kept.delete(kept.keys().next().value)}
  el.replaceChildren(c);el.classList.add('seen')}
