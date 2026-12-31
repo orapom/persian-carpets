@@ -126,10 +126,10 @@ New drawings after the type, made in code. They are not pictures of real carpets
 
 **Mehrabi niches · محرابی**
 
-| red · سرخ | ivory · عاجی | red on navy · سرخ بر سرمه‌ای | dark purple · بنفش تیره |
-|:-:|:-:|:-:|:-:|
-| <a href="../images/mihrab/mihrab-1.webp"><img src="../images/small/mihrab-1.webp" width="180" loading="lazy" alt="Mehrabi niches, red"></a> | <a href="../images/mihrab/mihrab-2.webp"><img src="../images/small/mihrab-2.webp" width="180" loading="lazy" alt="Mehrabi niches, ivory"></a> | <a href="../images/mihrab/mihrab-3.webp"><img src="../images/small/mihrab-3.webp" width="180" loading="lazy" alt="Mehrabi niches, red on navy"></a> | <a href="../images/mihrab/mihrab-4.webp"><img src="../images/small/mihrab-4.webp" width="180" loading="lazy" alt="Mehrabi niches, dark purple"></a> |
-| [drawn after · کشیده از روی](<https://collections.vam.ac.uk/item/O117368/>) | [drawn after · کشیده از روی](<https://collections.vam.ac.uk/item/O68174/>) | [drawn after · کشیده از روی](<https://collections.vam.ac.uk/item/O117632/>) | [drawn after · کشیده از روی](<https://collections.vam.ac.uk/item/O65870/>) |
+| red · سرخ | ivory · عاجی | red on navy · سرخ بر سرمه‌ای | dark purple · بنفش تیره | camel · شتری |
+|:-:|:-:|:-:|:-:|:-:|
+| <a href="../images/mihrab/mihrab-1.webp"><img src="../images/small/mihrab-1.webp" width="180" loading="lazy" alt="Mehrabi niches, red"></a> | <a href="../images/mihrab/mihrab-2.webp"><img src="../images/small/mihrab-2.webp" width="180" loading="lazy" alt="Mehrabi niches, ivory"></a> | <a href="../images/mihrab/mihrab-3.webp"><img src="../images/small/mihrab-3.webp" width="180" loading="lazy" alt="Mehrabi niches, red on navy"></a> | <a href="../images/mihrab/mihrab-4.webp"><img src="../images/small/mihrab-4.webp" width="180" loading="lazy" alt="Mehrabi niches, dark purple"></a> | <a href="../images/mihrab/mihrab-5.webp"><img src="../images/small/mihrab-5.webp" width="180" loading="lazy" alt="Mehrabi niches, camel"></a> |
+| [drawn after · کشیده از روی](<https://collections.vam.ac.uk/item/O117368/>) | [drawn after · کشیده از روی](<https://collections.vam.ac.uk/item/O68174/>) | [drawn after · کشیده از روی](<https://collections.vam.ac.uk/item/O117632/>) | [drawn after · کشیده از روی](<https://collections.vam.ac.uk/item/O65870/>) | [drawn after · کشیده از روی](<https://collections.vam.ac.uk/item/O65869/>) |
 
 ## Sources · منابع
 

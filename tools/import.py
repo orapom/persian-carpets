@@ -303,8 +303,8 @@ def sharp(body):
 
 
 def module(body, title, known):
-    body = sharp(body)
-    body = re.sub(r'(?<=[;{}])K=(?!=)([^;]+);', r'zoom(\1);', body)       # a module may not set what it imports
+    body = sharp(body).replace('o.plainview', 'o.full')                    # weavers call the whole sheet plainview
+    body = re.sub(r'(?<=[;{}])K=(?!=)([^;{}]+)(?=[;}])', r'zoom(\1)', body)      # a module may not set what it imports
     bare = SPLIT.sub(' ', body)
     used = sorted(n for n in known if re.search(rf'(?:(?<![.\w])|(?<=\.\.\.)){n}\b', bare))
     lines, row = [], ''

@@ -125,10 +125,10 @@ New drawings after the type, made in code. They are not pictures of real carpets
 
 **Kalat palas · پلاس کلات**
 
-| red and orange · سرخ و نارنجی | orange · نارنجی | aubergine · بادمجانی | copper · مسی |
-|:-:|:-:|:-:|:-:|
-| <a href="../images/kalat-palas/kalat-palas-1.webp"><img src="../images/small/kalat-palas-1.webp" width="180" loading="lazy" alt="Kalat palas, red and orange"></a> | <a href="../images/kalat-palas/kalat-palas-2.webp"><img src="../images/small/kalat-palas-2.webp" width="180" loading="lazy" alt="Kalat palas, orange"></a> | <a href="../images/kalat-palas/kalat-palas-3.webp"><img src="../images/small/kalat-palas-3.webp" width="180" loading="lazy" alt="Kalat palas, aubergine"></a> | <a href="../images/kalat-palas/kalat-palas-4.webp"><img src="../images/small/kalat-palas-4.webp" width="180" loading="lazy" alt="Kalat palas, copper"></a> |
-| [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-566-fa.pdf>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-566-fa.pdf>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-566-fa.pdf>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-566-fa.pdf>) |
+| red and orange · سرخ و نارنجی | orange · نارنجی | aubergine · بادمجانی | copper · مسی | red · سرخ |
+|:-:|:-:|:-:|:-:|:-:|
+| <a href="../images/kalat-palas/kalat-palas-1.webp"><img src="../images/small/kalat-palas-1.webp" width="180" loading="lazy" alt="Kalat palas, red and orange"></a> | <a href="../images/kalat-palas/kalat-palas-2.webp"><img src="../images/small/kalat-palas-2.webp" width="180" loading="lazy" alt="Kalat palas, orange"></a> | <a href="../images/kalat-palas/kalat-palas-3.webp"><img src="../images/small/kalat-palas-3.webp" width="180" loading="lazy" alt="Kalat palas, aubergine"></a> | <a href="../images/kalat-palas/kalat-palas-4.webp"><img src="../images/small/kalat-palas-4.webp" width="180" loading="lazy" alt="Kalat palas, copper"></a> | <a href="../images/kalat-palas/kalat-palas-5.webp"><img src="../images/small/kalat-palas-5.webp" width="180" loading="lazy" alt="Kalat palas, red"></a> |
+| [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-566-fa.pdf>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-566-fa.pdf>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-566-fa.pdf>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-566-fa.pdf>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-566-fa.pdf>) |
 
 ## Sources · منابع
 

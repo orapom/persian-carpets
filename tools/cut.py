@@ -1,6 +1,6 @@
 """Near pictures of the carpets whose drawing has a border on its right side only: a near piece of the drawing would be bare
-on the left, so theirs is cut from the middle of the finished picture. The list is CUT in page/page.js; the page never weaves
-these near pieces. Run it after tools/draw.py:  python3 tools/cut.py [carpet ...]
+on the left, so theirs is cut from the middle of the finished picture. The list is MIDDLE in page/page.js, and the page weaves
+the same part itself (`middle` in page/draw.js). Run it after tools/draw.py:  python3 tools/cut.py [carpet ...]
 """
 import re, sys
 from concurrent.futures import ProcessPoolExecutor
@@ -10,8 +10,8 @@ from PIL import Image
 
 ROOT = Path(__file__).resolve().parent.parent
 SIZE = 1578, 842
-# middle of the piece and its width, as parts of the whole; the others are taken from the very middle, half as wide
-AT = {'khotan-2': (.7, .5, .4), 'salor-3': (.735, .5, .38), 'salor-2': (.5, .367, .5)}
+# the same numbers as PART in page/page.js: middle of the piece and its width, as parts of the whole; the others are taken from the very middle, half as wide
+AT = {'khotan-2': (.7, .5, .4), 'salor-3': (.735, .5, .38), 'salor-2': (.5, .367, .5), 'mihrab-5': (.27, .4, .48), 'kordi-sofreh-5': (.27, .45, .42), 'ferdows-arab-4': (.5, .495, .74), 'lion-gabbeh-3': (.51, .55, .56)}
 
 
 def cut(k):
@@ -24,6 +24,6 @@ def cut(k):
 
 
 if __name__ == '__main__':
-    named = re.search(r"CUT=new Set\('([^']+)'", (ROOT / 'page/page.js').read_text())[1].split()
+    named = re.search(r"MIDDLE=new Set\('([^']+)'", (ROOT / 'page/page.js').read_text())[1].split()
     with ProcessPoolExecutor(6) as pool:
         list(pool.map(cut, sys.argv[1:] or named))

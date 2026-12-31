@@ -1,0 +1,13 @@
+GIMP Palette
+Name: Ehrami cloth, green
+Columns: 9
+# CC0, free for any use
+ 36  48  31	outline
+ 78 107  69	field
+ 78 107  69	second ground
+234 228 214	first motif colour
+ 78 107  69	second motif colour
+234 228 214	third motif colour
+ 78 107  69	stems and leaves
+ 78 107  69	second leaf
+234 228 214	highlights

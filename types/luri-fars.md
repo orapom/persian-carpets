@@ -137,10 +137,10 @@ New drawings after the type, made in code. They are not pictures of real carpets
 
 **Luri of Fars · لری فارس**
 
-| navy · سرمه‌ای | blue · آبی | black · سیاه | two-toned · دورنگ |
-|:-:|:-:|:-:|:-:|
-| <a href="../images/luri-fars/luri-fars-1.webp"><img src="../images/small/luri-fars-1.webp" width="180" loading="lazy" alt="Luri of Fars, navy"></a> | <a href="../images/luri-fars/luri-fars-2.webp"><img src="../images/small/luri-fars-2.webp" width="180" loading="lazy" alt="Luri of Fars, blue"></a> | <a href="../images/luri-fars/luri-fars-3.webp"><img src="../images/small/luri-fars-3.webp" width="180" loading="lazy" alt="Luri of Fars, black"></a> | <a href="../images/luri-fars/luri-fars-4.webp"><img src="../images/small/luri-fars-4.webp" width="180" loading="lazy" alt="Luri of Fars, two-toned"></a> |
-| [drawn after · کشیده از روی](<https://www.bidandhammer.com/auctions/carpets-rugs-and-tapestries-asn0011/a-gabbeh-luri-rug-lot-33/>) | [drawn after · کشیده از روی](<https://knightsantiques.co.uk/1066731/antique-long-rug-by-the-luri-tribe-superb-rustic-quality-circa-1900/>) | [drawn after · کشیده از روی](<https://georgiamuseum.org/online-exhibitions/beyond-utility-rugs-of-southwest-persia/>) | [drawn after · کشیده از روی](<http://www.turkotek.com/salon_00097/salon_2.html>) |
+| navy · سرمه‌ای | blue · آبی | black · سیاه | two-toned · دورنگ | navy with ivory border · سرمه‌ای با حاشیهٔ عاجی |
+|:-:|:-:|:-:|:-:|:-:|
+| <a href="../images/luri-fars/luri-fars-1.webp"><img src="../images/small/luri-fars-1.webp" width="180" loading="lazy" alt="Luri of Fars, navy"></a> | <a href="../images/luri-fars/luri-fars-2.webp"><img src="../images/small/luri-fars-2.webp" width="180" loading="lazy" alt="Luri of Fars, blue"></a> | <a href="../images/luri-fars/luri-fars-3.webp"><img src="../images/small/luri-fars-3.webp" width="180" loading="lazy" alt="Luri of Fars, black"></a> | <a href="../images/luri-fars/luri-fars-4.webp"><img src="../images/small/luri-fars-4.webp" width="180" loading="lazy" alt="Luri of Fars, two-toned"></a> | <a href="../images/luri-fars/luri-fars-5.webp"><img src="../images/small/luri-fars-5.webp" width="180" loading="lazy" alt="Luri of Fars, navy with ivory border"></a> |
+| [drawn after · کشیده از روی](<https://www.bidandhammer.com/auctions/carpets-rugs-and-tapestries-asn0011/a-gabbeh-luri-rug-lot-33/>) | [drawn after · کشیده از روی](<https://knightsantiques.co.uk/1066731/antique-long-rug-by-the-luri-tribe-superb-rustic-quality-circa-1900/>) | [drawn after · کشیده از روی](<https://georgiamuseum.org/online-exhibitions/beyond-utility-rugs-of-southwest-persia/>) | [drawn after · کشیده از روی](<http://www.turkotek.com/salon_00097/salon_2.html>) | [drawn after · کشیده از روی](<https://knightsantiques.co.uk/807737/antique-luri-tribal-carpet-outstanding-example-with-many-tribal-elements-circa-1880/>) |
 
 ## Sources · منابع
 

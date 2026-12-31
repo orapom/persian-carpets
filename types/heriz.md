@@ -147,10 +147,10 @@ New drawings after the type, made in code. They are not pictures of real carpets
 
 **Heriz · هریس**
 
-| red on blue · سرخ بر آبی | orange · نارنجی | dark blue · سرمه‌ای | red · سرخ |
-|:-:|:-:|:-:|:-:|
-| <a href="../images/heriz/heriz-1.webp"><img src="../images/small/heriz-1.webp" width="180" loading="lazy" alt="Heriz, red on blue"></a> | <a href="../images/heriz/heriz-2.webp"><img src="../images/small/heriz-2.webp" width="180" loading="lazy" alt="Heriz, orange"></a> | <a href="../images/heriz/heriz-3.webp"><img src="../images/small/heriz-3.webp" width="180" loading="lazy" alt="Heriz, dark blue"></a> | <a href="../images/heriz/heriz-4.webp"><img src="../images/small/heriz-4.webp" width="180" loading="lazy" alt="Heriz, red"></a> |
-| [drawn after · کشیده از روی](<https://www.jozan.net/auction-prices/persian-rugs/heriz/>) | [drawn after · کشیده از روی](<https://commons.wikimedia.org/wiki/File:Heriz_Azeri_carpet_001.jpg>) | [drawn after · کشیده از روی](<https://collections.vam.ac.uk/item/O67190/>) | [drawn after · کشیده از روی](<https://www.jozan.net/auction-prices/persian-rugs/heriz/>) |
+| red on blue · سرخ بر آبی | orange · نارنجی | dark blue · سرمه‌ای | red · سرخ | red with ivory corners · سرخ با لچک عاجی |
+|:-:|:-:|:-:|:-:|:-:|
+| <a href="../images/heriz/heriz-1.webp"><img src="../images/small/heriz-1.webp" width="180" loading="lazy" alt="Heriz, red on blue"></a> | <a href="../images/heriz/heriz-2.webp"><img src="../images/small/heriz-2.webp" width="180" loading="lazy" alt="Heriz, orange"></a> | <a href="../images/heriz/heriz-3.webp"><img src="../images/small/heriz-3.webp" width="180" loading="lazy" alt="Heriz, dark blue"></a> | <a href="../images/heriz/heriz-4.webp"><img src="../images/small/heriz-4.webp" width="180" loading="lazy" alt="Heriz, red"></a> | <a href="../images/heriz/heriz-5.webp"><img src="../images/small/heriz-5.webp" width="180" loading="lazy" alt="Heriz, red with ivory corners"></a> |
+| [drawn after · کشیده از روی](<https://www.jozan.net/auction-prices/persian-rugs/heriz/>) | [drawn after · کشیده از روی](<https://commons.wikimedia.org/wiki/File:Heriz_Azeri_carpet_001.jpg>) | [drawn after · کشیده از روی](<https://collections.vam.ac.uk/item/O67190/>) | [drawn after · کشیده از روی](<https://www.jozan.net/auction-prices/persian-rugs/heriz/>) | [drawn after · کشیده از روی](<https://www.jozan.net/auction-prices/persian-rugs/heriz/>) |
 
 **Heris stepped medallion · ترنج پله‌ای هریس**
 
@@ -179,10 +179,10 @@ New drawings after the type, made in code. They are not pictures of real carpets
 
 **Silk Heriz · هریس ابریشمی**
 
-| gold · طلایی | ivory · عاجی | copper · مسی |
-|:-:|:-:|:-:|
-| <a href="../images/silk-heriz/silk-heriz-1.webp"><img src="../images/small/silk-heriz-1.webp" width="180" loading="lazy" alt="Silk Heriz, gold"></a> | <a href="../images/silk-heriz/silk-heriz-3.webp"><img src="../images/small/silk-heriz-3.webp" width="180" loading="lazy" alt="Silk Heriz, ivory"></a> | <a href="../images/silk-heriz/silk-heriz-4.webp"><img src="../images/small/silk-heriz-4.webp" width="180" loading="lazy" alt="Silk Heriz, copper"></a> |
-| [drawn after · کشیده از روی](<https://www.azerbaijanrugs.com/guide/heriz/antique_heriz_rug47.htm>) | [drawn after · کشیده از روی](<https://www.azerbaijanrugs.com/guide/heriz/antique_heriz_rug34.htm>) | [drawn after · کشیده از روی](<https://www.claremontrug.com/antique-oriental-rugs-carpets/persian/neutral/heriz-silk-northwest-persian-6383>) |
+| gold · طلایی | red tree · درخت سرخ | ivory · عاجی | copper · مسی |
+|:-:|:-:|:-:|:-:|
+| <a href="../images/silk-heriz/silk-heriz-1.webp"><img src="../images/small/silk-heriz-1.webp" width="180" loading="lazy" alt="Silk Heriz, gold"></a> | <a href="../images/silk-heriz/silk-heriz-2.webp"><img src="../images/small/silk-heriz-2.webp" width="180" loading="lazy" alt="Silk Heriz, red tree"></a> | <a href="../images/silk-heriz/silk-heriz-3.webp"><img src="../images/small/silk-heriz-3.webp" width="180" loading="lazy" alt="Silk Heriz, ivory"></a> | <a href="../images/silk-heriz/silk-heriz-4.webp"><img src="../images/small/silk-heriz-4.webp" width="180" loading="lazy" alt="Silk Heriz, copper"></a> |
+| [drawn after · کشیده از روی](<https://www.azerbaijanrugs.com/guide/heriz/antique_heriz_rug47.htm>) | [drawn after · کشیده از روی](<https://www.antiquerugstudio.com/heriz-silk/24974>) | [drawn after · کشیده از روی](<https://www.azerbaijanrugs.com/guide/heriz/antique_heriz_rug34.htm>) | [drawn after · کشیده از روی](<https://www.claremontrug.com/antique-oriental-rugs-carpets/persian/neutral/heriz-silk-northwest-persian-6383>) |
 
 ## Sources · منابع
 

@@ -134,10 +134,10 @@ New drawings after the type, made in code. They are not pictures of real carpets
 
 **Mud, fine and quiet · مود، ریز و آرام**
 
-| red · سرخ | cream · کرم | sky blue · آبی آسمانی | tiled · خشتی |
-|:-:|:-:|:-:|:-:|
-| <a href="../images/mud/mud-1.webp"><img src="../images/small/mud-1.webp" width="180" loading="lazy" alt="Mud, fine and quiet, red"></a> | <a href="../images/mud/mud-2.webp"><img src="../images/small/mud-2.webp" width="180" loading="lazy" alt="Mud, fine and quiet, cream"></a> | <a href="../images/mud/mud-3.webp"><img src="../images/small/mud-3.webp" width="180" loading="lazy" alt="Mud, fine and quiet, sky blue"></a> | <a href="../images/mud/mud-4.webp"><img src="../images/small/mud-4.webp" width="180" loading="lazy" alt="Mud, fine and quiet, tiled"></a> |
-| [drawn after · کشیده از روی](<https://niamag.birjand.ac.ir/article_2406_de7092ba6df4276921d27a3704c57998.pdf>) | [drawn after · کشیده از روی](<https://www.carpet-wiki.com/persian-rugs/moud/>) | [drawn after · کشیده از روی](<https://niamag.birjand.ac.ir/article_2406_de7092ba6df4276921d27a3704c57998.pdf>) | [drawn after · کشیده از روی](<https://www.carpet-wiki.com/persian-rugs/moud/>) |
+| red · سرخ | cream · کرم | sky blue · آبی آسمانی | tiled · خشتی | blue · آبی |
+|:-:|:-:|:-:|:-:|:-:|
+| <a href="../images/mud/mud-1.webp"><img src="../images/small/mud-1.webp" width="180" loading="lazy" alt="Mud, fine and quiet, red"></a> | <a href="../images/mud/mud-2.webp"><img src="../images/small/mud-2.webp" width="180" loading="lazy" alt="Mud, fine and quiet, cream"></a> | <a href="../images/mud/mud-3.webp"><img src="../images/small/mud-3.webp" width="180" loading="lazy" alt="Mud, fine and quiet, sky blue"></a> | <a href="../images/mud/mud-4.webp"><img src="../images/small/mud-4.webp" width="180" loading="lazy" alt="Mud, fine and quiet, tiled"></a> | <a href="../images/mud/mud-5.webp"><img src="../images/small/mud-5.webp" width="180" loading="lazy" alt="Mud, fine and quiet, blue"></a> |
+| [drawn after · کشیده از روی](<https://niamag.birjand.ac.ir/article_2406_de7092ba6df4276921d27a3704c57998.pdf>) | [drawn after · کشیده از روی](<https://www.carpet-wiki.com/persian-rugs/moud/>) | [drawn after · کشیده از روی](<https://niamag.birjand.ac.ir/article_2406_de7092ba6df4276921d27a3704c57998.pdf>) | [drawn after · کشیده از روی](<https://www.carpet-wiki.com/persian-rugs/moud/>) | [drawn after · کشیده از روی](<https://www.perzijskepreproge.si/en/product/persian-carpet-mud-persian-carpet-moud/>) |
 
 ## Sources · منابع
 

@@ -1,0 +1,13 @@
+GIMP Palette
+Name: Silk Qom, navy with cream border
+Columns: 9
+# CC0, free for any use
+ 21  18  26	outline
+ 23  27  51	field
+  7   9  31	second ground
+233 221 192	first motif colour
+163  38  60	second motif colour
+110 155 176	third motif colour
+ 95 138 114	stems and leaves
+110 155 176	second leaf
+236 226 210	highlights

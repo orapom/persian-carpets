@@ -126,10 +126,10 @@ New drawings after the type, made in code. They are not pictures of real carpets
 
 **Mahal garden flowers · محال پرگل**
 
-| blue · آبی | rust · زنگاری | navy · سرمه‌ای | petrol blue · آبی نفتی |
-|:-:|:-:|:-:|:-:|
-| <a href="../images/mahal/mahal-1.webp"><img src="../images/small/mahal-1.webp" width="180" loading="lazy" alt="Mahal garden flowers, blue"></a> | <a href="../images/mahal/mahal-2.webp"><img src="../images/small/mahal-2.webp" width="180" loading="lazy" alt="Mahal garden flowers, rust"></a> | <a href="../images/mahal/mahal-3.webp"><img src="../images/small/mahal-3.webp" width="180" loading="lazy" alt="Mahal garden flowers, navy"></a> | <a href="../images/mahal/mahal-4.webp"><img src="../images/small/mahal-4.webp" width="180" loading="lazy" alt="Mahal garden flowers, petrol blue"></a> |
-| [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/mahal-rugs/>) | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/mahal-rugs/>) | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/mahal-rugs/>) | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/mahal-rugs/>) |
+| blue · آبی | rust · زنگاری | navy · سرمه‌ای | petrol blue · آبی نفتی | navy with vermilion border · سرمه‌ای با حاشیهٔ شنگرفی |
+|:-:|:-:|:-:|:-:|:-:|
+| <a href="../images/mahal/mahal-1.webp"><img src="../images/small/mahal-1.webp" width="180" loading="lazy" alt="Mahal garden flowers, blue"></a> | <a href="../images/mahal/mahal-2.webp"><img src="../images/small/mahal-2.webp" width="180" loading="lazy" alt="Mahal garden flowers, rust"></a> | <a href="../images/mahal/mahal-3.webp"><img src="../images/small/mahal-3.webp" width="180" loading="lazy" alt="Mahal garden flowers, navy"></a> | <a href="../images/mahal/mahal-4.webp"><img src="../images/small/mahal-4.webp" width="180" loading="lazy" alt="Mahal garden flowers, petrol blue"></a> | <a href="../images/mahal/mahal-5.webp"><img src="../images/small/mahal-5.webp" width="180" loading="lazy" alt="Mahal garden flowers, navy with vermilion border"></a> |
+| [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/mahal-rugs/>) | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/mahal-rugs/>) | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/mahal-rugs/>) | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/mahal-rugs/>) | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/mahal-rugs/>) |
 
 ## Sources · منابع
 

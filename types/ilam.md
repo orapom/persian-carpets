@@ -130,10 +130,10 @@ New drawings after the type, made in code. They are not pictures of real carpets
 
 **Ilam, pools and jamak · حوض و جامک ایلام**
 
-| crimson and black · لاکی و سیاه | red · سرخ | red and navy · سرخ و سرمه‌ای | camel · شتری |
-|:-:|:-:|:-:|:-:|
-| <a href="../images/ilam/ilam-1.webp"><img src="../images/small/ilam-1.webp" width="180" loading="lazy" alt="Ilam, pools and jamak, crimson and black"></a> | <a href="../images/ilam/ilam-2.webp"><img src="../images/small/ilam-2.webp" width="180" loading="lazy" alt="Ilam, pools and jamak, red"></a> | <a href="../images/ilam/ilam-3.webp"><img src="../images/small/ilam-3.webp" width="180" loading="lazy" alt="Ilam, pools and jamak, red and navy"></a> | <a href="../images/ilam/ilam-4.webp"><img src="../images/small/ilam-4.webp" width="180" loading="lazy" alt="Ilam, pools and jamak, camel"></a> |
-| [drawn after · کشیده از روی](<https://hsi.kashanu.ac.ir/article_112038_7a72a98051fff0f8a81c2ac32423ba2c.pdf>) | [drawn after · کشیده از روی](<https://hsi.kashanu.ac.ir/article_112038_7a72a98051fff0f8a81c2ac32423ba2c.pdf>) | [drawn after · کشیده از روی](<https://hsi.kashanu.ac.ir/article_112038_7a72a98051fff0f8a81c2ac32423ba2c.pdf>) | [drawn after · کشیده از روی](<https://hsi.kashanu.ac.ir/article_112038_7a72a98051fff0f8a81c2ac32423ba2c.pdf>) |
+| crimson and black · لاکی و سیاه | red · سرخ | red and navy · سرخ و سرمه‌ای | camel · شتری | ivory · عاجی |
+|:-:|:-:|:-:|:-:|:-:|
+| <a href="../images/ilam/ilam-1.webp"><img src="../images/small/ilam-1.webp" width="180" loading="lazy" alt="Ilam, pools and jamak, crimson and black"></a> | <a href="../images/ilam/ilam-2.webp"><img src="../images/small/ilam-2.webp" width="180" loading="lazy" alt="Ilam, pools and jamak, red"></a> | <a href="../images/ilam/ilam-3.webp"><img src="../images/small/ilam-3.webp" width="180" loading="lazy" alt="Ilam, pools and jamak, red and navy"></a> | <a href="../images/ilam/ilam-4.webp"><img src="../images/small/ilam-4.webp" width="180" loading="lazy" alt="Ilam, pools and jamak, camel"></a> | <a href="../images/ilam/ilam-5.webp"><img src="../images/small/ilam-5.webp" width="180" loading="lazy" alt="Ilam, pools and jamak, ivory"></a> |
+| [drawn after · کشیده از روی](<https://hsi.kashanu.ac.ir/article_112038_7a72a98051fff0f8a81c2ac32423ba2c.pdf>) | [drawn after · کشیده از روی](<https://hsi.kashanu.ac.ir/article_112038_7a72a98051fff0f8a81c2ac32423ba2c.pdf>) | [drawn after · کشیده از روی](<https://hsi.kashanu.ac.ir/article_112038_7a72a98051fff0f8a81c2ac32423ba2c.pdf>) | [drawn after · کشیده از روی](<https://hsi.kashanu.ac.ir/article_112038_7a72a98051fff0f8a81c2ac32423ba2c.pdf>) | [drawn after · کشیده از روی](<https://www.cpersia.com/fa/handmade-carpet/فرش-دستباف-دو-متری-ایلام-کد-174093.html>) |
 
 ## Sources · منابع
 

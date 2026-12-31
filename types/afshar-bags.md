@@ -138,10 +138,10 @@ New drawings after the type, made in code. They are not pictures of real carpets
 
 **Afshar bags · خورجین و چنتهٔ افشار**
 
-| red and green · سرخ و سبز | navy · سرمه‌ای | dark blue and red · سرمه‌ای و سرخ | blue · آبی |
-|:-:|:-:|:-:|:-:|
-| <a href="../images/afshar-bags/afshar-bags-1.webp"><img src="../images/small/afshar-bags-1.webp" width="180" loading="lazy" alt="Afshar bags, red and green"></a> | <a href="../images/afshar-bags/afshar-bags-2.webp"><img src="../images/small/afshar-bags-2.webp" width="180" loading="lazy" alt="Afshar bags, navy"></a> | <a href="../images/afshar-bags/afshar-bags-3.webp"><img src="../images/small/afshar-bags-3.webp" width="180" loading="lazy" alt="Afshar bags, dark blue and red"></a> | <a href="../images/afshar-bags/afshar-bags-4.webp"><img src="../images/small/afshar-bags-4.webp" width="180" loading="lazy" alt="Afshar bags, blue"></a> |
-| [drawn after · کشیده از روی](<https://ne-rugsociety.org/spbag-exhibit/afshar-bag-face-plate-6/>) | [drawn after · کشیده از روی](<https://ne-rugsociety.org/spbag-exhibit/afshar-bag-2/>) | [drawn after · کشیده از روی](<https://www.christopherleggeorientalcarpets.com/products/view/late-19th-century-afshar-khorjin/>) | [drawn after · کشیده از روی](<https://ne-rugsociety.org/spbag-exhibit/afshar-bag-face-25/>) |
+| red and green · سرخ و سبز | navy · سرمه‌ای | dark blue and red · سرمه‌ای و سرخ | blue · آبی | red · سرخ |
+|:-:|:-:|:-:|:-:|:-:|
+| <a href="../images/afshar-bags/afshar-bags-1.webp"><img src="../images/small/afshar-bags-1.webp" width="180" loading="lazy" alt="Afshar bags, red and green"></a> | <a href="../images/afshar-bags/afshar-bags-2.webp"><img src="../images/small/afshar-bags-2.webp" width="180" loading="lazy" alt="Afshar bags, navy"></a> | <a href="../images/afshar-bags/afshar-bags-3.webp"><img src="../images/small/afshar-bags-3.webp" width="180" loading="lazy" alt="Afshar bags, dark blue and red"></a> | <a href="../images/afshar-bags/afshar-bags-4.webp"><img src="../images/small/afshar-bags-4.webp" width="180" loading="lazy" alt="Afshar bags, blue"></a> | <a href="../images/afshar-bags/afshar-bags-5.webp"><img src="../images/small/afshar-bags-5.webp" width="180" loading="lazy" alt="Afshar bags, red"></a> |
+| [drawn after · کشیده از روی](<https://ne-rugsociety.org/spbag-exhibit/afshar-bag-face-plate-6/>) | [drawn after · کشیده از روی](<https://ne-rugsociety.org/spbag-exhibit/afshar-bag-2/>) | [drawn after · کشیده از روی](<https://www.christopherleggeorientalcarpets.com/products/view/late-19th-century-afshar-khorjin/>) | [drawn after · کشیده از روی](<https://ne-rugsociety.org/spbag-exhibit/afshar-bag-face-25/>) | [drawn after · کشیده از روی](<https://www.brianmacdonaldantiquerugs.co.uk/217412/antique-salt-bag-afshar-tribes-kerman-province-southern-persia/>) |
 
 ## Sources · منابع
 

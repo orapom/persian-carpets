@@ -133,10 +133,10 @@ New drawings after the type, made in code. They are not pictures of real carpets
 
 **Ziegler, spacious and soft · زیگلر، گشاده و نرم**
 
-| copper · مسی | ivory · عاجی | black · سیاه | navy · سرمه‌ای |
-|:-:|:-:|:-:|:-:|
-| <a href="../images/ziegler/ziegler-1.webp"><img src="../images/small/ziegler-1.webp" width="180" loading="lazy" alt="Ziegler, spacious and soft, copper"></a> | <a href="../images/ziegler/ziegler-2.webp"><img src="../images/small/ziegler-2.webp" width="180" loading="lazy" alt="Ziegler, spacious and soft, ivory"></a> | <a href="../images/ziegler/ziegler-3.webp"><img src="../images/small/ziegler-3.webp" width="180" loading="lazy" alt="Ziegler, spacious and soft, black"></a> | <a href="../images/ziegler/ziegler-4.webp"><img src="../images/small/ziegler-4.webp" width="180" loading="lazy" alt="Ziegler, spacious and soft, navy"></a> |
-| [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/ziegler-rugs/>) | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/ziegler-rugs/>) | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/ziegler-rugs/>) | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/ziegler-rugs/>) |
+| copper · مسی | ivory · عاجی | black · سیاه | navy · سرمه‌ای | green · سبز |
+|:-:|:-:|:-:|:-:|:-:|
+| <a href="../images/ziegler/ziegler-1.webp"><img src="../images/small/ziegler-1.webp" width="180" loading="lazy" alt="Ziegler, spacious and soft, copper"></a> | <a href="../images/ziegler/ziegler-2.webp"><img src="../images/small/ziegler-2.webp" width="180" loading="lazy" alt="Ziegler, spacious and soft, ivory"></a> | <a href="../images/ziegler/ziegler-3.webp"><img src="../images/small/ziegler-3.webp" width="180" loading="lazy" alt="Ziegler, spacious and soft, black"></a> | <a href="../images/ziegler/ziegler-4.webp"><img src="../images/small/ziegler-4.webp" width="180" loading="lazy" alt="Ziegler, spacious and soft, navy"></a> | <a href="../images/ziegler/ziegler-5.webp"><img src="../images/small/ziegler-5.webp" width="180" loading="lazy" alt="Ziegler, spacious and soft, green"></a> |
+| [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/ziegler-rugs/>) | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/ziegler-rugs/>) | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/ziegler-rugs/>) | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/ziegler-rugs/>) | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/ziegler-rugs/>) |
 
 ## Sources · منابع
 

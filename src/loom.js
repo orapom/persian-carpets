@@ -573,9 +573,9 @@ export function*lotus(g,rings,p){
 }
 
 /* --- borders: drawn along +x from 0, width downwards --- */
-export function guard(g,L,y,w,p,v,dark){
-  // narrow stripe between two fine threads
-  const A=tone(p.a),gd=dark||p.b,G=tone(gd),fit=s=>L/max(1,round(L/s)),N=(s,fn)=>{s=fit(s);for(let x=s/2,i=0;x<L+w;x+=s,i++)fn(x,i)},R0=(y,h,f)=>{g.fillStyle=f;g.fillRect(-w*2,y,L+w*4,h)};
+export function guard(g,L,y,w,p,v,dark,turn){
+  // narrow stripe between two fine threads. turn: it goes round a corner at 0; the figures are set out from the middle of the corner, where `nook` puts one, to L, the middle of the side
+  const A=tone(p.a),gd=dark||p.b,G=tone(gd),x0=turn?y+w/2:0,fit=s=>(L-x0)/max(1,round((L-x0)/s)),N=(s,fn)=>{s=fit(s);for(let x=x0+(turn?s:s/2),i=turn?1:0;x<L+w;x+=s,i++)fn(x,i)},R0=(y,h,f)=>{g.fillStyle=f;g.fillRect(-w*2,y,L+w*4,h)};
   R0(y-.3,w+.6,p.k);
   R0(y+.4,w-.8,A.d);
   R0(y+.4,.6,A.l);
@@ -587,22 +587,23 @@ export function guard(g,L,y,w,p,v,dark){
   if(v==0){
     N(w*1.5,(x,i)=>rosette(g,x,c,R,w>9?8:6,p,0,i%2?0:dark?1:3));
     const z=fit(w*1.5);
-    for(let x=0;x<L+w;x+=z){for(const s of[-1,1])leaf(g,x,c,w*.26,s>0?0:PI,0,p,p.s);dot(g,x,c,w*.06,ivory(p))}
+    for(let x=turn?x0+z/2:0;x<L+w;x+=z){for(const s of[-1,1])leaf(g,x,c,w*.26,s>0?0:PI,0,p,p.s);dot(g,x,c,w*.06,ivory(p))}
   }
   if(v==1){
-    for(let x=0;x<L+w;x+=5){
+    const s0=turn?y+w-e:0,z=turn?(L-s0)/round((L-s0)/5):5;
+    for(let x=s0;x<L+w;x+=z){
       g.beginPath();
       g.moveTo(x,y+e);
-      g.lineTo(x+2.5,y+w-e-.6);
-      g.lineTo(x+5,y+e);
+      g.lineTo(x+z*.5,y+w-e-.6);
+      g.lineTo(x+z,y+e);
       ink(g,A.m,p.k,.6);
       g.beginPath();
-      g.moveTo(x+1.3,y+e);
-      g.lineTo(x+2.5,y+w*.55);
-      g.lineTo(x+3.7,y+e);
+      g.moveTo(x+z*.26,y+e);
+      g.lineTo(x+z*.5,y+w*.55);
+      g.lineTo(x+z*.74,y+e);
       g.fillStyle=p.b==gd?p.d:p.b;
       g.fill();
-      dot(g,x+5,y+w-e-1,.55,A.h)
+      dot(g,x+z,y+w-e-1,.55,A.h)
     }
   }
   if(v==2)for(let x=0,i=0;x<L+w;x+=3.2,i++){
@@ -615,8 +616,14 @@ export function guard(g,L,y,w,p,v,dark){
     g.fill()
   }
   if(v==3){
-    const z=fit(w*3)/2,q=[];
-    for(let x=0;x<L+w;x+=.8)q.push([x,c+sin(x*PI/z)*R*.6]);
+    // at a corner the stem comes over the diagonal at a right angle, inside the corner flower, and swings out to its first crest at x1
+    const d=c+R*.45,n=max(1,round((L-d)/w/1.5-.75)),z=turn?(L-d)/(n+.75):fit(w*3)/2,q=[],x1=d+z*.75;
+    if(turn){
+      const P=[[d,d],[d+R*.55,d-R*.55],[x1-z*.4,c-R*.6],[x1,c-R*.6]];
+      for(let i=0;i<24;i++){const t=i/24,u=1-t;q.push([0,1].map(j=>u*u*u*P[0][j]+3*u*u*t*P[1][j]+3*u*t*t*P[2][j]+t*t*t*P[3][j]))}
+      q.unshift([d-1,d+1])
+    }
+    for(let x=turn?x1:0;x<L+w;x+=.8)q.push([x,turn?c-cos((x-x1)*PI/z)*R*.6:c+sin(x*PI/z)*R*.6]);
     for(const[k,l]of[[p.k,1.4],[A.m,.7]]){
       g.beginPath();
       q.forEach(([x,y],i)=>i?g.lineTo(x,y):g.moveTo(x,y));
@@ -624,13 +631,17 @@ export function guard(g,L,y,w,p,v,dark){
       g.lineWidth=l;
       g.stroke()
     }
-    for(let x=z/2,i=0;x<L+w;x+=z,i++){
+    for(let x=turn?x1:z/2,i=turn?1:0;x<L+w;x+=z,i++){
       const s=i%2?-1:1;
       for(const t of[-1,1])leaf(g,x+t*w*.36,c+s*R*.2,w*.3,t>0?-s*.5:PI+s*.5,s*t*.6,p,t>0?p.s:p.c);
       rosette(g,x,c-s*R*.32,R*.62,6,p,0,i%2?1:2)
     }
   }
-  if(v==4)N(w,(x,i)=>gul(g,x,c,R*.95,p,i%2));
+  if(v==4){
+    // where the second dye is lost on the ground, the hooks of every other cross take a clearer one
+    const q=turn&&contrast(p.b,gd)<1.6?{...p,b:[p.c,p.s,p.t2].find(d=>contrast(d,gd)>=1.9)||ivory(p)}:p;
+    N(w,(x,i)=>gul(g,x,c,R*.95,i%2?q:p,i%2))
+  }
   if(v==5){
     const u=R*2/5;
     g.lineJoin='miter';
@@ -679,7 +690,7 @@ export function*main(g,L,y,w,p,ground,o={}){
       g.stroke()
     }
     for(let x=(o.off||0)-st*3+st*.12,i=0;x<L+w;x+=st*.125,i++){
-      if(i%4==1)continue;
+      if(i%4==1||(o.turn&&x<o.off+w*.3))continue;
       const yy=c+s*(wave(x)-c),z=atan2(s*(wave(x+1)-wave(x-1)),2),e=i%2?1:-1;
       leaf(g,x,yy,w*.13,z+e*.9,-e*.8,p,[p.s,p.t2,p.c][i%3])
     }
@@ -687,7 +698,7 @@ export function*main(g,L,y,w,p,ground,o={}){
   }
   const back=ceil((o.off||0)/st/2);
   for(let i=-1-4*back,x=(o.off||0)-st-2*st*back;x<L+w;x+=st/2,i++){
-    if(x<-w)continue;
+    if(x<(o.turn?o.off+st/4:-w))continue;
     if(i%5==4)yield;
     const m=(i+1)%2;
     if(m){
@@ -711,13 +722,50 @@ export function*main(g,L,y,w,p,ground,o={}){
   }
   g.restore()
 }
+/* the figure in the corner of a stripe that turns, whole and set on the diagonal: guard and main leave its place free.
+   y, w, p, v, dark as in guard; v 'main' is the wide stripe */
+export function nook(g,y,w,p,v,dark){
+  const c=y+w/2,e=w>9?1.7:1.1,R=w/2-e-.5,A=tone(p.a),gd=dark||p.b;
+  if(v=='main'){
+    for(const s of[1,-1]){
+      // the leaves towards both sides, and those in the elbow
+      g.save();
+      if(s<0)g.transform(0,1,1,0,0,0);
+      leaf(g,c+w*.2,c-w*.2,w*.27,-.7,-.8,p,p.s);
+      leaf(g,c+w*.27,c-w*.06,w*.17,-.2,-.8,p,p.t2);
+      leaf(g,c+w*.2,c+w*.14,w*.25,.35,.8,p,p.s);
+      g.restore()
+    }
+    leaf(g,c+w*.17,c+w*.17,w*.24,PI/4,0,p,p.t2);
+    palmette(g,c,c,w*.36,-PI*.75,p,0)
+  }
+  if(v==0)rosette(g,c,c,R,w>9?8:6,p,w>9?0:PI/4,dark?1:3);
+  if(v==1){
+    const dm=(r,f,k)=>{g.beginPath();g.moveTo(c,c-r);g.lineTo(c+r,c);g.lineTo(c,c+r);g.lineTo(c-r,c);g.closePath();ink(g,f,k,.6)};
+    dm(R*.98,A.m,p.k);
+    dm(R*.56,p.b==gd?p.d:p.b);
+    dm(R*.2,A.h)
+  }
+  if(v==3)rosette(g,c-R*.2,c-R*.2,R*.74,8,p,0,1);
+  if(v==4)gul(g,c,c,R*.95,p,0)
+}
 /* both sides of a frame, mitred. Corner is at 0,0; x runs along the top, y down the side */
 export function*frame(g,L,H,fn,w){
+  // the two sides part along whole pixels: a slanting edge would let the lower layers shine through as a thin line
+  const m=g.getTransform(),z=abs(m.a),fine=!m.b&&!m.c&&z&&abs(abs(m.d)-z)<1e-6;
   for(const side of[0,1]){
     g.save();
     g.beginPath();
-    if(!side){g.moveTo(0,0);g.lineTo(L+9,0);g.lineTo(L+9,w);g.lineTo(w,w)}else{g.moveTo(0,0);g.lineTo(0,H+9);g.lineTo(w,H+9);g.lineTo(w,w)}g.closePath();
-    g.clip();
+    if(fine){
+      const n=ceil(w*z),X=round(m.e),Y=round(m.f),sx=m.a>0?1:-1,sy=m.d>0?1:-1,to=(x,y)=>g.lineTo(X+sx*x,Y+sy*y);
+      g.setTransform(1,0,0,1,0,0);
+      if(!side){to(ceil((L+9)*z),0);for(let i=0;i<n;i++){to(i,i);to(i,i+1)}to(ceil((L+9)*z),n)}
+      else{to(0,ceil((H+9)*z));to(0,1);for(let i=0;i<n;i++){to(i,i+1);to(i+1,i+1)}to(n,ceil((H+9)*z))}
+      g.closePath();
+      g.clip();
+      g.setTransform(m)
+    }else if(!side){g.moveTo(0,0);g.lineTo(L+9,0);g.lineTo(L+9,w);g.lineTo(w,w)}else{g.moveTo(0,0);g.lineTo(0,H+9);g.lineTo(w,H+9);g.lineTo(w,w)}
+    if(!fine){g.closePath();g.clip()}
     if(side)g.transform(0,1,1,0,0,0);
     yield*fn(g,side?H:L);
     g.restore();
@@ -770,7 +818,7 @@ export function iso(F,n,lv,st=2){
 export function*weave(c,o={}){
   const w=c.width,h=c.height,g=ctx(c),d=o.d||1,kn=o.knot||max(2,round(1.35*d)),im=g.getImageData(0,0,w,h),src=new Uint32Array(im.data.buffer);
   yield;
-  const o2=g.createImageData(w,h),out=new Uint32Array(o2.data.buffer),nx=ceil(w/kn)+2,ny=ceil(h/kn)+2,R=rng(o.seed||11),N=new Float32Array(nx),W0=new Float32Array(nx),J=new Int32Array(nx),fz=max(1,round(d*.6));
+  const o2=g.createImageData(w,h),out=new Uint32Array(o2.data.buffer),nx=ceil(w/kn)+2,ny=ceil(h/kn)+2,R=rng(o.seed||11),N=new Float32Array(nx),W0=new Float32Array(nx),J=new Int32Array(nx),fz=o.fuzz||max(1,round(d*.6));
   // one knot: light on its head, shade where the next row begins, a parting between neighbours
   const sh=[];
   for(let y=0;y<kn;y++)for(let x=0;x<kn;x++)sh.push(1.045-.105*(y+.5)/kn*(y+.5)/kn*1.3-(x==kn-1?.035:0));
@@ -1240,6 +1288,7 @@ export const D={
    frame, L, W, heart, shift, fold: see compose.js, which knows the best values for every design.
    inset: the drawing brings its own border on four sides; it is laid inside the overcast edge, which would cover its rim.
    knot: pixels to a knot; left out, it follows from the size, about 960 knots along the longer side at any size.
+   fuzz: how many pixels a dye may run into its neighbour; left out, one at 3840, so that edges are equally fine from near and far.
    The finished canvas is the last value of the generator. */
 export function* carpet(design, o = {}) {
   if (o.set) return yield* composed(design, o);
@@ -1277,7 +1326,7 @@ export function* carpet(design, o = {}) {
     g.restore();
   }
   yield* surround(g, W, H, p, o.frame || 0, z, v);
-  yield* weave(c, { grain: o.grain, d: k / 2, seed: 11 + v * 7 + round(units), knot: o.knot || max(1, round(max(width, height) / 960)) });
+  yield* weave(c, { grain: o.grain, d: k / 2, seed: 11 + v * 7 + round(units), knot: o.knot || max(1, round(max(width, height) / 960)), fuzz: o.fuzz || max(1, round(max(width, height) / 3840)) });
   return c;
 }
 /* A design that is drawn as an endless length of carpet, made into a whole one: its field in the middle, its own border turned
@@ -1287,7 +1336,7 @@ function* composed(design, o) {
   const v = o.v || 0, W0 = o.width || 3840, H0 = o.height || 2560, up = H0 > W0, width = max(W0, H0), height = min(W0, H0), s = o.set;
   const f = s.frame && FRAMES[s.frame], z = s.z || 1, side = s.side != null, b = f ? f.wide : s.b, B = b * z;
   const run = side || f && !s.R ? s.h || 733 : 0, half = s.f || run / 2 - (f ? 0 : b), rh = run || 2 * half + (s.trim || 0) + (s.foot ?? (s.trim || 0));
-  const h = 2 * (half + B + HEM), k = height / h, w = width / k, dx = s.dx || 0, X = w / 2 - B - HEM, Y = half;
+  const h = 2 * (half + B + HEM), k = height / h, w = width / k, dx = s.dx || 0, tail = s.end ? s.end[1] * z : 0, X = w / 2 - B - HEM - tail, Y = half;
   const e = s.e || (s.R ? s.R - dx : X), q = X / e, c = cnv(width, height), g = ctx(c), p = { ...design.dyes[v] };
   const at = { L: o.L || 165, W: o.W || 350, R: 264, seed: 4 + v, v, e: 1, whole: s.whole, out: s.out, wide: s.wide };
   K = k;
@@ -1296,10 +1345,11 @@ function* composed(design, o) {
   g.fillRect(0, 0, w, h);
   // the field
   const rw = max(2 * (e + abs(dx) + (s.b || 0) + 20), rh + 2), cy = rh / 2 + (run ? s.dy || 0 : ((s.trim || 0) - (s.foot ?? (s.trim || 0))) / 2);
+  const half0 = floor(width / 2) / k;             // the two halves of a folded field meet on a whole pixel, or a pale seam shows
   for (const m of s.fold ? [1, -1] : [0]) {
     g.save();
     g.beginPath();
-    g.rect(m > 0 ? w / 2 - .5 / k : w / 2 - X, h / 2 - Y, m ? X + .5 / k : 2 * X, 2 * Y);
+    g.rect(m > 0 ? half0 : w / 2 - X, h / 2 - Y, m > 0 ? X : m ? half0 - w / 2 + X : 2 * X, 2 * Y);
     g.clip();
     g.translate(w / 2, h / 2);
     g.scale(q * (m ? m * s.fold : 1), 1);
@@ -1309,7 +1359,7 @@ function* composed(design, o) {
   }
   // the border: one long strip, its outer edge on top, laid along every side
   if (!f) {
-    const kz = k * z, G = 45 * z, n = s.per || (w - 2 * HEM + 2 * G) / z, t = cnv(ceil((w - 2 * HEM + 2 * G) * k), ceil(B * k)), tg = ctx(t), one = s.per ? cnv(round(n * kz), ceil(B * k)) : t, og = ctx(one);
+    const kz = k * z, G = max(45, ...(s.turn || []).map(q => q.per * .8)) * z, n = s.per || (w - 2 * HEM - 2 * tail + 2 * G) / z, t = cnv(ceil((w - 2 * HEM - 2 * tail + 2 * G) * k), ceil(B * k)), tg = ctx(t), one = s.per ? cnv(round(n * kz), ceil(B * k)) : t, og = ctx(one);
     K = kz;
     og.save();
     og.scale(kz, kz);
@@ -1325,9 +1375,9 @@ function* composed(design, o) {
     og.restore();
     if (s.per) for (let x = t.width / 2 - one.width / 2 - ceil(t.width / 2 / one.width) * one.width; x < t.width; x += one.width) tg.drawImage(one, round(x), 0);
     K = k;
-    const L = h - 2 * HEM, M = w - 2 * HEM, a0 = turning(t, (G + B / 2) * k, k, 38 * z * k) / k - B / 2, d0 = turning(t, (a0 + L / 2) * k, k, L * .035 * k) / k;
+    const L = h - 2 * HEM, M = w - 2 * HEM - 2 * tail, a0 = turning(t, (G + B / 2) * k, k, 38 * z * k) / k - B / 2, d0 = turning(t, (a0 + L / 2) * k, k, L * .035 * k) / k;
     g.save();
-    g.translate(HEM, HEM);
+    g.translate(HEM + tail, HEM);
     g.scale(1 / k, 1 / k);
     const P = x => x * k, wd = t.width, ht = t.height;
     for (const sx of [1, -1]) for (const sy of [1, -1]) {
@@ -1336,7 +1386,7 @@ function* composed(design, o) {
       g.scale(sx, sy);
       const lay = pts => { g.save(); g.beginPath(); pts.forEach(([x, y], i) => i ? g.lineTo(P(x), P(y)) : g.moveTo(P(x), P(y))); g.closePath(); g.clip(); };
       const strip = (a, n, x, l) => { if (sx > 0) g.drawImage(t, a, 0, n, ht, x, 0, l, ht); else { g.save(); g.translate(2 * x + l, 0); g.scale(-1, 1); g.drawImage(t, wd - a - n, 0, n, ht, x, 0, l, ht); g.restore(); } };
-      lay([[0, 0], [M / 2 + .5 / k, 0], [M / 2 + .5 / k, B + 1 / k], [B, B + 1 / k], [B, B]]);
+      lay([[0, 0], [M / 2 + .5 / k, 0], [M / 2 + .5 / k, B + 1 / k], ...s.turn ? [[B - 1, B + 1 / k], [0, 1]] : [[B, B + 1 / k], [B, B]]]);
       strip(P(a0), P(B), 0, P(B));
       strip(P(a0 + B), wd / 2 - P(a0 + B), P(B), P(M / 2 - B) + 1);
       g.restore();
@@ -1348,6 +1398,7 @@ function* composed(design, o) {
       g.restore();
       yield;
     }
+    for (const q of s.turn || []) { lead(g, t, kz, P(M), P(L), q); yield; }
     g.restore();
   }
   if (f) {
@@ -1357,13 +1408,146 @@ function* composed(design, o) {
     g.restore();
     K = k;
   }
+  // a strip beyond the border at both ends, with the weaver's name: turned round for the other end, never mirrored
+  if (tail) {
+    const [from, wide] = s.end, eh = (h - 2 * HEM) / z, ew = 2 * (from + wide + 30);
+    K = k * z;
+    for (const turn of [0, 1]) {
+      g.save();
+      g.translate(w / 2, h / 2);
+      if (turn) g.rotate(Math.PI);
+      g.beginPath();
+      g.rect(w / 2 - HEM - tail, -h / 2, tail + HEM, h);
+      g.clip();
+      g.translate(w / 2 - HEM - tail, 0);
+      g.scale(z, z);
+      g.translate(-ew / 2 - from, -eh / 2);
+      for (const _ of design.draw(g, ew, eh, p, { ...at, cx: ew / 2, cy: eh / 2 })) { yield; K = k * z; }
+      g.restore();
+    }
+    K = k;
+  }
   yield* surround(g, w, h, p, 0, 1, v);
-  yield* weave(c, { grain: o.grain, d: k / 2, seed: 11 + v * 7 + round(w), knot: o.knot || max(1, round(width / 960)) });
+  yield* weave(c, { grain: o.grain, d: k / 2, seed: 11 + v * 7 + round(w), knot: o.knot || max(1, round(width / 960)), fuzz: o.fuzz || max(1, round(width / 3840)) });
   if (!up) return c;
   const r = cnv(height, width), rg = ctx(r);      // a standing sheet: the same carpet, turned
   rg.transform(0, 1, -1, 0, height, 0);
   rg.drawImage(c, 0, 0);
   return r;
+}
+/* One stripe of a border cut from the strip t, led round the carpet so that every side ends with whole figures and every corner
+   holds one. Measures are units of the strip; places are counted from the middle of the strip to the left.
+     y      from which depth to which the stripe lies
+     at     a figure that may stand in a corner          per  how far it is to the next that may
+     c      the stripe is mitred, and the figure stands on the diagonal at this depth; without c each corner is a square of its own
+     r      half the size of the figure: it is laid whole over the corner, from depth d (or c) to depth p (or c), cut round if there is d or round: 1; f: half of the ground wiped for it; bare: 1 leaves out what the mitre cuts off beyond it
+     alt    { at, c, r … } a second figure, half of per away, for a corner that the first does not reach
+     w      without c: how much of the strip the corner square holds, made smaller if the square is; r and d give a single round figure instead
+     go     without c: where the sides begin and end, counted from the figures; left out, half of per
+     row    1: the long sides run through from edge to edge, the short ones stand between them; more: how far the last figure reaches over the next one,
+            tail: like wipe, counted from the end
+     flex   parts of a length, counted from `at`, that hold nothing but lines along the stripe: they alone give way when a side is fitted
+     wipe   [from, to, depth, depth] what is left of a cut figure at the end of a side, counted from `at`; trim: the same beside the figure in the corner square */
+function lead(g, t, z, M, L, q) {
+  const [y0, y1] = q.y.map(v => v * z), S = y1 - y0, per = q.per, H = q.alt ? per / 2 : per, X = u => t.width / 2 + u * z;
+  const kind = i => q.alt && i % 2 ? { ...q, ...q.alt } : q, [m, n] = q.go || [per / 2, -per / 2];
+  // the ground: the dye met most often along the stripe
+  const met = new Map(), d = ctx(t).getImageData(floor(X(-q.at)), ceil(y0 + 1), ceil(per * z), floor(S - 2)).data;
+  let ground = 0, top = 0;
+  for (let i = 0; i < d.length; i += 28) {
+    const c = d[i] << 16 | d[i + 1] << 8 | d[i + 2], e = (met.get(c) || 0) + 1;
+    met.set(c, e);
+    if (e > top) { top = e; ground = c; }
+  }
+  ground = '#' + ground.toString(16).padStart(6, '0');
+  // the strip from a to b, laid from x0 to x1
+  const lay = (a, b, x0, x1) => {
+    const cut = [a, b], soft = [];
+    if (q.flex) for (let i = floor((a + q.at) / per) - 1; i * per - q.at < b; i++) for (const e of q.flex) {
+      const [u, v] = e.map(o => min(b, max(a, i * per - q.at + o)));
+      if (v > u) { cut.push(u, v); soft.push([u, v]); }
+    }
+    cut.sort((u, v) => u - v);
+    const free = soft.reduce((l, [u, v]) => l + v - u, 0), long = (x1 - x0) / z, over = long - (b - a);
+    let x = x0;
+    for (let i = 1; i < cut.length; i++) {
+      const u = cut[i - 1], l = cut[i] - u;
+      if (l < 1e-6) continue;
+      const to = x + l * z * (!free ? long / (b - a) : soft.some(e => u >= e[0] && u < e[1]) ? 1 + over / free : 1);
+      g.drawImage(t, X(u), y0, l * z, S, x, y0, to - x + (to < x1 - 1 ? .5 : 0), S);
+      x = to;
+    }
+  };
+  // from which figure to set out, so that the length lies about the middle of the strip
+  const start = (len, at) => -at + round((at - len / 2) / per) * per;
+  const side = (D, N, i, j) => {
+    const a = start(N * H, kind(i).at), b = a + N * H;
+    if (q.c != null) {
+      const c = kind(i).c * z, e = kind(j).c * z;
+      if (!q.bare) { lay(a - (c - y0) / z, a, y0, c); lay(b, b + (e - y0) / z, D - e, D - y0); }
+      return lay(a, b, c, D - e);
+    }
+    lay(a + m, b + n, y1, D - y1);
+    g.fillStyle = ground;
+    const f = (D - 2 * y1) / (b + n - a - m);
+    for (const [u, v, h, l] of q.wipe || []) for (const x of [y1 + (u - m) * f, D - y1 - (v - m) * f]) g.fillRect(x, h * z, (v - u) * f, (l - h) * z);
+  };
+  const across = fn => { for (const s of [0, 1]) { g.save(); if (s) { g.translate(0, L); g.scale(1, -1); } fn(s); g.restore(); } };
+  const down = fn => { for (const s of [0, 1]) { g.save(); if (s) { g.translate(M, 0); g.scale(-1, 1); } fn(s); g.restore(); } };
+  if (q.c == null || q.bare) {
+    // ground under all of it, so that nothing of the plain mitre looks out between the parts
+    g.fillStyle = ground;
+    g.beginPath();
+    g.rect(y0, y0, M - 2 * y0, L - 2 * y0);
+    g.rect(y1, y1, M - 2 * y1, L - 2 * y1);
+    g.fill('evenodd');
+  }
+  if (q.row) {
+    const more = q.more || 0, run = (x0, x1) => {
+      const n = max(1, round(((x1 - x0) / z - more) / per)) * per, a = start(n, q.at), f = (x1 - x0) / (n + more);
+      lay(a, a + n + more, x0, x1);
+      g.fillStyle = ground;
+      for (const [o, l] of [[x0, q.wipe], [x1, q.tail]]) for (const [u, v, h, d] of l || []) g.fillRect(o + u * f, h * z, (v - u) * f, (d - h) * z);
+    };
+    across(() => run(y0, M - y0));
+    return down(() => { g.transform(0, 1, 1, 0, 0, 0); run(y1, L - y1); });
+  }
+  const [nl, ns] = [M, L].map(D => max(1, round((q.c != null ? D / z - 2 * (q.alt ? (q.c + q.alt.c) / 2 : q.c) : (D - 2 * y1) / z + m - n) / H)));
+  across(s => side(M, nl, s * ns, s * ns + nl));
+  down(s => {
+    if (q.c != null) {
+      g.beginPath();
+      [[y0, y0], [y1, y1], [y1, L - y1], [y0, L - y0]].forEach(([x, y], i) => i ? g.lineTo(x, y) : g.moveTo(x, y));
+      g.closePath();
+      g.clip();
+    }
+    g.transform(0, 1, 1, 0, 0, 0);
+    side(L, ns, s * nl, s * nl + ns);
+  });
+  // the corners: a figure is never turned to the other hand, as it is not in the rows either
+  across(s => {
+    for (const e of [0, 1]) {
+      const o = kind(s * ns + e * nl), a = X(-o.at), own = o.c == null, y = (o.p ?? o.c ?? (o.y[0] + o.y[1]) / 2) * z, x = e ? M - y : y;
+      g.save();
+      g.beginPath();
+      g.rect(e ? M - y1 : y0, y0, S, S);
+      g.clip();
+      g.fillStyle = ground;
+      if (o.f) g.fillRect(x - o.f * z, y - o.f * z, 2 * o.f * z, 2 * o.f * z);
+      if (o.r) {
+        const r = o.r * z, h = (o.d ?? o.c) * z;
+        g.beginPath();
+        g.arc(x, y, r, 0, TAU);
+        if (o.d != null || o.round) g.clip();
+        g.drawImage(t, a - r, h - r, 2 * r, 2 * r, x - r, y - r, 2 * r, 2 * r);
+      } else if (own) {
+        const w = (o.w || min(per, S / z)) * z, f = min(1, S / w);
+        g.drawImage(t, a - w / 2, y0, w, S, x - w * f / 2, y - S * f / 2, w * f, S * f);
+        for (const [u, v, h, l] of o.trim || []) for (const m of [u, -v]) g.fillRect(x + m * z * f, y + ((h - (o.y[0] + o.y[1]) / 2) * f) * z, (v - u) * z * f, (l - h) * z * f);
+      }
+      g.restore();
+    }
+  });
 }
 /* near which point, close to x, does a strip mirror itself best? There the two halves of a short side may meet */
 function turning(t, x, k, far) {
@@ -1384,32 +1568,13 @@ function turning(t, x, k, far) {
   return at / z;
 }
 /* the border of the finished carpet, a quarter drawn four times so that it meets itself, and its overcast edge.
-   z enlarges it, so that a carpet seen from farther away keeps a border of the same weight */
+   z enlarges it, so that a carpet seen from farther away keeps a border of the same weight.
+   The stripes of a frame from its outer edge: where one begins, how wide it is, its kind (see guard; 'main' is the wide one) and the letter of its ground */
 export const FRAMES = {
-  city: { wide: 70, *draw(g, L, p) {
-    const m = 38, e = L - 13 - m / 2, st = e / max(1, round(e / m / 1.25)) / m;
-    guard(g, L, 3, 11, p, 3, p.b);
-    yield;
-    yield* main(g, L, 13, m, p, p.d, { off: 13 + m / 2, step: st, v: 0 });
-    guard(g, L, 51, 12, p, 0, p.b);
-    guard(g, L, 63, 6, p, 2);
-  } },
-  village: { wide: 42, *draw(g, L, p, v) {
-    guard(g, L, 3, 9, p, 1);
-    guard(g, L, 12, 21, p, [4, 0, 4, 3][v % 4], p.d);
-    yield;
-    guard(g, L, 33, 9, p, 1);
-  } },
-  flat: { wide: 31, *draw(g, L, p, v) {
-    guard(g, L, 3, 8, p, 2);
-    guard(g, L, 11, 14, p, v % 2 ? 4 : 1, p.d);
-    guard(g, L, 25, 6, p, 2);
-  } },
-  slim: { wide: 26, *draw(g, L, p, v) {
-    guard(g, L, 3, 5, p, 2);
-    guard(g, L, 8, 13, p, v % 2 ? 0 : 3, p.d);
-    guard(g, L, 21, 5, p, 2);
-  } },
+  city: { wide: 70, stripes: () => [[3, 11, 3, 'b'], [13, 38, 'main', 'd'], [51, 12, 0, 'b'], [63, 6, 2]] },
+  village: { wide: 42, stripes: v => [[3, 9, 1], [12, 21, [4, 0, 4, 3][v % 4], 'd'], [33, 9, 1]] },
+  flat: { wide: 31, stripes: v => [[3, 8, 2], [11, 14, v % 2 ? 4 : 1, 'd'], [25, 6, 2]] },
+  slim: { wide: 26, stripes: v => [[3, 5, 2], [8, 13, v % 2 ? 0 : 3, 'd'], [21, 5, 2]] },
 };
 function* surround(g, w, h, p, kind, z, v, bare) {
   const f = FRAMES[kind], A = tone(p.a), k = K;
@@ -1425,7 +1590,15 @@ function* surround(g, w, h, p, kind, z, v, bare) {
     g.beginPath();
     g.rect(0, 0, w / 2, h / 2);
     g.clip();
-    yield* frame(g, w / 2, h / 2, function* (g, L) { yield* f.draw(g, L, p, v); }, f.wide);
+    const S = f.stripes(v);
+    yield* frame(g, w / 2, h / 2, function* (g, L) {
+      for (const [y, m, kind, gd] of S) {
+        if (kind == 'main') { const o = y + m / 2, st = (L - o) / max(1, round((L - o) / m / 1.25)) / m; yield* main(g, L, y, m, p, p[gd], { off: o, step: st, v: 0, turn: 1 }); }
+        else guard(g, L, y, m, p, kind, p[gd], 1);
+        yield;
+      }
+    }, f.wide);
+    for (const [y, m, kind, gd] of S) nook(g, y, m, p, kind, p[gd]);
     g.restore();
   }
   if (bare) { g.restore(); K = k; return; }

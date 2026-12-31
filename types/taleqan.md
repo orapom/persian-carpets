@@ -133,10 +133,10 @@ New drawings after the type, made in code. They are not pictures of real carpets
 
 **Taleqan mountain rug · قالی کوهستانی طالقان**
 
-| copper · مسی | navy · سرمه‌ای | purple · بنفش | black and brown · سیاه و قهوه‌ای |
-|:-:|:-:|:-:|:-:|
-| <a href="../images/taleqan/taleqan-1.webp"><img src="../images/small/taleqan-1.webp" width="180" loading="lazy" alt="Taleqan mountain rug, copper"></a> | <a href="../images/taleqan/taleqan-2.webp"><img src="../images/small/taleqan-2.webp" width="180" loading="lazy" alt="Taleqan mountain rug, navy"></a> | <a href="../images/taleqan/taleqan-3.webp"><img src="../images/small/taleqan-3.webp" width="180" loading="lazy" alt="Taleqan mountain rug, purple"></a> | <a href="../images/taleqan/taleqan-4.webp"><img src="../images/small/taleqan-4.webp" width="180" loading="lazy" alt="Taleqan mountain rug, black and brown"></a> |
-| [drawn after · کشیده از روی](<https://dyadartisans.com/rugs/antique-persian-rugs/antique-taleghan-double-tree-of-life-carpet-c-1910>) | [drawn after · کشیده از روی](<https://ensani.ir/fa/article/download/331119>) | [drawn after · کشیده از روی](<https://turkestan.es/en/blog/virtual-visit-nomadic-looms-collection/>) | [drawn after · کشیده از روی](<https://ensani.ir/fa/article/download/331119>) |
+| copper · مسی | navy · سرمه‌ای | purple · بنفش | black and brown · سیاه و قهوه‌ای | red · سرخ |
+|:-:|:-:|:-:|:-:|:-:|
+| <a href="../images/taleqan/taleqan-1.webp"><img src="../images/small/taleqan-1.webp" width="180" loading="lazy" alt="Taleqan mountain rug, copper"></a> | <a href="../images/taleqan/taleqan-2.webp"><img src="../images/small/taleqan-2.webp" width="180" loading="lazy" alt="Taleqan mountain rug, navy"></a> | <a href="../images/taleqan/taleqan-3.webp"><img src="../images/small/taleqan-3.webp" width="180" loading="lazy" alt="Taleqan mountain rug, purple"></a> | <a href="../images/taleqan/taleqan-4.webp"><img src="../images/small/taleqan-4.webp" width="180" loading="lazy" alt="Taleqan mountain rug, black and brown"></a> | <a href="../images/taleqan/taleqan-5.webp"><img src="../images/small/taleqan-5.webp" width="180" loading="lazy" alt="Taleqan mountain rug, red"></a> |
+| [drawn after · کشیده از روی](<https://dyadartisans.com/rugs/antique-persian-rugs/antique-taleghan-double-tree-of-life-carpet-c-1910>) | [drawn after · کشیده از روی](<https://ensani.ir/fa/article/download/331119>) | [drawn after · کشیده از روی](<https://turkestan.es/en/blog/virtual-visit-nomadic-looms-collection/>) | [drawn after · کشیده از روی](<https://ensani.ir/fa/article/download/331119>) | [drawn after · کشیده از روی](<https://losangeleshomeofrugs.com/collections/taleghan/>) |
 
 ## Sources · منابع
 

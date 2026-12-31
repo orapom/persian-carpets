@@ -127,10 +127,10 @@ New drawings after the type, made in code. They are not pictures of real carpets
 
 **Raviz cypress rug · قالیچهٔ سروی راویز**
 
-| ivory · عاجی | ivory and green · عاجی و سبز | ivory with navy border · عاجی با حاشیهٔ سرمه‌ای | ivory and red · عاجی و سرخ |
-|:-:|:-:|:-:|:-:|
-| <a href="../images/raviz/raviz-1.webp"><img src="../images/small/raviz-1.webp" width="180" loading="lazy" alt="Raviz cypress rug, ivory"></a> | <a href="../images/raviz/raviz-2.webp"><img src="../images/small/raviz-2.webp" width="180" loading="lazy" alt="Raviz cypress rug, ivory and green"></a> | <a href="../images/raviz/raviz-3.webp"><img src="../images/small/raviz-3.webp" width="180" loading="lazy" alt="Raviz cypress rug, ivory with navy border"></a> | <a href="../images/raviz/raviz-4.webp"><img src="../images/small/raviz-4.webp" width="180" loading="lazy" alt="Raviz cypress rug, ivory and red"></a> |
-| [drawn after · کشیده از روی](<https://rugtherock.com/blogs/magazine/raviz-cypress-forest-rugs>) | [drawn after · کشیده از روی](<https://rugtherock.com/blogs/magazine/raviz-cypress-forest-rugs>) | [drawn after · کشیده از روی](<https://rugtherock.com/blogs/magazine/raviz-cypress-forest-rugs>) | [drawn after · کشیده از روی](<https://rugtherock.com/blogs/magazine/raviz-cypress-forest-rugs>) |
+| ivory · عاجی | ivory and green · عاجی و سبز | ivory with navy border · عاجی با حاشیهٔ سرمه‌ای | ivory and red · عاجی و سرخ | ivory with red border · عاجی با حاشیهٔ سرخ |
+|:-:|:-:|:-:|:-:|:-:|
+| <a href="../images/raviz/raviz-1.webp"><img src="../images/small/raviz-1.webp" width="180" loading="lazy" alt="Raviz cypress rug, ivory"></a> | <a href="../images/raviz/raviz-2.webp"><img src="../images/small/raviz-2.webp" width="180" loading="lazy" alt="Raviz cypress rug, ivory and green"></a> | <a href="../images/raviz/raviz-3.webp"><img src="../images/small/raviz-3.webp" width="180" loading="lazy" alt="Raviz cypress rug, ivory with navy border"></a> | <a href="../images/raviz/raviz-4.webp"><img src="../images/small/raviz-4.webp" width="180" loading="lazy" alt="Raviz cypress rug, ivory and red"></a> | <a href="../images/raviz/raviz-5.webp"><img src="../images/small/raviz-5.webp" width="180" loading="lazy" alt="Raviz cypress rug, ivory with red border"></a> |
+| [drawn after · کشیده از روی](<https://rugtherock.com/blogs/magazine/raviz-cypress-forest-rugs>) | [drawn after · کشیده از روی](<https://rugtherock.com/blogs/magazine/raviz-cypress-forest-rugs>) | [drawn after · کشیده از روی](<https://rugtherock.com/blogs/magazine/raviz-cypress-forest-rugs>) | [drawn after · کشیده از روی](<https://rugtherock.com/blogs/magazine/raviz-cypress-forest-rugs>) | [drawn after · کشیده از روی](<https://rugtherock.com/blogs/magazine/raviz-cypress-forest-rugs>) |
 
 ## Sources · منابع
 

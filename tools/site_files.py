@@ -23,9 +23,10 @@ LOST = '''<!doctype html>
 <link rel="stylesheet" href="{home}page/style.css">
 </head>
 <body class="app">
-<main><section class="band top gh" style="--pile:{pile};--fs:8vw"><div class="pc still"><img src="{home}images/wall/{picture}.webp" alt=""></div>
+<main><section class="band top gh" style="--pile:{pile};--fs:8vw"><div class="pc still" data-id="{id}" data-school="{school}" data-v="{v}"></div>
 <h1>اینجا فرشی نیست</h1><p>چنین صفحه‌ای نداریم. <a class="u" href="{home}">برگشت به {fa}</a></p>
 <p lang="en" dir="ltr">There is no page at this address. <a class="u" href="{home}?lang=en">Back to {en}</a></p></section></main>
+<script type="module" src="{home}page/lost.js"></script>
 </body>
 </html>
 '''
@@ -60,9 +61,9 @@ def write_site(b, site):
             if p.is_file() and p.name != '.DS_Store':
                 copy(p, p.relative_to(ROOT).as_posix())
     first = b.page['first']['gallery']
-    pile = next(v['pile'] for c in b.carpets for v in c['variants'] if f'{c["id"]}-{v["n"]}' == first)
+    rug, one = next((c, v) for c in b.carpets for v in c['variants'] if f'{c["id"]}-{v["n"]}' == first)
     put('index.html', front(b, LARGE))
-    put('404.html', LOST.format(home='/' + HOME.split('/', 3)[3], pile=pile, picture=first, **b.name_of_site))
+    put('404.html', LOST.format(home='/' + HOME.split('/', 3)[3], pile=one['pile'], id=rug['id'], school=rug['school'], v=one['n'] - 1, **b.name_of_site))
     put('robots.txt', f'User-agent: *\nAllow: /\nSitemap: {HOME}sitemap.xml\n')
     put('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + ''.join(f'<url><loc>{HOME}{u}</loc></url>\n' for u in ('', 'examples/one-carpet.html', 'examples/background.html')) + '</urlset>\n')

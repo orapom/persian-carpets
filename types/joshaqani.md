@@ -120,10 +120,10 @@ New drawings after the type, made in code. They are not pictures of real carpets
 
 **Joshaqani · جوشقانی**
 
-| red and navy · سرخ و سرمه‌ای | red with green border · سرخ با حاشیهٔ سبز | madder red · سرخ روناسی | red with gold border · سرخ با حاشیهٔ طلایی |
-|:-:|:-:|:-:|:-:|
-| <a href="../images/joshaqani/joshaqani-1.webp"><img src="../images/small/joshaqani-1.webp" width="180" loading="lazy" alt="Joshaqani, red and navy"></a> | <a href="../images/joshaqani/joshaqani-2.webp"><img src="../images/small/joshaqani-2.webp" width="180" loading="lazy" alt="Joshaqani, red with green border"></a> | <a href="../images/joshaqani/joshaqani-3.webp"><img src="../images/small/joshaqani-3.webp" width="180" loading="lazy" alt="Joshaqani, madder red"></a> | <a href="../images/joshaqani/joshaqani-4.webp"><img src="../images/small/joshaqani-4.webp" width="180" loading="lazy" alt="Joshaqani, red with gold border"></a> |
-| [drawn after · کشیده از روی](<https://commons.wikimedia.org/wiki/File:Joshaghan_carpet_ca._1900.jpg>) | [drawn after · کشیده از روی](<https://collections.vam.ac.uk/item/O139084/>) | [drawn after · کشیده از روی](<https://collections.vam.ac.uk/item/O139080/>) | [drawn after · کشیده از روی](<https://collections.vam.ac.uk/item/O139092/>) |
+| red and navy · سرخ و سرمه‌ای | red with green border · سرخ با حاشیهٔ سبز | madder red · سرخ روناسی | red with gold border · سرخ با حاشیهٔ طلایی | blue · آبی |
+|:-:|:-:|:-:|:-:|:-:|
+| <a href="../images/joshaqani/joshaqani-1.webp"><img src="../images/small/joshaqani-1.webp" width="180" loading="lazy" alt="Joshaqani, red and navy"></a> | <a href="../images/joshaqani/joshaqani-2.webp"><img src="../images/small/joshaqani-2.webp" width="180" loading="lazy" alt="Joshaqani, red with green border"></a> | <a href="../images/joshaqani/joshaqani-3.webp"><img src="../images/small/joshaqani-3.webp" width="180" loading="lazy" alt="Joshaqani, madder red"></a> | <a href="../images/joshaqani/joshaqani-4.webp"><img src="../images/small/joshaqani-4.webp" width="180" loading="lazy" alt="Joshaqani, red with gold border"></a> | <a href="../images/joshaqani/joshaqani-5.webp"><img src="../images/small/joshaqani-5.webp" width="180" loading="lazy" alt="Joshaqani, blue"></a> |
+| [drawn after · کشیده از روی](<https://commons.wikimedia.org/wiki/File:Joshaghan_carpet_ca._1900.jpg>) | [drawn after · کشیده از روی](<https://collections.vam.ac.uk/item/O139084/>) | [drawn after · کشیده از روی](<https://collections.vam.ac.uk/item/O139080/>) | [drawn after · کشیده از روی](<https://collections.vam.ac.uk/item/O139092/>) | [drawn after · کشیده از روی](<https://collections.vam.ac.uk/item/O115744/>) |
 
 **Joshaqani, angular flowering shrubs · جوشقانی (بوته‌های شکسته)**
 

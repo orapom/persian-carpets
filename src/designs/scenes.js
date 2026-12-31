@@ -2,7 +2,7 @@
    Each entry: fa, en names; from the place; tone the colour of each variant; dyes one pot for each; draw a generator that
    draws the whole carpet, w×h units, set out from its centre o.cx, o.cy. o.v is the variant. */
 import {
-  D, K, P, PI, T, TAU, abs, along, atan2, bands, beads, ceil, cell, cnv, contour, cos, ctx, dot, field, floor,
+  D, K, P, PI, T, TAU, abs, along, atan2, bands, beads, ceil, cell, cnv, contour, cos, ctx, dia, dot, field, floor,
   four, grid, guard, gul, hem, hypot, ink, leaf, lotus, main, max, min, ogee, okl, palmette, petal, polar, rng,
   rosette, round, sin, tone, trace, under,
 } from '../loom.js';
@@ -13,6 +13,8 @@ const designs = {};
 {
 /* ---------------------------------------------------------------- pots of dye: the lighter and darker ground are mixed from the ground */
 const dy=(k,f,g,d,a,b,c,s,t2,i)=>({k,f,g,t:T(g,.045),u:T(g,-.045),d,a,b,c,s,t2,i});
+/* half the field of a whole carpet, inside its frame (compose.js) of width b; nothing where only a piece is shown */
+const room=(o,w,h,b=70)=>o.e==1&&o.L>=140&&abs(o.cx-w/2)<1?[w/2-b*w/1100,h/2-b*w/1100]:null;
 /* ---------------------------------------------------------------- lines and small helpers */
 const line=(g,pts,lw,c,k)=>{g.lineCap='round';g.lineJoin='round';g.beginPath();pts.forEach(([x,y],i)=>i?g.lineTo(x,y):g.moveTo(x,y));if(k){g.strokeStyle=k;g.lineWidth=lw+.9;g.stroke()}g.strokeStyle=c;g.lineWidth=lw;g.stroke()};
 const qc=(a,b,c,n=12)=>Array.from({length:n+1},(_,i)=>{const t=i/n,u=1-t;return[u*u*a[0]+2*u*t*b[0]+t*t*c[0],u*u*a[1]+2*u*t*b[1]+t*t*c[1]]});
@@ -85,7 +87,7 @@ designs['chahar-bagh']={fa:'باغی چهارباغ',en:'Chahar-bagh garden',fro
   dy('#070C1C','#101E46','#152A5C','#0B1638','#E9CFA0','#C8574A','#7FB7A8','#9AA864','#4C7F6B','#F3E7CC'),
   dy('#241106','#6B3A0C','#D9992B','#8C2B1C','#F8E6BC','#A8281F','#1C6E7C','#4B6B2C','#7C8A34','#FFF4D8'),
   dy('#06170F','#0F4430','#2C7A4C','#123F4A','#F4DDA4','#D24A3C','#EFA8A0','#B4C46A','#17553C','#FBF1D9')],
- draw:function*(g,w,h,p,o){const v=o.v,{cx,cy}=o,[A,B,cw,nx,ny]=[[236,270,30,2,2],[244,300,34,1,1],[300,276,24,3,3],[272,280,40,2,1]][v];
+ draw:function*(g,w,h,p,o){const v=o.v,{cx,cy}=o,F=room(o,w,h,26),[A,B,cw,nx,ny]=[[236,270,30,2,2],F?[240,293,34,1,1]:[244,300,34,1,1],[300,276,24,3,3],[F?236:272,280,40,2,1]][v];
   const W=[ '#5FA9B4','#A9C4B0','#2E8C98','#8CC7D2'][v],gw=8,m=cw/2+gw,bw=(A/2-m)/nx,bh=(B/2-m)/ny;
   const G=[[p.g,'#22604E',p.d,'#C4752A',T(p.g,-.06),'#3C7FA0'],[p.g,p.g,p.g,p.g],[p.g,'#8C2B1C','#1C5C66','#F0DDB0','#5B7030','#B4501E'],[p.g,'#17553C','#B93A34','#EBD7A6']][v];
   const Q=G.map(f=>suit(p,f));let c;const bark=['#E3B06A','#D8A878','#6A3416','#7A4526'][v];
@@ -108,20 +110,27 @@ designs['chahar-bagh']={fa:'باغی چهارباغ',en:'Chahar-bagh garden',fro
   // water, its stone banks and what swims in it
   water(c,-A/2-1,-cw/2,A+2,cw,W);c.save();c.rotate(PI/2);water(c,-B/2-1,-cw/2,B+2,cw,W);c.restore();
   for(const[r,L]of[[0,A],[PI/2,B]]){c.save();c.rotate(r);for(const s of[1,-1]){c.save();c.scale(1,s);c.translate(-L/2-1,0);guard(c,L+2,cw/2,gw,{...p,a:p.i},[3,0,1,0][v],p.d);c.restore()}c.restore()}yield;
-  const fs=[p.b,p.a,'#D9762E',p.b][v];for(const[r,L]of[[0,A],[PI/2,B]])for(const s of[1,-1]){c.save();c.rotate(r);c.scale(s,1);for(let x=cw*1.35+12;x<L/2-4;x+=28)fish(c,x,((x/28|0)%2?1:-1)*cw*.2,min(15,cw*.5),(x/28|0)%2?.12:-.12,p,(x/28|0)%2?fs:p.i);c.restore()}
+  const fs=[p.b,p.a,'#D9762E',p.b][v];const swim=(g,X,Y)=>{for(const[r,L]of[[0,A],[PI/2,B]])for(const s of[1,-1]){g.save();g.translate(X,Y);g.rotate(r);g.scale(s,1);for(let x=cw*1.35+12;x<L/2-10;x+=28){if(F&&(r?abs(Y-cy+s*x)>F[1]-11:abs(X-cx+s*x)>F[0]-11))continue;fish(g,x,((x/28|0)%2?1:-1)*cw*.2,min(15,cw*.5),(x/28|0)%2?.12:-.12,p,(x/28|0)%2?fs:p.i)}g.restore()}};
   // the pool where the waters meet
   const R=cw*[1.05,1.15,1.3,1.1][v],O=v==0?rect(-R,-R,R,R):v==1?(u=>[[-u,-R],[u,-R],[u,-R*.72],[R*.72,-R*.72],[R*.72,-u],[R,-u],[R,u],[R*.72,u],[R*.72,R*.72],[u,R*.72],[u,R],[-u,R],[-u,R*.72],[-R*.72,R*.72],[-R*.72,u],[-R,u],[-R,-u],[-R*.72,-u],[-R*.72,-R*.72],[-u,-R*.72]])(R*.42):v==2?polar(R,t=>1/max(abs(cos(((t+PI/8)%(PI/4))-PI/8)),.1)*.95,96):polar(R*1.08,t=>.88+.12*abs(cos(t*4)));
   c.save();trace(c,O);c.clip();water(c,-R-4,-R-4,2*R+8,2*R+8,T(W,.05));c.restore();bands(c,O,[[7,p.k],[5.6,p.i],[3.4,p.k],[2.2,p.b],[.8,p.k]]);
-  both(c,()=>{bird(c,R*.5,-R*.32,R*.62,-1,p,3,p.i,p.b,p.a);bird(c,R*.5,R*.62,R*.62,-1,p,3,p.b,p.i,p.a)});for(let i=0;i<8;i++){c.save();c.rotate(i*TAU/8);petal(c,R*.26,R*.07);ink(c,i%2?p.i:p.b,p.k,.7);c.restore()}dot(c,0,0,R*.07,p.a);yield;
-  for(const[,,x,y]of grid(cx,cy,w,h,A,B))tile.lay(g,x,y);yield}};
+  // four ducks, wholly on the water; none where the border leaves only half a pool
+  const[bx,b1,b2,bl]=[[.5,-.34,.6,.54],[.38,-.24,.44,.4],[.45,-.3,.46,.44],[.45,-.3,.46,.44]][v],ducks=cell(R*2.2,R*2.2,c=>both(c,()=>{bird(c,R*bx,R*b1,R*bl,-1,p,3,p.i,p.b,p.a);bird(c,R*bx,R*b2,R*bl,-1,p,3,p.b,p.i,p.a)}));for(let i=0;i<8;i++){c.save();c.rotate(i*TAU/8);petal(c,R*.26,R*.07);ink(c,i%2?p.i:p.b,p.k,.7);c.restore()}dot(c,0,0,R*.07,p.a);yield;
+  for(const[,,x,y]of grid(cx,cy,w,h,A,B))tile.lay(g,x,y);yield;
+  // the narrow beds along the edge hold flowers: a tree would lose its crown there
+  if(F&&(v==1||v==3)){const q=Q[v==1?0:1],X=F[0]+5,Y=F[1]+5,strip=(x0,y0,x1,y1)=>{const W=x1-x0,H=y1-y0,up=H>W,L=up?H:W,n=2*round(L/34/2)+1;g.save();g.beginPath();g.rect(x0,y0,W,H);g.clip();g.fillStyle=q.g;g.fillRect(x0,y0,W,H);under(g,x0,y0,W,H,q,4,1);g.translate(x0+W/2,y0+H/2);if(up)g.rotate(PI/2);const d=(up?(x0<cx?-1:1):(y0<cy?1:-1))*2.2;for(let i=0;i<n;i++){const x=(i-(n-1)/2)*L/n;for(const e of[-1,1]){leaf(g,x+e*3,d,10,e>0?0:PI,.5*e,q,q.s);if(i<n-1||e>0)0}rosette(g,x,d,i%2?4.6:5.6,8,q,0,i%2?1:0);if(i<n-1)rosette(g,x+L/n/2,d,2.4,5,q,0,2)}g.restore();bands(g,rect(x0,y0,x1,y1),[[4.4,p.k],[3.2,p.a],[1.5,p.k],[.7,p.b]])};
+   const ks=[-2,-1,0,1];for(const i of ks)for(const e of[1,-1]){const a=cx+i*A+m,b=cx+(i+1)*A-m;strip(a,e>0?cy+B+m:cy-Y,b,e>0?cy+Y:cy-B-m)}
+   for(const j of[-1,0])for(const e of[1,-1])strip(e>0?cx+2*A+m:cx-X,cy+j*B+m,e>0?cx+X:cx-2*A-m,cy+(j+1)*B-m);
+   for(const e of[1,-1])for(const f of[1,-1]){const a=[e>0?cx+2*A+m:cx-X,f>0?cy+B+m:cy-Y,e>0?cx+X:cx-2*A-m,f>0?cy+Y:cy-B-m];g.fillStyle=q.g;g.fillRect(a[0],a[1],a[2]-a[0],a[3]-a[1]);rosette(g,(a[0]+a[2])/2-e*2,(a[1]+a[3])/2-f*2,5,8,q,0,1);bands(g,rect(...a),[[4.4,p.k],[3.2,p.a],[1.5,p.k],[.7,p.b]])}yield}
+  for(const[,,x,y]of grid(cx,cy,w,h,A,B)){swim(g,x,y);if(!F||abs(x-cx)+R<F[0]+6&&abs(y-cy)+R<F[1]+6)ducks.lay(g,x,y)}yield}};
 
 /* ================================================================ 2  tree of life */
 
 const ctx2=function(w,h){const c=cnv(ceil(w*K),ceil(h*K)),g=ctx(c);g.scale(K,K);return{c,g}}
 
 /* ---------------------------------------------------------------- small filling that closes on itself: paint what is taken, get what is free */
-const scatter=(W,H,paint,sizes,fn,sd=5,mir=0)=>{const c=ctx(cnv(W,H));c.translate(W/2,H/2);for(const a of[-W,0,W])for(const b of[-H,0,H]){c.save();c.translate(a,b);paint(c);c.restore()}
- const d=c.getImageData(0,0,W,H).data,a=new Uint8Array(W*H);for(let i=0;i<a.length;i++)a[i]=d[i*4+3]>60?1:0;const R=rng(sd),ix=(x,y)=>((floor(y)%H+H)%H)*W+(floor(x)%W+W)%W,out=[];
+const scatter=(W,H,paint,sizes,fn,sd=5,mir=0)=>{const w=round(W),h=round(H),c=ctx(cnv(w,h));c.scale(w/W,h/H);c.translate(W/2,H/2);for(const a of[-W,0,W])for(const b of[-H,0,H]){c.save();c.translate(a,b);paint(c);c.restore()}
+ const d=c.getImageData(0,0,w,h).data,a=new Uint8Array(w*h);for(let i=0;i<a.length;i++)a[i]=d[i*4+3]>60?1:0;const R=rng(sd),ix=(x,y)=>((floor(y*h/H)%h+h)%h)*w+(floor(x*w/W)%w+w)%w,out=[];
  const free=(x,y,r)=>{for(let j=-r;j<=r;j+=1.5)for(let i=-r;i<=r;i+=1.5)if(i*i+j*j<=r*r&&a[ix(x+i,y+j)])return 0;return 1},mark=(x,y,r)=>{for(let j=-r;j<=r;j++)for(let i=-r;i<=r;i++)if(i*i+j*j<=r*r)a[ix(x+i,y+j)]=1};
  for(const[r,n,gap=1]of sizes)for(let i=0;i<n;i++){const x=R()*W,y=R()*H;if(mir&&(x>W/2||abs(x-W/2)<r+1||x<r+1))continue;if(!free(x,y,r+gap))continue;for(const X of mir?[x,W-x]:[x]){mark(X,y,r+.4);out.push([X-W/2,y-H/2,r,floor(R()*60),X==x?1:-1])}}
  return g=>{for(const[x,y,r,k,s]of out)for(const X of[x-W,x,x+W])for(const Y of[y-H,y,y+H])if(abs(X)<W/2+r+2&&abs(Y)<H/2+r+2)fn(g,X,Y,r,k,s)}};
@@ -149,7 +158,8 @@ designs['cypress-willow']={fa:'سرو و بید بختیاری',en:'Cypress and 
   dy('#16200E','#33502A','#C3CE94','#4E6E3E','#B8322C','#F4E7C2','#2A5E80','#3E7044','#6C8C44','#FFFBEA'),
   dy('#1C060A','#6E121C','#B4262A','#6C101C','#F4D594','#1E3F6C','#EFA088','#8FA85A','#3E6E4E','#FBEED2'),
   dy('#140B07','#4A2816','#6E3F24','#341A10','#EFCB8E','#C8472E','#6AA9A8','#B0A456','#6E7A3A','#F8EAD0')],
- draw:function*(g,w,h,p,o){const v=o.v,{cx,cy}=o,[A,B]=[[74,122],[88,132],[104,148],[58,92]][v],bark=['#D9A066','#7A4A2A','#D79A5C','#C89058'][v],green=['#3E9C86','#2F6B4A','#2C6A54','#8C9A44'][v],pale=['#BFD98A','#5E8C3C','#C3CF7C','#C9BE6A'][v];flat(g,w,h,p,3,1);yield;
+ draw:function*(g,w,h,p,o){// in the whole carpet the rows fill the height: every tree stands on its ground and keeps its crown
+  const v=o.v,cx=o.cx,F=room(o,w,h),nr=[5,4,4,6][v],[A,B]=F?[[74,2*F[1]/5],[F[0]/5,2*F[1]/4],[104,2*F[1]/4-1],[58,2*F[1]/6]][v]:[[74,122],[88,132],[104,148],[58,92]][v],cy=o.cy+(F&&nr%2==0?B/2:0),bark=['#D9A066','#7A4A2A','#D79A5C','#C89058'][v],green=['#3E9C86','#2F6B4A','#2C6A54','#8C9A44'][v],pale=['#BFD98A','#5E8C3C','#C3CF7C','#C9BE6A'][v];flat(g,w,h,p,3,1);yield;
   const kinds=[c=>{cypress(c,B*.93,p,green)},c=>willow(c,B*.86,p,pale,7),c=>blossom(c,B*.86,p,bark,0,[0,1,2]),c=>cypress(c,B*.93,p,['#7DB8A8','#7A9A4A','#5E8C62','#5E7A3E'][v])];
   const foot=c=>{if(v!=2)for(let i=3;i>-4;i--){if(abs(i)>2)continue;c.beginPath();c.arc(i*7,2.5,5.6,PI,TAU);ink(c,[p.b,p.c,p.s][(i+3)%3],p.k,.8);dot(c,i*7,-.3,1.1,p.i)}};
   const P=(v==1?[1,0,2,0]:v==3?[0,2,3,1]:v==2?[0,1,3,2]:[0,1,3,2]);const cells=[];
@@ -162,7 +172,7 @@ designs['cypress-willow']={fa:'سرو و بید بختیاری',en:'Cypress and 
    for(const[,,x,y]of grid(cx-A/2,cy,w,h,T1,TB))bg.lay(g,x,y);yield}
   for(let j=-ceil(cy/B)-1;cy+j*B<h+B;j++){if(v==2){ // a stream between the rows
      const y=cy+(j+.5)*B-3;water(g,0,y-1,w,8,'#3F93A8');g.fillStyle=p.k;g.fillRect(0,y-1.8,w,1);g.fillRect(0,y+6.6,w,1)}
-   for(let i=-ceil(cx/A)-2;cx+i*A<w+2*A;i++){const x=cx+(i+(j&1?.5:0))*A,y=cy+j*B;cells[((i+(j&1)*2)%4+4)%4].lay(g,x,y);if(small)small.lay(g,x+A/2,y-B*.46)}yield}
+   for(let i=-ceil(cx/A)-2;cx+i*A<w+2*A;i++){const x=cx+(i+(j&1?.5:0))*A,y=cy+j*B;if(F&&v!=1&&abs(x-cx)>F[0]-(v==3?22:26)){if(abs(x-cx)<F[0]+A*.45)at(g,cx+Math.sign(x-cx)*(F[0]-B*.17),y+B/2-4,()=>shrub(g,B*.42,p,j&1?1:2));continue}cells[((i+(j&1)*2)%4+4)%4].lay(g,x,y);if(small)small.lay(g,x+A/2,y-B*.46)}yield}
  }};
 /* a closed ogive: neighbours in half drop share their edges */
 const ogive=(A,B,s=1,z=1.25)=>{const o=[],n=40,f=u=>{const c=cos(u*PI/2);return A/2*abs(c)**z};for(let i=-n;i<n;i++)o.push([f(i/n)*s,i/n*B/2*s]);for(let i=n;i>-n;i--)o.push([-f(i/n)*s,i/n*B/2*s]);return o};
@@ -175,32 +185,35 @@ designs['shekargah']={fa:'شکارگاه',en:'Hunting ground',from:'Kashan',tone
  draw:function*(g,w,h,p,o){const v=o.v,{cx,cy}=o,H=ceil(h);const col=[[p.a,p.b,p.c,'#D9A24A'],[p.b,p.c,p.i,'#6E3A1A'],[p.a,p.b,p.c,'#D9902F'],[p.a,p.b,p.c,p.i]][v];
   const KD=['gazelle','lion','stag','leopard','hare','deer'];
   const pose=(g,x,y,L,d,k,q=p)=>{const f=k=='lion'?(v==2?'#D9902F':v==1?'#B4521E':'#D07A34'):k=='leopard'?col[0]:k=='stag'?col[2]:k=='hare'?p.i:k=='gazelle'?col[3]:col[1];beast(g,x,y,L,d,q,k,f,k=='lion'?p.b==f?p.a:v==1?'#6E2414':'#8E2A1C':okl(f)[0]>.6?p.d:p.i)};
+  const F=room(o,w,h);
   if(v==0||v==3){ // beasts loose among the flowers; cypresses mark the fold of the pattern
    const P=[232,0,0,236][v],med=v==3?contour(196,170,5,.3,1.5):null,X=v?ceil(max(cx,w-cx)):P;flat(g,w,h,p,3,1);
-   const S=[];const Y0=v?0:-cy;let k=0;for(let y=Y0+34,r=0;y<Y0+H+20;y+=62,r++)for(let x=r%2?44:78,c=0;x<X-20;x+=92,c++)S.push([x+(r*13)%17-6,y+(c%2?9:-7),KD[(k++*5+r)%6]]);
+   const S=[];const Y0=v?0:F?9-F[1]:-cy,dy=F&&!v?(2*F[1]-68)/8:62;let k=0;for(let y=Y0+34,r=0;y<Y0+H+20;y+=dy,r++)for(let x=r%2?44:78,c=0;x<X-20;x+=92,c++)S.push([x+(r*13)%17-6,y+(c%2?9:-7),KD[(k++*5+r)%6]]);
    const L=k=>k=='hare'?30:k=='lion'?60:54;
-   const Z=v?S.filter(([x,y])=>{const c=ctx(cnv(4,4));trace(c,med,1.2);return!c.isPointInPath(x,y)&&!c.isPointInPath(x-24,y)}):S.filter(([x])=>x<P-46);
+   const Z=v?S.filter(([x,y])=>{const c=ctx(cnv(4,4));trace(c,med,1.2);return!c.isPointInPath(x,y)&&!c.isPointInPath(x-24,y)&&(!F||y+36<F[1]&&x+L(S.find(s=>s[0]==x&&s[1]==y)[2])*.62<F[0])}):S.filter(([x,y])=>x<P-46&&(!F||y+16<F[1]));
    const paint=(k,dy)=>{for(const[x,y,n]of Z)for(const s of v?[1]:[1]){k.beginPath();k.ellipse(x+1,y+dy-(n=='hare'?-1:1),L(n)*.52,L(n)*.33,0,0,TAU);k.fill()}};
    if(!v){const f=field(P,H,k=>{k.fillStyle='#000';k.fillRect(0,0,P+1,H+1);k.globalCompositeOperation='destination-out';paint(k,cy);k.fillRect(P-14,0,20,H)},p,{seed:14,scale:.78,big:1.6});yield;
     const t=ctx2(P,H);let i=0;for(const z of f){z(t.g);if(++i%90==0)yield}for(const[x,y,n]of Z){pose(t.g,x,y+cy,L(n),(x+y|0)%2?1:-1,n)}yield;
     for(let i=-ceil(cx/P)-1;cx+i*P<w+P;i++){g.save();g.translate(cx+(i&1?i+1:i)*P,0);g.scale(i&1?-1:1,1);g.drawImage(t.c,0,0,t.c.width/K,t.c.height/K);g.restore()}yield;
-    for(let i=-ceil(cx/P)|1;cx+i*P<w+P;i+=2)for(let j=-1;j<h/104+1;j++){at(g,cx+i*P,cy+44+(j-1)*104,()=>cypress(g,100,p,'#4C9A7C'))}yield}
+    for(let i=-ceil(cx/P)|1;cx+i*P<w+P;i+=2){if(F){const d=(2*F[1]-8)/6;for(let j=1;j<7;j++)at(g,cx+i*P,cy-F[1]+3+j*d,()=>cypress(g,d*.97,p,'#4C9A7C'));continue}for(let j=-1;j<h/104+1;j++){at(g,cx+i*P,cy+44+(j-1)*104,()=>cypress(g,100,p,'#4C9A7C'))}}yield}
    else{const Y=H,f=field(X,Y,k=>{k.fillStyle='#000';k.fillRect(0,0,X+1,Y+1);k.globalCompositeOperation='destination-out';trace(k,med);k.fill();bands(k,med,[[32,'#000']]);paint(k,0)},p,{seed:21,scale:.8,big:1.5});yield;yield*four(g,cx,cy,w,h,f);
     // below the middle the beasts are turned upright again
     for(const[x,y,n]of Z)for(const s of[1,-1])for(const t of[1,-1]){const a=cx+s*x,b=cy+t*y;if(a>-40&&a<w+40&&b>-30&&b<h+30)pose(g,a,b,L(n),s*((x+y|0)%2?1:-1),n)}yield;
     const q=suit(p,p.d),f2=field(200,176,k=>{trace(k,med);k.fill();k.globalCompositeOperation='destination-out';bands(k,med,[[32,'#000']])},q,{seed:5,scale:.9});g.save();g.translate(cx,cy);trace(g,med);g.fillStyle=q.g;g.fill();g.save();g.clip();under(g,-200,-180,400,360,q,4,1);g.restore();g.restore();yield*four(g,cx,cy,w,h,f2);g.save();g.translate(cx,cy);yield*hem(g,med,{...p,d:'#17404A',b:p.b},1,0);g.restore()}
    return}
   if(v==1){ // each beast in its own ogive
-   const A=128,B=136,O=ogive(A,B,.985,1.05),G=[p.g,p.d,'#F3DFAE','#235468'];g.fillStyle=p.d;g.fillRect(0,0,w,h);const cells=[];for(let n=0;n<8;n++){const q=suit(p,G[(n*3+(n>>2))%4]);cells.push(cell(A+8,B+8,c=>{trace(c,O);c.fillStyle=q.g;c.fill();c.save();c.clip();under(c,-A/2,-B/2,A,B,q,n,1);c.restore();
+   const A=F?F[0]/3.5:128,B=F?F[1]/2:136,O=ogive(A,B,.985,1.05),bare=[],G=[p.g,p.d,'#F3DFAE','#235468'];g.fillStyle=p.d;g.fillRect(0,0,w,h);const cells=[];for(let n=0;n<8;n++){const q=suit(p,G[(n*3+(n>>2))%4]);cells.push(cell(A+8,B+8,c=>{trace(c,O);c.fillStyle=q.g;c.fill();c.save();c.clip();under(c,-A/2,-B/2,A,B,q,n,1);c.restore();
       const k=KD[n%6],fn=scatter(A,B,k=>{k.beginPath();k.rect(-A/2,-B/2,A,B);O.forEach(([x,y],i)=>i?k.lineTo(x*.9,y*.92):k.moveTo(x*.9,y*.92));k.closePath();k.fill('evenodd');k.beginPath();k.ellipse(0,2,35,21,0,0,TAU);k.fill();k.fillRect(-15,14,30,46);k.fillRect(-13,-60,26,40)},FINE,filler(q),n+3,1);fn(c);
       at(c,0,56,()=>shrub(c,36,q,n%5));both(c,()=>{line(c,qc([0,54],[26,44],[34,20],10),1,q.s,q.k);leaf(c,24,40,11,-.4,.6,q,q.s);leaf(c,31,30,10,-2.2,-.6,q,q.t2);rosette(c,34,19,4.6,8,q,0,1)});palmette(c,0,-34,12,-PI/2,q,n%3);rosette(c,0,-53,4,6,q,0,1);
       const f=k=='lion'?'#C8641E':[ '#F6E6BE','#A83A22','#F6E6BE','#D9A040'][(n*3+(n>>2))%4]==q.g?p.b:okl(q.g)[0]>.6?[p.b,p.c][n%2]:['#F6E6BE','#E0A548'][n%2];beast(c,0,3,k=='hare'?42:62,n%2?1:-1,q,k,f,okl(f)[0]>.6?'#8E2A1C':'#F6E6BE');
-      bands(c,O,[[7,p.k],[5.8,p.i],[4.2,p.k],[3.2,p.c],[.9,p.k]]);beads(c,O,4,.6,p.i,0)}));yield}
-   for(const[i,j,x,y]of grid(cx,cy,w,h,A/2,B/2))if(!((i+j)%2))cells[(((i+3*j)/2)%8+8)%8].lay(g,x,y);yield;const kn=cell(24,24,c=>{rosette(c,0,0,9,8,p,0,0)});for(const[i,j,x,y]of grid(cx,cy,w,h,A/2,B/2))if((i+j)%2&&(j%2||1))kn.lay(g,x,y,.8);yield;return}
+      bands(c,O,[[7,p.k],[5.8,p.i],[4.2,p.k],[3.2,p.c],[.9,p.k]]);beads(c,O,4,.6,p.i,0)}));
+    // half an ogive at the edge holds flowers only, each quarter for itself
+    if(F)bare.push(cell(A+8,B+8,c=>{trace(c,O);c.fillStyle=q.g;c.fill();c.save();c.clip();under(c,-A/2,-B/2,A,B,q,n,1);c.restore();scatter(A,B,k=>{k.beginPath();k.rect(-A/2,-B/2,A,B);O.forEach(([x,y],i)=>i?k.lineTo(x*.9,y*.92):k.moveTo(x*.9,y*.92));k.closePath();k.fill('evenodd');k.fillRect(-3,-B/2,6,B);k.fillRect(-A/2,-3,A,6);for(const e of[-1,1])for(const f of[-1,1]){k.beginPath();k.arc(e*22,f*21,14,0,TAU);k.fill()}},FINE,filler(q),n+3,1)(c);for(const e of[-1,1])for(const f of[-1,1]){leaf(c,e*22,f*21,15,e>0?.9*f:PI-.9*f,.5,q,q.s);leaf(c,e*22,f*21,15,e>0?-.9*f:PI+.9*f,.5,q,q.t2);palmette(c,e*22,f*21,10,f<0?-PI/2:PI/2,q,n%3)}bands(c,O,[[7,p.k],[5.8,p.i],[4.2,p.k],[3.2,p.c],[.9,p.k]]);beads(c,O,4,.6,p.i,0)}));yield}
+   for(const[i,j,x,y]of grid(cx,cy,w,h,A/2,B/2))if(!((i+j)%2))(F&&(abs(i)>6||abs(j)>3)?bare:cells)[(((i+3*j)/2)%8+8)%8].lay(g,x,y);yield;const kn=cell(24,24,c=>{rosette(c,0,0,9,8,p,0,0)});for(const[i,j,x,y]of grid(cx,cy,w,h,A/2,B/2))if((i+j)%2&&(j%2||1))kn.lay(g,x,y,.8);yield;return}
   // a great vine whose every coil holds a beast
-  const R=47,A=R*4,B=R*2+12,W=A*2;flat(g,w,h,p,3,1);yield;const vn=(k,col,lw)=>{for(let e=-1;e<=W/(2*R);e++){const x=-W/2+R+e*2*R,s=e&1?1:-1;k.beginPath();for(let i=0;i<=96;i++){const u=i/96,a=PI+u*TAU*1.38,r=R*(1-max(0,u-.36)*.36);k.lineTo(x+cos(a)*r,-s*sin(a)*r)}k.strokeStyle=col;k.lineWidth=lw;k.lineCap='round';k.stroke()}};
-  const tiles=[];for(let n=0;n<2;n++){tiles.push(cell(W,B,c=>{const fn=scatter(W,B,k=>{k.strokeStyle='#000';vn(k,'#000',4.5);k.fillStyle='#000';for(let e=0;e<8;e++){k.beginPath();k.ellipse(-W/2+R+e*2*R,1,31,19,0,0,TAU);k.fill();dot(k,-W/2+e*2*R,0,10,'#000')}},[[5.4,160,1.3],[4,500,1],[2.8,1100,.8],[1.8,2200,.5],[.9,900,.4]],filler(p,4.6),n+4);vn(c,p.k,3.6);vn(c,'#8E5A2E',2.5);vn(c,'#D3A060',.8);fn(c);
-     for(let e=0;e<8;e++){const x=-W/2+R+e*2*R,k=KD[(e*(n?5:1)+n*2)%6];for(let i=0;i<7;i++){const a=i*TAU/7+.3;leaf(c,x+cos(a)*(R-3),sin(a)*(R-3),10,a+PI-.6,.7,p,i%2?p.s:p.t2)}pose(c,x,2,k=='hare'?40:58,(e+n)%2?1:-1,k)}for(let e=0;e<=8;e++)(e%2?palmette(c,-W/2+e*2*R,0,10,-PI/2,p,n):rosette(c,-W/2+e*2*R,0,9,10,p,0,0))}));yield}
+  const R=F?F[0]/11:47,A=R*4,B=F?F[1]/3:R*2+12,W=A*2;flat(g,w,h,p,3,1);yield;const vn=(k,col,lw)=>{for(let e=-1;e<=W/(2*R);e++){const x=-W/2+R+e*2*R,s=e&1?1:-1;k.beginPath();for(let i=0;i<=96;i++){const u=i/96,a=PI+u*TAU*1.38,r=R*(1-max(0,u-.36)*.36);k.lineTo(x+cos(a)*r,-s*sin(a)*r)}k.strokeStyle=col;k.lineWidth=lw;k.lineCap='round';k.stroke()}};
+  const tiles=[];for(let n=0;n<2;n++){tiles.push(cell(W,B+16,c=>{const fn=scatter(W,B,k=>{k.fillStyle='#000';k.fillRect(-W/2-1,-B/2-1,W+2,1.6);k.fillRect(-W/2-1,B/2-.8,W+2,1.6);k.strokeStyle='#000';vn(k,'#000',4.5);k.fillStyle='#000';for(let e=0;e<8;e++){k.beginPath();k.ellipse(-W/2+R+e*2*R,1,31,19,0,0,TAU);k.fill();dot(k,-W/2+e*2*R,0,10,'#000')}},[[5.4,160,1.3],[4,500,1],[2.8,1100,.8],[1.8,2200,.5],[.9,900,.4]],filler(p,4.6),n+4);vn(c,p.k,3.6);vn(c,'#8E5A2E',2.5);vn(c,'#D3A060',.8);fn(c);
+     for(let e=0;e<8;e++){const x=-W/2+R+e*2*R,k=KD[(e*(n?5:1)+n*2)%6];for(let i=0;i<7;i++){const a=i*TAU/7+.3;leaf(c,x+cos(a)*(R-3),sin(a)*(R-3),10,a+PI-.6,.7,p,i%2?p.s:p.t2)}pose(c,x,2,(k=='hare'?40:58)*R/47,(e+n)%2?1:-1,k)}for(let e=0;e<=8;e++)(e%2?palmette(c,-W/2+e*2*R,0,10,-PI/2,p,n):rosette(c,-W/2+e*2*R,0,9,10,p,0,0))}));yield}
   for(const[i,j,x,y]of grid(cx-R,cy-B/2,w,h,W,B))tiles[abs(j)%2].lay(g,x+(j%2?2*R:0),y);yield}};
 
 /* ================================================================ 6  Zell-e Soltan: vases of roses */
@@ -217,22 +230,27 @@ designs['zell-e-soltan']={fa:'گلدانی ظل‌السلطان',en:'Zell-e Sol
   dy('#1C060A','#6C101C','#A81E2C','#1D2F58','#F6D9B8','#F09A8C','#F0C258','#8FB070','#3F7A5C','#FCF1DA'),
   dy('#04181E','#0A4A5A','#2BA3AE','#0F5668','#FBE3D0','#D8405A','#F4C24E','#C9E08E','#0D6660','#FFF6E2'),
   dy('#060A18','#111D46','#17296A','#0C1740','#F4C9BE','#D9485E','#EDBE62','#86B486','#3C8078','#F8EDD8')],
- draw:function*(g,w,h,p,o){const v=o.v,{cx,cy}=o,[A,B,s]=[[132,172,1],[150,214,1],[124,150,.92],[196,250,1.5]][v],fv=[['#24508C','#D9A23A'],['#1D4F78','#F0C258'],['#B32A44','#F6E3B0'],['#B3324A','#F4DDA4']][v],bd=['#3A78A8','#6FB2C4','#F4B63E','#7FB6CC'][v];flat(g,w,h,p,3,okl(p.g)[0]>.7?.7:1);yield;
+ draw:function*(g,w,h,p,o){const v=o.v,{cx,cy}=o,[A,B0,s]=[[132,172,1],[150,214,1],[124,150,.92],[196,250,1.5]][v],fv=[['#24508C','#D9A23A'],['#1D4F78','#F0C258'],['#B32A44','#F6E3B0'],['#B3324A','#F4DDA4']][v],bd=['#3A78A8','#6FB2C4','#F4B63E','#7FB6CC'][v];flat(g,w,h,p,3,okl(p.g)[0]>.7?.7:1);yield;
+  // in the whole carpet the rows are spaced so that the first bouquet and the last vase are whole
+  const F=room(o,w,h),fit=(up,dn,n)=>[(2*F[1]-up-dn)/n,cy-F[1]+up];
   if(v==1){ // vases stand one above the other in broad stripes, garlands of roses climb between them
-   const A=154,B=152,bw=30,cs=[];for(let n=0;n<2;n++){const q=suit(p,n?p.d:p.g);cs.push(cell(A,B,c=>{c.fillStyle=q.g;c.fillRect(-A/2,-B/2,A,B);under(c,-A/2,-B/2,A,B,q,n,1);scatter(A,B,k=>{k.fillRect(-A/2,-B/2,bw/2+2,B);k.fillRect(A/2-bw/2-2,-B/2,bw/2+2,B);k.save();k.translate(0,64);k.scale(.92,.92);k.beginPath();k.ellipse(0,-78,53,54,0,0,TAU);k.fill();k.beginPath();k.ellipse(0,-24,62,22,0,0,TAU);k.fill();k.fillRect(-18,-30,36,36);k.fillRect(-28,-138,56,30);k.restore()},[[6,200,.8],[4.4,700,.6],[3,2000,.5],[1.8,3000,.4],[.9,2000,.3]],filler(q),4,1)(c);at(c,0,64,()=>bouquet(c,.92,q,n?'#D9A23A':'#24608C',n?'#8E2438':p.c,n,bd))}));yield}
+   const[B,cy]=F?fit(61,69,3):[152,o.cy],A=154,bw=30,cs=[];for(let n=0;n<2;n++){const q=suit(p,n?p.d:p.g);cs.push(cell(A,B,c=>{c.fillStyle=q.g;c.fillRect(-A/2,-B/2,A,B);under(c,-A/2,-B/2,A,B,q,n,1);scatter(A,B,k=>{k.fillRect(-A/2,-B/2,bw/2+2,B);k.fillRect(A/2-bw/2-2,-B/2,bw/2+2,B);k.save();k.translate(0,64);k.scale(.92,.92);k.beginPath();k.ellipse(0,-78,53,54,0,0,TAU);k.fill();k.beginPath();k.ellipse(0,-24,62,22,0,0,TAU);k.fill();k.fillRect(-18,-30,36,36);k.fillRect(-28,-138,56,30);k.restore()},[[6,200,.8],[4.4,700,.6],[3,2000,.5],[1.8,3000,.4],[.9,2000,.3]],filler(q),4,1)(c);at(c,0,64,()=>bouquet(c,.92,q,n?'#D9A23A':'#24608C',n?'#8E2438':p.c,n,bd))}));yield}
    const gl=cell(bw+4,B,c=>{const q=suit(p,'#F3E3C2');c.fillStyle=q.g;c.fillRect(-bw/2,-B/2,bw,B);under(c,-bw/2,-B/2,bw,B,q,2,.6);const f=y=>sin(y/B*TAU*2)*5.5;for(const e of[1,-1]){const l=[];for(let y=-B/2-3;y<=B/2+3;y+=2)l.push([e*f(y),y]);line(c,l,.9,q.s,p.k)}
      for(let j=-3;j<=2;j++){const y=(j+.5)*B/4;if(abs(y)>B)continue}for(let j=-2;j<=2;j++){const y=j*B/4,s=j&1?1:-1;spray(c,0,y+4,11,PI/2,q);spray(c,0,y-4,11,-PI/2,q);rose(c,0,y,8,j&1?'#C2303C':'#E58A3A',q)}for(let j=-2;j<2;j++){const y=(j+.5)*B/4;for(const e of[1,-1]){rosette(c,e*5.5,y,3.6,6,q,0,e>0?1:2);leaf(c,e*7,y+4,7,PI/2-e*.5,.5,q,q.s);leaf(c,e*7,y-4,7,-PI/2+e*.5,.5,q,q.t2)}}
      for(const e of[1,-1]){c.fillStyle=p.k;c.fillRect(e*bw/2-2.6,-B/2,5.2,B);c.fillStyle=p.c;c.fillRect(e*bw/2-1.9,-B/2,3.8,B);for(let y=-B/2+2,i=0;y<B/2;y+=4,i++)dot(c,e*bw/2,y,1.25,i&1?p.k:p.d)}});
    for(const[i,j,x,y]of grid(cx,cy,w,h,A,B))cs[abs(i)%2].lay(g,x,y);yield;for(const[i,j,x,y]of grid(cx+A/2,cy,w,h,A,B))gl.lay(g,x,y);yield;return}
-  const mid=0,put=(c,n)=>{const S=v==3?1.42:v==1?.98:s;c.save();if(v==2&&n)c.scale(1,1);at(c,0,(v==1?68:62*S+(v==0?6:0)),()=>bouquet(c,S,p,n?fv[1]:fv[0],n?fv[0]:fv[1],n,v==2&&n?0:bd));c.restore()};
+  const birdy=v!=1?1:0,[hB,cyS]=F?[fit(67,73,5),0,fit(67,62,6),fit(103,94,3)][v]:[B0/2,cy],B=hB*2,put=(c,n)=>{const S=v==3?1.42:v==1?.98:s;c.save();if(v==2&&n)c.scale(1,1);at(c,0,(v==1?68:62*S+(v==0?6:0)),()=>bouquet(c,S,p,n?fv[1]:fv[0],n?fv[0]:fv[1],n,0));c.restore()};
   const mask=(k)=>{const S=v==3?1.42:s;for(const[x,y]of[[0,0],[A/2,B/2]]){k.save();k.translate(x,y+62*S+6);k.scale(S,S);k.beginPath();k.ellipse(0,-78,54,54,0,0,TAU);k.fill();k.beginPath();k.ellipse(0,-26,62,22,0,0,TAU);k.fill();k.fillRect(-18,-30,36,34);k.fillRect(-28,-138,56,30);k.restore()}};
   const O=ogive(A,B,1,.8);
   const bg=cell(A,B,c=>{if(v==1){const q=suit(p,p.d);c.save();for(const[x,y]of[[A/2,B/2],[-A/2,B/2],[A/2,-B/2],[-A/2,-B/2]]){c.save();c.translate(x,y);trace(c,O);c.fillStyle=q.g;c.fill();c.clip();under(c,-A/2,-B/2,A,B,q,3,1);c.restore()}c.restore();for(const[x,y]of[[0,0],[A/2,B/2],[-A/2,B/2],[A/2,-B/2],[-A/2,-B/2]]){c.save();c.translate(x,y);bands(c,O,[[9,p.k],[7.6,p.c],[5.6,p.k],[4.4,'#2E6A5A'],[.8,p.k]]);along(O,9.5,(X,Y,a,i)=>{leaf(c,X,Y,8,a-.5,.6,p,p.s);if(i%2==0)rosette(c,X,Y,3.1,6,p,0,0)});c.restore()}
      scatter(A,B,k=>{for(const[x,y]of[[0,0],[A/2,B/2]]){k.save();k.translate(x,y);bands(k,O,[[15,'#000']]);k.translate(0,68);k.beginPath();k.ellipse(0,-78,53,54,0,0,TAU);k.fill();k.beginPath();k.ellipse(0,-22,60,20,0,0,TAU);k.fill();k.fillRect(-12,-140,24,40);k.fillRect(-18,-30,36,34);k.restore()}},FINE,filler(p),4,1)(c)}
     else scatter(A,B,mask,FINE,filler(p),6,1)(c)});yield;
-  for(const[,,x,y]of grid(cx,cy,w,h,A,B))bg.lay(g,x,y);yield;
+  for(const[,,x,y]of grid(cx,cyS,w,h,A,B))bg.lay(g,x,y);yield;
   const cs=[0,1].map(n=>{const z=cell(A+30,B+40,c=>put(c,n));return z});yield;
-  for(const[i,j,x,y]of grid(cx,cy,w,h,A/2,B/2))if(!((i+j)%2))cs[abs(j)%2].lay(g,x,y);yield}};
+  // the birds come last, so that no neighbour's rose lies over them
+  const S=v==3?1.42:s,perch=cell(150*S,60*S,c=>{c.scale(S,S);both(c,()=>{line(c,qc([33,5],[48,8],[60,2],8),1.4,BARK,p.k);leaf(c,58,2,9,.4,.6,p,p.s);bird(c,46,0,27,-1,p,0,bd,fv[1][0]==bd?fv[0][0]:v==3?p.i:fv[0][1],p.a)})}),tuft=(x,y,e)=>{for(const a of[-1,1]){spray(g,x+a*9*S,y,13*S,e>0?-PI/2+a*.9:PI/2-a*.9,p);rosette(g,x+a*17*S,y+e*3*S,4.6*S,8,p,0,a>0?1:1)}rose(g,x,y,10*S,p.b,p)};
+  const at2=[];for(const[i,j,x,y]of grid(cx,cyS,w,h,A/2,B/2))if(!((i+j)%2)){const d=y-cy;if(F&&(j<0||j>[5,0,6,3][v])){if(abs(d)<F[1]+B*.42)tuft(x,cy+(d>0?1:-1)*(F[1]-13*S),d>0?1:-1);continue}cs[abs(j)%2].lay(g,x,y);if(v!=2||!(j%2))at2.push([x,y])}yield;
+  for(const[x,y]of at2)perch.lay(g,x,y+40*S+(v==0?6:0));yield}};
 
 /* ================================================================ 7  great botehs */
 const BOT=smooth([[0,50],[24,44],[38,24],[37,0],[26,-20],[15,-34],[16,-46],[28,-52],[33,-46],[36,-52],[27,-62],[9,-61],[-6,-49],[-14,-30],[-24,-12],[-36,6],[-38,26],[-24,44]].map(([x,y])=>[x*.86,y]),5),bo=(s,x=0,y=14)=>BOT.map(([a,b])=>[x+(a-x)*s,y+(b-y)*s]);
@@ -301,19 +319,22 @@ designs['joshaqan']={fa:'لوزی جوشقان',en:'Joshaqan lozenges',from:'Jos
   dy('#161E0E','#3E5226','#B9C487','#8C2A24','#A82A28','#FBF0CC','#2B5676','#4C6E3A','#6E8A44','#FFFBE8'),
   dy('#120A07','#45281A','#5F3825','#1D3A48','#EBC58C','#C04A2C','#5E9AA0','#9A9A58','#6A7444','#F5E7CB')],
  draw:function*(g,w,h,p,o){const v=o.v,{cx,cy}=o,[a,b]=[[50,46],[42,40],[60,58],[34,42]][v],q=v==1||v==3?suit(p,p.d):v==2?suit(p,'#F0E4BC'):p;
-  const mk=function*(q){flat(tmp.g,w,h,q,3,1);const L=[];for(let n=0;n<5;n++)L.push(cell(a*2,b*2,c=>spr4(c,a,b,q,n)));yield;
+  const mk=function*(q,red=1){flat(tmp.g,w,h,q,3,1);const L=[];for(let n=0;n<5;n++)L.push(cell(a*2,b*2,c=>spr4(c,a,b,q,n)));yield;
    // the lozenge lines are rows of florets and leaves
    const net=cell(a*2,b*2,c=>{for(const sx of[1,-1])for(const sy of[1,-1]){c.save();c.scale(sx,sy);const N=max(4,round(hypot(a,b)/11));stem(c,[[0,-b],[a,0]],v==2?2.2:1.1,q.s,q.k);for(let i=0;i<N;i++){const t=(i+.5)/N,x=a*t,y=-b*(1-t);if(v==3){c.save();c.translate(x,y);c.rotate(PI/4);c.fillStyle=q.k;c.fillRect(-2.6,-2.6,5.2,5.2);c.fillStyle=i&1?q.a:q.b;c.fillRect(-1.9,-1.9,3.8,3.8);c.restore()}else{leaf(c,x,y,6.4,.75+PI/2,.3,q,q.t2);leaf(c,x,y,6.4,.75-PI/2,-.3,q,q.s);rosette(c,x,y,i&1?2.4:3,5,q,0,i&1?2:1)}}c.restore()}});yield;
-   for(const[i,j,x,y]of grid(cx,cy,w,h,a,b))if(!((i+j)%2)){const d=v==1?(abs(i)+abs(j))/2:v==3?abs(j):((i+j)/2)+j;const n=[[0,3,1,2,4],[0,1,4,3,2],[0,4,2,1,3],[4,2,0,3,1]][v][((d%5)+5)%5];net.lay(tmp.g,x,y);L[n].lay(tmp.g,x,y)}yield;
+   for(const[i,j,x,y]of grid(cx,cy,w,h,a,b))if(!((i+j)%2)){const d=v==1?(abs(i)+abs(j))/2:v==3?abs(j):((i+j)/2)+j;const n=[[0,3,1,2,4],[0,1,4,3,2],[0,4,2,1,3],[4,2,0,3,1]][v][((d%5)+5)%5];net.lay(tmp.g,x,y);L[n==3&&!red?1:n].lay(tmp.g,x,y)}yield;
    for(const[i,j,x,y]of grid(cx,cy,w,h,a,b))if((i+j)%2)rosette(tmp.g,x,y,v==2?7:5,8,q,0,0);yield};
-  let tmp={g};yield*mk(p);if(v==0)return;
+  let tmp={g};yield*mk(p,v!=2);if(v==0)return;
   // a stepped lozenge of another ground, edged like a saw, with the same sprays running through it
   const st=(A,B,u)=>{const P=[],n=round(A/u);for(let i=0;i<n;i++){P.push([A*i/n,-B*(1-i/n)],[A*(i+1)/n,-B*(1-i/n)])}P.push([A,0]);const R=P.slice(0,-1).reverse();return[...P,...R.map(([x,y])=>[x,-y]),...P.slice(1).map(([x,y])=>[-x,-y]),...R.map(([x,y])=>[-x,y])]};
   const base=g;tmp=ctx2(w,h);yield*mk(q);
-  const M=v==1?[[st(a*6,b*5,a/2.5),0]]:v==2?[[st(a*4.02,b*3.35,15),0],[st(a*7,b*5.85,15),1]]:[[st(a*7,b*3.6,a/3),0]];
+  const M=v==1?[[st(a*6,b*5,a/2.5),0]]:v==2?[[st(a*3.9,b*2.6,13),0],[st(a*7,b*4.78,15),1]]:[[st(a*7,b*3.6,a/3),0]];
   if(v==2){base.save();base.beginPath();base.rect(0,0,w,h);for(const[O]of[M[1],M[0]])O.forEach(([x,y],i)=>i?base.lineTo(cx+x,cy+y):base.moveTo(cx+x,cy+y));base.closePath();base.clip('evenodd');base.drawImage(tmp.c,0,0,tmp.c.width/K,tmp.c.height/K);base.restore()}
   else for(let i=v==3?-ceil(cx/(a*14))-1:0;i<=(v==3?ceil((w-cx)/(a*14))+1:0);i++){base.save();base.translate(cx+i*a*14,cy);trace(base,M[0][0]);base.clip();base.translate(-cx-i*a*14,-cy);base.drawImage(tmp.c,0,0,tmp.c.width/K,tmp.c.height/K);base.restore()}
-  yield;for(const[O]of M)for(let i=v==3?-ceil(cx/(a*14))-1:0;i<=(v==3?ceil((w-cx)/(a*14))+1:0);i++){base.save();base.translate(cx+i*a*14,cy);bands(base,O,[[13,p.k],[11.6,p.a],[9.6,p.k],[8.4,v==2?p.d:p.b],[3.4,p.k],[2.2,p.i],[.8,p.k]]);beads(base,O,5,.8,p.i,2.9);base.restore()}yield}};
+  yield;for(const[O]of M)for(let i=v==3?-ceil(cx/(a*14))-1:0;i<=(v==3?ceil((w-cx)/(a*14))+1:0);i++){base.save();base.translate(cx+i*a*14,cy);bands(base,O,[[13,p.k],[11.6,p.a],[9.6,p.k],[8.4,v==2?p.d:p.b],[3.4,p.k],[2.2,p.i],[.8,p.k]]);beads(base,O,5,.8,p.i,2.9);base.restore()}
+  // twelve red lozenges, evenly on the middle of the band
+  if(v==2){const X=a*5.45,Y=b*3.69,red=cell(a*2,b*2,c=>{c.scale(.8,.8);spr4(c,a,b,p,3)});for(let i=0;i<12;i++){const q=i/3|0,t=i%3/3,P=[[0,-1],[1,0],[0,1],[-1,0]],m=P[q],n=P[(q+1)%4],x=cx+(m[0]*(1-t)+n[0]*t)*X,y=cy+(m[1]*(1-t)+n[1]*t)*Y;base.save();base.translate(x,y);dia(base,a*.78,b*.78);base.fillStyle=p.g;base.fill();base.restore();red.lay(base,x,y)}}
+  yield}};
 
 /* ================================================================ 10  mina khani */
 designs['mina-khani']={fa:'مینا‌خانی ورامین',en:'Mina Khani',from:'Varamin',tone:['navy','red','ivory','green'],

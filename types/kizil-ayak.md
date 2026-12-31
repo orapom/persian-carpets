@@ -124,10 +124,10 @@ New drawings after the type, made in code. They are not pictures of real carpets
 
 **Kizil Ayak · قزل‌ایاغ**
 
-| red · سرخ | wine · شرابی | copper · مسی | rust · زنگاری |
-|:-:|:-:|:-:|:-:|
-| <a href="../images/kizil-ayak/kizil-ayak-1.webp"><img src="../images/small/kizil-ayak-1.webp" width="180" loading="lazy" alt="Kizil Ayak, red"></a> | <a href="../images/kizil-ayak/kizil-ayak-2.webp"><img src="../images/small/kizil-ayak-2.webp" width="180" loading="lazy" alt="Kizil Ayak, wine"></a> | <a href="../images/kizil-ayak/kizil-ayak-3.webp"><img src="../images/small/kizil-ayak-3.webp" width="180" loading="lazy" alt="Kizil Ayak, copper"></a> | <a href="../images/kizil-ayak/kizil-ayak-4.webp"><img src="../images/small/kizil-ayak-4.webp" width="180" loading="lazy" alt="Kizil Ayak, rust"></a> |
-| [drawn after · کشیده از روی](<https://www.knightsantiques.co.uk/657503/antique-kizil-ayak-turkmen-main-carpet-excellent-condition-and-colour-circa-1900/>) | [drawn after · کشیده از روی](<https://www.bada.org/object/antique-turkoman-kizil-ayak-main-carpet>) | [drawn after · کشیده از روی](<https://knightsantiques.co.uk/691069/anrtique-afghan-kizyl-ayak-mosque-prayer-rug-dated-1333-1915/>) | [drawn after · کشیده از روی](<https://knightsantiques.co.uk/1074818/antique-afghan-kizil-ayak-turkmen-prayer-rug-dated-and-inscribed-circa-1892/>) |
+| red · سرخ | wine · شرابی | copper · مسی | rust · زنگاری | madder · روناسی |
+|:-:|:-:|:-:|:-:|:-:|
+| <a href="../images/kizil-ayak/kizil-ayak-1.webp"><img src="../images/small/kizil-ayak-1.webp" width="180" loading="lazy" alt="Kizil Ayak, red"></a> | <a href="../images/kizil-ayak/kizil-ayak-2.webp"><img src="../images/small/kizil-ayak-2.webp" width="180" loading="lazy" alt="Kizil Ayak, wine"></a> | <a href="../images/kizil-ayak/kizil-ayak-3.webp"><img src="../images/small/kizil-ayak-3.webp" width="180" loading="lazy" alt="Kizil Ayak, copper"></a> | <a href="../images/kizil-ayak/kizil-ayak-4.webp"><img src="../images/small/kizil-ayak-4.webp" width="180" loading="lazy" alt="Kizil Ayak, rust"></a> | <a href="../images/kizil-ayak/kizil-ayak-5.webp"><img src="../images/small/kizil-ayak-5.webp" width="180" loading="lazy" alt="Kizil Ayak, madder"></a> |
+| [drawn after · کشیده از روی](<https://www.knightsantiques.co.uk/657503/antique-kizil-ayak-turkmen-main-carpet-excellent-condition-and-colour-circa-1900/>) | [drawn after · کشیده از روی](<https://www.bada.org/object/antique-turkoman-kizil-ayak-main-carpet>) | [drawn after · کشیده از روی](<https://knightsantiques.co.uk/691069/anrtique-afghan-kizyl-ayak-mosque-prayer-rug-dated-1333-1915/>) | [drawn after · کشیده از روی](<https://knightsantiques.co.uk/1074818/antique-afghan-kizil-ayak-turkmen-prayer-rug-dated-and-inscribed-circa-1892/>) | [drawn after · کشیده از روی](<https://www.knightsantiques.co.uk/596088/antique-ersari-kizil-ayak-turkmen-main-carpet-superb-colour-and-condition-circa-1880/>) |
 
 ## Sources · منابع
 

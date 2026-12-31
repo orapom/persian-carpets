@@ -134,10 +134,10 @@ New drawings after the type, made in code. They are not pictures of real carpets
 
 **Herki runner · کنارهٔ هرکی**
 
-| red · سرخ | rose lilac · یاسی گلی | many colours · رنگارنگ | ivory · عاجی |
-|:-:|:-:|:-:|:-:|
-| <a href="../images/herki/herki-1.webp"><img src="../images/small/herki-1.webp" width="180" loading="lazy" alt="Herki runner, red"></a> | <a href="../images/herki/herki-2.webp"><img src="../images/small/herki-2.webp" width="180" loading="lazy" alt="Herki runner, rose lilac"></a> | <a href="../images/herki/herki-3.webp"><img src="../images/small/herki-3.webp" width="180" loading="lazy" alt="Herki runner, many colours"></a> | <a href="../images/herki/herki-4.webp"><img src="../images/small/herki-4.webp" width="180" loading="lazy" alt="Herki runner, ivory"></a> |
-| [drawn after · کشیده از روی](<https://www.nomada.biz/en/producto/vintage-kurdish-herki-rug-from-irak-393x89-cms/>) | [drawn after · کشیده از روی](<https://www.nomada.biz/en/producto/vintage-herki-kurdish-runner-from-iraq-294x81-cms/>) | [drawn after · کشیده از روی](<https://www.tribalcollectionscarpets.com/product-page/herki-kurdish-hall-rug-1>) | [drawn after · کشیده از روی](<https://storiedrugs.com/blogs/news/iraqi-rugs-guide>) |
+| red · سرخ | rose lilac · یاسی گلی | many colours · رنگارنگ | ivory · عاجی | navy · سرمه‌ای |
+|:-:|:-:|:-:|:-:|:-:|
+| <a href="../images/herki/herki-1.webp"><img src="../images/small/herki-1.webp" width="180" loading="lazy" alt="Herki runner, red"></a> | <a href="../images/herki/herki-2.webp"><img src="../images/small/herki-2.webp" width="180" loading="lazy" alt="Herki runner, rose lilac"></a> | <a href="../images/herki/herki-3.webp"><img src="../images/small/herki-3.webp" width="180" loading="lazy" alt="Herki runner, many colours"></a> | <a href="../images/herki/herki-4.webp"><img src="../images/small/herki-4.webp" width="180" loading="lazy" alt="Herki runner, ivory"></a> | <a href="../images/herki/herki-5.webp"><img src="../images/small/herki-5.webp" width="180" loading="lazy" alt="Herki runner, navy"></a> |
+| [drawn after · کشیده از روی](<https://www.nomada.biz/en/producto/vintage-kurdish-herki-rug-from-irak-393x89-cms/>) | [drawn after · کشیده از روی](<https://www.nomada.biz/en/producto/vintage-herki-kurdish-runner-from-iraq-294x81-cms/>) | [drawn after · کشیده از روی](<https://www.tribalcollectionscarpets.com/product-page/herki-kurdish-hall-rug-1>) | [drawn after · کشیده از روی](<https://storiedrugs.com/blogs/news/iraqi-rugs-guide>) | [drawn after · کشیده از روی](<https://kureansiklopedi.com/tr/detay/hakkari-kilimi-ebc04>) |
 
 ## Sources · منابع
 

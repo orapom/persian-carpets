@@ -137,10 +137,10 @@ New drawings after the type, made in code. They are not pictures of real carpets
 
 **Gilan kilim · گلیم گیلان**
 
-| white · سفید | purple · بنفش | ivory and red · عاجی و سرخ | dark red · سرخ تیره |
-|:-:|:-:|:-:|:-:|
-| <a href="../images/gilan-kilim/gilan-kilim-1.webp"><img src="../images/small/gilan-kilim-1.webp" width="180" loading="lazy" alt="Gilan kilim, white"></a> | <a href="../images/gilan-kilim/gilan-kilim-2.webp"><img src="../images/small/gilan-kilim-2.webp" width="180" loading="lazy" alt="Gilan kilim, purple"></a> | <a href="../images/gilan-kilim/gilan-kilim-3.webp"><img src="../images/small/gilan-kilim-3.webp" width="180" loading="lazy" alt="Gilan kilim, ivory and red"></a> | <a href="../images/gilan-kilim/gilan-kilim-4.webp"><img src="../images/small/gilan-kilim-4.webp" width="180" loading="lazy" alt="Gilan kilim, dark red"></a> |
-| [drawn after · کشیده از روی](<https://hsi.kashanu.ac.ir/article_111662.html>) | [drawn after · کشیده از روی](<https://hsi.kashanu.ac.ir/article_111662_44c93a9c7503efaf778e6873b07380fb.pdf>) | [drawn after · کشیده از روی](<https://hsi.kashanu.ac.ir/article_111662_44c93a9c7503efaf778e6873b07380fb.pdf>) | [drawn after · کشیده از روی](<https://hsi.kashanu.ac.ir/article_111662_44c93a9c7503efaf778e6873b07380fb.pdf>) |
+| white · سفید | purple · بنفش | ivory and red · عاجی و سرخ | dark red · سرخ تیره | copper · مسی |
+|:-:|:-:|:-:|:-:|:-:|
+| <a href="../images/gilan-kilim/gilan-kilim-1.webp"><img src="../images/small/gilan-kilim-1.webp" width="180" loading="lazy" alt="Gilan kilim, white"></a> | <a href="../images/gilan-kilim/gilan-kilim-2.webp"><img src="../images/small/gilan-kilim-2.webp" width="180" loading="lazy" alt="Gilan kilim, purple"></a> | <a href="../images/gilan-kilim/gilan-kilim-3.webp"><img src="../images/small/gilan-kilim-3.webp" width="180" loading="lazy" alt="Gilan kilim, ivory and red"></a> | <a href="../images/gilan-kilim/gilan-kilim-4.webp"><img src="../images/small/gilan-kilim-4.webp" width="180" loading="lazy" alt="Gilan kilim, dark red"></a> | <a href="../images/gilan-kilim/gilan-kilim-5.webp"><img src="../images/small/gilan-kilim-5.webp" width="180" loading="lazy" alt="Gilan kilim, copper"></a> |
+| [drawn after · کشیده از روی](<https://hsi.kashanu.ac.ir/article_111662.html>) | [drawn after · کشیده از روی](<https://hsi.kashanu.ac.ir/article_111662_44c93a9c7503efaf778e6873b07380fb.pdf>) | [drawn after · کشیده از روی](<https://hsi.kashanu.ac.ir/article_111662_44c93a9c7503efaf778e6873b07380fb.pdf>) | [drawn after · کشیده از روی](<https://hsi.kashanu.ac.ir/article_111662_44c93a9c7503efaf778e6873b07380fb.pdf>) | [drawn after · کشیده از روی](<https://hsi.kashanu.ac.ir/article_111662_44c93a9c7503efaf778e6873b07380fb.pdf>) |
 
 ## Sources · منابع
 

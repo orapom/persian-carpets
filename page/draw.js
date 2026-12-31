@@ -76,10 +76,20 @@ function* pile({ d }) {
   return c;
 }
 
+/* a part of the whole carpet: x, y its middle and p its width, as parts of the whole */
+function* middle(it, { id, school, v, w, h, d, part: [x, y, p] }) {
+  const a = Math.round(w * d), b = Math.round(h * d), W = Math.round(a / p), H = Math.round(W / 1.5);
+  const all = yield* carpet(it, { ...plan(id, school, v), v, width: W, height: H, knot: Math.max(1, Math.round(W / 1440)), fuzz: 1 }), c = cnv(a, b);
+  const at = (m, s, full) => Math.max(0, Math.min(full - s, Math.round(full * m - s / 2)));
+  ctx(c).drawImage(all, -at(x, a, W), -at(y, b, H));
+  return c;
+}
+
 /* a generator that stops often; its last value is the finished canvas */
 export async function start(job) {
   if (job.pile) return pile(job);
-  if (job.entire) return carpet(await design(job.id, job.school), { ...plan(job.id, job.school, job.v), v: job.v, width: Math.round(job.w * job.d), height: Math.round(job.h * job.d) });
+  if (job.part) return middle(await design(job.id, job.school), job);
+  if (job.entire) return carpet(await design(job.id, job.school), { ...plan(job.id, job.school, job.v), v: job.v, width: Math.round(job.w * job.d), height: Math.round(job.h * job.d), knot: job.knot, fuzz: job.fuzz });
   return piece(await design(job.id, job.school), job.wall ? { ...job, ...whole(job.w, job.h, plan(job.id, job.school, job.v).full) } : job);
 }
 

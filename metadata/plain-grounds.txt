@@ -23,3 +23,9 @@ qashqai-jajim-1   # plain stripes
 horse-cover-3     # open dark blue field, where the saddle lies
 van-hakkari-kilim-1  # one small plain place inside a red cell
 heris-star-5      # dark: dusky mauve on near-black, the dyes as chosen
+taleqan-5         # plain dark blue between the octagons and the border
+kuhdasht-kilim-4  # plain crimson ground round the figures
+kuhdasht-kilim-5  # plain green and rose halves behind the great figures
+chehel-mashuleh-5 # the plain red ground round the square of animals, a mark of the carpet
+salor-gul-3       # plain orange ground round the one great gul
+tuyserkan-4       # plain rose corners and dark band, as in its real example

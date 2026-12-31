@@ -127,10 +127,10 @@ New drawings after the type, made in code. They are not pictures of real carpets
 
 **Hamadan city weave · شهرباف همدان**
 
-| cream · کرم | blue · آبی | crimson · قرمز | ivory · عاجی |
-|:-:|:-:|:-:|:-:|
-| <a href="../images/hamadan-shahrbaf/hamadan-shahrbaf-1.webp"><img src="../images/small/hamadan-shahrbaf-1.webp" width="180" loading="lazy" alt="Hamadan city weave, cream"></a> | <a href="../images/hamadan-shahrbaf/hamadan-shahrbaf-2.webp"><img src="../images/small/hamadan-shahrbaf-2.webp" width="180" loading="lazy" alt="Hamadan city weave, blue"></a> | <a href="../images/hamadan-shahrbaf/hamadan-shahrbaf-3.webp"><img src="../images/small/hamadan-shahrbaf-3.webp" width="180" loading="lazy" alt="Hamadan city weave, crimson"></a> | <a href="../images/hamadan-shahrbaf/hamadan-shahrbaf-4.webp"><img src="../images/small/hamadan-shahrbaf-4.webp" width="180" loading="lazy" alt="Hamadan city weave, ivory"></a> |
-| [drawn after · کشیده از روی](<https://aaj.semnan.ac.ir/article_11095_ec5de3e8dc6bd121a79794021bf20cb1.pdf>) | [drawn after · کشیده از روی](<https://aaj.semnan.ac.ir/article_11095_ec5de3e8dc6bd121a79794021bf20cb1.pdf>) | [drawn after · کشیده از روی](<https://aaj.semnan.ac.ir/article_11095_ec5de3e8dc6bd121a79794021bf20cb1.pdf>) | [drawn after · کشیده از روی](<https://aaj.semnan.ac.ir/article_11095_ec5de3e8dc6bd121a79794021bf20cb1.pdf>) |
+| cream · کرم | blue · آبی | crimson · قرمز | ivory · عاجی | navy · سرمه‌ای |
+|:-:|:-:|:-:|:-:|:-:|
+| <a href="../images/hamadan-shahrbaf/hamadan-shahrbaf-1.webp"><img src="../images/small/hamadan-shahrbaf-1.webp" width="180" loading="lazy" alt="Hamadan city weave, cream"></a> | <a href="../images/hamadan-shahrbaf/hamadan-shahrbaf-2.webp"><img src="../images/small/hamadan-shahrbaf-2.webp" width="180" loading="lazy" alt="Hamadan city weave, blue"></a> | <a href="../images/hamadan-shahrbaf/hamadan-shahrbaf-3.webp"><img src="../images/small/hamadan-shahrbaf-3.webp" width="180" loading="lazy" alt="Hamadan city weave, crimson"></a> | <a href="../images/hamadan-shahrbaf/hamadan-shahrbaf-4.webp"><img src="../images/small/hamadan-shahrbaf-4.webp" width="180" loading="lazy" alt="Hamadan city weave, ivory"></a> | <a href="../images/hamadan-shahrbaf/hamadan-shahrbaf-5.webp"><img src="../images/small/hamadan-shahrbaf-5.webp" width="180" loading="lazy" alt="Hamadan city weave, navy"></a> |
+| [drawn after · کشیده از روی](<https://aaj.semnan.ac.ir/article_11095_ec5de3e8dc6bd121a79794021bf20cb1.pdf>) | [drawn after · کشیده از روی](<https://aaj.semnan.ac.ir/article_11095_ec5de3e8dc6bd121a79794021bf20cb1.pdf>) | [drawn after · کشیده از روی](<https://aaj.semnan.ac.ir/article_11095_ec5de3e8dc6bd121a79794021bf20cb1.pdf>) | [drawn after · کشیده از روی](<https://aaj.semnan.ac.ir/article_11095_ec5de3e8dc6bd121a79794021bf20cb1.pdf>) | [drawn after · کشیده از روی](<https://aaj.semnan.ac.ir/article_11095_ec5de3e8dc6bd121a79794021bf20cb1.pdf>) |
 
 ## Sources · منابع
 

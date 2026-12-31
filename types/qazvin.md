@@ -141,10 +141,10 @@ New drawings after the type, made in code. They are not pictures of real carpets
 
 **Qazvin, the Etemad manner · قزوین به شیوهٔ اعتماد**
 
-| ivory and red · عاجی و سرخ | many colours · رنگارنگ | red and dark green · سرخ و سبز تیره | cream and pink · کرم و صورتی |
-|:-:|:-:|:-:|:-:|
-| <a href="../images/qazvin/qazvin-1.webp"><img src="../images/small/qazvin-1.webp" width="180" loading="lazy" alt="Qazvin, the Etemad manner, ivory and red"></a> | <a href="../images/qazvin/qazvin-2.webp"><img src="../images/small/qazvin-2.webp" width="180" loading="lazy" alt="Qazvin, the Etemad manner, many colours"></a> | <a href="../images/qazvin/qazvin-3.webp"><img src="../images/small/qazvin-3.webp" width="180" loading="lazy" alt="Qazvin, the Etemad manner, red and dark green"></a> | <a href="../images/qazvin/qazvin-4.webp"><img src="../images/small/qazvin-4.webp" width="180" loading="lazy" alt="Qazvin, the Etemad manner, cream and pink"></a> |
-| [drawn after · کشیده از روی](<https://fa.wikipedia.org/wiki/%D9%82%D8%A7%D9%84%DB%8C_%D9%82%D8%B2%D9%88%DB%8C%D9%86>) | [drawn after · کشیده از روی](<https://socialhistory.ihcs.ac.ir/article_8919_9fd7c9fc436c0b439e0b56159eafacc8.pdf>) | [drawn after · کشیده از روی](<https://losangeleshomeofrugs.com/9-2-x-4-9-kazvin-authentic-persian-hand-knotted-area-rug-110235/>) | [drawn after · کشیده از روی](<https://thepersianknot.com/qazvin-1278/>) |
+| ivory and red · عاجی و سرخ | many colours · رنگارنگ | red and dark green · سرخ و سبز تیره | cream and pink · کرم و صورتی | red · سرخ |
+|:-:|:-:|:-:|:-:|:-:|
+| <a href="../images/qazvin/qazvin-1.webp"><img src="../images/small/qazvin-1.webp" width="180" loading="lazy" alt="Qazvin, the Etemad manner, ivory and red"></a> | <a href="../images/qazvin/qazvin-2.webp"><img src="../images/small/qazvin-2.webp" width="180" loading="lazy" alt="Qazvin, the Etemad manner, many colours"></a> | <a href="../images/qazvin/qazvin-3.webp"><img src="../images/small/qazvin-3.webp" width="180" loading="lazy" alt="Qazvin, the Etemad manner, red and dark green"></a> | <a href="../images/qazvin/qazvin-4.webp"><img src="../images/small/qazvin-4.webp" width="180" loading="lazy" alt="Qazvin, the Etemad manner, cream and pink"></a> | <a href="../images/qazvin/qazvin-5.webp"><img src="../images/small/qazvin-5.webp" width="180" loading="lazy" alt="Qazvin, the Etemad manner, red"></a> |
+| [drawn after · کشیده از روی](<https://fa.wikipedia.org/wiki/%D9%82%D8%A7%D9%84%DB%8C_%D9%82%D8%B2%D9%88%DB%8C%D9%86>) | [drawn after · کشیده از روی](<https://socialhistory.ihcs.ac.ir/article_8919_9fd7c9fc436c0b439e0b56159eafacc8.pdf>) | [drawn after · کشیده از روی](<https://losangeleshomeofrugs.com/9-2-x-4-9-kazvin-authentic-persian-hand-knotted-area-rug-110235/>) | [drawn after · کشیده از روی](<https://thepersianknot.com/qazvin-1278/>) | [drawn after · کشیده از روی](<https://socialhistory.ihcs.ac.ir/article_8919_9fd7c9fc436c0b439e0b56159eafacc8.pdf>) |
 
 ## Sources · منابع
 

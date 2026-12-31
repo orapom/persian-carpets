@@ -119,10 +119,10 @@ New drawings after the type, made in code. They are not pictures of real carpets
 
 **Silk Heriz · هریس ابریشمی**
 
-| gold · طلایی | ivory · عاجی | copper · مسی |
-|:-:|:-:|:-:|
-| <a href="../images/silk-heriz/silk-heriz-1.webp"><img src="../images/small/silk-heriz-1.webp" width="180" loading="lazy" alt="Silk Heriz, gold"></a> | <a href="../images/silk-heriz/silk-heriz-3.webp"><img src="../images/small/silk-heriz-3.webp" width="180" loading="lazy" alt="Silk Heriz, ivory"></a> | <a href="../images/silk-heriz/silk-heriz-4.webp"><img src="../images/small/silk-heriz-4.webp" width="180" loading="lazy" alt="Silk Heriz, copper"></a> |
-| [drawn after · کشیده از روی](<https://www.azerbaijanrugs.com/guide/heriz/antique_heriz_rug47.htm>) | [drawn after · کشیده از روی](<https://www.azerbaijanrugs.com/guide/heriz/antique_heriz_rug34.htm>) | [drawn after · کشیده از روی](<https://www.claremontrug.com/antique-oriental-rugs-carpets/persian/neutral/heriz-silk-northwest-persian-6383>) |
+| gold · طلایی | red tree · درخت سرخ | ivory · عاجی | copper · مسی |
+|:-:|:-:|:-:|:-:|
+| <a href="../images/silk-heriz/silk-heriz-1.webp"><img src="../images/small/silk-heriz-1.webp" width="180" loading="lazy" alt="Silk Heriz, gold"></a> | <a href="../images/silk-heriz/silk-heriz-2.webp"><img src="../images/small/silk-heriz-2.webp" width="180" loading="lazy" alt="Silk Heriz, red tree"></a> | <a href="../images/silk-heriz/silk-heriz-3.webp"><img src="../images/small/silk-heriz-3.webp" width="180" loading="lazy" alt="Silk Heriz, ivory"></a> | <a href="../images/silk-heriz/silk-heriz-4.webp"><img src="../images/small/silk-heriz-4.webp" width="180" loading="lazy" alt="Silk Heriz, copper"></a> |
+| [drawn after · کشیده از روی](<https://www.azerbaijanrugs.com/guide/heriz/antique_heriz_rug47.htm>) | [drawn after · کشیده از روی](<https://www.antiquerugstudio.com/heriz-silk/24974>) | [drawn after · کشیده از روی](<https://www.azerbaijanrugs.com/guide/heriz/antique_heriz_rug34.htm>) | [drawn after · کشیده از روی](<https://www.claremontrug.com/antique-oriental-rugs-carpets/persian/neutral/heriz-silk-northwest-persian-6383>) |
 
 ## Sources · منابع
 

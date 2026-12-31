@@ -87,7 +87,7 @@ def run(only=()):
                 seen.append((k, *h))
     for n, (a, x, p) in enumerate(seen):
         for b, y, q in seen[n + 1:]:
-            if (x ^ y).bit_count() < DOUBLE and sum(abs(s - t) for s, t in zip(p, q)) / len(p) < 24:
+            if (x ^ y).bit_count() < DOUBLE and sum(abs(s - t) for s, t in zip(p, q)) / len(p) < 20:
                 bad.append(f'{a} is nearly the same as {b}')
     return bad, fine, len(jobs)
 

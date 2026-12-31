@@ -134,10 +134,10 @@ New drawings after the type, made in code. They are not pictures of real carpets
 
 **Sauj Bulagh colours · ساوجبلاغ رنگارنگ**
 
-| coral · مرجانی | brown · قهوه‌ای | red · سرخ | apricot · زردآلویی |
-|:-:|:-:|:-:|:-:|
-| <a href="../images/sauj-bulagh/sauj-bulagh-1.webp"><img src="../images/small/sauj-bulagh-1.webp" width="180" loading="lazy" alt="Sauj Bulagh colours, coral"></a> | <a href="../images/sauj-bulagh/sauj-bulagh-2.webp"><img src="../images/small/sauj-bulagh-2.webp" width="180" loading="lazy" alt="Sauj Bulagh colours, brown"></a> | <a href="../images/sauj-bulagh/sauj-bulagh-3.webp"><img src="../images/small/sauj-bulagh-3.webp" width="180" loading="lazy" alt="Sauj Bulagh colours, red"></a> | <a href="../images/sauj-bulagh/sauj-bulagh-4.webp"><img src="../images/small/sauj-bulagh-4.webp" width="180" loading="lazy" alt="Sauj Bulagh colours, apricot"></a> |
-| [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/sauj-bulag-rugs/>) | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/sauj-bulag-rugs/>) | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/sauj-bulag-rugs/>) | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/sauj-bulag-rugs/>) |
+| coral · مرجانی | brown · قهوه‌ای | red · سرخ | apricot · زردآلویی | chocolate · شکلاتی |
+|:-:|:-:|:-:|:-:|:-:|
+| <a href="../images/sauj-bulagh/sauj-bulagh-1.webp"><img src="../images/small/sauj-bulagh-1.webp" width="180" loading="lazy" alt="Sauj Bulagh colours, coral"></a> | <a href="../images/sauj-bulagh/sauj-bulagh-2.webp"><img src="../images/small/sauj-bulagh-2.webp" width="180" loading="lazy" alt="Sauj Bulagh colours, brown"></a> | <a href="../images/sauj-bulagh/sauj-bulagh-3.webp"><img src="../images/small/sauj-bulagh-3.webp" width="180" loading="lazy" alt="Sauj Bulagh colours, red"></a> | <a href="../images/sauj-bulagh/sauj-bulagh-4.webp"><img src="../images/small/sauj-bulagh-4.webp" width="180" loading="lazy" alt="Sauj Bulagh colours, apricot"></a> | <a href="../images/sauj-bulagh/sauj-bulagh-5.webp"><img src="../images/small/sauj-bulagh-5.webp" width="180" loading="lazy" alt="Sauj Bulagh colours, chocolate"></a> |
+| [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/sauj-bulag-rugs/>) | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/sauj-bulag-rugs/>) | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/sauj-bulag-rugs/>) | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/sauj-bulag-rugs/>) | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/sauj-bulag-rugs/>) |
 
 ## Sources · منابع
 

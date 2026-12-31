@@ -132,10 +132,10 @@ New drawings after the type, made in code. They are not pictures of real carpets
 
 **Kuhdasht pool kilim · گلیم حوض کوهدشت**
 
-| ivory · عاجی | raspberry · تمشکی | red and ivory · سرخ و عاجی | crimson · قرمز |
-|:-:|:-:|:-:|:-:|
-| <a href="../images/kuhdasht-kilim/kuhdasht-kilim-1.webp"><img src="../images/small/kuhdasht-kilim-1.webp" width="180" loading="lazy" alt="Kuhdasht pool kilim, ivory"></a> | <a href="../images/kuhdasht-kilim/kuhdasht-kilim-2.webp"><img src="../images/small/kuhdasht-kilim-2.webp" width="180" loading="lazy" alt="Kuhdasht pool kilim, raspberry"></a> | <a href="../images/kuhdasht-kilim/kuhdasht-kilim-3.webp"><img src="../images/small/kuhdasht-kilim-3.webp" width="180" loading="lazy" alt="Kuhdasht pool kilim, red and ivory"></a> | <a href="../images/kuhdasht-kilim/kuhdasht-kilim-4.webp"><img src="../images/small/kuhdasht-kilim-4.webp" width="180" loading="lazy" alt="Kuhdasht pool kilim, crimson"></a> |
-| [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-768-fa.html>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-768-fa.html>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-768-fa.html>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-768-fa.html>) |
+| ivory · عاجی | raspberry · تمشکی | red and ivory · سرخ و عاجی | crimson · قرمز | green · سبز |
+|:-:|:-:|:-:|:-:|:-:|
+| <a href="../images/kuhdasht-kilim/kuhdasht-kilim-1.webp"><img src="../images/small/kuhdasht-kilim-1.webp" width="180" loading="lazy" alt="Kuhdasht pool kilim, ivory"></a> | <a href="../images/kuhdasht-kilim/kuhdasht-kilim-2.webp"><img src="../images/small/kuhdasht-kilim-2.webp" width="180" loading="lazy" alt="Kuhdasht pool kilim, raspberry"></a> | <a href="../images/kuhdasht-kilim/kuhdasht-kilim-3.webp"><img src="../images/small/kuhdasht-kilim-3.webp" width="180" loading="lazy" alt="Kuhdasht pool kilim, red and ivory"></a> | <a href="../images/kuhdasht-kilim/kuhdasht-kilim-4.webp"><img src="../images/small/kuhdasht-kilim-4.webp" width="180" loading="lazy" alt="Kuhdasht pool kilim, crimson"></a> | <a href="../images/kuhdasht-kilim/kuhdasht-kilim-5.webp"><img src="../images/small/kuhdasht-kilim-5.webp" width="180" loading="lazy" alt="Kuhdasht pool kilim, green"></a> |
+| [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-768-fa.html>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-768-fa.html>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-768-fa.html>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-768-fa.html>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-768-fa.html>) |
 
 ## Sources · منابع
 

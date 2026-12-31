@@ -130,10 +130,10 @@ New drawings after the type, made in code. They are not pictures of real carpets
 
 **Neyriz trees · نی‌ریز، درخت‌ها**
 
-| yellow · زرد | navy · سرمه‌ای | cream · کرم | ivory · عاجی |
-|:-:|:-:|:-:|:-:|
-| <a href="../images/neyriz/neyriz-1.webp"><img src="../images/small/neyriz-1.webp" width="180" loading="lazy" alt="Neyriz trees, yellow"></a> | <a href="../images/neyriz/neyriz-2.webp"><img src="../images/small/neyriz-2.webp" width="180" loading="lazy" alt="Neyriz trees, navy"></a> | <a href="../images/neyriz/neyriz-3.webp"><img src="../images/small/neyriz-3.webp" width="180" loading="lazy" alt="Neyriz trees, cream"></a> | <a href="../images/neyriz/neyriz-4.webp"><img src="../images/small/neyriz-4.webp" width="180" loading="lazy" alt="Neyriz trees, ivory"></a> |
-| [drawn after · کشیده از روی](<https://www.brianmacdonaldantiquerugs.co.uk/stock.asp?t=category&c=Antique+AFSHAR+Tribal+Rugs>) | [drawn after · کشیده از روی](<https://www.brianmacdonaldantiquerugs.co.uk/stock.asp?t=category&c=Antique+AFSHAR+Tribal+Rugs>) | [drawn after · کشیده از روی](<https://paykareh.scu.ac.ir/article_18449_32535578dd55e867e5d193090c8a0c1f.pdf>) | [drawn after · کشیده از روی](<https://www.rugaddiction.co.uk/medium-rugs/antique-neyriz-rug-202m-x-154m>) |
+| yellow · زرد | navy · سرمه‌ای | cream · کرم | ivory · عاجی | navy and ivory · سرمه‌ای و عاجی |
+|:-:|:-:|:-:|:-:|:-:|
+| <a href="../images/neyriz/neyriz-1.webp"><img src="../images/small/neyriz-1.webp" width="180" loading="lazy" alt="Neyriz trees, yellow"></a> | <a href="../images/neyriz/neyriz-2.webp"><img src="../images/small/neyriz-2.webp" width="180" loading="lazy" alt="Neyriz trees, navy"></a> | <a href="../images/neyriz/neyriz-3.webp"><img src="../images/small/neyriz-3.webp" width="180" loading="lazy" alt="Neyriz trees, cream"></a> | <a href="../images/neyriz/neyriz-4.webp"><img src="../images/small/neyriz-4.webp" width="180" loading="lazy" alt="Neyriz trees, ivory"></a> | <a href="../images/neyriz/neyriz-5.webp"><img src="../images/small/neyriz-5.webp" width="180" loading="lazy" alt="Neyriz trees, navy and ivory"></a> |
+| [drawn after · کشیده از روی](<https://www.brianmacdonaldantiquerugs.co.uk/stock.asp?t=category&c=Antique+AFSHAR+Tribal+Rugs>) | [drawn after · کشیده از روی](<https://www.brianmacdonaldantiquerugs.co.uk/stock.asp?t=category&c=Antique+AFSHAR+Tribal+Rugs>) | [drawn after · کشیده از روی](<https://paykareh.scu.ac.ir/article_18449_32535578dd55e867e5d193090c8a0c1f.pdf>) | [drawn after · کشیده از روی](<https://www.rugaddiction.co.uk/medium-rugs/antique-neyriz-rug-202m-x-154m>) | [drawn after · کشیده از روی](<https://knightsantiques.co.uk/stock.asp?c=Persian-Tribal-Village-Workshop-Rugs&t=category>) |
 
 ## Sources · منابع
 

@@ -140,10 +140,10 @@ New drawings after the type, made in code. They are not pictures of real carpets
 
 **Borujerd village carpets · قالی روستاهای بروجرد**
 
-| red · سرخ | red with ivory border · سرخ با حاشیهٔ عاجی | navy · سرمه‌ای | blue · آبی |
-|:-:|:-:|:-:|:-:|
-| <a href="../images/borujerd/borujerd-1.webp"><img src="../images/small/borujerd-1.webp" width="180" loading="lazy" alt="Borujerd village carpets, red"></a> | <a href="../images/borujerd/borujerd-2.webp"><img src="../images/small/borujerd-2.webp" width="180" loading="lazy" alt="Borujerd village carpets, red with ivory border"></a> | <a href="../images/borujerd/borujerd-3.webp"><img src="../images/small/borujerd-3.webp" width="180" loading="lazy" alt="Borujerd village carpets, navy"></a> | <a href="../images/borujerd/borujerd-4.webp"><img src="../images/small/borujerd-4.webp" width="180" loading="lazy" alt="Borujerd village carpets, blue"></a> |
-| [drawn after · کشیده از روی](<https://abadis.ir/fatofa/چهاربره/>) | [drawn after · کشیده از روی](<https://fa.wikipedia.org/wiki/قالی_بروجرد>) | [drawn after · کشیده از روی](<https://ahmadcarpets.com/borujerd/>) | [drawn after · کشیده از روی](<https://rugtherock.com/blogs/magazine/herati-pattern-persian-rugs>) |
+| red · سرخ | red with ivory border · سرخ با حاشیهٔ عاجی | navy · سرمه‌ای | blue · آبی | black · سیاه |
+|:-:|:-:|:-:|:-:|:-:|
+| <a href="../images/borujerd/borujerd-1.webp"><img src="../images/small/borujerd-1.webp" width="180" loading="lazy" alt="Borujerd village carpets, red"></a> | <a href="../images/borujerd/borujerd-2.webp"><img src="../images/small/borujerd-2.webp" width="180" loading="lazy" alt="Borujerd village carpets, red with ivory border"></a> | <a href="../images/borujerd/borujerd-3.webp"><img src="../images/small/borujerd-3.webp" width="180" loading="lazy" alt="Borujerd village carpets, navy"></a> | <a href="../images/borujerd/borujerd-4.webp"><img src="../images/small/borujerd-4.webp" width="180" loading="lazy" alt="Borujerd village carpets, blue"></a> | <a href="../images/borujerd/borujerd-5.webp"><img src="../images/small/borujerd-5.webp" width="180" loading="lazy" alt="Borujerd village carpets, black"></a> |
+| [drawn after · کشیده از روی](<https://abadis.ir/fatofa/چهاربره/>) | [drawn after · کشیده از روی](<https://fa.wikipedia.org/wiki/قالی_بروجرد>) | [drawn after · کشیده از روی](<https://ahmadcarpets.com/borujerd/>) | [drawn after · کشیده از روی](<https://rugtherock.com/blogs/magazine/herati-pattern-persian-rugs>) | [drawn after · کشیده از روی](<https://farshboom.ir/carpet/15060038/>) |
 
 ## Sources · منابع
 

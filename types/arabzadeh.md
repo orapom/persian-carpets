@@ -118,10 +118,10 @@ New drawings after the type, made in code. They are not pictures of real carpets
 
 **Pictures in the manner of Arabzadeh · تابلوفرش به شیوهٔ رسام عرب‌زاده**
 
-| gold · طلایی | turquoise · فیروزه‌ای | blue and ivory · آبی و عاجی | brown · قهوه‌ای |
-|:-:|:-:|:-:|:-:|
-| <a href="../images/arabzadeh/arabzadeh-1.webp"><img src="../images/small/arabzadeh-1.webp" width="180" loading="lazy" alt="Pictures in the manner of Arabzadeh, gold"></a> | <a href="../images/arabzadeh/arabzadeh-2.webp"><img src="../images/small/arabzadeh-2.webp" width="180" loading="lazy" alt="Pictures in the manner of Arabzadeh, turquoise"></a> | <a href="../images/arabzadeh/arabzadeh-3.webp"><img src="../images/small/arabzadeh-3.webp" width="180" loading="lazy" alt="Pictures in the manner of Arabzadeh, blue and ivory"></a> | <a href="../images/arabzadeh/arabzadeh-4.webp"><img src="../images/small/arabzadeh-4.webp" width="180" loading="lazy" alt="Pictures in the manner of Arabzadeh, brown"></a> |
-| [drawn after · کشیده از روی](<http://www.caroun.com/Museums/IranMuseum/TehranMuseum/RassamCarpetMuseum.htm>) | [drawn after · کشیده از روی](<https://rasammuseum.com/collection/catalog/>) | [drawn after · کشیده از روی](<https://rasammuseum.com/collection/catalog/>) | [drawn after · کشیده از روی](<https://rasammuseum.com/collection/catalog/>) |
+| gold · طلایی | turquoise · فیروزه‌ای | blue and ivory · آبی و عاجی | brown · قهوه‌ای | ivory · عاجی |
+|:-:|:-:|:-:|:-:|:-:|
+| <a href="../images/arabzadeh/arabzadeh-1.webp"><img src="../images/small/arabzadeh-1.webp" width="180" loading="lazy" alt="Pictures in the manner of Arabzadeh, gold"></a> | <a href="../images/arabzadeh/arabzadeh-2.webp"><img src="../images/small/arabzadeh-2.webp" width="180" loading="lazy" alt="Pictures in the manner of Arabzadeh, turquoise"></a> | <a href="../images/arabzadeh/arabzadeh-3.webp"><img src="../images/small/arabzadeh-3.webp" width="180" loading="lazy" alt="Pictures in the manner of Arabzadeh, blue and ivory"></a> | <a href="../images/arabzadeh/arabzadeh-4.webp"><img src="../images/small/arabzadeh-4.webp" width="180" loading="lazy" alt="Pictures in the manner of Arabzadeh, brown"></a> | <a href="../images/arabzadeh/arabzadeh-5.webp"><img src="../images/small/arabzadeh-5.webp" width="180" loading="lazy" alt="Pictures in the manner of Arabzadeh, ivory"></a> |
+| [drawn after · کشیده از روی](<http://www.caroun.com/Museums/IranMuseum/TehranMuseum/RassamCarpetMuseum.htm>) | [drawn after · کشیده از روی](<https://rasammuseum.com/collection/catalog/>) | [drawn after · کشیده از روی](<https://rasammuseum.com/collection/catalog/>) | [drawn after · کشیده از روی](<https://rasammuseum.com/collection/catalog/>) | [drawn after · کشیده از روی](<https://rasammuseum.com/collection/catalog/>) |
 
 ## Sources · منابع
 

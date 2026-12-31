@@ -138,9 +138,10 @@ New drawings after the type, made in code. They are not pictures of real carpets
 
 **Bashir clouds and pomegranates · بشیر ابر و انار**
 
-| crimson · قرمز | navy · سرمه‌ای | yellow · زرد | green · سبز |
-|:-:|:-:|:-:|:-:|
-| <a href="../images/bashir-clouds/bashir-clouds-1.webp"><img src="../images/small/bashir-clouds-1.webp" width="180" loading="lazy" alt="Bashir clouds and pomegranates, crimson"></a> | <a href="../images/bashir-clouds/bashir-clouds-2.webp"><img src="../images/small/bashir-clouds-2.webp" width="180" loading="lazy" alt="Bashir clouds and pomegranates, navy"></a> | <a href="../images/bashir-clouds/bashir-clouds-3.webp"><img src="../images/small/bashir-clouds-3.webp" width="180" loading="lazy" alt="Bashir clouds and pomegranates, yellow"></a> | <a href="../images/bashir-clouds/bashir-clouds-4.webp"><img src="../images/small/bashir-clouds-4.webp" width="180" loading="lazy" alt="Bashir clouds and pomegranates, green"></a> |
+| crimson · قرمز | navy · سرمه‌ای | yellow · زرد | green · سبز | red · سرخ<br>Beshir diamonds and chevrons · بشیر لوزی و جناغی |
+|:-:|:-:|:-:|:-:|:-:|
+| <a href="../images/bashir-clouds/bashir-clouds-1.webp"><img src="../images/small/bashir-clouds-1.webp" width="180" loading="lazy" alt="Bashir clouds and pomegranates, crimson"></a> | <a href="../images/bashir-clouds/bashir-clouds-2.webp"><img src="../images/small/bashir-clouds-2.webp" width="180" loading="lazy" alt="Bashir clouds and pomegranates, navy"></a> | <a href="../images/bashir-clouds/bashir-clouds-3.webp"><img src="../images/small/bashir-clouds-3.webp" width="180" loading="lazy" alt="Bashir clouds and pomegranates, yellow"></a> | <a href="../images/bashir-clouds/bashir-clouds-4.webp"><img src="../images/small/bashir-clouds-4.webp" width="180" loading="lazy" alt="Bashir clouds and pomegranates, green"></a> | <a href="../images/bashir-clouds/bashir-clouds-5.webp"><img src="../images/small/bashir-clouds-5.webp" width="180" loading="lazy" alt="Beshir diamonds and chevrons, red"></a> |
+| Varies the type from its documented motifs and follows no single carpet · بر پایهٔ نقش‌های ثبت‌شدهٔ این گونه کشیده شده و از روی قالی معینی نیست | Varies the type from its documented motifs and follows no single carpet · بر پایهٔ نقش‌های ثبت‌شدهٔ این گونه کشیده شده و از روی قالی معینی نیست | Varies the type from its documented motifs and follows no single carpet · بر پایهٔ نقش‌های ثبت‌شدهٔ این گونه کشیده شده و از روی قالی معینی نیست | Varies the type from its documented motifs and follows no single carpet · بر پایهٔ نقش‌های ثبت‌شدهٔ این گونه کشیده شده و از روی قالی معینی نیست | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/turkmen-rugs/beshir-rugs/>) |
 
 ## Sources · منابع
 

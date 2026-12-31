@@ -148,10 +148,10 @@ New drawings after the type, made in code. They are not pictures of real carpets
 
 **Kelardasht mountain rug · قالی کوهستانی کلاردشت**
 
-| copper · مسی | red · سرخ | red and navy · سرخ و سرمه‌ای | red with camel border · سرخ با حاشیهٔ شتری |
-|:-:|:-:|:-:|:-:|
-| <a href="../images/kelardasht/kelardasht-1.webp"><img src="../images/small/kelardasht-1.webp" width="180" loading="lazy" alt="Kelardasht mountain rug, copper"></a> | <a href="../images/kelardasht/kelardasht-2.webp"><img src="../images/small/kelardasht-2.webp" width="180" loading="lazy" alt="Kelardasht mountain rug, red"></a> | <a href="../images/kelardasht/kelardasht-3.webp"><img src="../images/small/kelardasht-3.webp" width="180" loading="lazy" alt="Kelardasht mountain rug, red and navy"></a> | <a href="../images/kelardasht/kelardasht-4.webp"><img src="../images/small/kelardasht-4.webp" width="180" loading="lazy" alt="Kelardasht mountain rug, red with camel border"></a> |
-| [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-376-fa.pdf>) | [drawn after · کشیده از روی](<https://dingo.gallery/product/large-persian-kurdish-kelardasht-rug-10-ft-3-in-by-6-ft-6-in/>) | [drawn after · کشیده از روی](<https://www.rugrabbit.com/node/158151>) | [drawn after · کشیده از روی](<https://dingo.gallery/product/kurdish-kelardasht-rug-6-ft-5-in-by-4-ft-5-in/>) |
+| copper · مسی | red · سرخ | red and navy · سرخ و سرمه‌ای | red with camel border · سرخ با حاشیهٔ شتری | red and olive · سرخ و زیتونی |
+|:-:|:-:|:-:|:-:|:-:|
+| <a href="../images/kelardasht/kelardasht-1.webp"><img src="../images/small/kelardasht-1.webp" width="180" loading="lazy" alt="Kelardasht mountain rug, copper"></a> | <a href="../images/kelardasht/kelardasht-2.webp"><img src="../images/small/kelardasht-2.webp" width="180" loading="lazy" alt="Kelardasht mountain rug, red"></a> | <a href="../images/kelardasht/kelardasht-3.webp"><img src="../images/small/kelardasht-3.webp" width="180" loading="lazy" alt="Kelardasht mountain rug, red and navy"></a> | <a href="../images/kelardasht/kelardasht-4.webp"><img src="../images/small/kelardasht-4.webp" width="180" loading="lazy" alt="Kelardasht mountain rug, red with camel border"></a> | <a href="../images/kelardasht/kelardasht-5.webp"><img src="../images/small/kelardasht-5.webp" width="180" loading="lazy" alt="Kelardasht mountain rug, red and olive"></a> |
+| [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-376-fa.pdf>) | [drawn after · کشیده از روی](<https://dingo.gallery/product/large-persian-kurdish-kelardasht-rug-10-ft-3-in-by-6-ft-6-in/>) | [drawn after · کشیده از روی](<https://www.rugrabbit.com/node/158151>) | [drawn after · کشیده از روی](<https://dingo.gallery/product/kurdish-kelardasht-rug-6-ft-5-in-by-4-ft-5-in/>) | [drawn after · کشیده از روی](<https://www.davidduggleby.com/auctions/2040/The-Furnishings-Sale-Furniture-Interiors-Clocks/35295/>) |
 
 ## Sources · منابع
 

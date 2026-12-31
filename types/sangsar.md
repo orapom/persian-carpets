@@ -146,10 +146,10 @@ New drawings after the type, made in code. They are not pictures of real carpets
 
 **Sangsar niches · محرابی سنگسر**
 
-| red · سرخ | navy · سرمه‌ای | beige · بژ | brown and camel · قهوه‌ای و شتری |
-|:-:|:-:|:-:|:-:|
-| <a href="../images/sangsar/sangsar-1.webp"><img src="../images/small/sangsar-1.webp" width="180" loading="lazy" alt="Sangsar niches, red"></a> | <a href="../images/sangsar/sangsar-2.webp"><img src="../images/small/sangsar-2.webp" width="180" loading="lazy" alt="Sangsar niches, navy"></a> | <a href="../images/sangsar/sangsar-3.webp"><img src="../images/small/sangsar-3.webp" width="180" loading="lazy" alt="Sangsar niches, beige"></a> | <a href="../images/sangsar/sangsar-4.webp"><img src="../images/small/sangsar-4.webp" width="180" loading="lazy" alt="Sangsar niches, brown and camel"></a> |
-| [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-793-fa.pdf>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-793-fa.pdf>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-793-fa.pdf>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-793-fa.pdf>) |
+| red · سرخ | navy · سرمه‌ای | beige · بژ | brown and camel · قهوه‌ای و شتری | ivory · عاجی |
+|:-:|:-:|:-:|:-:|:-:|
+| <a href="../images/sangsar/sangsar-1.webp"><img src="../images/small/sangsar-1.webp" width="180" loading="lazy" alt="Sangsar niches, red"></a> | <a href="../images/sangsar/sangsar-2.webp"><img src="../images/small/sangsar-2.webp" width="180" loading="lazy" alt="Sangsar niches, navy"></a> | <a href="../images/sangsar/sangsar-3.webp"><img src="../images/small/sangsar-3.webp" width="180" loading="lazy" alt="Sangsar niches, beige"></a> | <a href="../images/sangsar/sangsar-4.webp"><img src="../images/small/sangsar-4.webp" width="180" loading="lazy" alt="Sangsar niches, brown and camel"></a> | <a href="../images/sangsar/sangsar-5.webp"><img src="../images/small/sangsar-5.webp" width="180" loading="lazy" alt="Sangsar niches, ivory"></a> |
+| [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-793-fa.pdf>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-793-fa.pdf>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-793-fa.pdf>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-793-fa.pdf>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-793-fa.pdf>) |
 
 ## Sources · منابع
 

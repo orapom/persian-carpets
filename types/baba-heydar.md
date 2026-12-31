@@ -135,10 +135,10 @@ New drawings after the type, made in code. They are not pictures of real carpets
 
 **Baba Heydar pools · حوض‌های باباحیدر**
 
-| navy · سرمه‌ای | red and navy · سرخ و سرمه‌ای | navy and red · سرمه‌ای و سرخ | blue · آبی |
-|:-:|:-:|:-:|:-:|
-| <a href="../images/baba-heydar/baba-heydar-1.webp"><img src="../images/small/baba-heydar-1.webp" width="180" loading="lazy" alt="Baba Heydar pools, navy"></a> | <a href="../images/baba-heydar/baba-heydar-2.webp"><img src="../images/small/baba-heydar-2.webp" width="180" loading="lazy" alt="Baba Heydar pools, red and navy"></a> | <a href="../images/baba-heydar/baba-heydar-3.webp"><img src="../images/small/baba-heydar-3.webp" width="180" loading="lazy" alt="Baba Heydar pools, navy and red"></a> | <a href="../images/baba-heydar/baba-heydar-4.webp"><img src="../images/small/baba-heydar-4.webp" width="180" loading="lazy" alt="Baba Heydar pools, blue"></a> |
-| [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-935-fa.pdf>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-935-fa.pdf>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-935-fa.html>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-935-fa.pdf>) |
+| navy · سرمه‌ای | red and navy · سرخ و سرمه‌ای | navy and red · سرمه‌ای و سرخ | blue · آبی | brown · قهوه‌ای |
+|:-:|:-:|:-:|:-:|:-:|
+| <a href="../images/baba-heydar/baba-heydar-1.webp"><img src="../images/small/baba-heydar-1.webp" width="180" loading="lazy" alt="Baba Heydar pools, navy"></a> | <a href="../images/baba-heydar/baba-heydar-2.webp"><img src="../images/small/baba-heydar-2.webp" width="180" loading="lazy" alt="Baba Heydar pools, red and navy"></a> | <a href="../images/baba-heydar/baba-heydar-3.webp"><img src="../images/small/baba-heydar-3.webp" width="180" loading="lazy" alt="Baba Heydar pools, navy and red"></a> | <a href="../images/baba-heydar/baba-heydar-4.webp"><img src="../images/small/baba-heydar-4.webp" width="180" loading="lazy" alt="Baba Heydar pools, blue"></a> | <a href="../images/baba-heydar/baba-heydar-5.webp"><img src="../images/small/baba-heydar-5.webp" width="180" loading="lazy" alt="Baba Heydar pools, brown"></a> |
+| [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-935-fa.pdf>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-935-fa.pdf>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-935-fa.html>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-935-fa.pdf>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-935-fa.pdf>) |
 
 ## Sources · منابع
 

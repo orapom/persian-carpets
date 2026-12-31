@@ -150,10 +150,10 @@ New drawings after the type, made in code. They are not pictures of real carpets
 
 **Firuzabad, tribe and village · فیروزآباد، ایل و روستا**
 
-| gold · طلایی | red · سرخ | ivory · عاجی | mustard · خردلی |
-|:-:|:-:|:-:|:-:|
-| <a href="../images/firuzabad/firuzabad-1.webp"><img src="../images/small/firuzabad-1.webp" width="180" loading="lazy" alt="Firuzabad, tribe and village, gold"></a> | <a href="../images/firuzabad/firuzabad-2.webp"><img src="../images/small/firuzabad-2.webp" width="180" loading="lazy" alt="Firuzabad, tribe and village, red"></a> | <a href="../images/firuzabad/firuzabad-3.webp"><img src="../images/small/firuzabad-3.webp" width="180" loading="lazy" alt="Firuzabad, tribe and village, ivory"></a> | <a href="../images/firuzabad/firuzabad-4.webp"><img src="../images/small/firuzabad-4.webp" width="180" loading="lazy" alt="Firuzabad, tribe and village, mustard"></a> |
-| [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-532-fa.pdf>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-532-fa.pdf>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-532-fa.pdf>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-532-fa.pdf>) |
+| gold · طلایی | red · سرخ | ivory · عاجی | mustard · خردلی | navy · سرمه‌ای |
+|:-:|:-:|:-:|:-:|:-:|
+| <a href="../images/firuzabad/firuzabad-1.webp"><img src="../images/small/firuzabad-1.webp" width="180" loading="lazy" alt="Firuzabad, tribe and village, gold"></a> | <a href="../images/firuzabad/firuzabad-2.webp"><img src="../images/small/firuzabad-2.webp" width="180" loading="lazy" alt="Firuzabad, tribe and village, red"></a> | <a href="../images/firuzabad/firuzabad-3.webp"><img src="../images/small/firuzabad-3.webp" width="180" loading="lazy" alt="Firuzabad, tribe and village, ivory"></a> | <a href="../images/firuzabad/firuzabad-4.webp"><img src="../images/small/firuzabad-4.webp" width="180" loading="lazy" alt="Firuzabad, tribe and village, mustard"></a> | <a href="../images/firuzabad/firuzabad-5.webp"><img src="../images/small/firuzabad-5.webp" width="180" loading="lazy" alt="Firuzabad, tribe and village, navy"></a> |
+| [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-532-fa.pdf>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-532-fa.pdf>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-532-fa.pdf>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-532-fa.pdf>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-532-fa.pdf>) |
 
 **Kashkuli thousand flowers · هزارگل کشکولی**
 
@@ -163,10 +163,10 @@ New drawings after the type, made in code. They are not pictures of real carpets
 
 **Nazem, the flowering niche · ناظم، محراب پرگل**
 
-| red · سرخ | ivory · عاجی | wine red · شرابی | navy · سرمه‌ای |
-|:-:|:-:|:-:|:-:|
-| <a href="../images/nazem/nazem-1.webp"><img src="../images/small/nazem-1.webp" width="180" loading="lazy" alt="Nazem, the flowering niche, red"></a> | <a href="../images/nazem/nazem-2.webp"><img src="../images/small/nazem-2.webp" width="180" loading="lazy" alt="Nazem, the flowering niche, ivory"></a> | <a href="../images/nazem/nazem-3.webp"><img src="../images/small/nazem-3.webp" width="180" loading="lazy" alt="Nazem, the flowering niche, wine red"></a> | <a href="../images/nazem/nazem-4.webp"><img src="../images/small/nazem-4.webp" width="180" loading="lazy" alt="Nazem, the flowering niche, navy"></a> |
-| [drawn after · کشیده از روی](<https://www.rugtracker.com/2020/05/rugs-from-fars-region.html>) | [drawn after · کشیده از روی](<https://www.rugtracker.com/2020/05/rugs-from-fars-region.html>) | [drawn after · کشیده از روی](<https://www.rugtracker.com/2020/05/rugs-from-fars-region.html>) | [drawn after · کشیده از روی](<https://frafiorentino.blogspot.com/2015/06/the-niche-rug-and-throne.html>) |
+| red · سرخ | ivory · عاجی | wine red · شرابی | navy · سرمه‌ای | red with ivory border · سرخ با حاشیهٔ عاجی |
+|:-:|:-:|:-:|:-:|:-:|
+| <a href="../images/nazem/nazem-1.webp"><img src="../images/small/nazem-1.webp" width="180" loading="lazy" alt="Nazem, the flowering niche, red"></a> | <a href="../images/nazem/nazem-2.webp"><img src="../images/small/nazem-2.webp" width="180" loading="lazy" alt="Nazem, the flowering niche, ivory"></a> | <a href="../images/nazem/nazem-3.webp"><img src="../images/small/nazem-3.webp" width="180" loading="lazy" alt="Nazem, the flowering niche, wine red"></a> | <a href="../images/nazem/nazem-4.webp"><img src="../images/small/nazem-4.webp" width="180" loading="lazy" alt="Nazem, the flowering niche, navy"></a> | <a href="../images/nazem/nazem-5.webp"><img src="../images/small/nazem-5.webp" width="180" loading="lazy" alt="Nazem, the flowering niche, red with ivory border"></a> |
+| [drawn after · کشیده از روی](<https://www.rugtracker.com/2020/05/rugs-from-fars-region.html>) | [drawn after · کشیده از روی](<https://www.rugtracker.com/2020/05/rugs-from-fars-region.html>) | [drawn after · کشیده از روی](<https://www.rugtracker.com/2020/05/rugs-from-fars-region.html>) | [drawn after · کشیده از روی](<https://frafiorentino.blogspot.com/2015/06/the-niche-rug-and-throne.html>) | [drawn after · کشیده از روی](<https://www.knightsantiques.co.uk/999476/antique-qashqai-kashkuli-millefleur-prayer-rug-superb-condition-circa-1900/>) |
 
 **Qashqai emblem · ترنج قشقایی**
 
@@ -177,10 +177,10 @@ New drawings after the type, made in code. They are not pictures of real carpets
 
 **Shekarlu combs · شکرلو، نقش شانه**
 
-| red · سرخ | blue · آبی | striped · راه‌راه | brick · آجری |
-|:-:|:-:|:-:|:-:|
-| <a href="../images/shekarlu/shekarlu-1.webp"><img src="../images/small/shekarlu-1.webp" width="180" loading="lazy" alt="Shekarlu combs, red"></a> | <a href="../images/shekarlu/shekarlu-2.webp"><img src="../images/small/shekarlu-2.webp" width="180" loading="lazy" alt="Shekarlu combs, blue"></a> | <a href="../images/shekarlu/shekarlu-3.webp"><img src="../images/small/shekarlu-3.webp" width="180" loading="lazy" alt="Shekarlu combs, striped"></a> | <a href="../images/shekarlu/shekarlu-4.webp"><img src="../images/small/shekarlu-4.webp" width="180" loading="lazy" alt="Shekarlu combs, brick"></a> |
-| [drawn after · کشیده از روی](<https://knightsantiques.co.uk/stock.asp?c=Persian-Tribal-Village-Workshop-Rugs&t=category>) | [drawn after · کشیده از روی](<https://georgiamuseum.org/online-exhibitions/beyond-utility-rugs-of-southwest-persia/>) | [drawn after · کشیده از روی](<https://georgiamuseum.org/online-exhibitions/beyond-utility-rugs-of-southwest-persia/>) | [drawn after · کشیده از روی](<https://knightsantiques.co.uk/stock.asp?c=Persian-Tribal-Village-Workshop-Rugs&t=category>) |
+| red · سرخ | blue · آبی | striped · راه‌راه | brick · آجری | navy · سرمه‌ای |
+|:-:|:-:|:-:|:-:|:-:|
+| <a href="../images/shekarlu/shekarlu-1.webp"><img src="../images/small/shekarlu-1.webp" width="180" loading="lazy" alt="Shekarlu combs, red"></a> | <a href="../images/shekarlu/shekarlu-2.webp"><img src="../images/small/shekarlu-2.webp" width="180" loading="lazy" alt="Shekarlu combs, blue"></a> | <a href="../images/shekarlu/shekarlu-3.webp"><img src="../images/small/shekarlu-3.webp" width="180" loading="lazy" alt="Shekarlu combs, striped"></a> | <a href="../images/shekarlu/shekarlu-4.webp"><img src="../images/small/shekarlu-4.webp" width="180" loading="lazy" alt="Shekarlu combs, brick"></a> | <a href="../images/shekarlu/shekarlu-5.webp"><img src="../images/small/shekarlu-5.webp" width="180" loading="lazy" alt="Shekarlu combs, navy"></a> |
+| [drawn after · کشیده از روی](<https://knightsantiques.co.uk/stock.asp?c=Persian-Tribal-Village-Workshop-Rugs&t=category>) | [drawn after · کشیده از روی](<https://georgiamuseum.org/online-exhibitions/beyond-utility-rugs-of-southwest-persia/>) | [drawn after · کشیده از روی](<https://georgiamuseum.org/online-exhibitions/beyond-utility-rugs-of-southwest-persia/>) | [drawn after · کشیده از روی](<https://knightsantiques.co.uk/stock.asp?c=Persian-Tribal-Village-Workshop-Rugs&t=category>) | [drawn after · کشیده از روی](<https://georgiamuseum.org/online-exhibitions/beyond-utility-rugs-of-southwest-persia/>) |
 
 ## Sources · منابع
 

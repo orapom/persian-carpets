@@ -144,10 +144,10 @@ New drawings after the type, made in code. They are not pictures of real carpets
 
 **Kashan · کاشان**
 
-| navy · سرمه‌ای | purple and black · ارغوانی و سیاه | dark green · سبز تیره | deep blue · آبی سیر |
-|:-:|:-:|:-:|:-:|
-| <a href="../images/kashan/kashan-1.webp"><img src="../images/small/kashan-1.webp" width="180" loading="lazy" alt="Kashan, navy"></a> | <a href="../images/kashan/kashan-2.webp"><img src="../images/small/kashan-2.webp" width="180" loading="lazy" alt="Kashan, purple and black"></a> | <a href="../images/kashan/kashan-3.webp"><img src="../images/small/kashan-3.webp" width="180" loading="lazy" alt="Kashan, dark green"></a> | <a href="../images/kashan/kashan-4.webp"><img src="../images/small/kashan-4.webp" width="180" loading="lazy" alt="Kashan, deep blue"></a> |
-| [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/kashan-rugs/>) | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/kashan-rugs/more-kashan-rugs/>) | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/kashan-rugs/>) | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/kashan-rugs/>) |
+| navy · سرمه‌ای | purple and black · ارغوانی و سیاه | dark green · سبز تیره | deep blue · آبی سیر | red · سرخ |
+|:-:|:-:|:-:|:-:|:-:|
+| <a href="../images/kashan/kashan-1.webp"><img src="../images/small/kashan-1.webp" width="180" loading="lazy" alt="Kashan, navy"></a> | <a href="../images/kashan/kashan-2.webp"><img src="../images/small/kashan-2.webp" width="180" loading="lazy" alt="Kashan, purple and black"></a> | <a href="../images/kashan/kashan-3.webp"><img src="../images/small/kashan-3.webp" width="180" loading="lazy" alt="Kashan, dark green"></a> | <a href="../images/kashan/kashan-4.webp"><img src="../images/small/kashan-4.webp" width="180" loading="lazy" alt="Kashan, deep blue"></a> | <a href="../images/kashan/kashan-5.webp"><img src="../images/small/kashan-5.webp" width="180" loading="lazy" alt="Kashan, red"></a> |
+| [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/kashan-rugs/>) | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/kashan-rugs/more-kashan-rugs/>) | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/kashan-rugs/>) | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/kashan-rugs/>) | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/kashan-rugs/>) |
 
 **Old city medallion · ترنج شهری کهن**
 

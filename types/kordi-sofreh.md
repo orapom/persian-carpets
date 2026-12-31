@@ -138,10 +138,10 @@ New drawings after the type, made in code. They are not pictures of real carpets
 
 **Kordi sofreh · سفره‌کردی**
 
-| indigo · نیلی | ochre · اخرایی | camel · شتری | black · سیاه |
-|:-:|:-:|:-:|:-:|
-| <a href="../images/kordi-sofreh/kordi-sofreh-1.webp"><img src="../images/small/kordi-sofreh-1.webp" width="180" loading="lazy" alt="Kordi sofreh, indigo"></a> | <a href="../images/kordi-sofreh/kordi-sofreh-2.webp"><img src="../images/small/kordi-sofreh-2.webp" width="180" loading="lazy" alt="Kordi sofreh, ochre"></a> | <a href="../images/kordi-sofreh/kordi-sofreh-3.webp"><img src="../images/small/kordi-sofreh-3.webp" width="180" loading="lazy" alt="Kordi sofreh, camel"></a> | <a href="../images/kordi-sofreh/kordi-sofreh-4.webp"><img src="../images/small/kordi-sofreh-4.webp" width="180" loading="lazy" alt="Kordi sofreh, black"></a> |
-| [drawn after · کشیده از روی](<https://www.brianmacdonaldantiquerugs.co.uk/439051/antique-kurdish-flatweave-kordi-tribes-of-quchan-khorassan-northeast-persia/>) | [drawn after · کشیده از روی](<https://www.jozan.net/kurd-tribes-and-kurdish-rugs-in-the-khorasan-province-of-iran/>) | [drawn after · کشیده از روی](<https://www.jozan.net/kurd-tribes-and-kurdish-rugs-in-the-khorasan-province-of-iran/>) | [drawn after · کشیده از روی](<https://jfava.ut.ac.ir/article_79512_15fd710259aa3c596d230c2bda5c2358.pdf>) |
+| indigo · نیلی | ochre · اخرایی | camel · شتری | black · سیاه | cream · کرم |
+|:-:|:-:|:-:|:-:|:-:|
+| <a href="../images/kordi-sofreh/kordi-sofreh-1.webp"><img src="../images/small/kordi-sofreh-1.webp" width="180" loading="lazy" alt="Kordi sofreh, indigo"></a> | <a href="../images/kordi-sofreh/kordi-sofreh-2.webp"><img src="../images/small/kordi-sofreh-2.webp" width="180" loading="lazy" alt="Kordi sofreh, ochre"></a> | <a href="../images/kordi-sofreh/kordi-sofreh-3.webp"><img src="../images/small/kordi-sofreh-3.webp" width="180" loading="lazy" alt="Kordi sofreh, camel"></a> | <a href="../images/kordi-sofreh/kordi-sofreh-4.webp"><img src="../images/small/kordi-sofreh-4.webp" width="180" loading="lazy" alt="Kordi sofreh, black"></a> | <a href="../images/kordi-sofreh/kordi-sofreh-5.webp"><img src="../images/small/kordi-sofreh-5.webp" width="180" loading="lazy" alt="Kordi sofreh, cream"></a> |
+| [drawn after · کشیده از روی](<https://www.brianmacdonaldantiquerugs.co.uk/439051/antique-kurdish-flatweave-kordi-tribes-of-quchan-khorassan-northeast-persia/>) | [drawn after · کشیده از روی](<https://www.jozan.net/kurd-tribes-and-kurdish-rugs-in-the-khorasan-province-of-iran/>) | [drawn after · کشیده از روی](<https://www.jozan.net/kurd-tribes-and-kurdish-rugs-in-the-khorasan-province-of-iran/>) | [drawn after · کشیده از روی](<https://jfava.ut.ac.ir/article_79512_15fd710259aa3c596d230c2bda5c2358.pdf>) | [drawn after · کشیده از روی](<https://jfava.ut.ac.ir/article_79512_15fd710259aa3c596d230c2bda5c2358.pdf>) |
 
 ## Sources · منابع
 

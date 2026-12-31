@@ -136,9 +136,10 @@ New drawings after the type, made in code. They are not pictures of real carpets
 
 **Bijar herati hexagon · بیجار ماهی‌درهم**
 
-| green · سبز | blue · آبی | red · سرخ | black · سیاه |
-|:-:|:-:|:-:|:-:|
-| <a href="../images/bijar-hexagon/bijar-hexagon-1.webp"><img src="../images/small/bijar-hexagon-1.webp" width="180" loading="lazy" alt="Bijar herati hexagon, green"></a> | <a href="../images/bijar-hexagon/bijar-hexagon-2.webp"><img src="../images/small/bijar-hexagon-2.webp" width="180" loading="lazy" alt="Bijar herati hexagon, blue"></a> | <a href="../images/bijar-hexagon/bijar-hexagon-3.webp"><img src="../images/small/bijar-hexagon-3.webp" width="180" loading="lazy" alt="Bijar herati hexagon, red"></a> | <a href="../images/bijar-hexagon/bijar-hexagon-4.webp"><img src="../images/small/bijar-hexagon-4.webp" width="180" loading="lazy" alt="Bijar herati hexagon, black"></a> |
+| green · سبز | blue · آبی | red · سرخ | black · سیاه | navy · سرمه‌ای<br>Bijar harshang on dark blue · بیجار خرچنگی سرمه‌ای |
+|:-:|:-:|:-:|:-:|:-:|
+| <a href="../images/bijar-hexagon/bijar-hexagon-1.webp"><img src="../images/small/bijar-hexagon-1.webp" width="180" loading="lazy" alt="Bijar herati hexagon, green"></a> | <a href="../images/bijar-hexagon/bijar-hexagon-2.webp"><img src="../images/small/bijar-hexagon-2.webp" width="180" loading="lazy" alt="Bijar herati hexagon, blue"></a> | <a href="../images/bijar-hexagon/bijar-hexagon-3.webp"><img src="../images/small/bijar-hexagon-3.webp" width="180" loading="lazy" alt="Bijar herati hexagon, red"></a> | <a href="../images/bijar-hexagon/bijar-hexagon-4.webp"><img src="../images/small/bijar-hexagon-4.webp" width="180" loading="lazy" alt="Bijar herati hexagon, black"></a> | <a href="../images/bijar-hexagon/bijar-hexagon-5.webp"><img src="../images/small/bijar-hexagon-5.webp" width="180" loading="lazy" alt="Bijar harshang on dark blue, navy"></a> |
+| Varies the type from its documented motifs and follows no single carpet · بر پایهٔ نقش‌های ثبت‌شدهٔ این گونه کشیده شده و از روی قالی معینی نیست | Varies the type from its documented motifs and follows no single carpet · بر پایهٔ نقش‌های ثبت‌شدهٔ این گونه کشیده شده و از روی قالی معینی نیست | Varies the type from its documented motifs and follows no single carpet · بر پایهٔ نقش‌های ثبت‌شدهٔ این گونه کشیده شده و از روی قالی معینی نیست | Varies the type from its documented motifs and follows no single carpet · بر پایهٔ نقش‌های ثبت‌شدهٔ این گونه کشیده شده و از روی قالی معینی نیست | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/bidjar-rugs/>) |
 
 **Garrus arabesque · اسلیمی گروس**
 

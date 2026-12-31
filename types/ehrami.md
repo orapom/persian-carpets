@@ -131,10 +131,10 @@ New drawings after the type, made in code. They are not pictures of real carpets
 
 **Ehrami cloth · احرامی**
 
-| ivory · عاجی | purple · بنفش | blue · آبی | black and white · سیاه و سفید |
-|:-:|:-:|:-:|:-:|
-| <a href="../images/ehrami/ehrami-1.webp"><img src="../images/small/ehrami-1.webp" width="180" loading="lazy" alt="Ehrami cloth, ivory"></a> | <a href="../images/ehrami/ehrami-2.webp"><img src="../images/small/ehrami-2.webp" width="180" loading="lazy" alt="Ehrami cloth, purple"></a> | <a href="../images/ehrami/ehrami-3.webp"><img src="../images/small/ehrami-3.webp" width="180" loading="lazy" alt="Ehrami cloth, blue"></a> | <a href="../images/ehrami/ehrami-4.webp"><img src="../images/small/ehrami-4.webp" width="180" loading="lazy" alt="Ehrami cloth, black and white"></a> |
-| [drawn after · کشیده از روی](<https://delgarm.com/احرامی-بافی.a255423>) | [drawn after · کشیده از روی](<https://www.visitiran.ir/fa/handicraft/احرامی-بافی-خوزستان>) | [drawn after · کشیده از روی](<https://kevare.ir/ehrami-bafi-yazd/>) | [drawn after · کشیده از روی](<https://delgarm.com/احرامی-بافی.a255423>) |
+| ivory · عاجی | purple · بنفش | blue · آبی | black and white · سیاه و سفید | green · سبز |
+|:-:|:-:|:-:|:-:|:-:|
+| <a href="../images/ehrami/ehrami-1.webp"><img src="../images/small/ehrami-1.webp" width="180" loading="lazy" alt="Ehrami cloth, ivory"></a> | <a href="../images/ehrami/ehrami-2.webp"><img src="../images/small/ehrami-2.webp" width="180" loading="lazy" alt="Ehrami cloth, purple"></a> | <a href="../images/ehrami/ehrami-3.webp"><img src="../images/small/ehrami-3.webp" width="180" loading="lazy" alt="Ehrami cloth, blue"></a> | <a href="../images/ehrami/ehrami-4.webp"><img src="../images/small/ehrami-4.webp" width="180" loading="lazy" alt="Ehrami cloth, black and white"></a> | <a href="../images/ehrami/ehrami-5.webp"><img src="../images/small/ehrami-5.webp" width="180" loading="lazy" alt="Ehrami cloth, green"></a> |
+| [drawn after · کشیده از روی](<https://delgarm.com/احرامی-بافی.a255423>) | [drawn after · کشیده از روی](<https://www.visitiran.ir/fa/handicraft/احرامی-بافی-خوزستان>) | [drawn after · کشیده از روی](<https://kevare.ir/ehrami-bafi-yazd/>) | [drawn after · کشیده از روی](<https://delgarm.com/احرامی-بافی.a255423>) | [drawn after · کشیده از روی](<https://www.beytoote.com/art/farsh/ihram-weaving02-weaving.html>) |
 
 ## Sources · منابع
 

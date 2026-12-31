@@ -120,10 +120,10 @@ New drawings after the type, made in code. They are not pictures of real carpets
 
 **Shekarlu combs · شکرلو، نقش شانه**
 
-| red · سرخ | blue · آبی | striped · راه‌راه | brick · آجری |
-|:-:|:-:|:-:|:-:|
-| <a href="../images/shekarlu/shekarlu-1.webp"><img src="../images/small/shekarlu-1.webp" width="180" loading="lazy" alt="Shekarlu combs, red"></a> | <a href="../images/shekarlu/shekarlu-2.webp"><img src="../images/small/shekarlu-2.webp" width="180" loading="lazy" alt="Shekarlu combs, blue"></a> | <a href="../images/shekarlu/shekarlu-3.webp"><img src="../images/small/shekarlu-3.webp" width="180" loading="lazy" alt="Shekarlu combs, striped"></a> | <a href="../images/shekarlu/shekarlu-4.webp"><img src="../images/small/shekarlu-4.webp" width="180" loading="lazy" alt="Shekarlu combs, brick"></a> |
-| [drawn after · کشیده از روی](<https://knightsantiques.co.uk/stock.asp?c=Persian-Tribal-Village-Workshop-Rugs&t=category>) | [drawn after · کشیده از روی](<https://georgiamuseum.org/online-exhibitions/beyond-utility-rugs-of-southwest-persia/>) | [drawn after · کشیده از روی](<https://georgiamuseum.org/online-exhibitions/beyond-utility-rugs-of-southwest-persia/>) | [drawn after · کشیده از روی](<https://knightsantiques.co.uk/stock.asp?c=Persian-Tribal-Village-Workshop-Rugs&t=category>) |
+| red · سرخ | blue · آبی | striped · راه‌راه | brick · آجری | navy · سرمه‌ای |
+|:-:|:-:|:-:|:-:|:-:|
+| <a href="../images/shekarlu/shekarlu-1.webp"><img src="../images/small/shekarlu-1.webp" width="180" loading="lazy" alt="Shekarlu combs, red"></a> | <a href="../images/shekarlu/shekarlu-2.webp"><img src="../images/small/shekarlu-2.webp" width="180" loading="lazy" alt="Shekarlu combs, blue"></a> | <a href="../images/shekarlu/shekarlu-3.webp"><img src="../images/small/shekarlu-3.webp" width="180" loading="lazy" alt="Shekarlu combs, striped"></a> | <a href="../images/shekarlu/shekarlu-4.webp"><img src="../images/small/shekarlu-4.webp" width="180" loading="lazy" alt="Shekarlu combs, brick"></a> | <a href="../images/shekarlu/shekarlu-5.webp"><img src="../images/small/shekarlu-5.webp" width="180" loading="lazy" alt="Shekarlu combs, navy"></a> |
+| [drawn after · کشیده از روی](<https://knightsantiques.co.uk/stock.asp?c=Persian-Tribal-Village-Workshop-Rugs&t=category>) | [drawn after · کشیده از روی](<https://georgiamuseum.org/online-exhibitions/beyond-utility-rugs-of-southwest-persia/>) | [drawn after · کشیده از روی](<https://georgiamuseum.org/online-exhibitions/beyond-utility-rugs-of-southwest-persia/>) | [drawn after · کشیده از روی](<https://knightsantiques.co.uk/stock.asp?c=Persian-Tribal-Village-Workshop-Rugs&t=category>) | [drawn after · کشیده از روی](<https://georgiamuseum.org/online-exhibitions/beyond-utility-rugs-of-southwest-persia/>) |
 
 ## Sources · منابع
 

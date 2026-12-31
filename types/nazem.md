@@ -125,10 +125,10 @@ New drawings after the type, made in code. They are not pictures of real carpets
 
 **Nazem, the flowering niche · ناظم، محراب پرگل**
 
-| red · سرخ | ivory · عاجی | wine red · شرابی | navy · سرمه‌ای |
-|:-:|:-:|:-:|:-:|
-| <a href="../images/nazem/nazem-1.webp"><img src="../images/small/nazem-1.webp" width="180" loading="lazy" alt="Nazem, the flowering niche, red"></a> | <a href="../images/nazem/nazem-2.webp"><img src="../images/small/nazem-2.webp" width="180" loading="lazy" alt="Nazem, the flowering niche, ivory"></a> | <a href="../images/nazem/nazem-3.webp"><img src="../images/small/nazem-3.webp" width="180" loading="lazy" alt="Nazem, the flowering niche, wine red"></a> | <a href="../images/nazem/nazem-4.webp"><img src="../images/small/nazem-4.webp" width="180" loading="lazy" alt="Nazem, the flowering niche, navy"></a> |
-| [drawn after · کشیده از روی](<https://www.rugtracker.com/2020/05/rugs-from-fars-region.html>) | [drawn after · کشیده از روی](<https://www.rugtracker.com/2020/05/rugs-from-fars-region.html>) | [drawn after · کشیده از روی](<https://www.rugtracker.com/2020/05/rugs-from-fars-region.html>) | [drawn after · کشیده از روی](<https://frafiorentino.blogspot.com/2015/06/the-niche-rug-and-throne.html>) |
+| red · سرخ | ivory · عاجی | wine red · شرابی | navy · سرمه‌ای | red with ivory border · سرخ با حاشیهٔ عاجی |
+|:-:|:-:|:-:|:-:|:-:|
+| <a href="../images/nazem/nazem-1.webp"><img src="../images/small/nazem-1.webp" width="180" loading="lazy" alt="Nazem, the flowering niche, red"></a> | <a href="../images/nazem/nazem-2.webp"><img src="../images/small/nazem-2.webp" width="180" loading="lazy" alt="Nazem, the flowering niche, ivory"></a> | <a href="../images/nazem/nazem-3.webp"><img src="../images/small/nazem-3.webp" width="180" loading="lazy" alt="Nazem, the flowering niche, wine red"></a> | <a href="../images/nazem/nazem-4.webp"><img src="../images/small/nazem-4.webp" width="180" loading="lazy" alt="Nazem, the flowering niche, navy"></a> | <a href="../images/nazem/nazem-5.webp"><img src="../images/small/nazem-5.webp" width="180" loading="lazy" alt="Nazem, the flowering niche, red with ivory border"></a> |
+| [drawn after · کشیده از روی](<https://www.rugtracker.com/2020/05/rugs-from-fars-region.html>) | [drawn after · کشیده از روی](<https://www.rugtracker.com/2020/05/rugs-from-fars-region.html>) | [drawn after · کشیده از روی](<https://www.rugtracker.com/2020/05/rugs-from-fars-region.html>) | [drawn after · کشیده از روی](<https://frafiorentino.blogspot.com/2015/06/the-niche-rug-and-throne.html>) | [drawn after · کشیده از روی](<https://www.knightsantiques.co.uk/999476/antique-qashqai-kashkuli-millefleur-prayer-rug-superb-condition-circa-1900/>) |
 
 ## Sources · منابع
 

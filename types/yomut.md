@@ -134,10 +134,10 @@ New drawings after the type, made in code. They are not pictures of real carpets
 
 **Yomut kepse and dyrnak göls · ترکمن یموت**
 
-| red-brown · سرخ‌قهوه‌ای | red · سرخ | aubergine · بادمجانی | cream · کرم |
-|:-:|:-:|:-:|:-:|
-| <a href="../images/yomut-kepse/yomut-kepse-1.webp"><img src="../images/small/yomut-kepse-1.webp" width="180" loading="lazy" alt="Yomut kepse and dyrnak göls, red-brown"></a> | <a href="../images/yomut-kepse/yomut-kepse-2.webp"><img src="../images/small/yomut-kepse-2.webp" width="180" loading="lazy" alt="Yomut kepse and dyrnak göls, red"></a> | <a href="../images/yomut-kepse/yomut-kepse-3.webp"><img src="../images/small/yomut-kepse-3.webp" width="180" loading="lazy" alt="Yomut kepse and dyrnak göls, aubergine"></a> | <a href="../images/yomut-kepse/yomut-kepse-4.webp"><img src="../images/small/yomut-kepse-4.webp" width="180" loading="lazy" alt="Yomut kepse and dyrnak göls, cream"></a> |
-| [drawn after · کشیده از روی](<https://www.rugrabbit.com/content/turkmen-rugs-metropolitan-museum-art-new-york>) | [drawn after · کشیده از روی](<https://www.metmuseum.org/art/collection/search/447506>) | [drawn after · کشیده از روی](<https://clevelandart.org/art/2010.190>) | [drawn after · کشیده از روی](<https://yourcarpet.com/en/shop/carpets/persian-turkoman-105x165-beige-and-brown-with-red-wool-rug-ref-4889>) |
+| red-brown · سرخ‌قهوه‌ای | red · سرخ | aubergine · بادمجانی | cream · کرم | crimson · لاکی |
+|:-:|:-:|:-:|:-:|:-:|
+| <a href="../images/yomut-kepse/yomut-kepse-1.webp"><img src="../images/small/yomut-kepse-1.webp" width="180" loading="lazy" alt="Yomut kepse and dyrnak göls, red-brown"></a> | <a href="../images/yomut-kepse/yomut-kepse-2.webp"><img src="../images/small/yomut-kepse-2.webp" width="180" loading="lazy" alt="Yomut kepse and dyrnak göls, red"></a> | <a href="../images/yomut-kepse/yomut-kepse-3.webp"><img src="../images/small/yomut-kepse-3.webp" width="180" loading="lazy" alt="Yomut kepse and dyrnak göls, aubergine"></a> | <a href="../images/yomut-kepse/yomut-kepse-4.webp"><img src="../images/small/yomut-kepse-4.webp" width="180" loading="lazy" alt="Yomut kepse and dyrnak göls, cream"></a> | <a href="../images/yomut-kepse/yomut-kepse-5.webp"><img src="../images/small/yomut-kepse-5.webp" width="180" loading="lazy" alt="Yomut kepse and dyrnak göls, crimson"></a> |
+| [drawn after · کشیده از روی](<https://www.rugrabbit.com/content/turkmen-rugs-metropolitan-museum-art-new-york>) | [drawn after · کشیده از روی](<https://www.metmuseum.org/art/collection/search/447506>) | [drawn after · کشیده از روی](<https://clevelandart.org/art/2010.190>) | [drawn after · کشیده از روی](<https://yourcarpet.com/en/shop/carpets/persian-turkoman-105x165-beige-and-brown-with-red-wool-rug-ref-4889>) | [drawn after · کشیده از روی](<https://www.rugrabbit.com/content/turkmen-rugs-metropolitan-museum-art-new-york>) |
 
 ## Sources · منابع
 

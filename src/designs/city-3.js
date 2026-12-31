@@ -52,6 +52,8 @@ const tile=(a,b,back,big,p,o={})=>{const f=field(a,b,k=>{k.fillStyle='#000';k.fi
 /* the same with one upright axis: inside an outline of A by B */
 const half=(g,A,B,shape,big,p,o={})=>{const f=field(A,B*2,k=>{k.translate(0,B);k.fillStyle='#000';k.beginPath();shape(k);k.fill();k.globalCompositeOperation='destination-out';k.beginPath();shape(k);k.lineWidth=o.rim||9;k.stroke();k.fillRect(-5,-B,6.4,2*B);big&&big.lay(k,0,0);o.cut&&o.cut(k)},p,{sym:0,seed:4,scale:.55,big:0,gap:1,...o});
  for(const s of[1,-1]){g.save();g.scale(s,1);g.translate(0,-B);f.forEach(z=>z(g));g.restore()}};
+/* half the field of a whole carpet, inside its frame of width b (compose.js); nothing where only a piece is shown */
+const room=(o,w,h,b=70)=>o.e==1&&o.L>=140&&abs(o.cx-w/2)<1?[w/2-b*w/1100,h/2-b*w/1100]:null;
 const poly=O=>g=>{O.forEach(([x,y],i)=>i?g.lineTo(x,y):g.moveTo(x,y));g.closePath()};
 const wash=(g,w,h,p,s=3)=>{g.fillStyle=p.g;g.fillRect(0,0,w,h);under(g,0,0,w,h,p,s,.9)};
 const flat=(g,O,p,s=3)=>{trace(g,O);g.fillStyle=p.g;g.fill();g.save();g.clip();let x=0,y=0;for(const[a,b]of O){x=max(x,abs(a));y=max(y,abs(b))}under(g,-x,-y,2*x,2*y,p,s,.9);g.restore()};
@@ -146,7 +148,8 @@ designs['isfahan-seirafian']={fa:'گنبدی صیرفیان اصفهان',en:'Se
   const dq=bed(p,p.d),lq=v==1?bed(p,p.i,{a:p.c,b:p.b,c:p.d}):v==3?bed(p,p.g,{a:p.d,b:p.b,c:p.c}):bed(p,p.g),wO=R*.215;
   g.save();g.translate(o.cx,o.cy);
   // light rays between the points, outermost
-  const fin=cell(68,30,g=>{g.translate(-32,0);stem(g,[[0,0],[42,0]],fp.s,p,1);palmette(g,16,0,10,0,fp,0);for(const s of[-1,1]){leaf(g,26,0,15,s*.5,s*.8,fp,fp.s);isl(g,4,0,14,s*.6,-s,fp.a,p)}rosette(g,34,0,4.6,6,fp,0,1);bud(g,40,0,7,0,fp.b,p)});
+  // a small palmette on a ground of its own, so that it is told from the busy field
+  const fin=cell(68,32,g=>{g.translate(-32,0);const O=polar(12.6,t=>.88+.12*abs(cos(t*4))).map(([x,y])=>[x+17,y]),q=bed(p,p.d,v==1||v==3?{a:p.i,b:p.b,c:p.c}:{});stem(g,[[0,0],[42,0]],fp.s,p,1.4);for(const s of[-1,1])leaf(g,28,0,14,s*.5,s*.8,fp,fp.s);bands(g,O,[[4,p.k],[2.8,tone(p.a).l],[.8,p.k]]);flat(g,O,q);palmette(g,16,0,8.6,0,q,0);bud(g,36,0,8,0,fp.b,p)});
   if(v!=1)for(let k=0;k<n;k++)if(v!=3||k%2==0){g.save();g.rotate(k*A);fin.lay(g,R+26,0);g.restore()}yield;
   const ring=function*(s,k0,st=1){for(const e of[0,1])for(let k=k0+e*st;k<n;k+=st*2)s(g,k);yield};// every second petal lies under its neighbours
   if(v==0){yield*ring(sector(R*.5,R*.97,wO*.9,lq,p.a,p.b),.5);yield*ring(sector(R*.42,R,wO*.92,dq,p.a,p.b),0)}
@@ -181,7 +184,7 @@ designs['kerman-ravar-sabzikar']={fa:'سبزی‌کار راور کرمان',en:
    g.save();g.translate(o.cx,o.cy);bands(g,O,[[5,p.k],[3.6,tone(p.s).m],[1.2,tone(p.s).h]]);garland(g,O,q,cols,{st:v?29:31,r:v?12:13.5,side:-1});yield;
    if(v){const M=polar(172,t=>.92+.08*cos(t*8)),q2=bed(p,T(p.b,-.06),{b:p.c,s:p.s});flat(g,M,q2);g.restore();yield*four(g,o.cx,o.cy,w,h,field(X,Y,k=>{trace(k,M);k.fill();k.globalCompositeOperation='destination-out';bands(k,M,[[34,'#000']])},{...q2,b:p.a},{seed:9,scale:.8}));g.save();g.translate(o.cx,o.cy);bands(g,M,[[5,p.k],[3.6,p.a],[1.2,p.k]]);garland(g,M,p,cols,{st:27,r:9.5,side:-1});}else{g.beginPath();bouquet(g,0,0,70,p,cols)}g.restore();yield}
   if(v==2){ // festoons hung in rows, a bouquet under each
-   const a=112,b=67.5,big=cell(a*2,b*4,g=>{for(const[ox,oy]of[[0,-b],[-a,b],[a,b]]){g.save();g.translate(ox,oy);const L=spl([[-a,-b*.52],[-a*.72,b*.1],[-a*.36,b*.42],[0,b*.52],[a*.36,b*.42],[a*.72,b*.1],[a,-b*.52]],10);for(let k=0;k<=16;k++){const t=k/16,[x,y,r]=at(L,t),m=1-abs(t-.5)*1.1,R=5+6.5*m;for(const e of[-1,1]){leaf(g,x,y,R*2.1,r+e*1.1,e*.8,p,e>0?p.s:p.t2);leaf(g,x,y,R*2,r+PI+e*.9,-e*.8,p,e>0?p.t2:p.s)}if(k%2==0&&k>1&&k<15)bud(g,x,y+R*1.9,R*.5,PI/2,p.c,p)}for(let k=0;k<=16;k++){const[x,y]=at(L,k/16),m=1-abs(k/16-.5)*1.1;rose(g,x,y,(k%2?4:6.4)+5.4*m,cols[k%4==0?0:k%2?2:1],p,k)}
+   const a=112,b=room(o,w,h)?72:67.5,big=cell(a*2,b*4,g=>{for(const[ox,oy]of[[0,-b],[-a,b],[a,b]]){g.save();g.translate(ox,oy);const L=spl([[-a,-b*.52],[-a*.72,b*.1],[-a*.36,b*.42],[0,b*.52],[a*.36,b*.42],[a*.72,b*.1],[a,-b*.52]],10);for(let k=0;k<=16;k++){const t=k/16,[x,y,r]=at(L,t),m=1-abs(t-.5)*1.1,R=5+6.5*m;for(const e of[-1,1]){leaf(g,x,y,R*2.1,r+e*1.1,e*.8,p,e>0?p.s:p.t2);leaf(g,x,y,R*2,r+PI+e*.9,-e*.8,p,e>0?p.t2:p.s)}if(k%2==0&&k>1&&k<15)bud(g,x,y+R*1.9,R*.5,PI/2,p.c,p)}for(let k=0;k<=16;k++){const[x,y]=at(L,k/16),m=1-abs(k/16-.5)*1.1;rose(g,x,y,(k%2?4:6.4)+5.4*m,cols[k%4==0?0:k%2?2:1],p,k)}
       // the knot it hangs from, with falling ribbons
       for(const s of[-1,1]){mir({save(){g.save()},restore(){g.restore()},scale(z){g.translate(s*a,-b*.52);g.scale(z,1)}},()=>{line(g,spl([[0,0],[9,8],[5,20],[11,32]],6),[[4.4,p.k],[3.2,p.b],[1,T(p.b,.12)]]);g.save();g.rotate(-.35);petal(g,20,6);ink(g,p.b,p.k,1);petal(g,14,3);g.fillStyle=T(p.b,-.1);g.fill();g.restore()});posy(g,s*a,-b*.52,8,p.a,p,0,5)}
       g.restore()}for(const[x,y]of[[0,-b*1.12],[-a,b*.88],[a,b*.88]]){bouquet(g,x,y,21,p,cols)}});yield;
@@ -218,7 +221,7 @@ designs['nain-shesh-la']={fa:'شش‌لا نایین',en:'Nain shesh-la rosace',
   g.save();g.translate(o.cx,o.cy);yield*sat();g.restore();
   for(let i=0;i<5;i++){const D=dyes[i],In=O[i+1],mid=R*(i<4?(L[i]+L[i+1])/2:L[i]*.55)-1,th=R*(i<4?L[i]-L[i+1]:.2),k0=i%2/2;g.save();g.translate(o.cx,o.cy);flat(g,O[i],D,i+2);g.restore();
    if(i<3){const m=cell(th*1.5,th*1.5,g=>palmette(g,-th*.1,0,th*.34,0,D,i%2)),s2=th*.16;const f=field(min(X,ceil(R)+2),min(Y,ceil(R)+2),k=>{k.fillStyle='#000';trace(k,O[i]);k.fill();k.globalCompositeOperation='destination-out';bands(k,O[i],[[11,'#000']]);trace(k,In);k.fill();bands(k,In,[[10,'#000']]);for(let j=0;j<n;j++){for(const[e,r,z]of[[k0,mid+2,th*.44],[k0+.5,mid-3,s2+1]]){const t=(j+e)*TAU/n;dot(k,cos(t)*r,sin(t)*r,z,'#000')}}},D,{seed:3+i,scale:.46,big:0,gap:1});yield;yield*four(g,o.cx,o.cy,w,h,f);g.save();g.translate(o.cx,o.cy);for(let j=0;j<n;j++){g.save();g.rotate((j+k0)*TAU/n);m.lay(g,mid+2,0);g.rotate(PI/n);rosette(g,mid-3,0,s2,8,D,0,2);g.restore()}g.restore()}
-   else{g.save();g.translate(o.cx,o.cy);for(let j=0;j<n;j++){g.save();g.rotate((j+k0)*TAU/n);palmette(g,mid,0,th*.3,0,D,j%2);g.restore()}if(i==4)rosette(g,0,0,R*.16,16,D,0,3);g.restore()}
+   else{g.save();g.translate(o.cx,o.cy);for(let j=0;j<n;j++){g.save();g.rotate((j+k0)*TAU/n);n>12&&j%2?rosette(g,mid+(i==4?th*.12:0),0,th*(i==4?.075:.1),6,D,0,1):palmette(g,mid,0,th*(n>12&&i==4?.24:.3),0,D,n>12?0:j%2);g.restore()}if(i==4)rosette(g,0,0,R*.16,16,D,0,3);g.restore()}
    g.save();g.translate(o.cx,o.cy);edge(g,O[i],[1.25,1,.95,.85,.8][i]);g.restore();yield}yield}};
 /* ============================================================ 8 Qom derakhti */
 designs['qom-derakhti']={fa:'درختی ابریشم قم',en:'Qom silk of paired trees',from:'Qom',tone:['pistachio','turquoise','purple','gold'],
@@ -226,7 +229,7 @@ designs['qom-derakhti']={fa:'درختی ابریشم قم',en:'Qom silk of paire
   dy('#041C24','#07505A','#14848E','#0A4854','#F6EACC','#D23C48','#F0B058','#A9CF90','#54B09A','#FCF4DC'),
   dy('#140820','#3A1650','#5A2A74','#2C1040','#F4E4D4','#E08AA8','#E8B45C','#A4B878','#6C9C86','#FAF0E0'),
   dy('#2A1806','#6A420C','#CFA040','#4A5A28','#FFF4D6','#B83240','#E6764A','#4C7034','#7A8A30','#FFF8E0')],
- draw:function*(g,w,h,p,o){const v=o.v,A=[205,190,215,175][v],B=135,wood=[ '#8A5838','#B98A54','#C49A6A','#7A4A28'][v],y0=B*.8;
+ draw:function*(g,w,h,p,o){const v=o.v,F=room(o,w,h),A=F?F[0]/(v==3?4:3):[205,190,215,175][v],B=135,wood=[ '#8A5838','#B98A54','#C49A6A','#7A4A28'][v],y0=B*.8;
   // a flowering twig: leaves in pairs, blossom in turn
   const deck=(g,q,z,n,k0=0,hang=0)=>{for(let i=1;i<=n;i++){const u=i/n,[x,y,r]=at(q,u*.99),l=z*(1.15-.35*u);for(const s of[-1,1]){leaf(g,x,y,l*1.25,r+s*.9,s*.7,p,(i+s)%3?p.s:p.t2);if(v!=2&&i%2)leaf(g,x,y,l*.9,r+s*1.9,s*.7,p,p.t2)}
      if((i+k0)%2){const s=(i>>1)%2?1:-1,X=x+cos(r+s*1.4)*l*.75,Y=y+sin(r+s*1.4)*l*.75;if(v==1&&i%3==0){dot(g,X,Y,l*.52+.8,p.k);dot(g,X,Y,l*.52,p.b);dot(g,X-l*.12,Y-l*.14,l*.24,T(p.b,.12));for(const e of[-.5,0,.5]){g.save();g.translate(X,Y+l*.5);g.rotate(PI/2+e);petal(g,l*.34,l*.09);ink(g,p.c,p.k,.6);g.restore()}}else rosette(g,X,Y,l*.56,[5,6,5,8][v],p,i,[1,0,1,1][v]===1?(i+k0)%4==1?1:2:(i+k0)%4==1?0:1)}}
@@ -259,7 +262,7 @@ designs['qom-derakhti']={fa:'درختی ابریشم قم',en:'Qom silk of paire
   const big=cell(A*2,B*2,g=>{tree(g);for(const s of[-1,1]){const y=v==2?-B*.62:-B*.86;for(const e of[-1,1])leaf(g,s*A,y+4,20,PI/2-e*.7,e*.8,p,p.s);shah(g,s*A,y+2,v==2?15:14,PI/2,p,0)}});yield;
   const e1=okl(p.g)[0]>.7?-1:1,soft={...p,k:T(p.g,-.12),a:T(p.g,.17*(e1>0?1:.6)),b:T(p.g,.13*e1,1.2),c:T(p.g,.15*e1),s:T(p.g,.12*e1),t2:T(p.g,.09*e1),i:T(p.g,.14)};
   const bg=cell(A*2,B*2,g=>{half(g,A,B,k=>k.rect(-A,-B,2*A,2*B-row),big,soft,{seed:7,rim:1,scale:.52,gap:1.1,fill:.9});big.lay(g,0,0);g.save();g.translate(-A,y0+20);guard(g,2*A,0,row,{...p,b:p.d},v==1||v==2?0:3,v==1?p.b:p.d);g.restore()});yield;
-  wash(g,w,h,p);g.save();const n=narrow(g,w,h,o,B,.62);for(const[i,j,x,y]of grid(n.cx,n.cy,n.w,n.h,A,B*2))if(!(i%2)==n.ph)bg.lay(g,x,y);g.restore();yield}};
+  wash(g,w,h,p);g.save();const n=narrow(g,w,h,o,B,.62);if(F&&v!=3)n.ph=true;for(const[i,j,x,y]of grid(n.cx,n.cy,n.w,n.h,A,B*2))if(!(i%2)==n.ph)bg.lay(g,x,y);g.restore();yield}};
 
 /* ============================================================ 9 Safavid cartouches and stars */
 designs['safavid-sanguszko']={fa:'قاب و ستارهٔ صفوی',en:'Safavid cartouches and stars',from:'Kerman',tone:['red','green','saffron','black'],
@@ -276,7 +279,9 @@ designs['safavid-sanguszko']={fa:'قاب و ستارهٔ صفوی',en:'Safavid c
   const Quat=R=>(g,q)=>{for(let i=0;i<4;i++){g.save();g.rotate(i*PI/2);cloud(g,0,-R*.5,R*.3,0,q.a,q,1);shah(g,R*.78,0,R*.12,0,q,2);g.rotate(PI/4);palmette(g,R*.42,0,R*.17,0,q,i%2);g.restore()}rosette(g,0,0,R*.24,12,q,0,0)};
   wash(g,w,h,p);yield;let a,b,items=[],bigg;const add=(c,x,y,r=0)=>items.push([c,x,y,r]);  if(v==3){// one great star with a ring of cartouches; more rings beyond
    const n=8,X=ceil(max(o.cx,w-o.cx)),Y=ceil(max(o.cy,h-o.cy)),st=panel(star(164,16,.13),164,164,p.d,Star(164,16),1.2);yield;const c1=panel(capsule(52,38),52,38,p.a,Cart(52,38));yield;const s2=panel(star(33),33,33,p.b,Star(33),.8);yield;const c2=panel(capsule(66,34),66,34,p.d,Cart(66,34));yield;
-   const put=[];for(let k=0;k<n*2;k++){const t=k*TAU/n/2;put.push(k%2?[s2,216,t]:[c1,226,t]);}for(let k=0;k<16;k++){const t=(k+.5)*TAU/16;put.push([k%2?c2:c2,340,t,k])}for(let k=0;k<16;k++)put.push([s2,308,k*TAU/16]);for(let k=0;k<24;k++)put.push([k%2?s2:c1,446,k*TAU/24]);for(let k=0;k<28;k++)put.push([k%2?c2:s2,560,k*TAU/28]);
+   const F=room(o,w,h),size=new Map([[c1,[52,38]],[s2,[34,34]],[c2,[27,52]]]);let put=[];for(let k=0;k<n*2;k++){const t=k*TAU/n/2;put.push(k%2?[s2,216,t]:[c1,226,t]);}for(let k=0;k<16;k++){const t=(k+.5)*TAU/16;put.push([k%2?c2:c2,340,t,k])}for(let k=0;k<16;k++)put.push([s2,308,k*TAU/16]);for(let k=0;k<24;k++)put.push([k%2?s2:c1,F&&k%12==0?424:446,k*TAU/24]);for(let k=0;k<28;k++)put.push([k%2?c2:s2,560,k*TAU/28]);
+   // in the whole carpet only those that stand whole inside the border
+   if(F)put=put.filter(([c,r,t,z])=>{const[A,B]=z!=null?size.get(c):c==c2?[66,34]:size.get(c),R=r+(z!=null?14:0),C=abs(cos(t)),S=abs(sin(t));return R*C+A*C+B*S*.8<=F[0]&&R*S+A*S+B*C*.8<=F[1]});
    const lay=(g)=>{for(const[c,r,t,z]of put){g.save();g.rotate(t);if(z!=null){g.translate(r+14,0);g.rotate(PI/2);c.lay(g,0,0,.78,.78)}else c.lay(g,r,0);g.restore()}};
    yield*four(g,o.cx,o.cy,w,h,field(X,Y,k=>{k.fillStyle='#000';k.fillRect(0,0,X+1,Y+1);k.globalCompositeOperation='destination-out';lay(k);dot(k,0,0,170,'#000')},p,{seed:4,scale:.62}));g.save();g.translate(o.cx,o.cy);lay(g);st.lay(g,0,0);g.restore();yield;return}
   if(v==0){a=122;b=124;const S=panel(star(61),61,61,p.i,Star(61)),C=panel(capsule(57,37),57,37,p.d,Cart(57,37));yield;add(S,0,0);add(S,a,b);add(C,a,0);add(C,0,b);const t=atan2(b,-a);bigg=g=>{for(const s of[-1,1]){leaf(g,a/2,b/2,17,t+(s>0?0:PI)+.3,.7,p,p.s);leaf(g,a/2,b/2,17,t+(s>0?0:PI)-.3,-.7,p,p.t2);bud(g,a/2+cos(t)*15*s,b/2+sin(t)*15*s,6,t+(s>0?0:PI),p.b,p)}rosette(g,a/2,b/2,9,10,p,0,3)}}
@@ -307,7 +312,7 @@ designs['portuguese-flames']={fa:'پرتغالی لوزی‌های شعله‌ا
   if(v==1){// a net of small nested lozenges
    const a=122,b=135,c=[0,1].map(z=>cell(a*2+24,b*2+24,g=>{g.save();const R=[1,.8,.61,.43,.26];R.forEach((r,i)=>{const n=(i+z*3)%8;band(g,(a-7)*r,(b-7)*r,i==0?24:23,[[p.d,p.i,p.g,p.b,p.d],[p.c,p.d,p.b,p.d,p.i]][z][i],i+z,1,()=>1)});const q=qq(z?p.i:p.d,1);rosette(g,0,0,14,12,q,0,3);g.restore()}));yield;wash(g,w,h,p);
    const bg=tile(a,b,0,0,{...p,b:p.d},{seed:3,scale:.6,cut:k=>{for(const[x,y]of[[0,0],[a,b]]){k.save();k.translate(x,y);dia(k,a+9,b+9);k.fill();k.restore()}}});for(const[,,x,y]of grid(o.cx,o.cy,w,h,a*2,b*2))bg.lay(g,x,y);yield;for(const[i,j,x,y]of grid(o.cx,o.cy,w,h,a,b))if(!((i+j)%2))c[j&1].lay(g,x,y);yield;return}
-  const k=[1.22,1,1.5,1.05][v],e=[1,1,1.38,.86][v],wd=[33,0,38,30][v],far=max(o.cx,w-o.cx)+h*k*.6,R0=v==0?408:v==2?430:min(far,900);
+  const k=[1.46,1,1.5,1.05][v],e=[1,1,1.38,.86][v],wd=[33,0,38,30][v],far=max(o.cx,w-o.cx)+h*k*.6,R0=v==0?408:v==2?430:min(far,900);
   wash(g,w,h,p);yield;
   {// the open ground round the figure, sown with flowers; a second lozenge stands at each far end
    const X=ceil(max(o.cx,w-o.cx)),Y=ceil(max(o.cy,h-o.cy)),q=v==2?{...p,a:p.d,b:p.b,c:p.c}:p,E=flame((v==3?330:R0)+14,((v==3?330:R0)+14)/k,1e9,0,e).filter(c=>isFinite(c[0]));yield*four(g,o.cx,o.cy,w,h,field(X,Y,b=>{b.fillStyle='#000';b.fillRect(0,0,X+1,Y+1);b.globalCompositeOperation='destination-out';for(let i=0;i<(v==3?4:1);i++){b.save();b.translate(i*430,0);trace(b,E);b.fill();bands(b,E,[[14,'#000']]);b.restore()}},q,{seed:5,scale:.9}))}

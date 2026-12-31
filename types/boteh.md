@@ -137,10 +137,10 @@ New drawings after the type, made in code. They are not pictures of real carpets
 
 **Boteh carpets · بته**
 
-| navy · سرمه‌ای | yellow · زرد | red · سرخ | red and white · سرخ و سفید |
-|:-:|:-:|:-:|:-:|
-| <a href="../images/boteh/boteh-1.webp"><img src="../images/small/boteh-1.webp" width="180" loading="lazy" alt="Boteh carpets, navy"></a> | <a href="../images/boteh/boteh-2.webp"><img src="../images/small/boteh-2.webp" width="180" loading="lazy" alt="Boteh carpets, yellow"></a> | <a href="../images/boteh/boteh-3.webp"><img src="../images/small/boteh-3.webp" width="180" loading="lazy" alt="Boteh carpets, red"></a> | <a href="../images/boteh/boteh-4.webp"><img src="../images/small/boteh-4.webp" width="180" loading="lazy" alt="Boteh carpets, red and white"></a> |
-| [drawn after · کشیده از روی](<https://collections.vam.ac.uk/item/O146844/>) | [drawn after · کشیده از روی](<https://collections.vam.ac.uk/item/O76734/>) | [drawn after · کشیده از روی](<https://collections.vam.ac.uk/item/O138456/>) | [drawn after · کشیده از روی](<https://collections.vam.ac.uk/item/O138885/>) |
+| navy · سرمه‌ای | yellow · زرد | red · سرخ | red and white · سرخ و سفید | navy with striped border · سرمه‌ای با حاشیهٔ راه‌راه |
+|:-:|:-:|:-:|:-:|:-:|
+| <a href="../images/boteh/boteh-1.webp"><img src="../images/small/boteh-1.webp" width="180" loading="lazy" alt="Boteh carpets, navy"></a> | <a href="../images/boteh/boteh-2.webp"><img src="../images/small/boteh-2.webp" width="180" loading="lazy" alt="Boteh carpets, yellow"></a> | <a href="../images/boteh/boteh-3.webp"><img src="../images/small/boteh-3.webp" width="180" loading="lazy" alt="Boteh carpets, red"></a> | <a href="../images/boteh/boteh-4.webp"><img src="../images/small/boteh-4.webp" width="180" loading="lazy" alt="Boteh carpets, red and white"></a> | <a href="../images/boteh/boteh-5.webp"><img src="../images/small/boteh-5.webp" width="180" loading="lazy" alt="Boteh carpets, navy with striped border"></a> |
+| [drawn after · کشیده از روی](<https://collections.vam.ac.uk/item/O146844/>) | [drawn after · کشیده از روی](<https://collections.vam.ac.uk/item/O76734/>) | [drawn after · کشیده از روی](<https://collections.vam.ac.uk/item/O138456/>) | [drawn after · کشیده از روی](<https://collections.vam.ac.uk/item/O138885/>) | [drawn after · کشیده از روی](<https://collections.vam.ac.uk/item/O68170/>) |
 
 ## Sources · منابع
 

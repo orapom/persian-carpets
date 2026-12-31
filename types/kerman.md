@@ -149,10 +149,10 @@ New drawings after the type, made in code. They are not pictures of real carpets
 
 **Kerman, the Arjmand manner · کرمان به شیوهٔ ارجمند**
 
-| rose · گلی | copper · مسی | navy · سرمه‌ای | wine red · شرابی |
-|:-:|:-:|:-:|:-:|
-| <a href="../images/kerman-arjmand/kerman-arjmand-1.webp"><img src="../images/small/kerman-arjmand-1.webp" width="180" loading="lazy" alt="Kerman, the Arjmand manner, rose"></a> | <a href="../images/kerman-arjmand/kerman-arjmand-2.webp"><img src="../images/small/kerman-arjmand-2.webp" width="180" loading="lazy" alt="Kerman, the Arjmand manner, copper"></a> | <a href="../images/kerman-arjmand/kerman-arjmand-3.webp"><img src="../images/small/kerman-arjmand-3.webp" width="180" loading="lazy" alt="Kerman, the Arjmand manner, navy"></a> | <a href="../images/kerman-arjmand/kerman-arjmand-4.webp"><img src="../images/small/kerman-arjmand-4.webp" width="180" loading="lazy" alt="Kerman, the Arjmand manner, wine red"></a> |
-| [drawn after · کشیده از روی](<https://commons.wikimedia.org/wiki/File:A_Kirman_pictorial_rug,_signed_Muhammad_ibn_Ja'far,_south_east_Persia,_circa_1900.jpg>) | [drawn after · کشیده از روی](<https://hsi.kashanu.ac.ir/article_113790_5b826e3d30aa3dedd6adaedc848e3249.pdf>) | [drawn after · کشیده از روی](<https://hsi.kashanu.ac.ir/article_113790_5b826e3d30aa3dedd6adaedc848e3249.pdf>) | [drawn after · کشیده از روی](<https://hsi.kashanu.ac.ir/article_113790_5b826e3d30aa3dedd6adaedc848e3249.pdf>) |
+| rose · گلی | copper · مسی | navy · سرمه‌ای | wine red · شرابی | red · سرخ |
+|:-:|:-:|:-:|:-:|:-:|
+| <a href="../images/kerman-arjmand/kerman-arjmand-1.webp"><img src="../images/small/kerman-arjmand-1.webp" width="180" loading="lazy" alt="Kerman, the Arjmand manner, rose"></a> | <a href="../images/kerman-arjmand/kerman-arjmand-2.webp"><img src="../images/small/kerman-arjmand-2.webp" width="180" loading="lazy" alt="Kerman, the Arjmand manner, copper"></a> | <a href="../images/kerman-arjmand/kerman-arjmand-3.webp"><img src="../images/small/kerman-arjmand-3.webp" width="180" loading="lazy" alt="Kerman, the Arjmand manner, navy"></a> | <a href="../images/kerman-arjmand/kerman-arjmand-4.webp"><img src="../images/small/kerman-arjmand-4.webp" width="180" loading="lazy" alt="Kerman, the Arjmand manner, wine red"></a> | <a href="../images/kerman-arjmand/kerman-arjmand-5.webp"><img src="../images/small/kerman-arjmand-5.webp" width="180" loading="lazy" alt="Kerman, the Arjmand manner, red"></a> |
+| [drawn after · کشیده از روی](<https://commons.wikimedia.org/wiki/File:A_Kirman_pictorial_rug,_signed_Muhammad_ibn_Ja'far,_south_east_Persia,_circa_1900.jpg>) | [drawn after · کشیده از روی](<https://hsi.kashanu.ac.ir/article_113790_5b826e3d30aa3dedd6adaedc848e3249.pdf>) | [drawn after · کشیده از روی](<https://hsi.kashanu.ac.ir/article_113790_5b826e3d30aa3dedd6adaedc848e3249.pdf>) | [drawn after · کشیده از روی](<https://hsi.kashanu.ac.ir/article_113790_5b826e3d30aa3dedd6adaedc848e3249.pdf>) | [drawn after · کشیده از روی](<https://hsi.kashanu.ac.ir/article_113790_5b826e3d30aa3dedd6adaedc848e3249.pdf>) |
 
 **Kerman Lavar · لاور کرمان**
 
@@ -162,10 +162,10 @@ New drawings after the type, made in code. They are not pictures of real carpets
 
 **Raviz cypress rug · قالیچهٔ سروی راویز**
 
-| ivory · عاجی | ivory and green · عاجی و سبز | ivory with navy border · عاجی با حاشیهٔ سرمه‌ای | ivory and red · عاجی و سرخ |
-|:-:|:-:|:-:|:-:|
-| <a href="../images/raviz/raviz-1.webp"><img src="../images/small/raviz-1.webp" width="180" loading="lazy" alt="Raviz cypress rug, ivory"></a> | <a href="../images/raviz/raviz-2.webp"><img src="../images/small/raviz-2.webp" width="180" loading="lazy" alt="Raviz cypress rug, ivory and green"></a> | <a href="../images/raviz/raviz-3.webp"><img src="../images/small/raviz-3.webp" width="180" loading="lazy" alt="Raviz cypress rug, ivory with navy border"></a> | <a href="../images/raviz/raviz-4.webp"><img src="../images/small/raviz-4.webp" width="180" loading="lazy" alt="Raviz cypress rug, ivory and red"></a> |
-| [drawn after · کشیده از روی](<https://rugtherock.com/blogs/magazine/raviz-cypress-forest-rugs>) | [drawn after · کشیده از روی](<https://rugtherock.com/blogs/magazine/raviz-cypress-forest-rugs>) | [drawn after · کشیده از روی](<https://rugtherock.com/blogs/magazine/raviz-cypress-forest-rugs>) | [drawn after · کشیده از روی](<https://rugtherock.com/blogs/magazine/raviz-cypress-forest-rugs>) |
+| ivory · عاجی | ivory and green · عاجی و سبز | ivory with navy border · عاجی با حاشیهٔ سرمه‌ای | ivory and red · عاجی و سرخ | ivory with red border · عاجی با حاشیهٔ سرخ |
+|:-:|:-:|:-:|:-:|:-:|
+| <a href="../images/raviz/raviz-1.webp"><img src="../images/small/raviz-1.webp" width="180" loading="lazy" alt="Raviz cypress rug, ivory"></a> | <a href="../images/raviz/raviz-2.webp"><img src="../images/small/raviz-2.webp" width="180" loading="lazy" alt="Raviz cypress rug, ivory and green"></a> | <a href="../images/raviz/raviz-3.webp"><img src="../images/small/raviz-3.webp" width="180" loading="lazy" alt="Raviz cypress rug, ivory with navy border"></a> | <a href="../images/raviz/raviz-4.webp"><img src="../images/small/raviz-4.webp" width="180" loading="lazy" alt="Raviz cypress rug, ivory and red"></a> | <a href="../images/raviz/raviz-5.webp"><img src="../images/small/raviz-5.webp" width="180" loading="lazy" alt="Raviz cypress rug, ivory with red border"></a> |
+| [drawn after · کشیده از روی](<https://rugtherock.com/blogs/magazine/raviz-cypress-forest-rugs>) | [drawn after · کشیده از روی](<https://rugtherock.com/blogs/magazine/raviz-cypress-forest-rugs>) | [drawn after · کشیده از روی](<https://rugtherock.com/blogs/magazine/raviz-cypress-forest-rugs>) | [drawn after · کشیده از روی](<https://rugtherock.com/blogs/magazine/raviz-cypress-forest-rugs>) | [drawn after · کشیده از روی](<https://rugtherock.com/blogs/magazine/raviz-cypress-forest-rugs>) |
 
 ## Sources · منابع
 

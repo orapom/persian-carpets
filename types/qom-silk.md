@@ -142,10 +142,10 @@ New drawings after the type, made in code. They are not pictures of real carpets
 
 **Silk Qom · قم ابریشمی**
 
-| rose and teal · گلی و سبزآبی | navy · سرمه‌ای | ivory · عاجی | honey · عسلی |
-|:-:|:-:|:-:|:-:|
-| <a href="../images/qom-silk-book/qom-silk-book-1.webp"><img src="../images/small/qom-silk-book-1.webp" width="180" loading="lazy" alt="Silk Qom, rose and teal"></a> | <a href="../images/qom-silk-book/qom-silk-book-2.webp"><img src="../images/small/qom-silk-book-2.webp" width="180" loading="lazy" alt="Silk Qom, navy"></a> | <a href="../images/qom-silk-book/qom-silk-book-3.webp"><img src="../images/small/qom-silk-book-3.webp" width="180" loading="lazy" alt="Silk Qom, ivory"></a> | <a href="../images/qom-silk-book/qom-silk-book-4.webp"><img src="../images/small/qom-silk-book-4.webp" width="180" loading="lazy" alt="Silk Qom, honey"></a> |
-| [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/qum-rugs/>) | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/qum-rugs/>) | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/qum-rugs/>) | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/qum-rugs/>) |
+| rose and teal · گلی و سبزآبی | navy · سرمه‌ای | ivory · عاجی | honey · عسلی | navy with cream border · سرمه‌ای با حاشیهٔ کرم |
+|:-:|:-:|:-:|:-:|:-:|
+| <a href="../images/qom-silk-book/qom-silk-book-1.webp"><img src="../images/small/qom-silk-book-1.webp" width="180" loading="lazy" alt="Silk Qom, rose and teal"></a> | <a href="../images/qom-silk-book/qom-silk-book-2.webp"><img src="../images/small/qom-silk-book-2.webp" width="180" loading="lazy" alt="Silk Qom, navy"></a> | <a href="../images/qom-silk-book/qom-silk-book-3.webp"><img src="../images/small/qom-silk-book-3.webp" width="180" loading="lazy" alt="Silk Qom, ivory"></a> | <a href="../images/qom-silk-book/qom-silk-book-4.webp"><img src="../images/small/qom-silk-book-4.webp" width="180" loading="lazy" alt="Silk Qom, honey"></a> | <a href="../images/qom-silk-book/qom-silk-book-5.webp"><img src="../images/small/qom-silk-book-5.webp" width="180" loading="lazy" alt="Silk Qom, navy with cream border"></a> |
+| [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/qum-rugs/>) | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/qum-rugs/>) | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/qum-rugs/>) | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/qum-rugs/>) | [drawn after · کشیده از روی](<https://commons.wikimedia.org/wiki/File:Qom_Rug.jpg>) |
 
 **Jamshidi Qom, dome and star · جمشیدی قم، گنبد و ستاره**
 

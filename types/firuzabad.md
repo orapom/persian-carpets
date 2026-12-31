@@ -124,10 +124,10 @@ New drawings after the type, made in code. They are not pictures of real carpets
 
 **Firuzabad, tribe and village · فیروزآباد، ایل و روستا**
 
-| gold · طلایی | red · سرخ | ivory · عاجی | mustard · خردلی |
-|:-:|:-:|:-:|:-:|
-| <a href="../images/firuzabad/firuzabad-1.webp"><img src="../images/small/firuzabad-1.webp" width="180" loading="lazy" alt="Firuzabad, tribe and village, gold"></a> | <a href="../images/firuzabad/firuzabad-2.webp"><img src="../images/small/firuzabad-2.webp" width="180" loading="lazy" alt="Firuzabad, tribe and village, red"></a> | <a href="../images/firuzabad/firuzabad-3.webp"><img src="../images/small/firuzabad-3.webp" width="180" loading="lazy" alt="Firuzabad, tribe and village, ivory"></a> | <a href="../images/firuzabad/firuzabad-4.webp"><img src="../images/small/firuzabad-4.webp" width="180" loading="lazy" alt="Firuzabad, tribe and village, mustard"></a> |
-| [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-532-fa.pdf>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-532-fa.pdf>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-532-fa.pdf>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-532-fa.pdf>) |
+| gold · طلایی | red · سرخ | ivory · عاجی | mustard · خردلی | navy · سرمه‌ای |
+|:-:|:-:|:-:|:-:|:-:|
+| <a href="../images/firuzabad/firuzabad-1.webp"><img src="../images/small/firuzabad-1.webp" width="180" loading="lazy" alt="Firuzabad, tribe and village, gold"></a> | <a href="../images/firuzabad/firuzabad-2.webp"><img src="../images/small/firuzabad-2.webp" width="180" loading="lazy" alt="Firuzabad, tribe and village, red"></a> | <a href="../images/firuzabad/firuzabad-3.webp"><img src="../images/small/firuzabad-3.webp" width="180" loading="lazy" alt="Firuzabad, tribe and village, ivory"></a> | <a href="../images/firuzabad/firuzabad-4.webp"><img src="../images/small/firuzabad-4.webp" width="180" loading="lazy" alt="Firuzabad, tribe and village, mustard"></a> | <a href="../images/firuzabad/firuzabad-5.webp"><img src="../images/small/firuzabad-5.webp" width="180" loading="lazy" alt="Firuzabad, tribe and village, navy"></a> |
+| [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-532-fa.pdf>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-532-fa.pdf>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-532-fa.pdf>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-532-fa.pdf>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-532-fa.pdf>) |
 
 ## Sources · منابع
 

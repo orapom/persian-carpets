@@ -10,6 +10,8 @@ What you give becomes CC0 like the rest: free for everyone, for anything. So wri
 
 </div>
 
+To draw or change a carpet, read [How it works](docs/HOW-IT-WORKS.md) and [Keeping the quality](docs/QUALITY.md) first.
+
 ## Correct a fact, add a source
 
 The texts are in [`types.json`](types.json), one entry for every type; the words are in [`glossary.json`](glossary.json). Change the entry, add the page or book to its `sources`, and run
