@@ -1127,7 +1127,8 @@ const made = (() => {
     g.save();
     const f = frame(g, w, h);
     g.translate(f.x, f.y); g.scale(f.s, f.s);
-    g.imageSmoothingEnabled = true; g.imageSmoothingQuality = 'high';
+    /* from very near every knot keeps its edge */
+    g.imageSmoothingEnabled = hypot(g.getTransform().a, g.getTransform().b) < 6; g.imageSmoothingQuality = 'high';
     const n = 164, sw = c.width / n, dw = (PX1 - PX0) / n;
     for (let i = 0; i < n; i++) {
       const x = PX0 + i * dw, t = F + top(x + dw / 2), e = F + H + bot(x + dw / 2);

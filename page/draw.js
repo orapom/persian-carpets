@@ -7,7 +7,7 @@
           s                CSS pixels to one unit of the drawing
           d                device pixels to one CSS pixel
           o                where the design is set out from: cx, cy, W, L, R, seed, e
-          entire           1 for the whole carpet with its border; w to h is 3 to 2, or what the real carpet has that it follows
+          entire           1 for the whole carpet with its border; w to h is 3 to 2 (2 to 3 for one that stands), or what the real carpet has that it follows
           ground           what is laid under a carpet with fringes, for a kind of picture that cannot be clear
           wall             1 for a frame of the gallery: s and o follow from its size
           stops            for the head of a page: where the carpet goes dark and out of focus, so that words can stand on it } */
@@ -77,19 +77,31 @@ function* pile({ d }) {
   return c;
 }
 
-/* a part of the whole carpet: x, y its middle and p its width, as parts of the whole */
-function* middle(it, { id, school, v, w, h, d, part: [x, y, p] }) {
-  const a = Math.round(w * d), b = Math.round(h * d), W = Math.round(a / p), H = Math.round(W / 1.5);
-  const all = yield* carpet(it, { ...plan(id, school, v), v, width: W, height: H, knot: Math.max(1, Math.round(W / 1440)), fuzz: 1 }), c = cnv(a, b);
+/* the whole carpet, in w by h pixels. Drawings lie on their side, top to the right; for a sheet higher than wide they are stood up.
+   One that follows a real carpet stands by itself, and knows best how large its knots are */
+function* sheet(it, { id, school, v }, w, h, knot, fuzz) {
+  const P = plan(id, school, v), up = h > w && !P.bare;
+  const c = yield* carpet(it, { ...P, v, width: up ? h : w, height: up ? w : h, knot: P.bare && P.knot || knot, fuzz });
+  if (!up) return c;
+  const r = cnv(w, h), g = ctx(r);
+  g.setTransform(0, -1, 1, 0, 0, h);
+  g.drawImage(c, 0, 0);
+  c.width = 0;
+  return r;
+}
+
+/* a part of the whole carpet: x, y its middle and p its width, as parts of the whole; r: width to height of the carpet */
+function* middle(it, job) {
+  const { w, h, d, r = 1.5, part: [x, y, p] } = job, a = Math.round(w * d), b = Math.round(h * d), W = Math.round(a / p), H = Math.round(W / r);
+  const all = yield* sheet(it, job, W, H, Math.max(1, Math.round(Math.max(W, H) / 1440)), 1), c = cnv(a, b);
   const at = (m, s, full) => Math.max(0, Math.min(full - s, Math.round(full * m - s / 2)));
   ctx(c).drawImage(all, -at(x, a, W), -at(y, b, H));
   return c;
 }
 
-/* the whole carpet; one that follows a real carpet knows best how large its knots are */
-function* all(it, { id, school, v, w, h, d, knot, fuzz, ground }) {
-  const P = plan(id, school, v), c = yield* carpet(it, { ...P, v, width: Math.round(w * d), height: Math.round(h * d), knot: P.bare && P.knot || knot, fuzz });
-  if (ground && P.bare) {
+function* all(it, job) {
+  const { id, school, v, w, h, d, knot, fuzz, ground } = job, c = yield* sheet(it, job, Math.round(w * d), Math.round(h * d), knot, fuzz);
+  if (ground && plan(id, school, v).bare) {
     const g = ctx(c);
     g.setTransform(1, 0, 0, 1, 0, 0);
     g.globalCompositeOperation = 'destination-over';
