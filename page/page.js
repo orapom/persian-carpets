@@ -226,7 +226,7 @@ const address=push=>{const h=hashF(gS),was=location.hash;if(h==was||h=='#/carpet
 
 
 /* ============================================================ pieces every page uses */
-const gnav=(at,extra='')=>`<nav class="crumb" aria-label="${w('gNav')}">${[['','gWall'],['/learn','gLearn'],['/words','gWords']].map(([h,k])=>`<a class="u" href="#/carpets${h}" ${at==k?'aria-current="page"':''}>${w(k)}</a>`).join('')}${extra}</nav>`;
+const gnav=(at,extra='')=>`<nav class="crumb" aria-label="${w('gNav')}">${[['','gWall'],['/learn','gLearn'],['/words','gWords']].map(([h,k])=>`<a class="u dup" href="#/carpets${h}" ${at==k?'aria-current="page"':''}>${w(k)}</a>`).join('')}${extra}</nav>`;
 const fitH=n=>{const long=Math.max(...n.split(' ').map(s=>s.length),n.length*.42);return`--fs:${Math.min(8,72/long).toFixed(1)}vw`};
 // a type without a carpet: its own colours, in stripes that mirror each other
 const strips2=t=>{const g=t.c.find(c=>c[2]==0)||t.c[0],o=t.c.filter(c=>c!=g),h=[];o.forEach((c,i)=>{h.push([g[1],i?2.2:4],[c[1],c[2]==1?1.5:.5])});return[...h,[g[1],3],...h.slice().reverse()].map(([c,n])=>`<i style="--sw:${c};--g:${n}"></i>`).join('')};

@@ -458,3 +458,8 @@ footer .ft a { padding-block:6px; font-weight:600; color:var(--fg) }
   .pc.still.still::after, [dir=rtl] .pc.still::after { background: linear-gradient(180deg, var(--pile) 40%, #0000 90%) }
   #rugd { max-height: 30dvh; overflow-y: auto; font-size: 14.5px }
 }
+/* the top bar already has these links, except on narrow pages where it hides them */
+@media (min-width: 901px) {
+  .crumb .dup { display: none }
+  .crumb:not(:has(a:not(.dup))) { visibility: hidden }
+}
