@@ -2,6 +2,8 @@
 
 [All types](README.md) · [Carpets](../GALLERY.md) · [Glossary](../GLOSSARY.md) · [This page in the guide](https://orapom.github.io/persian-carpets/#/type/borchalu)
 
+<img src="../images/small/borchalu-1.webp" width="720" alt="Borchalu of Hamadan: a new drawing after this type">
+
 ## Borchalu
 
 **A red, flowery rug from east of Hamadan, softer in drawing than other villages.**
@@ -114,6 +116,17 @@ The figure converts about 65 knots per square inch from one trade guide.
 
 - Cream medallion among bouquets · ترنج کرم میان دسته‌گل‌ها: [Borchalu](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/borchalu-rugs/>), 1960, Phil's Rugs n Relics, shown in the Jozan Borchalu gallery
 - Trees in white corner pieces · درخت در لچک‌های سفید: [Borchalu](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/borchalu-rugs/>), 1920, shown in the Jozan Borchalu gallery
+
+## Our drawings of it · نقاشی‌های ما از آن
+
+New drawings after the type, made in code. They are not pictures of real carpets.
+
+**Borchalu of Hamadan · بزچلوی همدان**
+
+| red and cream · سرخ و کرم | red and dark green-blue · سرخ و سبزآبی تیره |
+|:-:|:-:|
+| <a href="../images/borchalu/borchalu-1.webp"><img src="../images/small/borchalu-1.webp" width="180" loading="lazy" alt="Borchalu of Hamadan, red and cream"></a> | <a href="../images/borchalu/borchalu-2.webp"><img src="../images/small/borchalu-2.webp" width="180" loading="lazy" alt="Borchalu of Hamadan, red and dark green-blue"></a> |
+| [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/borchalu-rugs/>) | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/borchalu-rugs/>) |
 
 ## Sources · منابع
 

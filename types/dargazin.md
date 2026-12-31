@@ -2,6 +2,8 @@
 
 [All types](README.md) · [Carpets](../GALLERY.md) · [Glossary](../GLOSSARY.md) · [This page in the guide](https://orapom.github.io/persian-carpets/#/type/dargazin)
 
+<img src="../images/small/dargazin-1.webp" width="720" alt="Dargazin: a new drawing after this type">
+
 ## Dargazin
 
 **Red floral runners and rugs with separate sprays, close to the Sarouk manner.**
@@ -118,6 +120,17 @@ Based on Hamadan weaving in general; no knot count is recorded.
 
 - Short runner with round bushes · کناره‌ی کوتاه با بوته‌های گرد: [Antique fine Persian Hamadan Dergazine, 2 ft 8 in × 6 ft 7 in](<https://www.puffinrugsmedia.com/product-page/antique-fine-persian-hamadan-dergazine-size-2-8-x6-7>), antique, no date given, Puffin Rugs, AA1084
 - Long runner with central medallion · کناره‌ی بلند با ترنج میانی: [Antique Dergazine Hamadan runner, 2 ft 9 in × 14 ft 11 in](<https://www.chairish.com/product/32765279/antique-dergazine-hamadan-rug-0209-x-1411>), 1910s, Chairish listing 32765279
+
+## Our drawings of it · نقاشی‌های ما از آن
+
+New drawings after the type, made in code. They are not pictures of real carpets.
+
+**Dargazin · درگزین**
+
+| rose red · سرخ گلی | bright red · سرخ روشن |
+|:-:|:-:|
+| <a href="../images/dargazin/dargazin-1.webp"><img src="../images/small/dargazin-1.webp" width="180" loading="lazy" alt="Dargazin, rose red"></a> | <a href="../images/dargazin/dargazin-2.webp"><img src="../images/small/dargazin-2.webp" width="180" loading="lazy" alt="Dargazin, bright red"></a> |
+| [drawn after · کشیده از روی](<https://www.puffinrugsmedia.com/product-page/antique-fine-persian-hamadan-dergazine-size-2-8-x6-7>) | [drawn after · کشیده از روی](<https://www.hafezruggallery.com/product-page/persian-darjazin-runner-1>) |
 
 ## Sources · منابع
 

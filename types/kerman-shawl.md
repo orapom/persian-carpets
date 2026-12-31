@@ -2,6 +2,8 @@
 
 [All types](README.md) · [Carpets](../GALLERY.md) · [Glossary](../GLOSSARY.md) · [This page in the guide](https://orapom.github.io/persian-carpets/#/type/kerman-shawl)
 
+<img src="../images/small/kerman-shawl-1.webp" width="720" alt="Kerman shawl design: a new drawing after this type">
+
 ## Kerman shawl design
 
 **Rows of botehs that moved from the Kerman shawl to the carpet.**
@@ -108,6 +110,17 @@ No separate knot count is published.
 
 - Large boteh with red buds · بتهٔ بزرگ با غنچهٔ سرخ: [Laver Kirman, allover boteh, 137 × 216 cm](<https://www.claremontrug.com/antique-oriental-rugs-carpets/persian/neutral/laver-kirman-antique-persian-rug-1657>), late 19th century, Claremont Rug Company, no. 1657
 - Small boteh with many borders · بتهٔ ریز با حاشیه‌های پرشمار: [Laver Kirman, workshop of Ustad Asghar Kermani, 472 × 511 cm](<https://www.claremontrug.com/antique-oriental-rugs-carpets/persian/neutral/laver-kirman-persian-antique-rug-10623>), c. 1850 by the dealer, Claremont Rug Company, no. 10623
+
+## Our drawings of it · نقاشی‌های ما از آن
+
+New drawings after the type, made in code. They are not pictures of real carpets.
+
+**Kerman shawl design · کرمان ترمه‌ای**
+
+| pale green · سبز کم‌رنگ | cream · کرم |
+|:-:|:-:|
+| <a href="../images/kerman-shawl/kerman-shawl-1.webp"><img src="../images/small/kerman-shawl-1.webp" width="180" loading="lazy" alt="Kerman shawl design, pale green"></a> | <a href="../images/kerman-shawl/kerman-shawl-2.webp"><img src="../images/small/kerman-shawl-2.webp" width="180" loading="lazy" alt="Kerman shawl design, cream"></a> |
+| [drawn after · کشیده از روی](<https://www.claremontrug.com/antique-oriental-rugs-carpets/persian/neutral/laver-kirman-antique-persian-rug-1657>) | [drawn after · کشیده از روی](<https://www.claremontrug.com/antique-oriental-rugs-carpets/persian/neutral/laver-kirman-persian-antique-rug-10623>) |
 
 ## Sources · منابع
 

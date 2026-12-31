@@ -17,7 +17,7 @@
 - Layout: Medallion, Several medallions, Medallion and corners, All-over, Stripes, Prayer niche, Pictorial, Runner
 - Motifs: qashqai emblem, Boteh, paisley, Herati, mahi, Bird, Animals, Tree, Cypress, Rosette, Star, Checkerboard, Comb
 - How sure we are: high: good sources agree
-- Types within it: [Amaleh](<amaleh.md>), [Darreh-Shuri](<darreh-shuri.md>), [Firuzabad](<firuzabad.md>), [Kashkuli](<kashkuli.md>), [Nazem (Qashqai millefleur)](<nazem.md>), [Qashqai emblem medallion](<qashqai-emblem.md>), [Qashqai horse cover (jol)](<qashqai-jol.md>), [Qashqai mafrash (charkh weave)](<qashqai-mafrash.md>), [Rend (weft-wrapped weave of Fars)](<rend.md>), [Shekarlu](<shekarlu.md>), [Shesh Boluki](<shesh-boluki.md>)
+- Types within it: [Amaleh](<amaleh.md>), [Darreh-Shuri](<darreh-shuri.md>), [Firuzabad](<firuzabad.md>), [Kashkuli](<kashkuli.md>), [Nazem (Qashqai millefleur)](<nazem.md>), [Qashqai emblem medallion](<qashqai-emblem.md>), [Qashqai horse cover (jol)](<qashqai-jol.md>), [Qashqai mafrash (charkh weave)](<qashqai-mafrash.md>), [Rend (weft-wrapped weave of Fars)](<rend.md>), [Safi-Khani](<safi-khani.md>), [Shekarlu](<shekarlu.md>), [Shesh Boluki](<shesh-boluki.md>)
 
 The Qashqai are a Turkic-speaking confederacy of Fars who moved each year between warm winter lands and cool summer lands. The women wove on a ground loom that could be taken apart and carried on the migration. Men sheared the wool and set up the loom; women spun, chose the colours and wove. There was no paper pattern, so no two rugs are the same. The carpet-weaving skills of Fars were placed on UNESCO's list of intangible heritage in 2010. Cyrus Parham, the main Iranian scholar of Fars weaving, divides Qashqai designs into two families: eshkali, angular work from memory whose small details are not mirrored, and montazam, orderly designs touched by town art, which include nazem, stripes, herati, boteh, plant and scattered-flower patterns. A rug furnished the tent, honoured the guest and formed part of a bride's goods; later many went to the Shiraz market, so the trade also called them Shiraz or 'Mecca Shiraz'. People love the glossy wool, the lively madder red and the freedom with which the weaver filled the field: a bird, a goat, a tree or a star wherever there was room. Naming the exact tribe of a rug is difficult, and many specialists are cautious about it.
 
@@ -79,7 +79,7 @@ The density range comes from pieces recorded by the V&A. The knot is mostly asym
 - نقشه: ترنج‌دار، چندترنجی، لچک‌ترنج، سراسری، محرمات، محرابی، تصویری، کناره
 - نقش‌ها: نشان قشقایی، بته‌جقه، ماهی‌درهم (هراتی)، مرغ و پرنده، جانوران، درختی، سرو، گل چندپر، ستاره، شطرنجی، شانه
 - چه اندازه مطمئنیم: زیاد: منابع خوب با هم می‌خوانند
-- گونه‌های درون آن: [عمله](<amaleh.md>)، [دره‌شوری](<darreh-shuri.md>)، [فیروزآباد](<firuzabad.md>)، [کشکولی](<kashkuli.md>)، [ناظم](<nazem.md>)، [ترنج قشقایی](<qashqai-emblem.md>)، [جل اسب قشقایی](<qashqai-jol.md>)، [مفرش و چرخ‌بافی قشقایی](<qashqai-mafrash.md>)، [رند (سوزنی فارس)](<rend.md>)، [شکرلو](<shekarlu.md>)، [شش‌بلوکی](<shesh-boluki.md>)
+- گونه‌های درون آن: [عمله](<amaleh.md>)، [دره‌شوری](<darreh-shuri.md>)، [فیروزآباد](<firuzabad.md>)، [کشکولی](<kashkuli.md>)، [ناظم](<nazem.md>)، [ترنج قشقایی](<qashqai-emblem.md>)، [جل اسب قشقایی](<qashqai-jol.md>)، [مفرش و چرخ‌بافی قشقایی](<qashqai-mafrash.md>)، [رند (سوزنی فارس)](<rend.md>)، [صفی‌خانی](<safi-khani.md>)، [شکرلو](<shekarlu.md>)، [شش‌بلوکی](<shesh-boluki.md>)
 
 قشقایی‌ها ایلی ترک‌زبان در فارس‌اند که سال را میان گرمسیر و سردسیر می‌گذراندند. زنان ایل روی دار زمینی می‌بافتند؛ داری که باز می‌شد و همراه کوچ می‌رفت. مرد پشم را می‌چید و دار را برپا می‌کرد و زن می‌رشت، رنگ برمی‌گزید و می‌بافت. نقشهٔ کاغذی در کار نبود و به همین سبب دو قالی یکسان پیدا نمی‌شود. مهارت سنتی قالی‌بافی فارس در سال ۲۰۱۰ در فهرست میراث ناملموس یونسکو ثبت شد. سیروس پرهام، پژوهشگر قالی فارس، نقش‌های قشقایی را دو دسته می‌داند: «اشکالی» که شکسته و ذهنی است و ریزه‌کاری‌هایش قرینه نیست، و «منتظم» که از هنر شهری اثر گرفته و ناظم، محرمات، ماهی‌درهم، بته‌ای، گیاهی و افشان را در بر می‌گیرد. قالی خانهٔ چادر، زیرانداز مهمان و بخشی از جهیز دختر بود و بعدها به بازار شیراز رسید؛ از همین رو در بازار آن را شیرازی یا «مکه شیراز» هم گفته‌اند. آنچه مردم در آن دوست دارند پشم درخشان، سرخ روناسی زنده و آزادی بافنده در پر کردن زمینه است: پرنده، بز، درخت و ستاره هر جا که جا باشد. نسبت دادن یک قالی به طایفه‌ای معین دشوار است و بسیاری از کارشناسان در این باره احتیاط می‌کنند.
 
@@ -148,6 +148,20 @@ New drawings after the type, made in code. They are not pictures of real carpets
 |:-:|:-:|:-:|:-:|
 | <a href="../images/qashqai-diamonds/qashqai-diamonds-1.webp"><img src="../images/small/qashqai-diamonds-1.webp" width="180" loading="lazy" alt="Qashqai hooked diamonds, red"></a> | <a href="../images/qashqai-diamonds/qashqai-diamonds-2.webp"><img src="../images/small/qashqai-diamonds-2.webp" width="180" loading="lazy" alt="Qashqai hooked diamonds, navy"></a> | <a href="../images/qashqai-diamonds/qashqai-diamonds-3.webp"><img src="../images/small/qashqai-diamonds-3.webp" width="180" loading="lazy" alt="Qashqai hooked diamonds, green"></a> | <a href="../images/qashqai-diamonds/qashqai-diamonds-4.webp"><img src="../images/small/qashqai-diamonds-4.webp" width="180" loading="lazy" alt="Qashqai hooked diamonds, saffron"></a> |
 
+**Amaleh, lion kilim and Chegini rug · عمله (گلیم شیری و قالیچهٔ چگنی)**
+
+| crimson · زرشکی | brick · آجری |
+|:-:|:-:|
+| <a href="../images/amaleh/amaleh-1.webp"><img src="../images/small/amaleh-1.webp" width="180" loading="lazy" alt="Amaleh, lion kilim and Chegini rug, crimson"></a> | <a href="../images/amaleh/amaleh-2.webp"><img src="../images/small/amaleh-2.webp" width="180" loading="lazy" alt="Amaleh, lion kilim and Chegini rug, brick"></a> |
+| [drawn after · کشیده از روی](<https://www.essiecarpets.com/product/kilim-qashqai-12/>) | [drawn after · کشیده از روی](<https://golchehcarpet.com/%D8%A8%D8%A7-%D8%A8%D9%87%D8%AA%D8%B1%DB%8C%D9%86-%D9%82%D8%A7%D9%84%DB%8C%D8%A8%D8%A7%D9%81%D8%A7%D9%86-%D8%A7%DB%8C%D9%84-%D9%82%D8%B4%D9%82%D8%A7%DB%8C%DB%8C-%D8%A2%D8%B4%D9%86%D8%A7-%D8%B4%D9%88/>) |
+
+**Darreh-Shuri, bag and camels · دره‌شوری (خورجین و گبهٔ شتر)**
+
+| ivory · عاجی | blue · آبی |
+|:-:|:-:|
+| <a href="../images/darreh-shuri/darreh-shuri-1.webp"><img src="../images/small/darreh-shuri-1.webp" width="180" loading="lazy" alt="Darreh-Shuri, bag and camels, ivory"></a> | <a href="../images/darreh-shuri/darreh-shuri-2.webp"><img src="../images/small/darreh-shuri-2.webp" width="180" loading="lazy" alt="Darreh-Shuri, bag and camels, blue"></a> |
+| [drawn after · کشیده از روی](<https://ne-rugsociety.org/spbag-exhibit/qashqai-bag-plate-3/>) | [drawn after · کشیده از روی](<https://zollanvari.com/gabbehs>) |
+
 **Firuzabad, tribe and village · فیروزآباد، ایل و روستا**
 
 | gold · طلایی | red · سرخ | ivory · عاجی | mustard · خردلی | navy · سرمه‌ای |
@@ -181,6 +195,20 @@ New drawings after the type, made in code. They are not pictures of real carpets
 |:-:|:-:|:-:|:-:|:-:|
 | <a href="../images/shekarlu/shekarlu-1.webp"><img src="../images/small/shekarlu-1.webp" width="180" loading="lazy" alt="Shekarlu combs, red"></a> | <a href="../images/shekarlu/shekarlu-2.webp"><img src="../images/small/shekarlu-2.webp" width="180" loading="lazy" alt="Shekarlu combs, blue"></a> | <a href="../images/shekarlu/shekarlu-3.webp"><img src="../images/small/shekarlu-3.webp" width="180" loading="lazy" alt="Shekarlu combs, striped"></a> | <a href="../images/shekarlu/shekarlu-4.webp"><img src="../images/small/shekarlu-4.webp" width="180" loading="lazy" alt="Shekarlu combs, brick"></a> | <a href="../images/shekarlu/shekarlu-5.webp"><img src="../images/small/shekarlu-5.webp" width="180" loading="lazy" alt="Shekarlu combs, navy"></a> |
 | [drawn after · کشیده از روی](<https://knightsantiques.co.uk/stock.asp?c=Persian-Tribal-Village-Workshop-Rugs&t=category>) | [drawn after · کشیده از روی](<https://georgiamuseum.org/online-exhibitions/beyond-utility-rugs-of-southwest-persia/>) | [drawn after · کشیده از روی](<https://georgiamuseum.org/online-exhibitions/beyond-utility-rugs-of-southwest-persia/>) | [drawn after · کشیده از روی](<https://knightsantiques.co.uk/stock.asp?c=Persian-Tribal-Village-Workshop-Rugs&t=category>) | [drawn after · کشیده از روی](<https://georgiamuseum.org/online-exhibitions/beyond-utility-rugs-of-southwest-persia/>) |
+
+**Shesh Boluki, fowl and flower rows · شش‌بلوکی (مرغ گردن‌دراز و گل‌های ردیفی)**
+
+| ivory · عاجی | blue · آبی |
+|:-:|:-:|
+| <a href="../images/shesh-boluki/shesh-boluki-1.webp"><img src="../images/small/shesh-boluki-1.webp" width="180" loading="lazy" alt="Shesh Boluki, fowl and flower rows, ivory"></a> | <a href="../images/shesh-boluki/shesh-boluki-2.webp"><img src="../images/small/shesh-boluki-2.webp" width="180" loading="lazy" alt="Shesh Boluki, fowl and flower rows, blue"></a> |
+| [drawn after · کشیده از روی](<https://claremontrug.com/antique-oriental-rugs-carpets/rug/?id=7457>) | [drawn after · کشیده از روی](<https://claremontrug.com/antique-oriental-rugs-carpets/persian/blue/qashqai-shishboluki-persian-antique-tribal-rug-6617>) |
+
+**Safi-Khani, lilies and three diamonds · صفی‌خانی (گل‌های شاخه‌دار و سه لوزی)**
+
+| black and red · سیاه و سرخ | aubergine · بادمجانی |
+|:-:|:-:|
+| <a href="../images/safi-khani/safi-khani-1.webp"><img src="../images/small/safi-khani-1.webp" width="180" loading="lazy" alt="Safi-Khani, lilies and three diamonds, black and red"></a> | <a href="../images/safi-khani/safi-khani-2.webp"><img src="../images/small/safi-khani-2.webp" width="180" loading="lazy" alt="Safi-Khani, lilies and three diamonds, aubergine"></a> |
+| [drawn after · کشیده از روی](<https://golchehcarpet.com/%D8%A8%D8%A7-%D8%A8%D9%87%D8%AA%D8%B1%DB%8C%D9%86-%D9%82%D8%A7%D9%84%DB%8C%D8%A8%D8%A7%D9%81%D8%A7%D9%86-%D8%A7%DB%8C%D9%84-%D9%82%D8%B4%D9%82%D8%A7%DB%8C%DB%8C-%D8%A2%D8%B4%D9%86%D8%A7-%D8%B4%D9%88/>) | [drawn after · کشیده از روی](<https://golchehcarpet.com/%D8%A8%D8%A7-%D8%A8%D9%87%D8%AA%D8%B1%DB%8C%D9%86-%D9%82%D8%A7%D9%84%DB%8C%D8%A8%D8%A7%D9%81%D8%A7%D9%86-%D8%A7%DB%8C%D9%84-%D9%82%D8%B4%D9%82%D8%A7%DB%8C%DB%8C-%D8%A2%D8%B4%D9%86%D8%A7-%D8%B4%D9%88/>) |
 
 ## Sources · منابع
 

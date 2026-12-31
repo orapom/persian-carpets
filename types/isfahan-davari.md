@@ -2,6 +2,8 @@
 
 [All types](README.md) · [Carpets](../GALLERY.md) · [Glossary](../GLOSSARY.md) · [This page in the guide](https://orapom.github.io/persian-carpets/#/type/isfahan-davari)
 
+<img src="../images/small/isfahan-davari-1.webp" width="720" alt="Davari of Isfahan: a new drawing after this type">
+
 ## Davari (Isfahan)
 
 **A contemporary workshop with fresh colour, airy drawing and framed borders.**
@@ -112,6 +114,17 @@ Knot count not published.
 - Petrol medallion with mirror-frame border · ترنج نفتی با حاشیهٔ قاب آینه: [Signed Davari rug, c. 233 × 148 cm](<https://www.bukowskis.com/en/auctions/657/299-a-fine-signed-davari-isfahan-rug-c-233-x-148-cm>), late 20th century, Bukowskis, June 2024, lot 299
 - Large arabesque on peach · اسلیمی درشت بر هلویی: [Vase design Davari, 190 × 128 cm](<https://carpet-collector.com/product/davari-turqouise-dream-copy/>), about 25 years old, Carpet Collector
 - Oval medallion with grey corners · ترنج بیضی با لچک خاکستری: [Eslimi medallion Davari, 160 × 109 cm](<https://carpet-collector.com/product/eslimi-medallion-davari/>), about 25 years old, Carpet Collector
+
+## Our drawings of it · نقاشی‌های ما از آن
+
+New drawings after the type, made in code. They are not pictures of real carpets.
+
+**Davari of Isfahan · داوری اصفهان**
+
+| peach · هلویی | sky blue · آبی آسمانی |
+|:-:|:-:|
+| <a href="../images/isfahan-davari/isfahan-davari-1.webp"><img src="../images/small/isfahan-davari-1.webp" width="180" loading="lazy" alt="Davari of Isfahan, peach"></a> | <a href="../images/isfahan-davari/isfahan-davari-2.webp"><img src="../images/small/isfahan-davari-2.webp" width="180" loading="lazy" alt="Davari of Isfahan, sky blue"></a> |
+| [drawn after · کشیده از روی](<https://carpet-collector.com/product/davari-turqouise-dream-copy/>) | [drawn after · کشیده از روی](<https://www.bukowskis.com/en/auctions/657/299-a-fine-signed-davari-isfahan-rug-c-233-x-148-cm>) |
 
 ## Sources · منابع
 

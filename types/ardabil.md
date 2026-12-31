@@ -2,7 +2,7 @@
 
 [All types](README.md) · [Carpets](../GALLERY.md) · [Glossary](../GLOSSARY.md) · [This page in the guide](https://orapom.github.io/persian-carpets/#/type/ardabil)
 
-<img src="../images/small/meshkin-runner-1.webp" width="720" alt="Meshkin medallions: a new drawing after this type">
+<img src="../images/small/ardabil-1.webp" width="720" alt="Ardabil: a new drawing after this type">
 
 ## Ardabil
 
@@ -126,6 +126,13 @@ Some sales guides give the asymmetric knot, which belongs to the Safavid carpet 
 ## Our drawings of it · نقاشی‌های ما از آن
 
 New drawings after the type, made in code. They are not pictures of real carpets.
+
+**Ardabil · اردبیل**
+
+| ivory, red and navy · عاجی، سرخ و سرمه‌ای | ivory, green and rose · عاجی، سبز و گلی |
+|:-:|:-:|
+| <a href="../images/ardabil/ardabil-1.webp"><img src="../images/small/ardabil-1.webp" width="180" loading="lazy" alt="Ardabil, ivory, red and navy"></a> | <a href="../images/ardabil/ardabil-2.webp"><img src="../images/small/ardabil-2.webp" width="180" loading="lazy" alt="Ardabil, ivory, green and rose"></a> |
+| [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/ardebil-rugs/>) | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/ardebil-rugs/>) |
 
 **Meshkin medallions · ترنج‌های مشکین‌شهر**
 

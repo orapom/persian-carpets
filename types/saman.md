@@ -2,6 +2,8 @@
 
 [All types](README.md) · [Carpets](../GALLERY.md) · [Glossary](../GLOSSARY.md) · [This page in the guide](https://orapom.github.io/persian-carpets/#/type/saman)
 
+<img src="../images/small/saman-1.webp" width="720" alt="Saman, panels and medallion: a new drawing after this type">
+
 ## Saman
 
 **A good double-wefted weave of northern Chahar Mahal whose name became the trade's middle grade of Bakhtiari.**
@@ -109,6 +111,17 @@ Row counts of 25 to 35 are reported for today's work.
 ## Real examples · نمونه‌های واقعی
 
 - Large latticed roundel · ترنج شبکه‌دار بزرگ: [Bakhtiari Saman khan carpet by Nayeb Reza Samani, 550 × 450 cm](<https://www.lot-art.com/auction-lots/A-Bakhtiari-Saman-Khan-carpet-of-arabesque-design-made-for-Amir-Hossein-Khan-Ilkhan-Zafar-d/45-bakhtiari_saman-12.11.25-bonham>), inscription date 1329, Bonhams, lot 45, November 2025; Willborg 2002, p. 280
+
+## Our drawings of it · نقاشی‌های ما از آن
+
+New drawings after the type, made in code. They are not pictures of real carpets.
+
+**Saman, panels and medallion · سامان (خشتی و ترنجی)**
+
+| ivory and red · عاجی و سرخ | brownish red · سرخ قهوه‌ای |
+|:-:|:-:|
+| <a href="../images/saman/saman-1.webp"><img src="../images/small/saman-1.webp" width="180" loading="lazy" alt="Saman, panels and medallion, ivory and red"></a> | <a href="../images/saman/saman-2.webp"><img src="../images/small/saman-2.webp" width="180" loading="lazy" alt="Saman, panels and medallion, brownish red"></a> |
+| [drawn after · کشیده از روی](<https://bid.sarasotaestateauction.com/online-auctions/sarasota-estate/rare-persian-hand-knotted-saman-bakhtiari-garden-panel-wool-rug-9537650>) | Varies the type from its documented motifs and follows no single carpet · بر پایهٔ نقش‌های ثبت‌شدهٔ این گونه کشیده شده و از روی قالی معینی نیست |
 
 ## Sources · منابع
 

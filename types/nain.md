@@ -145,6 +145,13 @@ New drawings after the type, made in code. They are not pictures of real carpets
 |:-:|:-:|:-:|:-:|
 | <a href="../images/nain-shesh-la/nain-shesh-la-1.webp"><img src="../images/small/nain-shesh-la-1.webp" width="180" loading="lazy" alt="Nain shesh-la rosace, ivory"></a> | <a href="../images/nain-shesh-la/nain-shesh-la-2.webp"><img src="../images/small/nain-shesh-la-2.webp" width="180" loading="lazy" alt="Nain shesh-la rosace, navy"></a> | <a href="../images/nain-shesh-la/nain-shesh-la-3.webp"><img src="../images/small/nain-shesh-la-3.webp" width="180" loading="lazy" alt="Nain shesh-la rosace, brown"></a> | <a href="../images/nain-shesh-la/nain-shesh-la-4.webp"><img src="../images/small/nain-shesh-la-4.webp" width="180" loading="lazy" alt="Nain shesh-la rosace, blue"></a> |
 
+**Habibian of Nain · حبیبیان نایین**
+
+| stone grey · خاکستری سنگی | ivory · کرم |
+|:-:|:-:|
+| <a href="../images/nain-habibian/nain-habibian-1.webp"><img src="../images/small/nain-habibian-1.webp" width="180" loading="lazy" alt="Habibian of Nain, stone grey"></a> | <a href="../images/nain-habibian/nain-habibian-2.webp"><img src="../images/small/nain-habibian-2.webp" width="180" loading="lazy" alt="Habibian of Nain, ivory"></a> |
+| [drawn after · کشیده از روی](<https://carpet-collector.com/product/habibians-dragon-mosaic/>) | [drawn after · کشیده از روی](<https://carpet-collector.com/product/gombad-habibian/>) |
+
 ## Sources · منابع
 
 - [مقالهٔ جابه‌جایی بافت فرش نایین، دانشگاه کاشان (۱۳۹۹)](<https://hsi.kashanu.ac.ir/article_111660_3793481e9247b1be785602ae6ebaa6c8.pdf>)

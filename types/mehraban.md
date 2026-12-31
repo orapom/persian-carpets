@@ -2,6 +2,8 @@
 
 [All types](README.md) · [Carpets](../GALLERY.md) · [Glossary](../GLOSSARY.md) · [This page in the guide](https://orapom.github.io/persian-carpets/#/type/mehraban)
 
+<img src="../images/small/mehraban-1.webp" width="720" alt="Mehraban of Sarab: a new drawing after this type">
+
 ## Mehraban
 
 **A coarse, long-piled member of the Heriz family from a town fourteen kilometres to its south.**
@@ -110,6 +112,17 @@ Both plant and synthetic dyes
 
 - Eight-pointed star in an ivory lozenge · ستارهٔ هشت‌پر در لوزی عاجی: [Magnificent Mehraban Carpet](<https://shahabrug.com/magnificent-mehraban-carpet/>), undated on the page, Shahab Rug
 - Eight-petalled flower in a black star · گل هشت‌برگ در ستارهٔ سیاه: [فرش نفیس مهربان تبریز (Mehraban carpet), upper left picture](<https://commons.wikimedia.org/wiki/File:فرش_نفیس_مهربان_تبریز.jpg>), photograph 2024, Wikimedia Commons, by Ararat Meh
+
+## Our drawings of it · نقاشی‌های ما از آن
+
+New drawings after the type, made in code. They are not pictures of real carpets.
+
+**Mehraban of Sarab · مهربان سراب**
+
+| crimson · قرمز لاکی | deep red · سرخ تیره |
+|:-:|:-:|
+| <a href="../images/mehraban/mehraban-1.webp"><img src="../images/small/mehraban-1.webp" width="180" loading="lazy" alt="Mehraban of Sarab, crimson"></a> | <a href="../images/mehraban/mehraban-2.webp"><img src="../images/small/mehraban-2.webp" width="180" loading="lazy" alt="Mehraban of Sarab, deep red"></a> |
+| [drawn after · کشیده از روی](<https://shahabrug.com/magnificent-mehraban-carpet/>) | Varies the type from its documented motifs and follows no single carpet · بر پایهٔ نقش‌های ثبت‌شدهٔ این گونه کشیده شده و از روی قالی معینی نیست |
 
 ## Sources · منابع
 

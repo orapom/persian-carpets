@@ -2,6 +2,8 @@
 
 [All types](README.md) · [Carpets](../GALLERY.md) · [Glossary](../GLOSSARY.md) · [This page in the guide](https://orapom.github.io/persian-carpets/#/type/arab-jinni)
 
+<img src="../images/small/arab-jinni-1.webp" width="720" alt="Arab Jinni, people and sun lions: a new drawing after this type">
+
 ## Arab Jinni
 
 **A very rare group of pictorial rugs with four-armed deities, people, lions with suns and imaginary beasts.**
@@ -110,6 +112,17 @@ The sources read do not give the structure.
 - Blue ground with seated figure · زمینهٔ آبی با ایزد نشسته: [Arab Jinni rug, example 2 (blue ground)](<https://goljaam.icsa.ir/article-1-435-fa.pdf>), late 19th or early 20th century, Parham, 'The Mystique of Arab Jinni Designs'; plate 2 in Goljaam 15
 - Women with parasols and a seated old man · زنان با چتر و پیرمرد نشسته: [Arab Jinni rug, example 3 (white ground)](<https://goljaam.icsa.ir/article-1-435-fa.pdf>), late 19th or early 20th century, Parham, 'New finds of Arab Jinni'; plate 3 in Goljaam 15
 - Three medallions in a jungle of beasts · سه ترنج میان جنگل جانوران: [Arab Jinni rug, example 4 (three medallions)](<https://goljaam.icsa.ir/article-1-435-fa.pdf>), probably the oldest type; 19th century, Parham, 'New finds of Arab Jinni'; plate 4 in Goljaam 15
+
+## Our drawings of it · نقاشی‌های ما از آن
+
+New drawings after the type, made in code. They are not pictures of real carpets.
+
+**Arab Jinni, people and sun lions · عرب جنی (آدمک‌ها و شیر و خورشید)**
+
+| deep blue · سرمه‌ای | black · سیاه |
+|:-:|:-:|
+| <a href="../images/arab-jinni/arab-jinni-1.webp"><img src="../images/small/arab-jinni-1.webp" width="180" loading="lazy" alt="Arab Jinni, people and sun lions, deep blue"></a> | <a href="../images/arab-jinni/arab-jinni-2.webp"><img src="../images/small/arab-jinni-2.webp" width="180" loading="lazy" alt="Arab Jinni, people and sun lions, black"></a> |
+| [drawn after · کشیده از روی](<https://www.rugtracker.com/2020/05/rugs-from-fars-region.html>) | [drawn after · کشیده از روی](<https://www.rugtracker.com/2020/05/rugs-from-fars-region.html>) |
 
 ## Sources · منابع
 

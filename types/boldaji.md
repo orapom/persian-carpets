@@ -2,6 +2,8 @@
 
 [All types](README.md) · [Carpets](../GALLERY.md) · [Glossary](../GLOSSARY.md) · [This page in the guide](https://orapom.github.io/persian-carpets/#/type/boldaji)
 
+<img src="../images/small/boldaji-1.webp" width="720" alt="Boldaji, angular panels: a new drawing after this type">
+
 ## Boldaji
 
 **An angular village weave of southern Chahar Mahal, known for its strongly coloured panels.**
@@ -110,6 +112,17 @@ Row count today 25 to 30; the knot type is taken from the general report on Chah
 
 - Old panel rug on dark grounds · خشتی کهن با زمینهٔ تیره: [Antique Boldaji carpet, c. 278 × 171 cm](<https://www.bukowskis.com/en/auctions/657/292-an-antique-boldaji-carpet-chahar-mahal-and-bakhtiari-area-c-278-x-171-cm>), c. 1900–1920, Bukowskis, June 2024, lot 292; Willborg 2002, pl. 117
 - Later panel rug, five columns · خشتی نو، پنج ستون: [Boldaji Bakhtiari, kheshti, code 49671, 310 × 168 cm](<https://ahmadcarpets.com/49671/>), Ahmad Carpets, Tehran
+
+## Our drawings of it · نقاشی‌های ما از آن
+
+New drawings after the type, made in code. They are not pictures of real carpets.
+
+**Boldaji, angular panels · بلداجی (خشت‌های شکسته)**
+
+| dark green and black · سبز سیر و سیاه | ruby and ivory · یاقوتی و عاجی |
+|:-:|:-:|
+| <a href="../images/boldaji/boldaji-1.webp"><img src="../images/small/boldaji-1.webp" width="180" loading="lazy" alt="Boldaji, angular panels, dark green and black"></a> | <a href="../images/boldaji/boldaji-2.webp"><img src="../images/small/boldaji-2.webp" width="180" loading="lazy" alt="Boldaji, angular panels, ruby and ivory"></a> |
+| [drawn after · کشیده از روی](<https://rugrabbit.com/node/248541>) | [drawn after · کشیده از روی](<https://ahmadcarpets.com/49671/>) |
 
 ## Sources · منابع
 

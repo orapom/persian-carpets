@@ -2,6 +2,8 @@
 
 [All types](README.md) · [Carpets](../GALLERY.md) · [Glossary](../GLOSSARY.md) · [This page in the guide](https://orapom.github.io/persian-carpets/#/type/safavid-hunting)
 
+<img src="../images/small/safavid-hunting-1.webp" width="720" alt="Safavid hunting carpet: a new drawing after this type">
+
 ## Safavid hunting carpets
 
 **A handful of court carpets with Safavid horsemen hunting around a central medallion.**
@@ -121,6 +123,17 @@ The silk carpets are also brocaded with metal thread.
 - The Vienna hunt · شکارگاه وین: [Hunting carpet](<https://sammlung.mak.at/en/collect/hunting-carpet_98330>), first half 16th century, MAK, Vienna, T 8336
 - The Mantes carpet: simurgh, dragon and leopards · قالی مانت: سیمرغ، اژدها و پلنگ: [Mantes carpet](<https://farshkadeh.com/en/news/16/>), 1530-1550, Musee du Louvre, Paris, OA 6610
 - Boston silk hunt with a feast in the border · شکارگاه ابریشمی بوستون با بزم در حاشیه: [Hunting carpet](<https://ghomrug.com/en/safavid-hunting-carpets/>), about 1530, Museum of Fine Arts, Boston, 66.293
+
+## Our drawings of it · نقاشی‌های ما از آن
+
+New drawings after the type, made in code. They are not pictures of real carpets.
+
+**Safavid hunting carpet · شکارگاه صفوی**
+
+| salmon · سالمونی | dark blue · سرمه‌ای |
+|:-:|:-:|
+| <a href="../images/safavid-hunting/safavid-hunting-1.webp"><img src="../images/small/safavid-hunting-1.webp" width="180" loading="lazy" alt="Safavid hunting carpet, salmon"></a> | <a href="../images/safavid-hunting/safavid-hunting-2.webp"><img src="../images/small/safavid-hunting-2.webp" width="180" loading="lazy" alt="Safavid hunting carpet, dark blue"></a> |
+| [drawn after · کشیده از روی](<https://sammlung.mak.at/en/collect/hunting-carpet_98330>) | [drawn after · کشیده از روی](<https://commons.wikimedia.org/wiki/Category:Hunting_Carpet_(Museo_Poldi_Pezzoli)>) |
 
 ## Sources · منابع
 

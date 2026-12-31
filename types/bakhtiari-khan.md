@@ -2,6 +2,8 @@
 
 [All types](README.md) · [Carpets](../GALLERY.md) · [Glossary](../GLOSSARY.md) · [This page in the guide](https://orapom.github.io/persian-carpets/#/type/bakhtiari-khan)
 
+<img src="../images/small/bakhtiari-khan-1.webp" width="720" alt="Bakhtiari khan carpets with their inscriptions: a new drawing after this type">
+
 ## Bakhtiari khan carpet
 
 **Large inscribed carpets that the Bakhtiari khans ordered from the villages.**
@@ -111,6 +113,17 @@ Structure follows the village that wove it.
 
 - Great roundel with vases in the corners · ترنج بزرگ با گلدان در لچک: [Bakhtiari Saman khan carpet made for Amir Hossein Khan Ilkhan Zafar, 550 × 450 cm](<https://www.lot-art.com/auction-lots/A-Bakhtiari-Saman-Khan-carpet-of-arabesque-design-made-for-Amir-Hossein-Khan-Ilkhan-Zafar-d/45-bakhtiari_saman-12.11.25-bonham>), dated 1329 in the inscription; catalogued as 1924, a reading that should be checked, Bonhams, lot 45, November 2025; Willborg 2002, p. 280
 - Cypress garden with written border · باغ سرو با حاشیهٔ نوشته‌دار: [Bakhtiari Garden Bibibaf with calligraphy in the border, 409 × 564 cm](<https://claremontrug.com/antique-oriental-rugs-carpets/persian/blue/bakhtiari-garden-bibibaf-persian-antique-rug-7574>), third quarter of the 19th century, by the dealer, Claremont Rug Company, no. 7574
+
+## Our drawings of it · نقاشی‌های ما از آن
+
+New drawings after the type, made in code. They are not pictures of real carpets.
+
+**Bakhtiari khan carpets with their inscriptions · قالی‌های خانی بختیاری با کتیبه**
+
+| navy and red · سرمه‌ای و سرخ | black and ivory · سیاه و عاجی |
+|:-:|:-:|
+| <a href="../images/bakhtiari-khan/bakhtiari-khan-1.webp"><img src="../images/small/bakhtiari-khan-1.webp" width="180" loading="lazy" alt="Bakhtiari khan carpets with their inscriptions, navy and red"></a> | <a href="../images/bakhtiari-khan/bakhtiari-khan-2.webp"><img src="../images/small/bakhtiari-khan-2.webp" width="180" loading="lazy" alt="Bakhtiari khan carpets with their inscriptions, black and ivory"></a> |
+| [drawn after · کشیده از روی](<https://hali.com/news/a-persian-weaving-legacy>) | [drawn after · کشیده از روی](<https://www.lot-art.com/auction-lots/A-Bakhtiari-Saman-Khan-carpet-of-arabesque-design-made-for-Amir-Hossein-Khan-Ilkhan-Zafar-d/45-bakhtiari_saman-12.11.25-bonham>) |
 
 ## Sources · منابع
 

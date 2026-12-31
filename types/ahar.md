@@ -2,6 +2,8 @@
 
 [All types](README.md) · [Carpets](../GALLERY.md) · [Glossary](../GLOSSARY.md) · [This page in the guide](https://orapom.github.io/persian-carpets/#/type/ahar)
 
+<img src="../images/small/ahar-1.webp" width="720" alt="Ahar: a new drawing after this type">
+
 ## Ahar
 
 **The northernmost town of the Heriz family, with a rounder medallion and a heavy weave.**
@@ -135,6 +137,17 @@ About 65 knots per square inch according to a trade guide.
 - Balighli, from Mazra'eh Haj Abedin · بالیغلی (مزرعهٔ حاج‌عابدین): [Balighli carpet, Mazra'eh Haj Abedin, Ahar](<https://rugtherock.com/blogs/magazine/ahar-village-rugs-six-designs>), about 1983, After Goljaam 27 (2015), as described by Rug the Rock
 - Samadi, from Kaqalaq · صمدی (کاقالاق): [Samadi carpet, Kaqalaq, Ahar](<https://rugtherock.com/blogs/magazine/ahar-village-rugs-six-designs>), 1971, After Goljaam 27 (2015), as described by Rug the Rock
 - Tajiri, the trader's design, Kalhor · تاجری (کلهور): [Tajiri carpet, Kalhor, Ahar](<https://rugtherock.com/blogs/magazine/ahar-village-rugs-six-designs>), about 1998, After Goljaam 27 (2015), as described by Rug the Rock
+
+## Our drawings of it · نقاشی‌های ما از آن
+
+New drawings after the type, made in code. They are not pictures of real carpets.
+
+**Ahar · اهر**
+
+| brick rose · گلی آجری | rose red · سرخ گلی |
+|:-:|:-:|
+| <a href="../images/ahar/ahar-1.webp"><img src="../images/small/ahar-1.webp" width="180" loading="lazy" alt="Ahar, brick rose"></a> | <a href="../images/ahar/ahar-2.webp"><img src="../images/small/ahar-2.webp" width="180" loading="lazy" alt="Ahar, rose red"></a> |
+| [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/ahar-rugs/>) | [drawn after · کشیده از روی](<https://rugtherock.com/blogs/magazine/ahar-village-rugs-six-designs>) |
 
 ## Sources · منابع
 

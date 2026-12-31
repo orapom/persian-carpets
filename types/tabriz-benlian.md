@@ -2,6 +2,8 @@
 
 [All types](README.md) · [Carpets](../GALLERY.md) · [Glossary](../GLOSSARY.md) · [This page in the guide](https://orapom.github.io/persian-carpets/#/type/tabriz-benlian)
 
+<img src="../images/small/tabriz-benlian-1.webp" width="720" alt="Benlian Tabriz: a new drawing after this type">
+
 ## Benlian Tabriz
 
 **A 20th-century Tabriz workshop using Safavid designs in lively colours with a bright blue.**
@@ -114,6 +116,17 @@ City Tabriz structure; no documented figure was found.
 
 - Safavid vase compartments · قاب‌های گلدانی صفوی: [Benlian Tabriz, Northwest Persia, Christie's lot 124](<https://www.jozan.net/auction-prices/persian-rugs/tabriz/>), early 20th century, Auction, Christie's, 1 April 2021, lot 124 (381 × 313 cm)
 - Animal combat on ivory · جانوران درگیر بر زمینهٔ عاجی: [Persian Tabriz Benlian Carpet, rug 785](<https://www.essiecarpets.com/product/persian-tabriz-benlian-carpet/>), early 20th century in the text, mid 20th century in the page's tag, Essie Carpets (380 × 287 cm); published in E. Sakhai, The Persian Carpet, 2008, pl. 130
+
+## Our drawings of it · نقاشی‌های ما از آن
+
+New drawings after the type, made in code. They are not pictures of real carpets.
+
+**Benlian Tabriz · تبریز بن‌لیان**
+
+| many colours · رنگارنگ | ivory and rose · عاجی و گلی |
+|:-:|:-:|
+| <a href="../images/tabriz-benlian/tabriz-benlian-1.webp"><img src="../images/small/tabriz-benlian-1.webp" width="180" loading="lazy" alt="Benlian Tabriz, many colours"></a> | <a href="../images/tabriz-benlian/tabriz-benlian-2.webp"><img src="../images/small/tabriz-benlian-2.webp" width="180" loading="lazy" alt="Benlian Tabriz, ivory and rose"></a> |
+| [drawn after · کشیده از روی](<https://www.jozan.net/auction-prices/persian-rugs/tabriz/>) | [drawn after · کشیده از روی](<https://www.farnhamantiquecarpets.com/carpet/9096-antique-benlian-tabriz-carpet/>) |
 
 ## Sources · منابع
 

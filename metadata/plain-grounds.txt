@@ -31,3 +31,5 @@ kuhdasht-kilim-5  # plain green and rose halves behind the great figures
 chehel-mashuleh-5 # the plain red ground round the square of animals, a mark of the carpet
 salor-gul-3       # plain orange ground round the one great gul
 tuyserkan-4       # plain rose corners and dark band, as in its real example
+amaleh-2
+arab-jinni-2

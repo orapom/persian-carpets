@@ -2,6 +2,8 @@
 
 [All types](README.md) · [Carpets](../GALLERY.md) · [Glossary](../GLOSSARY.md) · [This page in the guide](https://orapom.github.io/persian-carpets/#/type/kerman-pictorial)
 
+<img src="../images/small/kerman-pictorial-1.webp" width="720" alt="Kerman pictorial carpet: a new drawing after this type">
+
 ## Kerman pictorial carpets
 
 **Carpets that show kings, the great men of the world and European scenes, like paintings.**
@@ -123,6 +125,17 @@ The knot is open to the left.
 - Garden party after Watteau · جشن در باغ به پیروی از واتو: [Carpet from the workshop of Ustad Ali Kermani, 248 × 178 cm](<https://collections.vam.ac.uk/item/O75721/carpet-unknown/>), 1327 AH (1909), Victoria and Albert Museum, London, T.128-1928
 - The rulers of the world · مشاهیر عالم: [Kerman Laver Mashahir rug, c. 230 × 143 cm](<https://www.bukowskis.com/en/auctions/657/305-a-persian-kerman-laver-mashahir-the-rulers-of-the-world-rug-c-230-x-143-cm>), c. 1910, Bukowskis, June 2024, lot 305
 - Nader Shah on the throne · نادرشاه بر تخت: [Pair of antique Kerman Raver rugs, c. 215–220 × 135–139 cm](<https://www.bukowskis.com/en/auctions/657/308-a-pair-of-antique-kerman-raver-rugs-c-215-220-x-135-139-cm>), c. 1900 by style; no date on the page, Bukowskis, June 2024, lot 308
+
+## Our drawings of it · نقاشی‌های ما از آن
+
+New drawings after the type, made in code. They are not pictures of real carpets.
+
+**Kerman pictorial carpet · کرمان تصویری**
+
+| cream · کرم | slate blue · سرمه‌ای خاکستری |
+|:-:|:-:|
+| <a href="../images/kerman-pictorial/kerman-pictorial-1.webp"><img src="../images/small/kerman-pictorial-1.webp" width="180" loading="lazy" alt="Kerman pictorial carpet, cream"></a> | <a href="../images/kerman-pictorial/kerman-pictorial-2.webp"><img src="../images/small/kerman-pictorial-2.webp" width="180" loading="lazy" alt="Kerman pictorial carpet, slate blue"></a> |
+| [drawn after · کشیده از روی](<https://www.essiecarpets.com/product/ravar-kerman-3/>) | [drawn after · کشیده از روی](<https://collections.vam.ac.uk/item/O75721/carpet-unknown/>) |
 
 ## Sources · منابع
 

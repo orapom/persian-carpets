@@ -2,7 +2,7 @@
 
 [All types](README.md) · [Carpets](../GALLERY.md) · [Glossary](../GLOSSARY.md) · [This page in the guide](https://orapom.github.io/persian-carpets/#/type/hamadan)
 
-<img src="../images/small/enjelas-1.webp" width="720" alt="Enjelas herati: a new drawing after this type">
+<img src="../images/small/hamadan-1.webp" width="720" alt="Hamadan village rug: a new drawing after this type">
 
 ## Hamadan
 
@@ -132,6 +132,34 @@ The range comes from three V&A pieces. City weaving and part of Mehraban are dou
 ## Our drawings of it · نقاشی‌های ما از آن
 
 New drawings after the type, made in code. They are not pictures of real carpets.
+
+**Hamadan village rug · قالیچهٔ همدان**
+
+| cream and dark blue · کرم و سرمه‌ای | red and camel · سرخ و شتری |
+|:-:|:-:|
+| <a href="../images/hamadan/hamadan-1.webp"><img src="../images/small/hamadan-1.webp" width="180" loading="lazy" alt="Hamadan village rug, cream and dark blue"></a> | <a href="../images/hamadan/hamadan-2.webp"><img src="../images/small/hamadan-2.webp" width="180" loading="lazy" alt="Hamadan village rug, red and camel"></a> |
+| [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/hamadan-rugs/>) | [drawn after · کشیده از روی](<https://collections.vam.ac.uk/item/O138885/>) |
+
+**Bibikabad · بی‌بیک‌آباد**
+
+| pale yellow · زرد کم‌رنگ | red · سرخ |
+|:-:|:-:|
+| <a href="../images/bibikabad/bibikabad-1.webp"><img src="../images/small/bibikabad-1.webp" width="180" loading="lazy" alt="Bibikabad, pale yellow"></a> | <a href="../images/bibikabad/bibikabad-2.webp"><img src="../images/small/bibikabad-2.webp" width="180" loading="lazy" alt="Bibikabad, red"></a> |
+| [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/bibikabad-rugs/>) | [drawn after · کشیده از روی](<https://thepersianknot.com/bibikabad-1084/>) |
+
+**Borchalu of Hamadan · بزچلوی همدان**
+
+| red and cream · سرخ و کرم | red and dark green-blue · سرخ و سبزآبی تیره |
+|:-:|:-:|
+| <a href="../images/borchalu/borchalu-1.webp"><img src="../images/small/borchalu-1.webp" width="180" loading="lazy" alt="Borchalu of Hamadan, red and cream"></a> | <a href="../images/borchalu/borchalu-2.webp"><img src="../images/small/borchalu-2.webp" width="180" loading="lazy" alt="Borchalu of Hamadan, red and dark green-blue"></a> |
+| [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/borchalu-rugs/>) | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/borchalu-rugs/>) |
+
+**Dargazin · درگزین**
+
+| rose red · سرخ گلی | bright red · سرخ روشن |
+|:-:|:-:|
+| <a href="../images/dargazin/dargazin-1.webp"><img src="../images/small/dargazin-1.webp" width="180" loading="lazy" alt="Dargazin, rose red"></a> | <a href="../images/dargazin/dargazin-2.webp"><img src="../images/small/dargazin-2.webp" width="180" loading="lazy" alt="Dargazin, bright red"></a> |
+| [drawn after · کشیده از روی](<https://www.puffinrugsmedia.com/product-page/antique-fine-persian-hamadan-dergazine-size-2-8-x6-7>) | [drawn after · کشیده از روی](<https://www.hafezruggallery.com/product-page/persian-darjazin-runner-1>) |
 
 **Enjelas herati · انجلاس، ماهی‌درهم**
 

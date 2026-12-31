@@ -2,6 +2,8 @@
 
 [All types](README.md) · [Carpets](../GALLERY.md) · [Glossary](../GLOSSARY.md) · [This page in the guide](https://orapom.github.io/persian-carpets/#/type/kerman-american)
 
+<img src="../images/small/kerman-american-1.webp" width="720" alt="American Kerman: a new drawing after this type">
+
 ## American Kerman (Gobelin and open field)
 
 **Pastel carpets with rose bouquets and a broken border, made for American rooms.**
@@ -118,6 +120,17 @@ Coarser than 19th-century Kerman; no reliable knot count found.
 
 - Scattered bouquets in a broken frame · دسته‌گل‌های پراکنده در قاب شکسته: [Vintage Persian Kerman, no. 4672, 10 × 19 ft](<https://www.shopblueparakeetrugs.com/products/10x19-ivory-french-blue-and-pink-vintage-persian-kerman-rug-vegetable-dyed-wool-handmade-4672>), 1930s, Blue Parakeet Rugs
 - Flower sprays in a stepped frame · شاخه‌های گل در قاب کنگره‌دار: [Kerman Rafsanjan, 389 × 304 cm](<https://www.uniqrugs.com/oriental-rugs/kerman-rafsanjan-389x304-p-165885>), mid to later 20th century style; no date on the page, Uniq Rugs, no. 165885
+
+## Our drawings of it · نقاشی‌های ما از آن
+
+New drawings after the type, made in code. They are not pictures of real carpets.
+
+**American Kerman · کرمان آمریکایی**
+
+| cream · کرم | cream and wine · کرم و شرابی |
+|:-:|:-:|
+| <a href="../images/kerman-american/kerman-american-1.webp"><img src="../images/small/kerman-american-1.webp" width="180" loading="lazy" alt="American Kerman, cream"></a> | <a href="../images/kerman-american/kerman-american-2.webp"><img src="../images/small/kerman-american-2.webp" width="180" loading="lazy" alt="American Kerman, cream and wine"></a> |
+| [drawn after · کشیده از روی](<https://www.shopblueparakeetrugs.com/products/10x19-ivory-french-blue-and-pink-vintage-persian-kerman-rug-vegetable-dyed-wool-handmade-4672>) | [drawn after · کشیده از روی](<https://www.uniqrugs.com/oriental-rugs/kerman-rafsanjan-389x304-p-165885>) |
 
 ## Sources · منابع
 

@@ -2,6 +2,8 @@
 
 [All types](README.md) · [Carpets](../GALLERY.md) · [Glossary](../GLOSSARY.md) · [This page in the guide](https://orapom.github.io/persian-carpets/#/type/baharlu)
 
+<img src="../images/small/baharlu-1.webp" width="720" alt="Baharlu, garden of birds: a new drawing after this type">
+
 ## Baharlu
 
 **The brighter rugs of the Khamseh, with many birds, pomegranate trees and medallions of one colour.**
@@ -121,6 +123,17 @@ Some catalogues give asymmetric knots for a few rugs called Baharlu.
 - The bird garden with three medallions · باغ پرندگان با سه ترنج: [Baharlu rug, first piece of the Myers collection](<https://golchehcarpet.com/%D8%A8%D8%A7%D8%BA-%D9%BE%D8%B1%D9%86%D8%AF%DA%AF%D8%A7%D9%86-%D8%A7%DB%8C%D9%84-%D8%A8%D9%87%D8%A7%D8%B1%D9%84%D9%88/>), acquired c. 1900; 19th century, The Textile Museum, Washington DC
 - Three lozenges among chickens · سه لوزی در میان مرغ‌ها: [Khamseh Confederacy rug, Baharlu sub-tribe](<https://www.brianmacdonaldantiquerugs.co.uk/1082920/antique-khamseh-confederacy-rug-baharlu-subtribe-fars-province-southwest-persia/>), c. 1870, Brian MacDonald Antique Rugs, England, BM2102 (sold)
 - Round medallion with star border · ترنج گرد با حاشیهٔ ستاره: [Khamseh rug, Baharlu sub-tribe, star border](<https://www.knightsantiques.co.uk/430308/antique-south-west-persian-khamseh-rug-baharlu-sub-tribe-star-border-circa-1900/>), c. 1900, Knights Antiques, England, R-1098 (sold)
+
+## Our drawings of it · نقاشی‌های ما از آن
+
+New drawings after the type, made in code. They are not pictures of real carpets.
+
+**Baharlu, garden of birds · بهارلو (باغ پرندگان)**
+
+| night blue · سرمه‌ای تیره | indigo · نیلی |
+|:-:|:-:|
+| <a href="../images/baharlu/baharlu-1.webp"><img src="../images/small/baharlu-1.webp" width="180" loading="lazy" alt="Baharlu, garden of birds, night blue"></a> | <a href="../images/baharlu/baharlu-2.webp"><img src="../images/small/baharlu-2.webp" width="180" loading="lazy" alt="Baharlu, garden of birds, indigo"></a> |
+| [drawn after · کشیده از روی](<https://www.brianmacdonaldantiquerugs.co.uk/1082920/antique-khamseh-confederacy-rug-baharlu-subtribe-fars-province-southwest-persia/>) | [drawn after · کشیده از روی](<https://www.knightsantiques.co.uk/430308/antique-south-west-persian-khamseh-rug-baharlu-sub-tribe-star-border-circa-1900/>) |
 
 ## Sources · منابع
 

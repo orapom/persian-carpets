@@ -2,6 +2,8 @@
 
 [All types](README.md) · [Carpets](../GALLERY.md) · [Glossary](../GLOSSARY.md) · [This page in the guide](https://orapom.github.io/persian-carpets/#/type/tabriz-pictorial)
 
+<img src="../images/small/tabriz-pictorial-1.webp" width="720" alt="Tabriz Four Seasons: a new drawing after this type">
+
 ## Tabriz Four Seasons and pictorial
 
 **Carpets that tell a story: the four seasons, village work, old monuments and portraits.**
@@ -12,7 +14,7 @@
 - Weavers: Designers and city workshops of Tabriz
 - Period: From the end of the 19th century until today
 - Layout: Pictorial, Compartments
-- Motifs: landscape, Human figure, monument, Gol-farang, foreign flower, Vase, Animals
+- Motifs: Landscape, Human figure, Monument, Gol-farang, foreign flower, Vase, Animals
 - How sure we are: medium: the main points are sourced, details may be uncertain
 - Belongs to: [Tabriz](<tabriz.md>)
 
@@ -68,7 +70,7 @@ The modern Commons example is described as 70 raj on silk.
 - بافندگان: طراحان و کارگاه‌های شهری تبریز
 - دوره: از پایان سدهٔ نوزدهم تا امروز
 - نقشه: تصویری، قابی و خشتی
-- نقش‌ها: چشم‌انداز، پیکرهٔ آدمی، بنای تاریخی، گل‌فرنگ، گلدانی، جانوران
+- نقش‌ها: منظره، پیکرهٔ آدمی، بنای تاریخی، گل‌فرنگ، گلدانی، جانوران
 - چه اندازه مطمئنیم: متوسط: اصل مطلب منبع دارد، ولی شاید جزئیات قطعی نباشد
 - بخشی از: [تبریز](<tabriz.md>)
 
@@ -116,6 +118,17 @@ The modern Commons example is described as 70 raj on silk.
 
 - Four seasons with poet and columns · چهارفصل با شاعر و ستون‌ها: [Tabriz Four Seasons carpet](<https://commons.wikimedia.org/wiki/File:Tabriz_Four_Seasons_carpet_ca_1900.jpg>), c. 1900, Farmand Gallery photograph, Wikimedia Commons (273 × 176 cm)
 - Modern carpet of thirty-five panels · سی‌وپنج قاب امروزی: [Four Season Tabriz, 70 raj, modern](<https://commons.wikimedia.org/wiki/File:Four_Season_Tabriz_7x10_70_Raj.jpg>), photographed 2013, Treasure Gallery, Wikimedia Commons
+
+## Our drawings of it · نقاشی‌های ما از آن
+
+New drawings after the type, made in code. They are not pictures of real carpets.
+
+**Tabriz Four Seasons · چهارفصل تبریز**
+
+| straw · کاهی | navy · سرمه‌ای |
+|:-:|:-:|
+| <a href="../images/tabriz-pictorial/tabriz-pictorial-1.webp"><img src="../images/small/tabriz-pictorial-1.webp" width="180" loading="lazy" alt="Tabriz Four Seasons, straw"></a> | <a href="../images/tabriz-pictorial/tabriz-pictorial-2.webp"><img src="../images/small/tabriz-pictorial-2.webp" width="180" loading="lazy" alt="Tabriz Four Seasons, navy"></a> |
+| [drawn after · کشیده از روی](<https://commons.wikimedia.org/wiki/File:Tabriz_Four_Seasons_carpet_ca_1900.jpg>) | [drawn after · کشیده از روی](<https://commons.wikimedia.org/wiki/File:Four_Season_Tabriz_7x10_70_Raj.jpg>) |
 
 ## Sources · منابع
 

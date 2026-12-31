@@ -147,11 +147,25 @@ New drawings after the type, made in code. They are not pictures of real carpets
 | <a href="../images/arab-khamseh/arab-khamseh-1.webp"><img src="../images/small/arab-khamseh-1.webp" width="180" loading="lazy" alt="Arab Khamseh, dark on dark, navy"></a> | <a href="../images/arab-khamseh/arab-khamseh-2.webp"><img src="../images/small/arab-khamseh-2.webp" width="180" loading="lazy" alt="Arab Khamseh, dark on dark, brown"></a> | <a href="../images/arab-khamseh/arab-khamseh-3.webp"><img src="../images/small/arab-khamseh-3.webp" width="180" loading="lazy" alt="Arab Khamseh, dark on dark, red"></a> | <a href="../images/arab-khamseh/arab-khamseh-4.webp"><img src="../images/small/arab-khamseh-4.webp" width="180" loading="lazy" alt="Arab Khamseh, dark on dark, blue"></a> | <a href="../images/arab-khamseh/arab-khamseh-5.webp"><img src="../images/small/arab-khamseh-5.webp" width="180" loading="lazy" alt="Arab Khamseh, dark on dark, copper"></a> |
 | [drawn after · کشیده از روی](<https://paykareh.scu.ac.ir/article_17278_3fc766eeb8f90bc3d4e5b0ed68639eee.pdf>) | [drawn after · کشیده از روی](<https://claremontrug.com/antique-oriental-rugs-carpets/persian/blue/khamseh-antique-persian-rug-7721>) | [drawn after · کشیده از روی](<https://paykareh.scu.ac.ir/article_17278_3fc766eeb8f90bc3d4e5b0ed68639eee.pdf>) | [drawn after · کشیده از روی](<https://paykareh.scu.ac.ir/article_17278_3fc766eeb8f90bc3d4e5b0ed68639eee.pdf>) | [drawn after · کشیده از روی](<https://rugrabbit.com/node/243678>) |
 
+**Baharlu, garden of birds · بهارلو (باغ پرندگان)**
+
+| night blue · سرمه‌ای تیره | indigo · نیلی |
+|:-:|:-:|
+| <a href="../images/baharlu/baharlu-1.webp"><img src="../images/small/baharlu-1.webp" width="180" loading="lazy" alt="Baharlu, garden of birds, night blue"></a> | <a href="../images/baharlu/baharlu-2.webp"><img src="../images/small/baharlu-2.webp" width="180" loading="lazy" alt="Baharlu, garden of birds, indigo"></a> |
+| [drawn after · کشیده از روی](<https://www.brianmacdonaldantiquerugs.co.uk/1082920/antique-khamseh-confederacy-rug-baharlu-subtribe-fars-province-southwest-persia/>) | [drawn after · کشیده از روی](<https://www.knightsantiques.co.uk/430308/antique-south-west-persian-khamseh-rug-baharlu-sub-tribe-star-border-circa-1900/>) |
+
 **Khamseh bird carpet · خمسه مرغی**
 
 | navy · سرمه‌ای | ivory · عاجی | turquoise · فیروزه‌ای | red · سرخ |
 |:-:|:-:|:-:|:-:|
 | <a href="../images/khamseh-birds/khamseh-birds-1.webp"><img src="../images/small/khamseh-birds-1.webp" width="180" loading="lazy" alt="Khamseh bird carpet, navy"></a> | <a href="../images/khamseh-birds/khamseh-birds-2.webp"><img src="../images/small/khamseh-birds-2.webp" width="180" loading="lazy" alt="Khamseh bird carpet, ivory"></a> | <a href="../images/khamseh-birds/khamseh-birds-3.webp"><img src="../images/small/khamseh-birds-3.webp" width="180" loading="lazy" alt="Khamseh bird carpet, turquoise"></a> | <a href="../images/khamseh-birds/khamseh-birds-4.webp"><img src="../images/small/khamseh-birds-4.webp" width="180" loading="lazy" alt="Khamseh bird carpet, red"></a> |
+
+**Arab Jinni, people and sun lions · عرب جنی (آدمک‌ها و شیر و خورشید)**
+
+| deep blue · سرمه‌ای | black · سیاه |
+|:-:|:-:|
+| <a href="../images/arab-jinni/arab-jinni-1.webp"><img src="../images/small/arab-jinni-1.webp" width="180" loading="lazy" alt="Arab Jinni, people and sun lions, deep blue"></a> | <a href="../images/arab-jinni/arab-jinni-2.webp"><img src="../images/small/arab-jinni-2.webp" width="180" loading="lazy" alt="Arab Jinni, people and sun lions, black"></a> |
+| [drawn after · کشیده از روی](<https://www.rugtracker.com/2020/05/rugs-from-fars-region.html>) | [drawn after · کشیده از روی](<https://www.rugtracker.com/2020/05/rugs-from-fars-region.html>) |
 
 **Shariatmadar design of Ij · هور شریعتمدار ایج**
 

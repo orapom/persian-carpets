@@ -13,7 +13,7 @@
 - Weavers: Qashqai and Luri women working to order for producers, best known among them the Zollanvari family
 - Period: From the 1980s; room sizes from 1989
 - Layout: Open field, Compartments, Pictorial, Stripes
-- Motifs: Animals, Tree, Human figure, Checkerboard, landscape, Zigzag, saw teeth
+- Motifs: Animals, Tree, Human figure, Checkerboard, Landscape, Zigzag, saw teeth
 - How sure we are: high: good sources agree
 - Belongs to: [Gabbeh](<gabbeh.md>)
 
@@ -68,7 +68,7 @@ The low figure is that of V&A T.62-1995, the high one comes from dealers.
 - بافندگان: زنان قشقایی و لر به سفارش تولیدکنندگان؛ نامدارترین آنان خانوادهٔ ذوالانواری
 - دوره: از دههٔ ۱۹۸۰؛ اندازه‌های بزرگ از ۱۹۸۹
 - نقشه: کف‌ساده، قابی و خشتی، تصویری، محرمات
-- نقش‌ها: جانوران، درختی، پیکرهٔ آدمی، شطرنجی، چشم‌انداز، جناغی و دندانه
+- نقش‌ها: جانوران، درختی، پیکرهٔ آدمی، شطرنجی، منظره، جناغی و دندانه
 - چه اندازه مطمئنیم: زیاد: منابع خوب با هم می‌خوانند
 - بخشی از: [گبه](<gabbeh.md>)
 

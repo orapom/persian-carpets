@@ -159,6 +159,13 @@ New drawings after the type, made in code. They are not pictures of real carpets
 | <a href="../images/heris-star/heris-star-1.webp"><img src="../images/small/heris-star-1.webp" width="180" loading="lazy" alt="Heris stepped medallion, red"></a> | <a href="../images/heris-star/heris-star-2.webp"><img src="../images/small/heris-star-2.webp" width="180" loading="lazy" alt="Heris stepped medallion, turquoise"></a> | <a href="../images/heris-star/heris-star-3.webp"><img src="../images/small/heris-star-3.webp" width="180" loading="lazy" alt="Heris stepped medallion, brown"></a> | <a href="../images/heris-star/heris-star-4.webp"><img src="../images/small/heris-star-4.webp" width="180" loading="lazy" alt="Heris stepped medallion, navy"></a> | <a href="../images/heris-star/heris-star-5.webp"><img src="../images/small/heris-star-5.webp" width="180" loading="lazy" alt="Stepped medallion in the manner of Heriz, black"></a> | <a href="../images/heris-star/heris-star-6.webp"><img src="../images/small/heris-star-6.webp" width="180" loading="lazy" alt="Heris stepped medallion, madder"></a> | <a href="../images/heris-star/heris-star-7.webp"><img src="../images/small/heris-star-7.webp" width="180" loading="lazy" alt="Heris stepped medallion, petrol blue"></a> | <a href="../images/heris-star/heris-star-8.webp"><img src="../images/small/heris-star-8.webp" width="180" loading="lazy" alt="Heris stepped medallion, walnut"></a> | <a href="../images/heris-star/heris-star-9.webp"><img src="../images/small/heris-star-9.webp" width="180" loading="lazy" alt="Heris stepped medallion, dark blue"></a> | <a href="../images/heris-star/heris-star-10.webp"><img src="../images/small/heris-star-10.webp" width="180" loading="lazy" alt="Stepped medallion in the manner of Heriz, soot black"></a> |
 |  |  |  |  | a real carpet near this one · قالی واقعیِ نزدیک به آن: [Carpet, probably Heriz, 1850-1875](<https://collections.vam.ac.uk/item/O67190/>) |  |  |  |  | a real carpet near this one · قالی واقعیِ نزدیک به آن: [Carpet, probably Heriz, 1850-1875](<https://collections.vam.ac.uk/item/O67190/>) |
 
+**Ahar · اهر**
+
+| brick rose · گلی آجری | rose red · سرخ گلی |
+|:-:|:-:|
+| <a href="../images/ahar/ahar-1.webp"><img src="../images/small/ahar-1.webp" width="180" loading="lazy" alt="Ahar, brick rose"></a> | <a href="../images/ahar/ahar-2.webp"><img src="../images/small/ahar-2.webp" width="180" loading="lazy" alt="Ahar, rose red"></a> |
+| [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/ahar-rugs/>) | [drawn after · کشیده از روی](<https://rugtherock.com/blogs/magazine/ahar-village-rugs-six-designs>) |
+
 **Bakhshayesh giant herati · بخشایش ماهی‌درهم**
 
 | brown · قهوه‌ای | turquoise · فیروزه‌ای | rose · گلی | navy · سرمه‌ای |
@@ -170,6 +177,13 @@ New drawings after the type, made in code. They are not pictures of real carpets
 | red · سرخ | ivory · عاجی | blue · آبی | copper · مسی |
 |:-:|:-:|:-:|:-:|
 | <a href="../images/gorevan-star/gorevan-star-1.webp"><img src="../images/small/gorevan-star-1.webp" width="180" loading="lazy" alt="Gorevan great star, red"></a> | <a href="../images/gorevan-star/gorevan-star-2.webp"><img src="../images/small/gorevan-star-2.webp" width="180" loading="lazy" alt="Gorevan great star, ivory"></a> | <a href="../images/gorevan-star/gorevan-star-3.webp"><img src="../images/small/gorevan-star-3.webp" width="180" loading="lazy" alt="Gorevan great star, blue"></a> | <a href="../images/gorevan-star/gorevan-star-4.webp"><img src="../images/small/gorevan-star-4.webp" width="180" loading="lazy" alt="Gorevan great star, copper"></a> |
+
+**Mehraban of Sarab · مهربان سراب**
+
+| crimson · قرمز لاکی | deep red · سرخ تیره |
+|:-:|:-:|
+| <a href="../images/mehraban/mehraban-1.webp"><img src="../images/small/mehraban-1.webp" width="180" loading="lazy" alt="Mehraban of Sarab, crimson"></a> | <a href="../images/mehraban/mehraban-2.webp"><img src="../images/small/mehraban-2.webp" width="180" loading="lazy" alt="Mehraban of Sarab, deep red"></a> |
+| [drawn after · کشیده از روی](<https://shahabrug.com/magnificent-mehraban-carpet/>) | Varies the type from its documented motifs and follows no single carpet · بر پایهٔ نقش‌های ثبت‌شدهٔ این گونه کشیده شده و از روی قالی معینی نیست |
 
 **Serapi anchor medallion · ترنج لنگری سراپی**
 

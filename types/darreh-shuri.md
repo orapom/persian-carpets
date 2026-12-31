@@ -2,6 +2,8 @@
 
 [All types](README.md) · [Carpets](../GALLERY.md) · [Glossary](../GLOSSARY.md) · [This page in the guide](https://orapom.github.io/persian-carpets/#/type/darreh-shuri)
 
+<img src="../images/small/darreh-shuri-1.webp" width="720" alt="Darreh-Shuri, bag and camels: a new drawing after this type">
+
 ## Darreh-Shuri
 
 **A Qashqai tribe known for gabbehs, kilims and two-colour flat-woven bags more than for carpets.**
@@ -107,6 +109,17 @@ Warp-faced alternating float weave, 24 to 34 warps per inch.
 ## Real examples · نمونه‌های واقعی
 
 - Blue and white warp-patterned khorjin · خورجین سرمه‌ای و سفید چله‌نما: [Qashqa'i bag (khorjin), probably Darrehshuri](<https://ne-rugsociety.org/spbag-exhibit/qashqai-bag-plate-3/>), not stated, New England Rug Society, South Persian bag exhibition, plate 3
+
+## Our drawings of it · نقاشی‌های ما از آن
+
+New drawings after the type, made in code. They are not pictures of real carpets.
+
+**Darreh-Shuri, bag and camels · دره‌شوری (خورجین و گبهٔ شتر)**
+
+| ivory · عاجی | blue · آبی |
+|:-:|:-:|
+| <a href="../images/darreh-shuri/darreh-shuri-1.webp"><img src="../images/small/darreh-shuri-1.webp" width="180" loading="lazy" alt="Darreh-Shuri, bag and camels, ivory"></a> | <a href="../images/darreh-shuri/darreh-shuri-2.webp"><img src="../images/small/darreh-shuri-2.webp" width="180" loading="lazy" alt="Darreh-Shuri, bag and camels, blue"></a> |
+| [drawn after · کشیده از روی](<https://ne-rugsociety.org/spbag-exhibit/qashqai-bag-plate-3/>) | [drawn after · کشیده از روی](<https://zollanvari.com/gabbehs>) |
 
 ## Sources · منابع
 

@@ -2,7 +2,7 @@
 
 [All types](README.md) · [Carpets](../GALLERY.md) · [Glossary](../GLOSSARY.md) · [This page in the guide](https://orapom.github.io/persian-carpets/#/type/isfahan)
 
-<img src="../images/small/isfahan-seirafian-1.webp" width="720" alt="Isfahan dome medallion: a new drawing after this type">
+<img src="../images/small/isfahan-ahmad-1.webp" width="720" alt="Isfahan Ahmad: a new drawing after this type">
 
 ## Isfahan
 
@@ -134,6 +134,27 @@ Iranian sources give 4,500 to 5,000 knots per dm² as usual; the best work passe
 ## Our drawings of it · نقاشی‌های ما از آن
 
 New drawings after the type, made in code. They are not pictures of real carpets.
+
+**Isfahan Ahmad · احمد اصفهان**
+
+| navy · سرمه‌ای | wine · شرابی |
+|:-:|:-:|
+| <a href="../images/isfahan-ahmad/isfahan-ahmad-1.webp"><img src="../images/small/isfahan-ahmad-1.webp" width="180" loading="lazy" alt="Isfahan Ahmad, navy"></a> | <a href="../images/isfahan-ahmad/isfahan-ahmad-2.webp"><img src="../images/small/isfahan-ahmad-2.webp" width="180" loading="lazy" alt="Isfahan Ahmad, wine"></a> |
+| [drawn after · کشیده از روی](<https://carpet-collector.com/product/isfahan-ahmad-type-at-its-best/>) | [drawn after · کشیده از روی](<https://commons.wikimedia.org/wiki/File:A_pictorial_Isfahan_rug,_signed_Ahmad_Esfahani,_central_Persia,_circa_1900.jpg>) |
+
+**Davari of Isfahan · داوری اصفهان**
+
+| peach · هلویی | sky blue · آبی آسمانی |
+|:-:|:-:|
+| <a href="../images/isfahan-davari/isfahan-davari-1.webp"><img src="../images/small/isfahan-davari-1.webp" width="180" loading="lazy" alt="Davari of Isfahan, peach"></a> | <a href="../images/isfahan-davari/isfahan-davari-2.webp"><img src="../images/small/isfahan-davari-2.webp" width="180" loading="lazy" alt="Davari of Isfahan, sky blue"></a> |
+| [drawn after · کشیده از روی](<https://carpet-collector.com/product/davari-turqouise-dream-copy/>) | [drawn after · کشیده از روی](<https://www.bukowskis.com/en/auctions/657/299-a-fine-signed-davari-isfahan-rug-c-233-x-148-cm>) |
+
+**Haghighi of Isfahan · حقیقی اصفهان**
+
+| grey · خاکستری | ivory · کرم |
+|:-:|:-:|
+| <a href="../images/isfahan-haghighi/isfahan-haghighi-1.webp"><img src="../images/small/isfahan-haghighi-1.webp" width="180" loading="lazy" alt="Haghighi of Isfahan, grey"></a> | <a href="../images/isfahan-haghighi/isfahan-haghighi-2.webp"><img src="../images/small/isfahan-haghighi-2.webp" width="180" loading="lazy" alt="Haghighi of Isfahan, ivory"></a> |
+| [drawn after · کشیده از روی](<https://carpet-collector.com/product/the-iconic-tile-design-by-mohammad-haghighi/>) | [drawn after · کشیده از روی](<https://carpet-collector.com/product/geometric-gol-bolbol-by-nasrollah-haghighi/>) |
 
 **Isfahan dome medallion · ترنج گنبدی اصفهان**
 

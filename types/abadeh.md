@@ -2,6 +2,8 @@
 
 [All types](README.md) · [Carpets](../GALLERY.md) · [Glossary](../GLOSSARY.md) · [This page in the guide](https://orapom.github.io/persian-carpets/#/type/abadeh)
 
+<img src="../images/small/abadeh-1.webp" width="720" alt="Abadeh, Heybatlu and vases: a new drawing after this type">
+
 ## Abadeh
 
 **The town rug of northern Fars, on cotton warps, known for two designs: Heybatlu and the zel-e soltan vase pattern.**
@@ -121,6 +123,17 @@ The density range comes from a trade guide on modern production, which elsewhere
 - Zel-e soltan on ivory · ظل‌السلطانی بر زمینهٔ سفید: [Abadeh rug with Zili Sultan design](<https://www.knightsantiques.co.uk/528834/antique-abedeh-rug-with-zili-sultan-design-superb-soft-colours-circa-1900/>), c. 1900, Knights Antiques, England, R-1482 (sold)
 - Vases and birds of the 1930s · گلدان و پرندهٔ دههٔ ۱۹۳۰: [Abadeh rug, Zili Sultan design](<https://www.steelmanrugs.com/4x6-5x8/persian-tribal-rug-52-x-68-abadeh-rug>), 1930s, Steelman Rugs, no. 111888
 - Small medallion with linked rosette border · ترنج کوچک با حاشیهٔ گل پیوسته: [Abadeh rug with tribal design](<https://knightsantiques.co.uk/983845/antique-abedeh-rug-with-tribal-design-outstanding-example-circa-1920/>), c. 1920, Knights Antiques, England, R-2054
+
+## Our drawings of it · نقاشی‌های ما از آن
+
+New drawings after the type, made in code. They are not pictures of real carpets.
+
+**Abadeh, Heybatlu and vases · آباده (هیبت‌لو و گلدانی)**
+
+| navy and red · سرمه‌ای و سرخ | ivory · عاجی |
+|:-:|:-:|
+| <a href="../images/abadeh/abadeh-1.webp"><img src="../images/small/abadeh-1.webp" width="180" loading="lazy" alt="Abadeh, Heybatlu and vases, navy and red"></a> | <a href="../images/abadeh/abadeh-2.webp"><img src="../images/small/abadeh-2.webp" width="180" loading="lazy" alt="Abadeh, Heybatlu and vases, ivory"></a> |
+| [drawn after · کشیده از روی](<https://knightsantiques.co.uk/983845/antique-abedeh-rug-with-tribal-design-outstanding-example-circa-1920/>) | [drawn after · کشیده از روی](<https://www.knightsantiques.co.uk/528834/antique-abedeh-rug-with-zili-sultan-design-superb-soft-colours-circa-1900/>) |
 
 ## Sources · منابع
 

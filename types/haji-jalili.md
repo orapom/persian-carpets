@@ -2,6 +2,8 @@
 
 [All types](README.md) · [Carpets](../GALLERY.md) · [Glossary](../GLOSSARY.md) · [This page in the guide](https://orapom.github.io/persian-carpets/#/type/haji-jalili)
 
+<img src="../images/small/haji-jalili-1.webp" width="720" alt="Haji Jalili Tabriz: a new drawing after this type">
+
 ## Haji Jalili Tabriz
 
 **A name for the most refined Tabriz carpets of the late 19th century, with soft copper and cream colours and very fine drawing.**
@@ -110,6 +112,17 @@ Trade sources speak of more than 300 knots per square inch; we found no museum m
 
 - Dark medallion with animals and inscription · ترنج تیره با جانوران و کتیبه: [Tabriz Haji Djalili, Iran, Dorotheum lot 197](<https://www.jozan.net/auction-prices/persian-rugs/tabriz/>), c. 1900, Auction, Dorotheum, 12 April 2022, lot 197 (570 × 422 cm)
 - Tree of life under an arch · محرابی درخت زندگی: [Hadji Jallili Tabriz 'Tree of Life'](<https://commons.wikimedia.org/wiki/File:Hadji_Jallili_Tabriz_%E2%80%9CTree_of_Life%E2%80%9D,_11ft_7in_x_15ft_0in._Dated_1875.jpg>), the page gives 1875, Dealer photograph on Wikimedia Commons (11 ft 7 in × 15 ft)
+
+## Our drawings of it · نقاشی‌های ما از آن
+
+New drawings after the type, made in code. They are not pictures of real carpets.
+
+**Haji Jalili Tabriz · حاجی جلیلی تبریز**
+
+| copper · مسی | navy · سرمه‌ای |
+|:-:|:-:|
+| <a href="../images/haji-jalili/haji-jalili-1.webp"><img src="../images/small/haji-jalili-1.webp" width="180" loading="lazy" alt="Haji Jalili Tabriz, copper"></a> | <a href="../images/haji-jalili/haji-jalili-2.webp"><img src="../images/small/haji-jalili-2.webp" width="180" loading="lazy" alt="Haji Jalili Tabriz, navy"></a> |
+| [drawn after · کشیده از روی](<https://www.jozan.net/auction-prices/persian-rugs/tabriz/>) | [drawn after · کشیده از روی](<https://commons.wikimedia.org/wiki/File:Hadji_Jallili_Tabriz_%E2%80%9CTree_of_Life%E2%80%9D,_11ft_7in_x_15ft_0in._Dated_1875.jpg>) |
 
 ## Sources · منابع
 

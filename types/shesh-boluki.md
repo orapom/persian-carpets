@@ -2,6 +2,8 @@
 
 [All types](README.md) · [Carpets](../GALLERY.md) · [Glossary](../GLOSSARY.md) · [This page in the guide](https://orapom.github.io/persian-carpets/#/type/shesh-boluki)
 
+<img src="../images/small/shesh-boluki-1.webp" width="720" alt="Shesh Boluki, fowl and flower rows: a new drawing after this type">
+
 ## Shesh Boluki
 
 **The largest weaving tribe of the Qashqai, keepers of the old angular eshkali designs.**
@@ -109,6 +111,17 @@ One auction rug with symmetric knots has also been given to the tribe, with doub
 - Long Arab Cherpanlu carpet with red diamonds · قالی کشیدهٔ عرب چرپانلو: [Old Qashqai carpet (Arab Cherpanlu)](<https://goljaam.icsa.ir/article-1-868-fa.pdf>), not stated, Published by Eschenbrenner, p. 23 of the Persian edition (2005); fig. 1 in Goljaam 40
 - Pool within pool, eleven medallions · حوض در حوض، یازده ترنج: [Carpet with the Arab Cherpanlu 'howz dar howz' design](<https://goljaam.icsa.ir/article-1-532-fa.pdf>), about 2007–2017, Rahmani and Moghanipour, Goljaam 35, fig. 6, Firuzabad district
 - Joined medallions with three long-necked fowl · ترنج‌های پیوسته با سه مرغ گردن‌بلند: [Qashqai Shishboluki rug](<https://claremontrug.com/antique-oriental-rugs-carpets/rug/?id=7457>), late 19th century, Claremont Rug Company, no. 7457 (sold)
+
+## Our drawings of it · نقاشی‌های ما از آن
+
+New drawings after the type, made in code. They are not pictures of real carpets.
+
+**Shesh Boluki, fowl and flower rows · شش‌بلوکی (مرغ گردن‌دراز و گل‌های ردیفی)**
+
+| ivory · عاجی | blue · آبی |
+|:-:|:-:|
+| <a href="../images/shesh-boluki/shesh-boluki-1.webp"><img src="../images/small/shesh-boluki-1.webp" width="180" loading="lazy" alt="Shesh Boluki, fowl and flower rows, ivory"></a> | <a href="../images/shesh-boluki/shesh-boluki-2.webp"><img src="../images/small/shesh-boluki-2.webp" width="180" loading="lazy" alt="Shesh Boluki, fowl and flower rows, blue"></a> |
+| [drawn after · کشیده از روی](<https://claremontrug.com/antique-oriental-rugs-carpets/rug/?id=7457>) | [drawn after · کشیده از روی](<https://claremontrug.com/antique-oriental-rugs-carpets/persian/blue/qashqai-shishboluki-persian-antique-tribal-rug-6617>) |
 
 ## Sources · منابع
 

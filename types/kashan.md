@@ -156,6 +156,20 @@ New drawings after the type, made in code. They are not pictures of real carpets
 | <a href="../images/old-city/old-city-1.webp"><img src="../images/small/old-city-1.webp" width="180" loading="lazy" alt="Old city medallion, navy"></a> | <a href="../images/old-city/old-city-2.webp"><img src="../images/small/old-city-2.webp" width="180" loading="lazy" alt="Old city medallion, red"></a> | <a href="../images/old-city/old-city-3.webp"><img src="../images/small/old-city-3.webp" width="180" loading="lazy" alt="Old city medallion, green"></a> | <a href="../images/old-city/old-city-4.webp"><img src="../images/small/old-city-4.webp" width="180" loading="lazy" alt="Kashan medallion with a millefleur field, violet"></a> |
 |  |  |  | a real carpet near this one · قالی واقعیِ نزدیک به آن: [Kashan, 415 x 316 cm, c. 1940](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/kashan-rugs/more-kashan-rugs/>) |
 
+**Dabir Kashan · دبیر کاشان**
+
+| yellow · زرد کاهی | navy · سرمه‌ای |
+|:-:|:-:|
+| <a href="../images/kashan-dabir/kashan-dabir-1.webp"><img src="../images/small/kashan-dabir-1.webp" width="180" loading="lazy" alt="Dabir Kashan, yellow"></a> | <a href="../images/kashan-dabir/kashan-dabir-2.webp"><img src="../images/small/kashan-dabir-2.webp" width="180" loading="lazy" alt="Dabir Kashan, navy"></a> |
+| [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/kashan-rugs/dabir-kashan/>) | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/kashan-rugs/dabir-kashan/>) |
+
+**Manchester Kashan · کاشان منچستر**
+
+| brick red · سرخ آجری | crimson · لاکی |
+|:-:|:-:|
+| <a href="../images/kashan-manchester/kashan-manchester-1.webp"><img src="../images/small/kashan-manchester-1.webp" width="180" loading="lazy" alt="Manchester Kashan, brick red"></a> | <a href="../images/kashan-manchester/kashan-manchester-2.webp"><img src="../images/small/kashan-manchester-2.webp" width="180" loading="lazy" alt="Manchester Kashan, crimson"></a> |
+| [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/kashan-rugs/manchester-kashan/>) | [drawn after · کشیده از روی](<https://www.claremontrug.com/antique-oriental-rugs-carpets/persian/deep-red/manchester-kashan-antique-persian-rug-11121>) |
+
 **Mohtasham Kashan · محتشم کاشان**
 
 | rose · گلی | brown · قهوه‌ای | purple · بنفش | green · سبز |

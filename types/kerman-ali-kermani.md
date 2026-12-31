@@ -13,7 +13,7 @@
 - Weavers: The workshop of Ustad Ali Kermani, a pupil of Abu'l-Qasim Kermani; the designer Hasan Khan Shahrokhi worked with him
 - Period: About 1890 to about 1911, going by dated and attributed carpets
 - Layout: Pictorial, Medallion
-- Motifs: Human figure, landscape, Writing, building, Tree, Vase
+- Motifs: Human figure, Landscape, Writing, Monument, Tree, Vase
 - How sure we are: medium: the main points are sourced, details may be uncertain
 - Belongs to: [Kerman pictorial carpets](<kerman-pictorial.md>)
 
@@ -67,7 +67,7 @@ The highest figure is the London carpet of 1909, the lowest the 60-raj carpet of
 - بافندگان: کارگاه استاد علی کرمانی، شاگرد ابوالقاسم کرمانی؛ طراح همراه او حسن‌خان شاهرخی بود
 - دوره: از حدود ۱۸۹۰ تا نزدیک ۱۹۱۱ میلادی، بر پایهٔ قالی‌های تاریخ‌دار و منسوب
 - نقشه: تصویری، ترنج‌دار
-- نقش‌ها: پیکرهٔ آدمی، چشم‌انداز، نوشته، بنا، درختی، گلدانی
+- نقش‌ها: پیکرهٔ آدمی، منظره، نوشته، بنای تاریخی، درختی، گلدانی
 - چه اندازه مطمئنیم: متوسط: اصل مطلب منبع دارد، ولی شاید جزئیات قطعی نباشد
 - بخشی از: [کرمان تصویری](<kerman-pictorial.md>)
 

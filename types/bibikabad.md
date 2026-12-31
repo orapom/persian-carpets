@@ -2,6 +2,8 @@
 
 [All types](README.md) · [Carpets](../GALLERY.md) · [Glossary](../GLOSSARY.md) · [This page in the guide](https://orapom.github.io/persian-carpets/#/type/bibikabad)
 
+<img src="../images/small/bibikabad-1.webp" width="720" alt="Bibikabad: a new drawing after this type">
+
 ## Bibikabad
 
 **A village that, unlike its neighbours, wove large room-size carpets.**
@@ -119,6 +121,17 @@ Based on trade guides; we found no documented knot count.
 ## Real examples · نمونه‌های واقعی
 
 - Long cream carpet with spindle medallion · کلگی کرم با ترنج دوکی: [Bibikabad](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/bibikabad-rugs/>), 1910, Rahmanan Antique and Decorative Rugs, New York, shown in the Jozan Bibikabad gallery
+
+## Our drawings of it · نقاشی‌های ما از آن
+
+New drawings after the type, made in code. They are not pictures of real carpets.
+
+**Bibikabad · بی‌بیک‌آباد**
+
+| pale yellow · زرد کم‌رنگ | red · سرخ |
+|:-:|:-:|
+| <a href="../images/bibikabad/bibikabad-1.webp"><img src="../images/small/bibikabad-1.webp" width="180" loading="lazy" alt="Bibikabad, pale yellow"></a> | <a href="../images/bibikabad/bibikabad-2.webp"><img src="../images/small/bibikabad-2.webp" width="180" loading="lazy" alt="Bibikabad, red"></a> |
+| [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/bibikabad-rugs/>) | [drawn after · کشیده از روی](<https://thepersianknot.com/bibikabad-1084/>) |
 
 ## Sources · منابع
 

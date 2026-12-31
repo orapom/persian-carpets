@@ -2,6 +2,8 @@
 
 [All types](README.md) · [Carpets](../GALLERY.md) · [Glossary](../GLOSSARY.md) · [This page in the guide](https://orapom.github.io/persian-carpets/#/type/chaleshtor)
 
+<img src="../images/small/chaleshtor-1.webp" width="720" alt="Chaleshtor, petalled medallions: a new drawing after this type">
+
 ## Chaleshtor
 
 **The best-known fine weave of the Bakhtiari area, with curved medallions and well-drawn panels.**
@@ -120,6 +122,17 @@ Row counts of 25 to 40 are reported.
 
 - Navy medallion, ivory corners with roses · ترنج سرمه‌ای، لچک کرم با رز: [Chaleshtor Bakhtiari, corner and medallion, code 48983, 210 × 142 cm](<https://ahmadcarpets.com/48983/>), Ahmad Carpets, Tehran
 - Ivory medallion, navy corners · ترنج کرم، لچک سرمه‌ای: [Chaleshtor Bakhtiari, corner and medallion, code 39285, 260 × 160 cm](<https://ahmadcarpets.com/39285/>), Ahmad Carpets, Tehran
+
+## Our drawings of it · نقاشی‌های ما از آن
+
+New drawings after the type, made in code. They are not pictures of real carpets.
+
+**Chaleshtor, petalled medallions · چالشتر (ترنج‌های پَرپَر)**
+
+| madder red · روناسی | crimson · زرشکی |
+|:-:|:-:|
+| <a href="../images/chaleshtor/chaleshtor-1.webp"><img src="../images/small/chaleshtor-1.webp" width="180" loading="lazy" alt="Chaleshtor, petalled medallions, madder red"></a> | <a href="../images/chaleshtor/chaleshtor-2.webp"><img src="../images/small/chaleshtor-2.webp" width="180" loading="lazy" alt="Chaleshtor, petalled medallions, crimson"></a> |
+| [drawn after · کشیده از روی](<https://ahmadcarpets.com/48983/>) | [drawn after · کشیده از روی](<https://ahmadcarpets.com/39285/>) |
 
 ## Sources · منابع
 

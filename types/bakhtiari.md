@@ -151,11 +151,32 @@ New drawings after the type, made in code. They are not pictures of real carpets
 | <a href="../images/bakhtiari-bags/bakhtiari-bags-1.webp"><img src="../images/small/bakhtiari-bags-1.webp" width="180" loading="lazy" alt="Bakhtiari and Lori bags, ivory"></a> | <a href="../images/bakhtiari-bags/bakhtiari-bags-2.webp"><img src="../images/small/bakhtiari-bags-2.webp" width="180" loading="lazy" alt="Bakhtiari and Lori bags, white and brown"></a> | <a href="../images/bakhtiari-bags/bakhtiari-bags-3.webp"><img src="../images/small/bakhtiari-bags-3.webp" width="180" loading="lazy" alt="Bakhtiari and Lori bags, blue"></a> | <a href="../images/bakhtiari-bags/bakhtiari-bags-4.webp"><img src="../images/small/bakhtiari-bags-4.webp" width="180" loading="lazy" alt="Bakhtiari and Lori bags, red and brown"></a> | <a href="../images/bakhtiari-bags/bakhtiari-bags-5.webp"><img src="../images/small/bakhtiari-bags-5.webp" width="180" loading="lazy" alt="Bakhtiari and Lori bags, brown"></a> |
 | [drawn after · کشیده از روی](<http://www.turkotek.com/mini_salon_00017/ms_17_t5.htm>) | [drawn after · کشیده از روی](<https://www.metmuseum.org/art/collection/search/681582>) | [drawn after · کشیده از روی](<https://ne-rugsociety.org/spbag-exhibit/luri-bakhtiyari-bag-face-28/>) | [drawn after · کشیده از روی](<https://rjohnhowe.wordpress.com/2014/09/26/a-potpourri-of-khorjin-saddlebags-by-bob-emry-part-2/>) | [drawn after · کشیده از روی](<https://rjohnhowe.wordpress.com/2014/01/12/mike-tschebull-on-bags-from-sw-and-ne-iran/>) |
 
+**Bakhtiari khan carpets with their inscriptions · قالی‌های خانی بختیاری با کتیبه**
+
+| navy and red · سرمه‌ای و سرخ | black and ivory · سیاه و عاجی |
+|:-:|:-:|
+| <a href="../images/bakhtiari-khan/bakhtiari-khan-1.webp"><img src="../images/small/bakhtiari-khan-1.webp" width="180" loading="lazy" alt="Bakhtiari khan carpets with their inscriptions, navy and red"></a> | <a href="../images/bakhtiari-khan/bakhtiari-khan-2.webp"><img src="../images/small/bakhtiari-khan-2.webp" width="180" loading="lazy" alt="Bakhtiari khan carpets with their inscriptions, black and ivory"></a> |
+| [drawn after · کشیده از روی](<https://hali.com/news/a-persian-weaving-legacy>) | [drawn after · کشیده از روی](<https://www.lot-art.com/auction-lots/A-Bakhtiari-Saman-Khan-carpet-of-arabesque-design-made-for-Amir-Hossein-Khan-Ilkhan-Zafar-d/45-bakhtiari_saman-12.11.25-bonham>) |
+
 **Bibibaff shield medallion · سپر بی‌بی‌باف**
 
 | red · سرخ | ivory · عاجی | blue · آبی | green · سبز |
 |:-:|:-:|:-:|:-:|
 | <a href="../images/bibibaff-shield/bibibaff-shield-1.webp"><img src="../images/small/bibibaff-shield-1.webp" width="180" loading="lazy" alt="Bibibaff shield medallion, red"></a> | <a href="../images/bibibaff-shield/bibibaff-shield-2.webp"><img src="../images/small/bibibaff-shield-2.webp" width="180" loading="lazy" alt="Bibibaff shield medallion, ivory"></a> | <a href="../images/bibibaff-shield/bibibaff-shield-3.webp"><img src="../images/small/bibibaff-shield-3.webp" width="180" loading="lazy" alt="Bibibaff shield medallion, blue"></a> | <a href="../images/bibibaff-shield/bibibaff-shield-4.webp"><img src="../images/small/bibibaff-shield-4.webp" width="180" loading="lazy" alt="Bibibaff shield medallion, green"></a> |
+
+**Boldaji, angular panels · بلداجی (خشت‌های شکسته)**
+
+| dark green and black · سبز سیر و سیاه | ruby and ivory · یاقوتی و عاجی |
+|:-:|:-:|
+| <a href="../images/boldaji/boldaji-1.webp"><img src="../images/small/boldaji-1.webp" width="180" loading="lazy" alt="Boldaji, angular panels, dark green and black"></a> | <a href="../images/boldaji/boldaji-2.webp"><img src="../images/small/boldaji-2.webp" width="180" loading="lazy" alt="Boldaji, angular panels, ruby and ivory"></a> |
+| [drawn after · کشیده از روی](<https://rugrabbit.com/node/248541>) | [drawn after · کشیده از روی](<https://ahmadcarpets.com/49671/>) |
+
+**Chaleshtor, petalled medallions · چالشتر (ترنج‌های پَرپَر)**
+
+| madder red · روناسی | crimson · زرشکی |
+|:-:|:-:|
+| <a href="../images/chaleshtor/chaleshtor-1.webp"><img src="../images/small/chaleshtor-1.webp" width="180" loading="lazy" alt="Chaleshtor, petalled medallions, madder red"></a> | <a href="../images/chaleshtor/chaleshtor-2.webp"><img src="../images/small/chaleshtor-2.webp" width="180" loading="lazy" alt="Chaleshtor, petalled medallions, crimson"></a> |
+| [drawn after · کشیده از روی](<https://ahmadcarpets.com/48983/>) | [drawn after · کشیده از روی](<https://ahmadcarpets.com/39285/>) |
 
 **Bakhtiari garden panels · خشتی بختیاری**
 
@@ -170,6 +191,13 @@ New drawings after the type, made in code. They are not pictures of real carpets
 |:-:|:-:|:-:|:-:|:-:|
 | <a href="../images/khesti-garden/khesti-garden-1.webp"><img src="../images/small/khesti-garden-1.webp" width="180" loading="lazy" alt="Bakhtiari garden panels, red"></a> | <a href="../images/khesti-garden/khesti-garden-2.webp"><img src="../images/small/khesti-garden-2.webp" width="180" loading="lazy" alt="Bakhtiari garden panels, navy"></a> | <a href="../images/khesti-garden/khesti-garden-3.webp"><img src="../images/small/khesti-garden-3.webp" width="180" loading="lazy" alt="Bakhtiari garden panels, green"></a> | <a href="../images/khesti-garden/khesti-garden-4.webp"><img src="../images/small/khesti-garden-4.webp" width="180" loading="lazy" alt="Bakhtiari garden panels, brown"></a> | <a href="../images/khesti-garden/khesti-garden-5.webp"><img src="../images/small/khesti-garden-5.webp" width="180" loading="lazy" alt="Lozenge garden panels, Bakhtiari, crimson"></a> |
 |  |  |  |  | a real carpet near this one · قالی واقعیِ نزدیک به آن: [Antique Bakhtiari carpet with interlocking lozenges, first quarter of the 20th century, 307 x 204 cm](<https://www.christopherleggeorientalcarpets.com/products/view/antique-persian-bakhtiari-carpet/>), [Carpet, compartmental garden design, Bakhtiari, 1850-1900 (square panels)](<https://collections.vam.ac.uk/item/O147462/carpet-unknown/>) |
+
+**Saman, panels and medallion · سامان (خشتی و ترنجی)**
+
+| ivory and red · عاجی و سرخ | brownish red · سرخ قهوه‌ای |
+|:-:|:-:|
+| <a href="../images/saman/saman-1.webp"><img src="../images/small/saman-1.webp" width="180" loading="lazy" alt="Saman, panels and medallion, ivory and red"></a> | <a href="../images/saman/saman-2.webp"><img src="../images/small/saman-2.webp" width="180" loading="lazy" alt="Saman, panels and medallion, brownish red"></a> |
+| [drawn after · کشیده از روی](<https://bid.sarasotaestateauction.com/online-auctions/sarasota-estate/rare-persian-hand-knotted-saman-bakhtiari-garden-panel-wool-rug-9537650>) | Varies the type from its documented motifs and follows no single carpet · بر پایهٔ نقش‌های ثبت‌شدهٔ این گونه کشیده شده و از روی قالی معینی نیست |
 
 **Tabriz cypress and pine · سرو و کاج تبریز**
 

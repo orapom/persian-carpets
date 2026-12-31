@@ -1,20 +1,20 @@
 # All types · همهٔ گونه‌ها
 
-446 types of Persian and Afghan carpets and their neighbours, by region. A picture means that we have drawn it.
+449 types of Persian and Afghan carpets and their neighbours, by region. A picture means that we have drawn it.
 
 ## Azerbaijan, Ardabil and Zanjan · آذربایجان، اردبیل و زنجان
 
 - **[Afshar of Takab](takab-afshar.md)** · افشار تکاب <a href="takab-afshar.md"><img src="../images/small/takab-afshar-1.webp" width="90" align="right" alt=""></a><br>The 'iron carpet' of West Azerbaijan, heavy and dense, with herati and large flowers.
-- **[Ahar](ahar.md)** · اهر<br>The northernmost town of the Heriz family, with a rounder medallion and a heavy weave.
+- **[Ahar](ahar.md)** · اهر <a href="ahar.md"><img src="../images/small/ahar-1.webp" width="90" align="right" alt=""></a><br>The northernmost town of the Heriz family, with a rounder medallion and a heavy weave.
 - **[Alabaf Tabriz](tabriz-alabaf.md)** · علاباف تبریز<br>A signed family workshop that wove good factory-scale Tabriz carpets in the 20th century.
 - **[Anbaran kilim (Namin)](anbaran-kilim.md)** · گلیم عنبران (نمین)<br>The dense, reversible wool kilim of Namin, with small samovar, tray and crab medallions.
-- **[Ardabil](ardabil.md)** · اردبیل<br>A light-ground geometric carpet with patterns related to Shirvan; only the name links it to the Safavid Ardabil Carpet.
+- **[Ardabil](ardabil.md)** · اردبیل <a href="ardabil.md"><img src="../images/small/ardabil-1.webp" width="90" align="right" alt=""></a><br>A light-ground geometric carpet with patterns related to Shirvan; only the name links it to the Safavid Ardabil Carpet.
 - **[Azarshahr](azarshahr.md)** · آذرشهر<br>A sturdy carpet from near Tabriz with a curving medallion on cream, known for two fixed designs, Kerman Qalam and Qaba.
 - **[Bakhshayesh](bakhshayesh.md)** · بخشایش <a href="bakhshayesh.md"><img src="../images/small/bakhshayesh-herati-1.webp" width="90" align="right" alt=""></a><br>The freest weaving of the Heriz district, with trees, birds and large, uncluttered medallions.
-- **[Benlian Tabriz](tabriz-benlian.md)** · تبریز بن‌لیان<br>A 20th-century Tabriz workshop using Safavid designs in lively colours with a bright blue.
+- **[Benlian Tabriz](tabriz-benlian.md)** · تبریز بن‌لیان <a href="tabriz-benlian.md"><img src="../images/small/tabriz-benlian-1.webp" width="90" align="right" alt=""></a><br>A 20th-century Tabriz workshop using Safavid designs in lively colours with a bright blue.
 - **[Bidgineh](bidgineh.md)** · بیدگینه<br>The heaviest rug of Zanjan, with fully depressed warps and two wefts, a hexagonal medallion and undyed wools.
 - **[Gorevan](gorevan.md)** · گوراوان <a href="gorevan.md"><img src="../images/small/gorevan-star-1.webp" width="90" align="right" alt=""></a><br>Both a real village of the Heriz district and a trade name for the coarser, stronger-coloured grade of the same design.
-- **[Haji Jalili Tabriz](haji-jalili.md)** · حاجی جلیلی<br>A name for the most refined Tabriz carpets of the late 19th century, with soft copper and cream colours and very fine drawing.
+- **[Haji Jalili Tabriz](haji-jalili.md)** · حاجی جلیلی <a href="haji-jalili.md"><img src="../images/small/haji-jalili-1.webp" width="90" align="right" alt=""></a><br>A name for the most refined Tabriz carpets of the late 19th century, with soft copper and cream colours and very fine drawing.
 - **[Heriz](heriz.md)** · هریس <a href="heriz.md"><img src="../images/small/heris-leaves-1.webp" width="90" align="right" alt=""></a><br>A large, sturdy carpet from the Azerbaijan uplands with an angular medallion, in which curved city drawing is turned into straight lines.
 - **[Javan Amirkhiz Tabriz](tabriz-javan.md)** · جوان امیرخیزی تبریز <a href="tabriz-javan.md"><img src="../images/small/tabriz-javan-1.webp" width="90" align="right" alt=""></a><br>Large, full-piled Tabriz carpets with an all-over red or navy field and the name 'Javan Amirkhiz' at one end.
 - **[Karaja](karaja.md)** · قراجه <a href="karaja.md"><img src="../images/small/karaja-row-1.webp" width="90" align="right" alt=""></a><br>A single-wefted rug or runner with three small geometric medallions in line, the middle one hooked.
@@ -24,7 +24,7 @@
 - **[Khoy](khoy.md)** · خوی<br>The town of the small-herati carpet in West Azerbaijan, whose carpets were once sold as Tabriz.
 - **[Lamberan](lamberan.md)** · لمبران<br>A village rug and long rug related to Karaja, with hooked hexagons on a red ground.
 - **[Masnad of Anbaran](masnad.md)** · مسند عنبران<br>Small reversible kilim of Ardabil with repeated flowers and the charkhi and vakili borders.
-- **[Mehraban](mehraban.md)** · مهربان<br>A coarse, long-piled member of the Heriz family from a town fourteen kilometres to its south.
+- **[Mehraban](mehraban.md)** · مهربان <a href="mehraban.md"><img src="../images/small/mehraban-1.webp" width="90" align="right" alt=""></a><br>A coarse, long-piled member of the Heriz family from a town fourteen kilometres to its south.
 - **[Meshkin](meshkin.md)** · مشکین (مشگین‌شهر) <a href="meshkin.md"><img src="../images/small/meshkin-runner-1.webp" width="90" align="right" alt=""></a><br>Heavy geometric runners from the slopes of Sabalan, with patterns close to Kazak and Shirvan.
 - **[Mianeh](mianeh.md)** · میانه<br>Village rugs and runners from the road between Tabriz and Zanjan, with successive medallions and small figures.
 - **[Modern fine Tabriz (50–70 raj)](tabriz-modern.md)** · تبریز ریزبافت امروزی<br>Tabriz carpets of fifty to seventy raj in fine wool and silk, known by the name of their designer.
@@ -41,7 +41,7 @@
 - **[Silk Heriz](silk-heriz.md)** · هریس ابریشمی <a href="silk-heriz.md"><img src="../images/small/silk-heriz-1.webp" width="90" align="right" alt=""></a><br>Nineteenth-century all-silk rugs with trees, niches, gardens and verse, freer and softer than Tabriz silks.
 - **[Tabatabai Tabriz](tabriz-tabatabai.md)** · طباطبایی تبریز<br>Export carpets of Tabriz from the middle of the 20th century, densely patterned, often with animals or hunts, some signed Tabatabai.
 - **[Tabriz](tabriz.md)** · تبریز <a href="tabriz.md"><img src="../images/small/hall-two-medallions-1.webp" width="90" align="right" alt=""></a><br>The city carpet of Azerbaijan, woven from exact cartoons with the symmetric knot, in every design from medallion and herati to landscape and hunt.
-- **[Tabriz Four Seasons and pictorial](tabriz-pictorial.md)** · چهارفصل و تصویری تبریز<br>Carpets that tell a story: the four seasons, village work, old monuments and portraits.
+- **[Tabriz Four Seasons and pictorial](tabriz-pictorial.md)** · چهارفصل و تصویری تبریز <a href="tabriz-pictorial.md"><img src="../images/small/tabriz-pictorial-1.webp" width="90" align="right" alt=""></a><br>Carpets that tell a story: the four seasons, village work, old monuments and portraits.
 - **[Tabriz Mahi](tabriz-mahi.md)** · ماهی تبریز <a href="tabriz-mahi.md"><img src="../images/small/tabriz-mahi-1.webp" width="90" align="right" alt=""></a><br>The herati pattern drawn small and close over the whole ground, with medallion and corners of the same pattern in other colours.
 - **[Tabriz garden and panel carpet](tabriz-kheshti.md)** · خشتی و باغی تبریز<br>The Persian garden divided into square plots with trees and vases, drawn with the refinement of the Tabriz city workshop.
 - **[Tabriz hunting carpet](tabriz-hunting.md)** · شکارگاه تبریز<br>A Tabriz carpet with hunting or animal-combat scenes in a garden of palmettes.
@@ -71,12 +71,12 @@
 ## Hamadan and Malayer · همدان و ملایر
 
 - **[Asadabad](asadabad.md)** · اسدآباد<br>The sturdy red rug of the Asadabad pass, with open herati and a Kurdish touch.
-- **[Bibikabad](bibikabad.md)** · بی‌بیک‌آباد<br>A village that, unlike its neighbours, wove large room-size carpets.
-- **[Borchalu](borchalu.md)** · بزچلو<br>A red, flowery rug from east of Hamadan, softer in drawing than other villages.
+- **[Bibikabad](bibikabad.md)** · بی‌بیک‌آباد <a href="bibikabad.md"><img src="../images/small/bibikabad-1.webp" width="90" align="right" alt=""></a><br>A village that, unlike its neighbours, wove large room-size carpets.
+- **[Borchalu](borchalu.md)** · بزچلو <a href="borchalu.md"><img src="../images/small/borchalu-1.webp" width="90" align="right" alt=""></a><br>A red, flowery rug from east of Hamadan, softer in drawing than other villages.
 - **[Camel-ground Hamadan](hamadan-camel.md)** · شتری همدان <a href="hamadan-camel.md"><img src="../images/small/hamadan-pole-1.webp" width="90" align="right" alt=""></a><br>Runners and long carpets of Hamadan with camel-coloured field, wide plain camel edge and a chain of medallions.
-- **[Dargazin](dargazin.md)** · درگزین<br>Red floral runners and rugs with separate sprays, close to the Sarouk manner.
+- **[Dargazin](dargazin.md)** · درگزین <a href="dargazin.md"><img src="../images/small/dargazin-1.webp" width="90" align="right" alt=""></a><br>Red floral runners and rugs with separate sprays, close to the Sarouk manner.
 - **[Enjelas](enjelas.md)** · انجلاس <a href="enjelas.md"><img src="../images/small/enjelas-1.webp" width="90" align="right" alt=""></a><br>One of the best-woven village rugs of Hamadan, with small herati on red or dark blue.
-- **[Hamadan](hamadan.md)** · همدان<br>The collective name for village rugs around Hamadan, mostly single-wefted with the symmetric knot.
+- **[Hamadan](hamadan.md)** · همدان <a href="hamadan.md"><img src="../images/small/hamadan-1.webp" width="90" align="right" alt=""></a><br>The collective name for village rugs around Hamadan, mostly single-wefted with the symmetric knot.
 - **[Hamadan city weave (Shahrbaf)](hamadan-shahrbaf.md)** · شهرباف همدان <a href="hamadan-shahrbaf.md"><img src="../images/small/hamadan-shahrbaf-1.webp" width="90" align="right" alt=""></a><br>The double-wefted city carpet of Hamadan, with medallion, spray and herati designs.
 - **[Hosseinabad](hosseinabad.md)** · حسین‌آباد<br>Red herati with a small lozenge, the best-known face of Hamadan in the market.
 - **[Jozan](jozan.md)** · جوزان <a href="jozan.md"><img src="../images/small/jozan-1.webp" width="90" align="right" alt=""></a><br>The compact double-wefted weave of Malayer, with medallion and flowers, a relative of Sarouk.
@@ -119,14 +119,14 @@
 
 - **[Bags of the Varamin plain](varamin-bags.md)** · خورجین و کیسه‌های دشت ورامین <a href="varamin-bags.md"><img src="../images/small/varamin-bags-1.webp" width="90" align="right" alt=""></a><br>Saddlebags and sacks from a plain where Lors, Kurds, Arabs and Turks live side by side; in soumak or pile, with strong navy and white.
 - **[Compartment Qom (kheshti)](qom-khishti.md)** · خشتی قم <a href="qom-khishti.md"><img src="../images/small/qom-khishti-1.webp" width="90" align="right" alt=""></a><br>A field of square panels, each with its own tree, boteh, vase or niche.
-- **[Dabir Kashan](kashan-dabir.md)** · دبیر کاشان<br>Carpets of Dabir ol-Sanaye's workshop in Kashan, freely drawn, often all-over.
+- **[Dabir Kashan](kashan-dabir.md)** · دبیر کاشان <a href="kashan-dabir.md"><img src="../images/small/kashan-dabir-1.webp" width="90" align="right" alt=""></a><br>Carpets of Dabir ol-Sanaye's workshop in Kashan, freely drawn, often all-over.
 - **[Garmsar](garmsar.md)** · گرمسار<br>A long, narrow tribal rug with linked diamond medallions.
 - **[Garmsar kilim](garmsar-kilim.md)** · گلیم گرمسار <a href="garmsar-kilim.md"><img src="../images/small/garmsar-kilim-1.webp" width="90" align="right" alt=""></a><br>Large, thick kilim from the desert edge, with slanting bands of lozenges.
 - **[Golpayegan](golpayegan.md)** · گلپایگان<br>A sturdy floral carpet between Arak and Isfahan, with a central medallion or Sarouk-like bouquets.
 - **[Jamshidi Qom](qom-jamshidi.md)** · جمشیدی قم <a href="qom-jamshidi.md"><img src="../images/small/qom-jamshidi-1.webp" width="90" align="right" alt=""></a><br>A family workshop in Qom making extremely fine silk rugs signed at both ends.
 - **[Joshaqan](joshaqan.md)** · جوشقان <a href="joshaqan.md"><img src="../images/small/joshaqan-1.webp" width="90" align="right" alt=""></a><br>The diamond-patterned carpet of the Karkas mountains, its geometric flower groups woven from memory for generations.
 - **[Kashan](kashan.md)** · کاشان <a href="kashan.md"><img src="../images/small/kashan-medallion-1.webp" width="90" align="right" alt=""></a><br>The best-known model of the Persian city carpet: medallion, corners and Shah Abbasi flowers in red and navy.
-- **[Manchester Kashan](kashan-manchester.md)** · کاشان منچستر<br>Trade name for Kashans made with merino wool spun in Manchester.
+- **[Manchester Kashan](kashan-manchester.md)** · کاشان منچستر <a href="kashan-manchester.md"><img src="../images/small/kashan-manchester-1.webp" width="90" align="right" alt=""></a><br>Trade name for Kashans made with merino wool spun in Manchester.
 - **[Meymeh](meymeh.md)** · میمه<br>The finer version of the Joshaqan design, from the neighbouring town.
 - **[Mohtasham Kashan](kashan-mohtasham.md)** · محتشم کاشان <a href="kashan-mohtasham.md"><img src="../images/small/kashan-mohtasham-1.webp" width="90" align="right" alt=""></a><br>The most refined Kashan carpets of the late Qajar period, named after the master Mohtasham.
 - **[Natanz](natanz.md)** · نطنز<br>A town of small rugs under Mount Karkas, with medallion, niche and the Haj Khanomi design.
@@ -148,14 +148,14 @@
 ## Isfahan and Nain · اصفهان و نائین
 
 - **[Armenian weaving of Feridan and Chahar Mahal (Armanibaf)](armanibaf.md)** · ارمنی‌باف فریدن و چهارمحال<br>Small rugs of the Armenian villages west of Isfahan, with medallions, panels, and sometimes Armenian writing or a small cross.
-- **[Davari (Isfahan)](isfahan-davari.md)** · داوری<br>A contemporary workshop with fresh colour, airy drawing and framed borders.
+- **[Davari (Isfahan)](isfahan-davari.md)** · داوری <a href="isfahan-davari.md"><img src="../images/small/isfahan-davari-1.webp" width="90" align="right" alt=""></a><br>A contemporary workshop with fresh colour, airy drawing and framed borders.
 - **[Enteshari (Isfahan)](isfahan-enteshari.md)** · انتشاری<br>A mid-century workshop with detailed round medallions and mythical birds.
-- **[Habibian (Nain)](nain-habibian.md)** · حبیبیان<br>The family that made the name of Nain known across the world.
-- **[Haghighi (Isfahan)](isfahan-haghighi.md)** · حقیقی<br>A family known for tile grounds, framed landscapes and roses with nightingales.
+- **[Habibian (Nain)](nain-habibian.md)** · حبیبیان <a href="nain-habibian.md"><img src="../images/small/nain-habibian-1.webp" width="90" align="right" alt=""></a><br>The family that made the name of Nain known across the world.
+- **[Haghighi (Isfahan)](isfahan-haghighi.md)** · حقیقی <a href="isfahan-haghighi.md"><img src="../images/small/isfahan-haghighi-1.webp" width="90" align="right" alt=""></a><br>A family known for tile grounds, framed landscapes and roses with nightingales.
 - **[Hekmatnejad (Isfahan)](isfahan-hekmatnejad.md)** · حکمت‌نژاد<br>A workshop whose carpets the Pahlavi court gave to foreign heads of state.
 - **[Isa Bahadori designs](isfahan-bahadori.md)** · نقشه‌های عیسی بهادری<br>Carpets in which khatai flowers and leaves turn into human bodies, birds or sea creatures.
 - **[Isfahan](isfahan.md)** · اصفهان<br>A fine city carpet with a round medallion and spiralling vines drawn from the tiles and domes of the city.
-- **[Isfahan Ahmad (Agha Ahmad Ajami)](isfahan-ahmad.md)** · اصفهان احمد<br>The first great name of modern Isfahan: dark wool rugs with vase and arch, and sometimes portraits of kings.
+- **[Isfahan Ahmad (Agha Ahmad Ajami)](isfahan-ahmad.md)** · اصفهان احمد <a href="isfahan-ahmad.md"><img src="../images/small/isfahan-ahmad-1.webp" width="90" align="right" alt=""></a><br>The first great name of modern Isfahan: dark wool rugs with vase and arch, and sometimes portraits of kings.
 - **[Mamouri (Sarraf Mamoury, Isfahan)](isfahan-mamouri.md)** · معموری (صراف معموری)<br>A four-generation workshop with star medallions and brilliant blue fields.
 - **[Mirza Aqa Emami and the Shureshi workshop](isfahan-emami.md)** · میرزا آقا امامی و کارگاه شورشی<br>Rugs from the start of Isfahan's modern revival, with directional medallions and birds, drawn by a miniature painter and mostly unsigned.
 - **[Mosavver al-Molki hunting rugs](isfahan-mosavvar.md)** · شکارگاه‌های مصورالملکی<br>Isfahan hunting rugs with large riders on a light ground in an upright composition, from cartoons by Haj Mosavver al-Molki.
@@ -171,17 +171,17 @@
 - **[Baba Heydar](baba-heydar.md)** · باباحیدر <a href="baba-heydar.md"><img src="../images/small/baba-heydar-1.webp" width="90" align="right" alt=""></a><br>A coarse, angular rug of Chahar Mahal with one, two or three big pool medallions in four or five colours, a cousin of Qashqai work.
 - **[Bakhtiari](bakhtiari.md)** · بختیاری <a href="bakhtiari.md"><img src="../images/small/bakhtiari-khesht-1.webp" width="90" align="right" alt=""></a><br>Village carpets from the foot of the Zagros, best known for their garden of square panels.
 - **[Bakhtiari and Lori bags](bakhtiari-bags.md)** · خورجین و کیسه‌های بختیاری و لری <a href="bakhtiari-bags.md"><img src="../images/small/bakhtiari-bags-1.webp" width="90" align="right" alt=""></a><br>Saddlebags and sacks with finely patterned soumak faces and a strip of knotted pile at the bottom, where the load wears the cloth.
-- **[Bakhtiari khan carpet](bakhtiari-khan.md)** · قالی خانی بختیاری<br>Large inscribed carpets that the Bakhtiari khans ordered from the villages.
+- **[Bakhtiari khan carpet](bakhtiari-khan.md)** · قالی خانی بختیاری <a href="bakhtiari-khan.md"><img src="../images/small/bakhtiari-khan-1.webp" width="90" align="right" alt=""></a><br>Large inscribed carpets that the Bakhtiari khans ordered from the villages.
 - **[Bakhtiari khersak (gabbeh)](bakhtiari-gabbeh.md)** · خرسک و گبهٔ بختیاری<br>A soft, long-piled floor cover with large simple figures, woven for warmth and not for the market.
 - **[Bakhtiari kilim](bakhtiari-kilim.md)** · گلیم بختیاری<br>Strong, slitless kilim in double interlock, with lozenge fields inside concentric borders.
 - **[Bibibaff](bibibaff.md)** · بی‌بی‌باف <a href="bibibaff.md"><img src="../images/small/bibibaff-shield-1.webp" width="90" align="right" alt=""></a><br>The name for the finest Bakhtiari carpets, from workshops run by the khans' women.
-- **[Boldaji](boldaji.md)** · بلداجی<br>An angular village weave of southern Chahar Mahal, known for its strongly coloured panels.
-- **[Chaleshtor](chaleshtor.md)** · چالشتر<br>The best-known fine weave of the Bakhtiari area, with curved medallions and well-drawn panels.
+- **[Boldaji](boldaji.md)** · بلداجی <a href="boldaji.md"><img src="../images/small/boldaji-1.webp" width="90" align="right" alt=""></a><br>An angular village weave of southern Chahar Mahal, known for its strongly coloured panels.
+- **[Chaleshtor](chaleshtor.md)** · چالشتر <a href="chaleshtor.md"><img src="../images/small/chaleshtor-1.webp" width="90" align="right" alt=""></a><br>The best-known fine weave of the Bakhtiari area, with curved medallions and well-drawn panels.
 - **[Faradonbeh](faradonbeh.md)** · فرادنبه<br>The home of gol-patu: big European bouquets in stepped frames on red.
 - **[Harchegan](harchegan.md)** · هارچگان<br>A village to which Peter Willborg attributed a long rug with a cypress and pine lattice.
 - **[Kheshti (panel garden)](kheshti.md)** · خشتی <a href="kheshti.md"><img src="../images/small/kheshti-1.webp" width="90" align="right" alt=""></a><br>A design that divides the field into squares and sets a piece of garden in each.
 - **[Owlad](owlad.md)** · اولاد<br>A name found mostly in the trade, for Luri-Bakhtiari carpets of Naghun, in dark colours and large sizes.
-- **[Saman](saman.md)** · سامان<br>A good double-wefted weave of northern Chahar Mahal whose name became the trade's middle grade of Bakhtiari.
+- **[Saman](saman.md)** · سامان <a href="saman.md"><img src="../images/small/saman-1.webp" width="90" align="right" alt=""></a><br>A good double-wefted weave of northern Chahar Mahal whose name became the trade's middle grade of Bakhtiari.
 - **[Sarv-o-kaj (cypress and pine lattice)](sarv-o-kaj.md)** · سرو و کاج <a href="sarv-o-kaj.md"><img src="../images/small/tabriz-sarv-kaj-1.webp" width="90" align="right" alt=""></a><br>A net of lozenge or hexagon cells in which cypress, pine, willow and vase take turns.
 - **[Shahrekord](shahrekord.md)** · شهرکرد<br>The market centre of Bakhtiari carpets, with work from panels and cypress lattices to Isfahan-style medallions and European roses.
 - **[Shalamzar](shalamzar.md)** · شلمزار<br>A capable weave south of Shahrekord, with vases, arches, panels and a Joshaghan-like pattern.
@@ -194,7 +194,7 @@
 - **[Afshar boteh](afshar-boteh.md)** · بته‌ای افشار<br>The boteh of the Kerman shawl in tribal hands, from round flower botehs to tiny scattered seeds.
 - **[Afshar kheshti (compartment design)](afshar-kheshti.md)** · خشتی افشار<br>A field of squares with one octagon flower in each; a rare type.
 - **[Afshar morghi (bird design)](afshar-morghi.md)** · مرغی افشار<br>A field of rows of angular birds, often in pairs on either side of a stem.
-- **[American Kerman (Gobelin and open field)](kerman-american.md)** · کرمان آمریکایی (گوبلن و کف‌ساده)<br>Pastel carpets with rose bouquets and a broken border, made for American rooms.
+- **[American Kerman (Gobelin and open field)](kerman-american.md)** · کرمان آمریکایی (گوبلن و کف‌ساده) <a href="kerman-american.md"><img src="../images/small/kerman-american-1.webp" width="90" align="right" alt=""></a><br>Pastel carpets with rose bouquets and a broken border, made for American rooms.
 - **[Arabesque and strapwork carpets of Kerman](kerman-arabesque.md)** · قالی اسلیمی و بندی کرمان<br>Carpets whose field is a net of broad split arabesques or flat straps.
 - **[Ardakan](ardakan.md)** · اردکان<br>A sturdy town carpet of Yazd province with a red medallion in the Kashan manner.
 - **[Arjmand Kermani](kerman-arjmand.md)** · ارجمند کرمانی <a href="kerman-arjmand.md"><img src="../images/small/kerman-arjmand-1.webp" width="90" align="right" alt=""></a><br>Signed carpets of Kerman's leading workshop owner of the early 20th century, from portrait rugs to very large carpets for palaces and shrines.
@@ -208,8 +208,8 @@
 - **[Jiroft and Esfandagheh](jiroft.md)** · جیرفت و اسفندقه<br>Two faces of southern Kerman: the red rose of Esfandagheh and the dark kuhi rugs.
 - **[Jiroft kilim](jiroft-kilim.md)** · گلیم جیرفت<br>Kilims and bags of southern Kerman with the six-petalled sivak, the cow's eye and the segar border, all drawn from the nature around Jiroft.
 - **[Kerman](kerman.md)** · کرمان <a href="kerman.md"><img src="../images/small/kerman-millefleur-1.webp" width="90" align="right" alt=""></a><br>The many-coloured, flower-rich carpet of a city that went from shawls to carpets and changed its face many times in four centuries.
-- **[Kerman pictorial carpets](kerman-pictorial.md)** · کرمان تصویری<br>Carpets that show kings, the great men of the world and European scenes, like paintings.
-- **[Kerman shawl design](kerman-shawl.md)** · کرمان ترمه‌ای (شالی)<br>Rows of botehs that moved from the Kerman shawl to the carpet.
+- **[Kerman pictorial carpets](kerman-pictorial.md)** · کرمان تصویری <a href="kerman-pictorial.md"><img src="../images/small/kerman-pictorial-1.webp" width="90" align="right" alt=""></a><br>Carpets that show kings, the great men of the world and European scenes, like paintings.
+- **[Kerman shawl design](kerman-shawl.md)** · کرمان ترمه‌ای (شالی) <a href="kerman-shawl.md"><img src="../images/small/kerman-shawl-1.webp" width="90" align="right" alt=""></a><br>Rows of botehs that moved from the Kerman shawl to the carpet.
 - **[Milani (Kerman)](kerman-milani.md)** · میلانی کرمان<br>A Qajar factory that signed trees of life, cypresses and the carpet of famous men.
 - **[Musa-khani](musakhani.md)** · موسی‌خانی<br>The city rose turned to geometry by the tribes, set like bouquets one above another.
 - **[OCM Kerman](kerman-ocm.md)** · کرمان او‌سی‌ام (قالی شرق)<br>Large Kerman carpets ordered by a British company, some with the letters OCM woven at one end.
@@ -231,19 +231,19 @@
 
 ## Fars · فارس
 
-- **[Abadeh](abadeh.md)** · آباده<br>The town rug of northern Fars, on cotton warps, known for two designs: Heybatlu and the zel-e soltan vase pattern.
+- **[Abadeh](abadeh.md)** · آباده <a href="abadeh.md"><img src="../images/small/abadeh-1.webp" width="90" align="right" alt=""></a><br>The town rug of northern Fars, on cotton warps, known for two designs: Heybatlu and the zel-e soltan vase pattern.
 - **[Ainalu](ainalu.md)** · اینالو<br>Close kin of the Baharlu in design and weave, set apart by the horned deer.
-- **[Amaleh](amaleh.md)** · عمله<br>Weavings of the tribe that served the Qashqai khan: kilims and gabbehs, and the Hashem Khani herati carpet.
-- **[Arab Jinni](arab-jinni.md)** · عرب جنی<br>A very rare group of pictorial rugs with four-armed deities, people, lions with suns and imaginary beasts.
+- **[Amaleh](amaleh.md)** · عمله <a href="amaleh.md"><img src="../images/small/amaleh-1.webp" width="90" align="right" alt=""></a><br>Weavings of the tribe that served the Qashqai khan: kilims and gabbehs, and the Hashem Khani herati carpet.
+- **[Arab Jinni](arab-jinni.md)** · عرب جنی <a href="arab-jinni.md"><img src="../images/small/arab-jinni-1.webp" width="90" align="right" alt=""></a><br>A very rare group of pictorial rugs with four-armed deities, people, lions with suns and imaginary beasts.
 - **[Arab Khamseh](arab-khamseh.md)** · عرب خمسه <a href="arab-khamseh.md"><img src="../images/small/arab-khamseh-1.webp" width="90" align="right" alt=""></a><br>The most plentiful Khamseh weaving, with 'dark on dark' colours, birds and trees, and medallions called 'bowls'.
-- **[Baharlu](baharlu.md)** · بهارلو<br>The brighter rugs of the Khamseh, with many birds, pomegranate trees and medallions of one colour.
+- **[Baharlu](baharlu.md)** · بهارلو <a href="baharlu.md"><img src="../images/small/baharlu-1.webp" width="90" align="right" alt=""></a><br>The brighter rugs of the Khamseh, with many birds, pomegranate trees and medallions of one colour.
 - **[Baseri](baseri.md)** · باصری<br>Rugs of the Persian-speaking tribe of the Khamseh, with asymmetric knots and orange.
 - **[Bavanat](bavanat.md)** · بوانات<br>Rugs of the villages of the Bavanat valley, with symmetric knots, many birds and larger sizes than is usual in Fars.
 - **[Bolvardi](bolvardi.md)** · بلوردی<br>Rugs of a settled group near Shiraz, with symmetric knots and small scattered animals.
 - **[Boyer Ahmad](boyer-ahmad.md)** · بویراحمد<br>Rugs and gabbehs of the mountain Lurs, with pool, samovar, lion and small-flower motifs.
 - **[Bushehr gabbeh (Shul)](bushehr-gabbeh.md)** · گبهٔ بوشهر و شول<br>The undyed gabbeh of the south, in white and brown wool with quiet diamonds.
 - **[Chanteh](chanteh.md)** · چنته<br>A single small bag for personal things, with a face as fine and pretty as a jewel.
-- **[Darreh-Shuri](darreh-shuri.md)** · دره‌شوری<br>A Qashqai tribe known for gabbehs, kilims and two-colour flat-woven bags more than for carpets.
+- **[Darreh-Shuri](darreh-shuri.md)** · دره‌شوری <a href="darreh-shuri.md"><img src="../images/small/darreh-shuri-1.webp" width="90" align="right" alt=""></a><br>A Qashqai tribe known for gabbehs, kilims and two-colour flat-woven bags more than for carpets.
 - **[Firuzabad](firuzabad.md)** · فیروزآباد <a href="firuzabad.md"><img src="../images/small/firuzabad-1.webp" width="90" align="right" alt=""></a><br>Fine rugs by settled Qashqai, who now weave the old tribal designs symmetrically from a model called dastur.
 - **[Gabbeh](gabbeh.md)** · گبه <a href="gabbeh.md"><img src="../images/small/gabbeh-abrash-1.webp" width="90" align="right" alt=""></a><br>A thick, soft tribal rug with long pile, many wefts and simple, free designs.
 - **[Gol-barjasteh, raised-flower kilim of Fars (gachmeh)](gol-barjasteh.md)** · گلیم گل‌برجسته (گچمه) <a href="gol-barjasteh.md"><img src="../images/small/gol-barjasteh-1.webp" width="90" align="right" alt=""></a><br>A kilim with a plain light ground whose flowers and animals are knotted in pile, so that they stand up from it.
@@ -270,8 +270,9 @@
 - **[Qashqai kilim](qashqai-kilim.md)** · گلیم قشقایی <a href="qashqai-kilim.md"><img src="../images/small/qashqai-kilim-1.webp" width="90" align="right" alt=""></a><br>Thin, joyful kilims of the Qashqai with large diamonds and chequered ends.
 - **[Qashqai mafrash (charkh weave)](qashqai-mafrash.md)** · مفرش و چرخ‌بافی قشقایی<br>A cloth chest for bedding, covered in small many-coloured lozenges woven with two or more wefts that change places.
 - **[Rend (weft-wrapped weave of Fars)](rend.md)** · رند (سوزنی فارس)<br>A fine one-faced weave in which coloured weft is wrapped round the warps; kin to varni and shiriki-pich.
+- **[Safi-Khani](safi-khani.md)** · صفی‌خانی <a href="safi-khani.md"><img src="../images/small/safi-khani-1.webp" width="90" align="right" alt=""></a><br>A Qashqai tribe whose weavers knew both manners: free eshkali rugs and ordered fields of branching lilies.
 - **[Shekarlu](shekarlu.md)** · شکرلو <a href="shekarlu.md"><img src="../images/small/shekarlu-1.webp" width="90" align="right" alt=""></a><br>Qashqai rugs with a wide white border and comb motifs, called Shekarlu in the literature.
-- **[Shesh Boluki](shesh-boluki.md)** · شش‌بلوکی<br>The largest weaving tribe of the Qashqai, keepers of the old angular eshkali designs.
+- **[Shesh Boluki](shesh-boluki.md)** · شش‌بلوکی <a href="shesh-boluki.md"><img src="../images/small/shesh-boluki-1.webp" width="90" align="right" alt=""></a><br>The largest weaving tribe of the Qashqai, keepers of the old angular eshkali designs.
 - **[Shiraz](shiraz.md)** · شیراز <a href="shiraz.md"><img src="../images/small/shiraz-1.webp" width="90" align="right" alt=""></a><br>The market name for village and tribal rugs of Fars sold in the bazaar of Shiraz.
 - **[Shisheh-dermeh](shisheh-dermeh.md)** · شیشه‌درمه <a href="shisheh-dermeh.md"><img src="../images/small/shisheh-dermeh-1.webp" width="90" align="right" alt=""></a><br>The two-coloured warp-faced weave of the Qashqai, mostly white and navy, whose pattern is lifted out of the warps with two thin sticks.
 
@@ -436,7 +437,7 @@
 - **[Portuguese carpets](portuguese-carpets.md)** · قالی‌های پرتغالی (موج دریا) <a href="portuguese-carpets.md"><img src="../images/small/portuguese-flames-1.webp" width="90" align="right" alt=""></a><br>A dozen or so carpets with nested jagged lozenges and European ships in the corners.
 - **[Qajar carpet revival](qajar-revival.md)** · رونق دوبارهٔ قالی در دورهٔ قاجار<br>The period when carpets grew from home and village work into an export industry with new designs and large sizes.
 - **[Safavid compartment carpets](compartment-carpets.md)** · قالی قاب‌قابی صفوی (اژدها و ققنوس) <a href="compartment-carpets.md"><img src="../images/small/safavid-compartment-1.webp" width="90" align="right" alt=""></a><br>A pair of carpets with a net of curved compartments round stars, holding dragons, phoenixes and birds.
-- **[Safavid hunting carpets](safavid-hunting.md)** · قالی‌های شکارگاه صفوی<br>A handful of court carpets with Safavid horsemen hunting around a central medallion.
+- **[Safavid hunting carpets](safavid-hunting.md)** · قالی‌های شکارگاه صفوی <a href="safavid-hunting.md"><img src="../images/small/safavid-hunting-1.webp" width="90" align="right" alt=""></a><br>A handful of court carpets with Safavid horsemen hunting around a central medallion.
 - **[Safavid medallion carpets (Ardabil and Tabriz)](safavid-medallion.md)** · قالی ترنج‌دار صفوی (اردبیل و تبریز) <a href="safavid-medallion.md"><img src="../images/small/ardabil-sun-1.webp" width="90" align="right" alt=""></a><br>Carpets ruled by one large central medallion over winding stems, the works that set a new language for the Persian carpet.
 - **[Safavid multiple-medallion carpets](safavid-multiple-medallion.md)** · قالی چندترنج صفوی <a href="safavid-multiple-medallion.md"><img src="../images/small/safavid-multiple-medallion-1.webp" width="90" align="right" alt=""></a><br>Large Safavid carpets that repeat several equal medallions in rows or crosses in place of a single centre.
 - **[Safavid saph (carpet with rows of niches)](safavid-saph.md)** · سجادهٔ صف صفوی <a href="safavid-saph.md"><img src="../images/small/safavid-saph-1.webp" width="90" align="right" alt=""></a><br>Knotted carpets with not one niche but rows of them, so that several people can pray side by side.
@@ -459,6 +460,7 @@
 - **[Boteh design](boteh.md)** · بته (بته‌جقه) <a href="boteh.md"><img src="../images/small/boteh-jeghe-1.webp" width="90" align="right" alt=""></a><br>Rows of a tear-shaped motif with a bent tip, repeated over the field.
 - **[Common carpet borders](common-borders.md)** · حاشیه‌های رایج قالی<br>Patterns that recur in the wide and narrow borders of carpets and go by many trade names.
 - **[Derakhti (tree) design](derakhti.md)** · درختی <a href="derakhti.md"><img src="../images/small/tree-of-life-1.webp" width="90" align="right" alt=""></a><br>A one-way design in which one or more branching trees with birds and animals fill the field.
+- **[Dervish portrait rugs](dervish-portrait.md)** · قالیچهٔ درویشی (نورعلی‌شاه) <a href="dervish-portrait.md"><img src="../images/small/dervish-portrait-1.webp" width="90" align="right" alt=""></a><br>Small rugs with a young dervish seated on an animal skin, with tall cap and begging bowl.
 - **[Eghtebasi (adapted) designs](eghtebasi.md)** · اقتباسی<br>A Persian class name for designs taken from neighbouring lands or Europe and made at home.
 - **[Garrus arabesque (band-e islimi)](band-e-islimi.md)** · بند اسلیمی (اسلیمی گروس) <a href="band-e-islimi.md"><img src="../images/small/tabriz-arabesque-1.webp" width="90" align="right" alt=""></a><br>A net of broad angular arabesques, usually red on dark blue, with flowers running beneath.
 - **[Gelimcheh](gelimcheh.md)** · گلیمچه<br>Small household flatweave; its best-known kind is the two-tone weaving of Motkazin in Mazandaran.
@@ -477,6 +479,7 @@
 - **[Iran Carpet Company](iran-carpet-company.md)** · شرکت سهامی فرش ایران<br>Carpets signed 'Sherkat Farsh', woven in many towns but to the cartoons and standards of one state company.
 - **[Islimi (arabesque) design](islimi.md)** · اسلیمی<br>A design of broad winding stems whose tips split in two like an open dragon's mouth.
 - **[Jajim](jajim.md)** · جاجیم <a href="jajim.md"><img src="../images/small/jajim-stripes-1.webp" width="90" align="right" alt=""></a><br>Warp-faced striped woollen cloth sewn from several narrow strips.
+- **[Jewish carpets of Persia](judaic-persian.md)** · قالی یهودیان ایران <a href="judaic-persian.md"><img src="../images/small/judaic-persian-1.webp" width="90" align="right" alt=""></a><br>Carpets woven in Persia with stories of the Bible, Jewish symbols and Hebrew writing.
 - **[Joshaqani design](joshaqani.md)** · جوشقانی <a href="joshaqani.md"><img src="../images/small/joshaqani-1.webp" width="90" align="right" alt=""></a><br>Lozenges made of angular shrubs, willows and flowers, repeated over the field, with or without a diamond medallion.
 - **[Kaf sadeh (plain field)](kaf-sadeh.md)** · کف‌ساده<br>A carpet with a plain one-colour field where the medallion and corners, or only the border, stand out.
 - **[Khatai design](khatai.md)** · ختایی<br>Thin winding stems with flowers, buds and leaves, the skeleton of most curvilinear carpets.

@@ -2,6 +2,8 @@
 
 [All types](README.md) · [Carpets](../GALLERY.md) · [Glossary](../GLOSSARY.md) · [This page in the guide](https://orapom.github.io/persian-carpets/#/type/amaleh)
 
+<img src="../images/small/amaleh-1.webp" width="720" alt="Amaleh, lion kilim and Chegini rug: a new drawing after this type">
+
 ## Amaleh
 
 **Weavings of the tribe that served the Qashqai khan: kilims and gabbehs, and the Hashem Khani herati carpet.**
@@ -105,6 +107,17 @@ The sources do not give the knot.
 ## Real examples · نمونه‌های واقعی
 
 - Ardkapan lion kilim · گلیم شیری آردکپان: [Qashqai lion kilim, perhaps Ardkapan clan of the Amaleh](<https://www.essiecarpets.com/product/kilim-qashqai-12/>), first half of the 20th century, Essie Carpets, London, no. 1656; Sakhai, Persian Rugs and Carpets (2008), pl. 249
+
+## Our drawings of it · نقاشی‌های ما از آن
+
+New drawings after the type, made in code. They are not pictures of real carpets.
+
+**Amaleh, lion kilim and Chegini rug · عمله (گلیم شیری و قالیچهٔ چگنی)**
+
+| crimson · زرشکی | brick · آجری |
+|:-:|:-:|
+| <a href="../images/amaleh/amaleh-1.webp"><img src="../images/small/amaleh-1.webp" width="180" loading="lazy" alt="Amaleh, lion kilim and Chegini rug, crimson"></a> | <a href="../images/amaleh/amaleh-2.webp"><img src="../images/small/amaleh-2.webp" width="180" loading="lazy" alt="Amaleh, lion kilim and Chegini rug, brick"></a> |
+| [drawn after · کشیده از روی](<https://www.essiecarpets.com/product/kilim-qashqai-12/>) | [drawn after · کشیده از روی](<https://golchehcarpet.com/%D8%A8%D8%A7-%D8%A8%D9%87%D8%AA%D8%B1%DB%8C%D9%86-%D9%82%D8%A7%D9%84%DB%8C%D8%A8%D8%A7%D9%81%D8%A7%D9%86-%D8%A7%DB%8C%D9%84-%D9%82%D8%B4%D9%82%D8%A7%DB%8C%DB%8C-%D8%A2%D8%B4%D9%86%D8%A7-%D8%B4%D9%88/>) |
 
 ## Sources · منابع
 

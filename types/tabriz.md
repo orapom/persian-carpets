@@ -141,6 +141,20 @@ New drawings after the type, made in code. They are not pictures of real carpets
 |:-:|:-:|:-:|:-:|
 | <a href="../images/hall-two-medallions/hall-two-medallions-1.webp"><img src="../images/small/hall-two-medallions-1.webp" width="180" loading="lazy" alt="Hall carpet, two medallions, turquoise"></a> | <a href="../images/hall-two-medallions/hall-two-medallions-2.webp"><img src="../images/small/hall-two-medallions-2.webp" width="180" loading="lazy" alt="Hall carpet, two medallions, red"></a> | <a href="../images/hall-two-medallions/hall-two-medallions-3.webp"><img src="../images/small/hall-two-medallions-3.webp" width="180" loading="lazy" alt="Hall carpet, two medallions, saffron"></a> | <a href="../images/hall-two-medallions/hall-two-medallions-4.webp"><img src="../images/small/hall-two-medallions-4.webp" width="180" loading="lazy" alt="Hall carpet, two medallions, grey"></a> |
 
+**Haji Jalili Tabriz · حاجی جلیلی تبریز**
+
+| copper · مسی | navy · سرمه‌ای |
+|:-:|:-:|
+| <a href="../images/haji-jalili/haji-jalili-1.webp"><img src="../images/small/haji-jalili-1.webp" width="180" loading="lazy" alt="Haji Jalili Tabriz, copper"></a> | <a href="../images/haji-jalili/haji-jalili-2.webp"><img src="../images/small/haji-jalili-2.webp" width="180" loading="lazy" alt="Haji Jalili Tabriz, navy"></a> |
+| [drawn after · کشیده از روی](<https://www.jozan.net/auction-prices/persian-rugs/tabriz/>) | [drawn after · کشیده از روی](<https://commons.wikimedia.org/wiki/File:Hadji_Jallili_Tabriz_%E2%80%9CTree_of_Life%E2%80%9D,_11ft_7in_x_15ft_0in._Dated_1875.jpg>) |
+
+**Benlian Tabriz · تبریز بن‌لیان**
+
+| many colours · رنگارنگ | ivory and rose · عاجی و گلی |
+|:-:|:-:|
+| <a href="../images/tabriz-benlian/tabriz-benlian-1.webp"><img src="../images/small/tabriz-benlian-1.webp" width="180" loading="lazy" alt="Benlian Tabriz, many colours"></a> | <a href="../images/tabriz-benlian/tabriz-benlian-2.webp"><img src="../images/small/tabriz-benlian-2.webp" width="180" loading="lazy" alt="Benlian Tabriz, ivory and rose"></a> |
+| [drawn after · کشیده از روی](<https://www.jozan.net/auction-prices/persian-rugs/tabriz/>) | [drawn after · کشیده از روی](<https://www.farnhamantiquecarpets.com/carpet/9096-antique-benlian-tabriz-carpet/>) |
+
 **Javan Amirkhiz Tabriz · جوان امیرخیزی تبریز**
 
 | navy · سرمه‌ای | raspberry · تمشکی | red with blue border · سرخ با حاشیهٔ آبی | rose red · سرخ گلی |
@@ -159,6 +173,13 @@ New drawings after the type, made in code. They are not pictures of real carpets
 | beige · بژ | navy · سرمه‌ای | turquoise · فیروزه‌ای | brown · قهوه‌ای | sand · شنی | indigo · نیلی | teal · سبزآبی | nut brown · فندقی |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | <a href="../images/tabriz-mahi/tabriz-mahi-1.webp"><img src="../images/small/tabriz-mahi-1.webp" width="180" loading="lazy" alt="Tabriz mahi, beige"></a> | <a href="../images/tabriz-mahi/tabriz-mahi-2.webp"><img src="../images/small/tabriz-mahi-2.webp" width="180" loading="lazy" alt="Tabriz mahi, navy"></a> | <a href="../images/tabriz-mahi/tabriz-mahi-3.webp"><img src="../images/small/tabriz-mahi-3.webp" width="180" loading="lazy" alt="Tabriz mahi, turquoise"></a> | <a href="../images/tabriz-mahi/tabriz-mahi-4.webp"><img src="../images/small/tabriz-mahi-4.webp" width="180" loading="lazy" alt="Tabriz mahi, brown"></a> | <a href="../images/tabriz-mahi/tabriz-mahi-5.webp"><img src="../images/small/tabriz-mahi-5.webp" width="180" loading="lazy" alt="Tabriz mahi, sand"></a> | <a href="../images/tabriz-mahi/tabriz-mahi-6.webp"><img src="../images/small/tabriz-mahi-6.webp" width="180" loading="lazy" alt="Tabriz mahi, indigo"></a> | <a href="../images/tabriz-mahi/tabriz-mahi-7.webp"><img src="../images/small/tabriz-mahi-7.webp" width="180" loading="lazy" alt="Tabriz mahi, teal"></a> | <a href="../images/tabriz-mahi/tabriz-mahi-8.webp"><img src="../images/small/tabriz-mahi-8.webp" width="180" loading="lazy" alt="Tabriz mahi, nut brown"></a> |
+
+**Tabriz Four Seasons · چهارفصل تبریز**
+
+| straw · کاهی | navy · سرمه‌ای |
+|:-:|:-:|
+| <a href="../images/tabriz-pictorial/tabriz-pictorial-1.webp"><img src="../images/small/tabriz-pictorial-1.webp" width="180" loading="lazy" alt="Tabriz Four Seasons, straw"></a> | <a href="../images/tabriz-pictorial/tabriz-pictorial-2.webp"><img src="../images/small/tabriz-pictorial-2.webp" width="180" loading="lazy" alt="Tabriz Four Seasons, navy"></a> |
+| [drawn after · کشیده از روی](<https://commons.wikimedia.org/wiki/File:Tabriz_Four_Seasons_carpet_ca_1900.jpg>) | [drawn after · کشیده از روی](<https://commons.wikimedia.org/wiki/File:Four_Season_Tabriz_7x10_70_Raj.jpg>) |
 
 ## Sources · منابع
 

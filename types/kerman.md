@@ -147,12 +147,33 @@ New drawings after the type, made in code. They are not pictures of real carpets
 |:-:|:-:|:-:|:-:|
 | <a href="../images/kerman-ravar-sabzikar/kerman-ravar-sabzikar-1.webp"><img src="../images/small/kerman-ravar-sabzikar-1.webp" width="180" loading="lazy" alt="Ravar garlands of Kerman, rose"></a> | <a href="../images/kerman-ravar-sabzikar/kerman-ravar-sabzikar-2.webp"><img src="../images/small/kerman-ravar-sabzikar-2.webp" width="180" loading="lazy" alt="Ravar garlands of Kerman, ivory"></a> | <a href="../images/kerman-ravar-sabzikar/kerman-ravar-sabzikar-3.webp"><img src="../images/small/kerman-ravar-sabzikar-3.webp" width="180" loading="lazy" alt="Ravar garlands of Kerman, green"></a> | <a href="../images/kerman-ravar-sabzikar/kerman-ravar-sabzikar-4.webp"><img src="../images/small/kerman-ravar-sabzikar-4.webp" width="180" loading="lazy" alt="Ravar garlands of Kerman, navy"></a> |
 
+**American Kerman · کرمان آمریکایی**
+
+| cream · کرم | cream and wine · کرم و شرابی |
+|:-:|:-:|
+| <a href="../images/kerman-american/kerman-american-1.webp"><img src="../images/small/kerman-american-1.webp" width="180" loading="lazy" alt="American Kerman, cream"></a> | <a href="../images/kerman-american/kerman-american-2.webp"><img src="../images/small/kerman-american-2.webp" width="180" loading="lazy" alt="American Kerman, cream and wine"></a> |
+| [drawn after · کشیده از روی](<https://www.shopblueparakeetrugs.com/products/10x19-ivory-french-blue-and-pink-vintage-persian-kerman-rug-vegetable-dyed-wool-handmade-4672>) | [drawn after · کشیده از روی](<https://www.uniqrugs.com/oriental-rugs/kerman-rafsanjan-389x304-p-165885>) |
+
 **Kerman, the Arjmand manner · کرمان به شیوهٔ ارجمند**
 
 | rose · گلی | copper · مسی | navy · سرمه‌ای | wine red · شرابی | red · سرخ | salmon · گلی روشن | rust · زنگاری | ruby · یاقوتی |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | <a href="../images/kerman-arjmand/kerman-arjmand-1.webp"><img src="../images/small/kerman-arjmand-1.webp" width="180" loading="lazy" alt="Kerman, the Arjmand manner, rose"></a> | <a href="../images/kerman-arjmand/kerman-arjmand-2.webp"><img src="../images/small/kerman-arjmand-2.webp" width="180" loading="lazy" alt="Kerman, the Arjmand manner, copper"></a> | <a href="../images/kerman-arjmand/kerman-arjmand-3.webp"><img src="../images/small/kerman-arjmand-3.webp" width="180" loading="lazy" alt="Kerman, the Arjmand manner, navy"></a> | <a href="../images/kerman-arjmand/kerman-arjmand-4.webp"><img src="../images/small/kerman-arjmand-4.webp" width="180" loading="lazy" alt="Kerman, the Arjmand manner, wine red"></a> | <a href="../images/kerman-arjmand/kerman-arjmand-5.webp"><img src="../images/small/kerman-arjmand-5.webp" width="180" loading="lazy" alt="Kerman, the Arjmand manner, red"></a> | <a href="../images/kerman-arjmand/kerman-arjmand-6.webp"><img src="../images/small/kerman-arjmand-6.webp" width="180" loading="lazy" alt="Kerman, the Arjmand manner, salmon"></a> | <a href="../images/kerman-arjmand/kerman-arjmand-7.webp"><img src="../images/small/kerman-arjmand-7.webp" width="180" loading="lazy" alt="Kerman, the Arjmand manner, rust"></a> | <a href="../images/kerman-arjmand/kerman-arjmand-8.webp"><img src="../images/small/kerman-arjmand-8.webp" width="180" loading="lazy" alt="Kerman, the Arjmand manner, ruby"></a> |
 | [drawn after · کشیده از روی](<https://commons.wikimedia.org/wiki/File:A_Kirman_pictorial_rug,_signed_Muhammad_ibn_Ja'far,_south_east_Persia,_circa_1900.jpg>) | [drawn after · کشیده از روی](<https://hsi.kashanu.ac.ir/article_113790_5b826e3d30aa3dedd6adaedc848e3249.pdf>) | [drawn after · کشیده از روی](<https://hsi.kashanu.ac.ir/article_113790_5b826e3d30aa3dedd6adaedc848e3249.pdf>) | [drawn after · کشیده از روی](<https://hsi.kashanu.ac.ir/article_113790_5b826e3d30aa3dedd6adaedc848e3249.pdf>) | [drawn after · کشیده از روی](<https://hsi.kashanu.ac.ir/article_113790_5b826e3d30aa3dedd6adaedc848e3249.pdf>) | [drawn after · کشیده از روی](<https://commons.wikimedia.org/wiki/File:A_Kirman_pictorial_rug,_signed_Muhammad_ibn_Ja'far,_south_east_Persia,_circa_1900.jpg>) | [drawn after · کشیده از روی](<https://hsi.kashanu.ac.ir/article_113790_5b826e3d30aa3dedd6adaedc848e3249.pdf>) | [drawn after · کشیده از روی](<https://hsi.kashanu.ac.ir/article_113790_5b826e3d30aa3dedd6adaedc848e3249.pdf>) |
+
+**Kerman pictorial carpet · کرمان تصویری**
+
+| cream · کرم | slate blue · سرمه‌ای خاکستری |
+|:-:|:-:|
+| <a href="../images/kerman-pictorial/kerman-pictorial-1.webp"><img src="../images/small/kerman-pictorial-1.webp" width="180" loading="lazy" alt="Kerman pictorial carpet, cream"></a> | <a href="../images/kerman-pictorial/kerman-pictorial-2.webp"><img src="../images/small/kerman-pictorial-2.webp" width="180" loading="lazy" alt="Kerman pictorial carpet, slate blue"></a> |
+| [drawn after · کشیده از روی](<https://www.essiecarpets.com/product/ravar-kerman-3/>) | [drawn after · کشیده از روی](<https://collections.vam.ac.uk/item/O75721/carpet-unknown/>) |
+
+**Kerman shawl design · کرمان ترمه‌ای**
+
+| pale green · سبز کم‌رنگ | cream · کرم |
+|:-:|:-:|
+| <a href="../images/kerman-shawl/kerman-shawl-1.webp"><img src="../images/small/kerman-shawl-1.webp" width="180" loading="lazy" alt="Kerman shawl design, pale green"></a> | <a href="../images/kerman-shawl/kerman-shawl-2.webp"><img src="../images/small/kerman-shawl-2.webp" width="180" loading="lazy" alt="Kerman shawl design, cream"></a> |
+| [drawn after · کشیده از روی](<https://www.claremontrug.com/antique-oriental-rugs-carpets/persian/neutral/laver-kirman-antique-persian-rug-1657>) | [drawn after · کشیده از روی](<https://www.claremontrug.com/antique-oriental-rugs-carpets/persian/neutral/laver-kirman-persian-antique-rug-10623>) |
 
 **Kerman Lavar · لاور کرمان**
 

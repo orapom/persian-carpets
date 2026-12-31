@@ -2,6 +2,8 @@
 
 [All types](README.md) · [Carpets](../GALLERY.md) · [Glossary](../GLOSSARY.md) · [This page in the guide](https://orapom.github.io/persian-carpets/#/type/nain-habibian)
 
+<img src="../images/small/nain-habibian-1.webp" width="720" alt="Habibian of Nain: a new drawing after this type">
+
 ## Habibian (Nain)
 
 **The family that made the name of Nain known across the world.**
@@ -109,6 +111,17 @@ About 1.3 million knots per m² is given for one piece by Mohammad and 800,000 f
 - Great dome (Gombad) · گنبد بزرگ: [Gombad Habibian, c. 310 × 210 cm](<https://carpet-collector.com/product/gombad-habibian/>), about 40 years old, Carpet Collector
 - Allover diamond tiles · خشت‌های لوزی سراسری: [Habibian's all-over Joshegan, c. 304 × 202 cm](<https://carpet-collector.com/product/habibians-all-over-joshegan/>), about 50 years old, Carpet Collector
 - Tiles with dragon medallion · کاشی و ترنج اژدری: [Habibian's Dragon Mosaic, c. 270 × 180 cm](<https://carpet-collector.com/product/habibians-dragon-mosaic/>), about 60 years old, Carpet Collector
+
+## Our drawings of it · نقاشی‌های ما از آن
+
+New drawings after the type, made in code. They are not pictures of real carpets.
+
+**Habibian of Nain · حبیبیان نایین**
+
+| stone grey · خاکستری سنگی | ivory · کرم |
+|:-:|:-:|
+| <a href="../images/nain-habibian/nain-habibian-1.webp"><img src="../images/small/nain-habibian-1.webp" width="180" loading="lazy" alt="Habibian of Nain, stone grey"></a> | <a href="../images/nain-habibian/nain-habibian-2.webp"><img src="../images/small/nain-habibian-2.webp" width="180" loading="lazy" alt="Habibian of Nain, ivory"></a> |
+| [drawn after · کشیده از روی](<https://carpet-collector.com/product/habibians-dragon-mosaic/>) | [drawn after · کشیده از روی](<https://carpet-collector.com/product/gombad-habibian/>) |
 
 ## Sources · منابع
 

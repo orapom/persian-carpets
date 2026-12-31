@@ -14,7 +14,7 @@
 - Weavers: Kerman, Tabriz, Isfahan, Qom
 - Period: Late Qajar period to today
 - Layout: Pictorial, Compartments
-- Motifs: building, Mihrab, niche, soldier, Raised pile, faravahar, Writing
+- Motifs: Monument, Mihrab, niche, soldier, Raised pile, faravahar, Writing
 - How sure we are: medium: the main points are sourced, details may be uncertain
 - Types within it: [Gonbadi (dome) design](<gonbadi.md>)
 
@@ -68,7 +68,7 @@ The Persepolis carpet has asymmetric knots.
 - بافندگان: کرمان، تبریز، اصفهان، قم
 - دوره: پایان قاجار تا امروز
 - نقشه: تصویری، قابی و خشتی
-- نقش‌ها: بنا، محراب، سرباز، برجسته‌باف، فروهر، نوشته
+- نقش‌ها: بنای تاریخی، محراب، سرباز، برجسته‌باف، فروهر، نوشته
 - چه اندازه مطمئنیم: متوسط: اصل مطلب منبع دارد، ولی شاید جزئیات قطعی نباشد
 - گونه‌های درون آن: [گنبدی](<gonbadi.md>)
 

@@ -2,6 +2,8 @@
 
 [All types](README.md) · [Carpets](../GALLERY.md) · [Glossary](../GLOSSARY.md) · [This page in the guide](https://orapom.github.io/persian-carpets/#/type/kashan-dabir)
 
+<img src="../images/small/kashan-dabir-1.webp" width="720" alt="Dabir Kashan: a new drawing after this type">
+
 ## Dabir Kashan
 
 **Carpets of Dabir ol-Sanaye's workshop in Kashan, freely drawn, often all-over.**
@@ -110,6 +112,17 @@ As in other Kashan city carpets; no documented knot count was found.
 
 - Light medallion carpet with branches, birds and blue border · لچک‌ترنج روشن با شاخه‌های پرنده‌دار و حاشیهٔ آبی: [Lot 228, a Dabir Kashan carpet, 4.27 x 3.10 m](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/kashan-rugs/dabir-kashan/>), circa 1910, Sotheby's, 24 April 2013; Jozan Magazine Dabir Kashan gallery
 - Great arabesques in a square carpet · اسلیمی‌های بزرگ در قالی چهارگوش: [A Kashan Dabir carpet, Persia, 316 x 305 cm](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/kashan-rugs/dabir-kashan/>), mid 20th century, Bruun Rasmussen, 27 February 2019; Jozan Magazine Dabir Kashan gallery
+
+## Our drawings of it · نقاشی‌های ما از آن
+
+New drawings after the type, made in code. They are not pictures of real carpets.
+
+**Dabir Kashan · دبیر کاشان**
+
+| yellow · زرد کاهی | navy · سرمه‌ای |
+|:-:|:-:|
+| <a href="../images/kashan-dabir/kashan-dabir-1.webp"><img src="../images/small/kashan-dabir-1.webp" width="180" loading="lazy" alt="Dabir Kashan, yellow"></a> | <a href="../images/kashan-dabir/kashan-dabir-2.webp"><img src="../images/small/kashan-dabir-2.webp" width="180" loading="lazy" alt="Dabir Kashan, navy"></a> |
+| [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/kashan-rugs/dabir-kashan/>) | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/kashan-rugs/dabir-kashan/>) |
 
 ## Sources · منابع
 

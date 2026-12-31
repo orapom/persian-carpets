@@ -2,6 +2,8 @@
 
 [All types](README.md) · [Carpets](../GALLERY.md) · [Glossary](../GLOSSARY.md) · [This page in the guide](https://orapom.github.io/persian-carpets/#/type/isfahan-haghighi)
 
+<img src="../images/small/isfahan-haghighi-1.webp" width="720" alt="Haghighi of Isfahan: a new drawing after this type">
+
 ## Haghighi (Isfahan)
 
 **A family known for tile grounds, framed landscapes and roses with nightingales.**
@@ -13,7 +15,7 @@
 - Weavers: Mehdi Khan Safdarzadeh Haghighi, Feizollah Haghighi, his son Mohammad, Nasrollah, Yadollah and others
 - Period: From the early 20th century to today, three generations or more
 - Layout: Medallion and corners, Repeat, Pictorial
-- Motifs: Eslimi, arabesque, Shah Abbasi palmettes, gol o bolbol, tile, Animals, Bird, Rose, landscape
+- Motifs: Eslimi, arabesque, Shah Abbasi palmettes, gol o bolbol, tile, Animals, Bird, Rose, Landscape
 - How sure we are: medium: the main points are sourced, details may be uncertain
 - Belongs to: [Isfahan](<isfahan.md>)
 
@@ -69,7 +71,7 @@ No separate record found.
 - بافندگان: مهدی‌خان صفدرزاده حقیقی، فیض‌الله حقیقی، پسرش محمد، نصرالله، یدالله و دیگران
 - دوره: از آغاز سدهٔ بیستم تا امروز، سه نسل یا بیشتر
 - نقشه: لچک‌ترنج، واگیره‌ای، تصویری
-- نقش‌ها: اسلیمی، گل شاه‌عباسی، گل و بلبل، کاشی، جانوران، مرغ و پرنده، گل سرخ، چشم‌انداز
+- نقش‌ها: اسلیمی، گل شاه‌عباسی، گل و بلبل، کاشی، جانوران، مرغ و پرنده، گل سرخ، منظره
 - چه اندازه مطمئنیم: متوسط: اصل مطلب منبع دارد، ولی شاید جزئیات قطعی نباشد
 - بخشی از: [اصفهان](<isfahan.md>)
 
@@ -118,6 +120,17 @@ No separate record found.
 - Medallion on a tile ground · ترنج بر زمینهٔ کاشی: [Tile design by Mohammad Haghighi, 218 × 147 cm](<https://carpet-collector.com/product/the-iconic-tile-design-by-mohammad-haghighi/>), recent, Carpet Collector
 - Deer landscape in a roundel · منظرهٔ آهوان در ترنج گرد: [Haghighi and Emami rug, 144 × 104 cm](<https://carpet-collector.com/product/haghighi-emami-legacy/>), about 100 years old, Carpet Collector
 - Rose and nightingale diamonds, Nasrollah · لوزی‌های گل و بلبل، نصرالله: [Geometric Gol Bolbol by Nasrollah Haghighi, 168 × 111 cm](<https://carpet-collector.com/product/geometric-gol-bolbol-by-nasrollah-haghighi/>), recent, Carpet Collector
+
+## Our drawings of it · نقاشی‌های ما از آن
+
+New drawings after the type, made in code. They are not pictures of real carpets.
+
+**Haghighi of Isfahan · حقیقی اصفهان**
+
+| grey · خاکستری | ivory · کرم |
+|:-:|:-:|
+| <a href="../images/isfahan-haghighi/isfahan-haghighi-1.webp"><img src="../images/small/isfahan-haghighi-1.webp" width="180" loading="lazy" alt="Haghighi of Isfahan, grey"></a> | <a href="../images/isfahan-haghighi/isfahan-haghighi-2.webp"><img src="../images/small/isfahan-haghighi-2.webp" width="180" loading="lazy" alt="Haghighi of Isfahan, ivory"></a> |
+| [drawn after · کشیده از روی](<https://carpet-collector.com/product/the-iconic-tile-design-by-mohammad-haghighi/>) | [drawn after · کشیده از روی](<https://carpet-collector.com/product/geometric-gol-bolbol-by-nasrollah-haghighi/>) |
 
 ## Sources · منابع
 

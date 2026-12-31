@@ -1,6 +1,6 @@
 # Glossary · واژه‌نامه
 
-122 words. Every entry names the page it was checked against.
+125 words. Every entry names the page it was checked against.
 
 [Layouts](#layouts--نقشه‌ها) · [Motifs](#motifs--نقش‌ها) · [Techniques](#techniques--شیوه‌های-بافت) · [Words of the craft](#words-of-the-craft--واژه‌های-کار)
 
@@ -315,6 +315,18 @@
 <a id="memling-gul"></a>**Memling gul · گل مملینگ**<br>A lozenge edged with small hooks, named after the painter Hans Memling, who painted such rugs. <sub>([azerbaijanrugs.com](<https://www.azerbaijanrugs.com/glossary.htm>))</sub>
 
 <div dir="rtl">لوزی‌ای با لبهٔ قلاب‌دار که نام نقاش، هانس مملینگ، را دارد؛ او چنین قالیچه‌هایی کشیده است.</div>
+
+<a id="landscape"></a>**Landscape · منظره**<br>Hills, trees, water and sky drawn as a picture, as in the Four Seasons carpets of Tabriz. <sub>([commons.wikimedia.org](<https://commons.wikimedia.org/wiki/File:Tabriz_Four_Seasons_carpet_ca_1900.jpg>), [topraq.ir](<https://topraq.ir/en/carpet-weaving-in-azerbaijan/>))</sub>
+
+<div dir="rtl">تپه و درخت و آب و آسمان که چون نقاشی بافته می‌شود، مانند قالی‌های چهارفصل تبریز.</div>
+
+<a id="monument"></a>**Monument · بنای تاریخی**<br>An old building, such as Persepolis or a mosque, shown in the field or the border. <sub>([commons.wikimedia.org](<https://commons.wikimedia.org/wiki/File:Tabriz_Four_Seasons_carpet_ca_1900.jpg>))</sub>
+
+<div dir="rtl">بنایی کهن، مانند تخت جمشید یا یک مسجد، که در متن یا حاشیه نشان داده می‌شود.</div>
+
+<a id="fish-melon-border"></a>**Fish and melon border · حاشیهٔ ماهی و طالبی**<br>A border of village carpets round Ahar: a round fruit in a lozenge between toothed leaves that are read as fish. <sub>([rugtherock.com](<https://rugtherock.com/blogs/magazine/ahar-village-rugs-six-designs>))</sub>
+
+<div dir="rtl">حاشیه‌ای در قالی‌های روستایی پیرامون اهر: میوه‌ای گرد در یک لوزی، میان برگ‌های دندانه‌داری که ماهی خوانده می‌شوند.</div>
 
 <a id="checkerboard"></a>**Checkerboard · شطرنجی**<br>Small squares in changing colours, like a chessboard. <sub>([dyadartisans.com](<https://dyadartisans.com/guide>))</sub>
 

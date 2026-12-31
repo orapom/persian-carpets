@@ -2,6 +2,8 @@
 
 [All types](README.md) · [Carpets](../GALLERY.md) · [Glossary](../GLOSSARY.md) · [This page in the guide](https://orapom.github.io/persian-carpets/#/type/kashan-manchester)
 
+<img src="../images/small/kashan-manchester-1.webp" width="720" alt="Manchester Kashan: a new drawing after this type">
+
 ## Manchester Kashan
 
 **Trade name for Kashans made with merino wool spun in Manchester.**
@@ -109,6 +111,17 @@ No knot count specific to this group was found.
 ## Real examples · نمونه‌های واقعی
 
 - Medallion made of flowers on brick red · ترنج گل‌ساخته بر سرخ آجری: [Lot 821, a Manchester Kashan rug, 6 ft 7 in x 4 ft 3 in](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/kashan-rugs/manchester-kashan/>), circa 1925, Auction lot; Jozan Magazine Manchester Kashan gallery
+
+## Our drawings of it · نقاشی‌های ما از آن
+
+New drawings after the type, made in code. They are not pictures of real carpets.
+
+**Manchester Kashan · کاشان منچستر**
+
+| brick red · سرخ آجری | crimson · لاکی |
+|:-:|:-:|
+| <a href="../images/kashan-manchester/kashan-manchester-1.webp"><img src="../images/small/kashan-manchester-1.webp" width="180" loading="lazy" alt="Manchester Kashan, brick red"></a> | <a href="../images/kashan-manchester/kashan-manchester-2.webp"><img src="../images/small/kashan-manchester-2.webp" width="180" loading="lazy" alt="Manchester Kashan, crimson"></a> |
+| [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/kashan-rugs/manchester-kashan/>) | [drawn after · کشیده از روی](<https://www.claremontrug.com/antique-oriental-rugs-carpets/persian/deep-red/manchester-kashan-antique-persian-rug-11121>) |
 
 ## Sources · منابع
 

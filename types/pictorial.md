@@ -12,7 +12,7 @@
 - Weavers: Kerman and Ravar, Kashan, Tabriz, Isfahan, tribes of Fars
 - Period: Qajar period to today
 - Layout: Pictorial, Compartments, Directional
-- Motifs: Human figure, Writing, building, Animals
+- Motifs: Human figure, Writing, Monument, Animals
 - How sure we are: high: good sources agree
 
 There were figures in Safavid carpets too, but the pictorial carpet as a single picture came in the Qajar period, when photographs, lithographs and coins entered the house. In Kerman the governor Abd al-Husayn Mirza Farmanfarma urged the workshops to weave portraits and European paintings. The best known group is the Mashahir or famous men: dozens of the world's kings, prophets and scholars side by side with names and numbers. The Mashahir carpet of the Carpet Museum of Iran, woven by Master Ali Kermani in 1911, has 109 kings and 56 prophets and notables. Mohammad Arjmand Kermani signed his early works Mohammad ibn Jafar. Beside these there are stories of the Shahnameh, Hushang Shah, Layla and Majnun, Adam and Eve, and Siyavush passing through fire. Tribal weavers told the same subjects with a few straight lines and an unintended humour. Tanavoli collected them in a book. The pictorial carpet is the diary of an age; it tells whom people held to be great.
@@ -69,7 +69,7 @@ The Tehran Mashahir carpet is 60 raj.
 - بافندگان: کرمان و راور، کاشان، تبریز، اصفهان، ایل‌های فارس
 - دوره: دورهٔ قاجار تا امروز
 - نقشه: تصویری، قابی و خشتی، یک‌سویه
-- نقش‌ها: پیکرهٔ آدمی، نوشته، بنا، جانوران
+- نقش‌ها: پیکرهٔ آدمی، نوشته، بنای تاریخی، جانوران
 - چه اندازه مطمئنیم: زیاد: منابع خوب با هم می‌خوانند
 
 پیکره در قالی صفوی هم بود، ولی قالی تصویری به معنای تابلویی یگانه در دورهٔ قاجار پدید آمد، هنگامی که عکس، چاپ سنگی و سکه به خانه‌ها راه یافت. در کرمان عبدالحسین‌میرزا فرمانفرما کارگاه‌ها را به بافت چهره‌ها و نقاشی‌های اروپایی برانگیخت. نامدارترین دسته «مشاهیر» است: ده‌ها شاه، پیامبر و دانشمند جهان با نام و شماره کنار هم. قالی مشاهیر موزهٔ فرش ایران، بافتهٔ استاد علی کرمانی در ۱۲۹۰ خورشیدی، ۱۰۹ شاه و ۵۶ پیامبر و نام‌آور دارد. محمد ارجمند کرمانی کارهای نخست خود را «محمد بن جعفر» امضا می‌کرد. در کنار این‌ها داستان‌های شاهنامه، هوشنگ‌شاه، لیلی و مجنون، آدم و حوا و گذر سیاوش از آتش بافته شده است. در ایل، بافنده همین موضوع‌ها را با چند خط راست و طنزی ناخواسته بازگفته است. تناولی این قالی‌ها را در کتابی گرد آورد. قالی تصویری دفتر خاطرات یک روزگار است؛ می‌گوید مردم چه کسانی را بزرگ می‌داشتند.

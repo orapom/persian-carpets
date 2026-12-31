@@ -2,6 +2,8 @@
 
 [All types](README.md) · [Carpets](../GALLERY.md) · [Glossary](../GLOSSARY.md) · [This page in the guide](https://orapom.github.io/persian-carpets/#/type/isfahan-ahmad)
 
+<img src="../images/small/isfahan-ahmad-1.webp" width="720" alt="Isfahan Ahmad: a new drawing after this type">
+
 ## Isfahan Ahmad (Agha Ahmad Ajami)
 
 **The first great name of modern Isfahan: dark wool rugs with vase and arch, and sometimes portraits of kings.**
@@ -108,6 +110,17 @@ About 8 × 8 knots per cm² is given for the rug with kings.
 
 - Arch with vase and three medallions · محراب با گلدان و سه ترنج: [Isfahan Ahmad type, 220 × 142 cm](<https://carpet-collector.com/product/isfahan-ahmad-type-at-its-best/>), about 110 years old, Carpet Collector
 - Shah Abbas among four kings · شاه عباس در میان چهار شاه: [Pictorial Isfahan rug, signed Ahmad, 214 × 139 cm](<https://commons.wikimedia.org/wiki/File:A_pictorial_Isfahan_rug,_signed_Ahmad_Esfahani,_central_Persia,_circa_1900.jpg>), c. 1900, Christie's lot 6336067, via Wikimedia Commons
+
+## Our drawings of it · نقاشی‌های ما از آن
+
+New drawings after the type, made in code. They are not pictures of real carpets.
+
+**Isfahan Ahmad · احمد اصفهان**
+
+| navy · سرمه‌ای | wine · شرابی |
+|:-:|:-:|
+| <a href="../images/isfahan-ahmad/isfahan-ahmad-1.webp"><img src="../images/small/isfahan-ahmad-1.webp" width="180" loading="lazy" alt="Isfahan Ahmad, navy"></a> | <a href="../images/isfahan-ahmad/isfahan-ahmad-2.webp"><img src="../images/small/isfahan-ahmad-2.webp" width="180" loading="lazy" alt="Isfahan Ahmad, wine"></a> |
+| [drawn after · کشیده از روی](<https://carpet-collector.com/product/isfahan-ahmad-type-at-its-best/>) | [drawn after · کشیده از روی](<https://commons.wikimedia.org/wiki/File:A_pictorial_Isfahan_rug,_signed_Ahmad_Esfahani,_central_Persia,_circa_1900.jpg>) |
 
 ## Sources · منابع
 

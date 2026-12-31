@@ -144,6 +144,13 @@ New drawings after the type, made in code. They are not pictures of real carpets
 | <a href="../images/arab-khamseh/arab-khamseh-1.webp"><img src="../images/small/arab-khamseh-1.webp" width="180" loading="lazy" alt="Arab Khamseh, dark on dark, navy"></a> | <a href="../images/arab-khamseh/arab-khamseh-2.webp"><img src="../images/small/arab-khamseh-2.webp" width="180" loading="lazy" alt="Arab Khamseh, dark on dark, brown"></a> | <a href="../images/arab-khamseh/arab-khamseh-3.webp"><img src="../images/small/arab-khamseh-3.webp" width="180" loading="lazy" alt="Arab Khamseh, dark on dark, red"></a> | <a href="../images/arab-khamseh/arab-khamseh-4.webp"><img src="../images/small/arab-khamseh-4.webp" width="180" loading="lazy" alt="Arab Khamseh, dark on dark, blue"></a> | <a href="../images/arab-khamseh/arab-khamseh-5.webp"><img src="../images/small/arab-khamseh-5.webp" width="180" loading="lazy" alt="Arab Khamseh, dark on dark, copper"></a> |
 | [drawn after · کشیده از روی](<https://paykareh.scu.ac.ir/article_17278_3fc766eeb8f90bc3d4e5b0ed68639eee.pdf>) | [drawn after · کشیده از روی](<https://claremontrug.com/antique-oriental-rugs-carpets/persian/blue/khamseh-antique-persian-rug-7721>) | [drawn after · کشیده از روی](<https://paykareh.scu.ac.ir/article_17278_3fc766eeb8f90bc3d4e5b0ed68639eee.pdf>) | [drawn after · کشیده از روی](<https://paykareh.scu.ac.ir/article_17278_3fc766eeb8f90bc3d4e5b0ed68639eee.pdf>) | [drawn after · کشیده از روی](<https://rugrabbit.com/node/243678>) |
 
+**Arab Jinni, people and sun lions · عرب جنی (آدمک‌ها و شیر و خورشید)**
+
+| deep blue · سرمه‌ای | black · سیاه |
+|:-:|:-:|
+| <a href="../images/arab-jinni/arab-jinni-1.webp"><img src="../images/small/arab-jinni-1.webp" width="180" loading="lazy" alt="Arab Jinni, people and sun lions, deep blue"></a> | <a href="../images/arab-jinni/arab-jinni-2.webp"><img src="../images/small/arab-jinni-2.webp" width="180" loading="lazy" alt="Arab Jinni, people and sun lions, black"></a> |
+| [drawn after · کشیده از روی](<https://www.rugtracker.com/2020/05/rugs-from-fars-region.html>) | [drawn after · کشیده از روی](<https://www.rugtracker.com/2020/05/rugs-from-fars-region.html>) |
+
 **Shariatmadar design of Ij · هور شریعتمدار ایج**
 
 | red and navy · سرخ و سرمه‌ای | brown · قهوه‌ای | brick and aubergine · آجری و بادمجانی | ivory · عاجی |
