@@ -13,6 +13,8 @@ const CODE=root.dataset.code,LARGE=root.dataset.large;
 const mem={get(k,d){try{return JSON.parse(localStorage.getItem('carpets.'+k))??d}catch{return d}},set(k,v){try{localStorage.setItem('carpets.'+k,JSON.stringify(v))}catch{}}};
 const asked=new URLSearchParams(location.search).get('lang');
 let L=asked=='en'||asked=='fa'?asked:mem.get('lang','fa'),dark=mem.get('dark',matchMedia('(prefers-color-scheme:dark)').matches);
+// a language asked for in the address becomes the reader's own and leaves the address, or every reload would undo a later choice
+if(asked==L){mem.set('lang',L);if(mem.get('lang')==L)history.replaceState(null,'',location.pathname+location.hash)}
 
 /* ============================================================ words */
 const W={
@@ -148,9 +150,10 @@ first=(o,near)=>`<img src="images/${near?'wall':'small'}/${o.k}.webp" alt="" loa
 /* --- the head of a page: one carpet, clear on the far side and dark under the words */
 const pc=o=>`<div class="pc" data-pc="${o.k}" aria-hidden="true"></div>`,kept=new Map();
 // drawn for the side it hangs on and never turned over like a mirror image: some carpets carry writing
-function headJob(o,w,h,d,left){const s=2,W1=Math.ceil(w/s),H1=Math.ceil(h/s);return{...jobOf(o),w:W1*s,h:H1*s,s,d,back:left,o:{cx:left?H1*.45:W1-H1*.45,cy:H1*.55,W:Math.min(W1*.56,H1*1.32),L:H1*.56,seed:5,e:left?1:-1},stops:[[0,1],[.34,.92],[.62,.1],[1,0]]}}
-async function hang(){const el=$('#main .pc');if(!el)return;const o=RUGK[el.dataset.pc],ph=on(PHONE),b=[el.offsetWidth,el.offsetHeight],d=DPR(),key=[o.k,...b,d,ph,L].join();if(!b[0]||!b[1]||el._k==key)return;el._k=key;if(ph){el.innerHTML=first(o);return}
- let c=kept.get(key);if(!c){const job=headJob(o,...b,d,L=='fa'),x=await HANDS[1](job,0,()=>el.isConnected&&el._k==key);if(!el.isConnected||el._k!=key)return;
+// on a phone it is spread under the whole head: soft beneath the words, clear below them. The owner chose this look: keep it
+function headJob(o,w,h,ph,d,left){const s=2,W1=Math.ceil(w/s),H1=Math.ceil(h/s);return{...jobOf(o),w:W1*s,h:H1*s,s,d,down:ph,back:!ph&&left,o:{cx:ph?W1*.5:left?H1*.45:W1-H1*.45,cy:ph?H1*.8:H1*.55,W:ph?W1*.98:Math.min(W1*.56,H1*1.32),L:ph?W1*.5:H1*.56,seed:5,e:left?1:-1},stops:ph?[[0,.95],[.45,.8],[.78,.1],[1,0]]:[[0,1],[.34,.92],[.62,.1],[1,0]]}}
+async function hang(){const el=$('#main .pc');if(!el)return;const o=RUGK[el.dataset.pc],ph=on(PHONE),b=[el.offsetWidth,el.offsetHeight],d=DPR(),key=[o.k,...b,d,ph,L].join();if(!b[0]||!b[1]||el._k==key)return;el._k=key;
+ let c=kept.get(key);if(!c){const job=headJob(o,...b,ph,d,L=='fa'),x=await HANDS[1](job,0,()=>el.isConnected&&el._k==key);if(!el.isConnected||el._k!=key)return;
   if(!x){el.classList.add('still');el.innerHTML=first(o,1);return}
   c=onCanvas(x);c.style.width=job.w+'px';c.style.height=job.h+'px';if(L=='fa')c.style.left=c.style.right='auto';kept.set(key,c);if(kept.size>6)kept.delete(kept.keys().next().value)}
  el.replaceChildren(c);el.classList.add('seen')}

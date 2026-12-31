@@ -460,8 +460,7 @@ footer .ft a { padding-block:6px; font-weight:600; color:var(--fg) }
   .crumb .dup { display: none }
   .crumb:not(:has(a:not(.dup))) { visibility: hidden }
 }
-/* the wall shows near pieces; with the switch `whole` on, whole carpets lying down. The large view always shows the whole one,
-   and on a phone the head of a page too */
+/* the wall shows near pieces; with the switch `whole` on, whole carpets lying down. The large view always shows the whole one */
 .whole #wall figure>button { height: auto; aspect-ratio: 3/2 }
 .whole #wall .sheet2, .whole #wall .room .sheet2:nth-of-type(even), .whole #wall .pair, .whole #wall .pair:nth-child(even) { grid-template-columns: repeat(2, minmax(0, 1fr)) }
 .whole #wall .sheet2>:only-child, .whole #wall .pair>:only-child { grid-column: auto }
@@ -479,9 +478,7 @@ footer .ft a { padding-block:6px; font-weight:600; color:var(--fg) }
 @media (max-width: 760px) {
   #wall .sheet2.sheet2, #wall .room .sheet2:nth-of-type(even), #wall .pair, #wall .pair:nth-child(even), .whole #wall .sheet2, .whole #wall .room .sheet2:nth-of-type(even), .whole #wall .pair, .whole #wall .pair:nth-child(even) { grid-template-columns: minmax(0, 1fr) }
   .gf [data-whole] { order: -1 }
-  .band > .pc { inset: auto 0 0; aspect-ratio: 3/2 }
-  .band.top:has(> .pc) { padding-bottom: calc(66.67vw + 26px) }
-  .pc.still.still::after { content: none }
+  .pc.still.still::after, [dir=rtl] .pc.still::after { background: linear-gradient(180deg, var(--pile) 40%, #0000 90%) }
 }
 @media (max-width: 760px), (max-height: 500px) {
   #rug { width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0 }
