@@ -238,7 +238,7 @@ def main():
     a = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     a.add_argument('--all', action='store_true', help='every picture that is missing')
     a.add_argument('--id', action='append', default=[], help='a design, or a variant as in qom-silk-1')
-    a.add_argument('--size', help='WIDTHxHEIGHT in pixels; pictures of another size go to out/')
+    a.add_argument('--size', help='WIDTHxHEIGHT in pixels, or the width alone; pictures of another size go to out/')
     a.add_argument('--png', action='store_true', help='lossless, into out/')
     a.add_argument('--units', type=float, help='length of the longer side in units (1100); less comes nearer')
     a.add_argument('--knot', type=int, help='pixels to a knot')
@@ -254,7 +254,10 @@ def main():
         sys.exit('Pillow is missing: python3 -m pip install Pillow')
 
     data = read()
-    size = tuple(int(x) for x in o.size.lower().split('x')) if o.size else FULL
+    size = tuple(int(x) for x in (o.size.lower() + ('' if 'x' in o.size.lower() else 'x0')).split('x')) if o.size else FULL
+    ratio = {(c['id'], v['n'] - 1): v['ratio'] for c in data['carpets'] for v in c['variants'] if v.get('ratio')}
+    # a carpet drawn after a real one has the proportions of that one
+    high = lambda id, v: round(size[0] / ratio[id, v] / 2) * 2 if (id, v) in ratio else size[1] or size[0] * 2 // 3
     aside = o.png or size != FULL or bool(o.units) or bool(o.knot)
     known = {c['id']: c for c in data['carpets']}
     want = []
@@ -269,7 +272,7 @@ def main():
     for id, v in want:
         full, small = (ROOT / p for p in names(id, v + 1))
         if aside or o.force or not (full.exists() and small.exists()):
-            jobs.append({'id': id, 'v': v, 'width': size[0], 'height': size[1],
+            jobs.append({'id': id, 'v': v, 'width': size[0], 'height': high(id, v),
                          **({'units': o.units} if o.units else {}), **({'knot': o.knot} if o.knot else {})})
         if not aside and (o.force or not (ROOT / on_wall(id, v + 1)).exists()):
             (w, h), d = WALL[0][v % 4], WALL[1]
@@ -293,14 +296,14 @@ def main():
             t.write_bytes(b.getvalue())
             t.replace(p)
         elif aside:
-            p = ROOT / 'out' / f"{id}-{n}-{size[0]}x{size[1]}.{'png' if o.png else 'webp'}"
+            p = ROOT / 'out' / f"{id}-{n}-{size[0]}x{j['height']}.{'png' if o.png else 'webp'}"
             p.parent.mkdir(exist_ok=True)
             im.save(p) if o.png else im.save(p, quality=o.quality or 90, method=4)
         else:
             p, s = (ROOT / x for x in names(id, n))
             p.parent.mkdir(parents=True, exist_ok=True)
             s.parent.mkdir(parents=True, exist_ok=True)
-            half = im.resize(SMALL, Image.LANCZOS)
+            half = im.resize((SMALL[0], round(SMALL[0] * im.height / im.width)), Image.LANCZOS)
             t = p.with_suffix('.part')
             im.save(t, 'WEBP', quality=o.quality or fitting(im), method=4)
             u = s.with_suffix('.part')

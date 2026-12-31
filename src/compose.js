@@ -231,7 +231,12 @@ const own = {
 const sheet = new Set(`hamadan-shahrbaf-5 kurdistan-old-1 kurdistan-old-3 kurdistan-old-5 kurdistan-old-6 sauj-bulagh-5 sarab-3 sarab-5 silk-heriz-1 silk-heriz-2 silk-heriz-3 silk-heriz-5
   mahal-5 sultanabad-5 ziegler-5 arab-khamseh-5 firuzabad-5 khamseh-5 luri-fars-5 nazem-5 neyriz-5 shekarlu-5 birjand-5 kizil-ayak-5 kordi-sofreh-5 mud-5
   tehran-vase-5 mashhad-amoghli-5 kizil-ayak-3 kizil-ayak-4 ferdows-arab-4 bijar-hexagon-5 bashir-clouds-5`.split(/\s+/));
+/* the carpets of src/real/, each by its number */
+const real = {
+};
 export function plan(id, sch, v) {
+  const r = real[`${id}-${v + 1}`];
+  if (r) return { ...r };
   if (sheet.has(`${id}-${v + 1}`)) return { inset: 1, frame: 0, units: 694, full: 1, L: 168, W: 381 };
   const s = school[(sch || '').replace(/-?\d+$/, '')] || school.other, p = { ...s, ...own[id] };
   for (const k in p) if (Array.isArray(p[k])) p[k] = v < p[k].length ? p[k][v] : s[k];

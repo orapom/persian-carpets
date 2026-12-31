@@ -1,0 +1,36 @@
+# A carpet after a real one, in five rounds
+
+From January 2027 on, a carpet that follows a real one is to be as near to it as code can come: proportions, plan, figures, colours, texture. This page says how. The rules in [QUALITY.md](QUALITY.md) hold as well.
+
+## The rounds
+
+At least five for every carpet; more, as long as the judge still finds a large fault.
+
+1. **Weave.** One worker studies the photographs, measures, and draws.
+2. **Judge.** Another one, who did not draw it, lays our carpet beside the real one, whole and in a dozen close cuts, measures, and writes down every fault with its place and size, the largest first, a score from 0 to 100, and the number of large faults: those one sees within a minute.
+3. **Mend.** The next round begins with that list. What was good stays.
+
+A carpet is ready after the fifth round if no large fault is left. The owner sees the real one, our earlier carpet if there is one, and the new one side by side before it is published.
+
+## How to measure
+
+- Collect every photograph of the real carpet, the largest there is: whole, close, and the back. They stay out of this repository; the carpet's page is linked.
+- Count the knots on the back, or on one figure of known size. Straighten the whole view to one pixel a knot. From then on, places and sizes are read off.
+- Measure the proportions. A carpet of 204 by 142 cm is drawn as 1.44 to 1.
+- Find the symmetry first: half, quarter, none, and where the weaver broke it.
+- Take colours from daylight close-ups, with the share of each. Most of the surface is in the quiet dyes.
+- List the stripes of the border with their widths and their repeats.
+
+## How to draw
+
+Border first, then the outline of the field and the large figures, then the small ones at their places, and texture from the start. Enlarge every figure four times before drawing it. Draw it yourself, by rows of knots or by curves: no program turns a photograph into data here. Fill nothing with figures that the real one does not have.
+
+## Where it stands in the code
+
+- `src/real/ID-N.js`: one file for each carpet, with `tone`, `dyes`, `like` (the page of the real one) and `draw`.
+- `src/knots.js`: tools for drawing knot by knot. New ones may be added; those that are there do not change.
+- The design's file in `src/designs/` takes it in with one line, `add(designs, 'ID', N, …)`.
+- `src/compose.js`, table `real`: its plan and `ratio`, length to width. `carpets.json` names the same `ratio` with the variant.
+- `python3 tools/draw.py --id ID-N --size 1440` for a trial; the height follows from the ratio.
+
+The new carpet is a further variant; the older one stays beside it.
