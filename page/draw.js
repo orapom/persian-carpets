@@ -79,7 +79,7 @@ function* pile({ d }) {
 /* a generator that stops often; its last value is the finished canvas */
 export async function start(job) {
   if (job.pile) return pile(job);
-  if (job.entire) return carpet(await design(job.id, job.school), { ...plan(job.id, job.school, job.v), v: job.v, width: Math.round(job.w * job.d), height: Math.round(job.h * job.d) });
+  if (job.entire) return carpet(await design(job.id, job.school), { ...plan(job.id, job.school, job.v), v: job.v, width: Math.round(job.w * job.d), height: Math.round(job.h * job.d), knot: job.knot, fuzz: job.fuzz });
   return piece(await design(job.id, job.school), job.wall ? { ...job, ...whole(job.w, job.h, plan(job.id, job.school, job.v).full) } : job);
 }
 

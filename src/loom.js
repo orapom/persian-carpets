@@ -770,7 +770,7 @@ export function iso(F,n,lv,st=2){
 export function*weave(c,o={}){
   const w=c.width,h=c.height,g=ctx(c),d=o.d||1,kn=o.knot||max(2,round(1.35*d)),im=g.getImageData(0,0,w,h),src=new Uint32Array(im.data.buffer);
   yield;
-  const o2=g.createImageData(w,h),out=new Uint32Array(o2.data.buffer),nx=ceil(w/kn)+2,ny=ceil(h/kn)+2,R=rng(o.seed||11),N=new Float32Array(nx),W0=new Float32Array(nx),J=new Int32Array(nx),fz=max(1,round(d*.6));
+  const o2=g.createImageData(w,h),out=new Uint32Array(o2.data.buffer),nx=ceil(w/kn)+2,ny=ceil(h/kn)+2,R=rng(o.seed||11),N=new Float32Array(nx),W0=new Float32Array(nx),J=new Int32Array(nx),fz=o.fuzz||max(1,round(d*.6));
   // one knot: light on its head, shade where the next row begins, a parting between neighbours
   const sh=[];
   for(let y=0;y<kn;y++)for(let x=0;x<kn;x++)sh.push(1.045-.105*(y+.5)/kn*(y+.5)/kn*1.3-(x==kn-1?.035:0));
@@ -1240,6 +1240,7 @@ export const D={
    frame, L, W, heart, shift, fold: see compose.js, which knows the best values for every design.
    inset: the drawing brings its own border on four sides; it is laid inside the overcast edge, which would cover its rim.
    knot: pixels to a knot; left out, it follows from the size, about 960 knots along the longer side at any size.
+   fuzz: how many pixels a dye may run into its neighbour.
    The finished canvas is the last value of the generator. */
 export function* carpet(design, o = {}) {
   if (o.set) return yield* composed(design, o);
@@ -1277,7 +1278,7 @@ export function* carpet(design, o = {}) {
     g.restore();
   }
   yield* surround(g, W, H, p, o.frame || 0, z, v);
-  yield* weave(c, { grain: o.grain, d: k / 2, seed: 11 + v * 7 + round(units), knot: o.knot || max(1, round(max(width, height) / 960)) });
+  yield* weave(c, { grain: o.grain, d: k / 2, seed: 11 + v * 7 + round(units), knot: o.knot || max(1, round(max(width, height) / 960)), fuzz: o.fuzz });
   return c;
 }
 /* A design that is drawn as an endless length of carpet, made into a whole one: its field in the middle, its own border turned
@@ -1358,7 +1359,7 @@ function* composed(design, o) {
     K = k;
   }
   yield* surround(g, w, h, p, 0, 1, v);
-  yield* weave(c, { grain: o.grain, d: k / 2, seed: 11 + v * 7 + round(w), knot: o.knot || max(1, round(width / 960)) });
+  yield* weave(c, { grain: o.grain, d: k / 2, seed: 11 + v * 7 + round(w), knot: o.knot || max(1, round(width / 960)), fuzz: o.fuzz });
   if (!up) return c;
   const r = cnv(height, width), rg = ctx(r);      // a standing sheet: the same carpet, turned
   rg.transform(0, 1, -1, 0, height, 0);

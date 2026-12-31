@@ -194,16 +194,19 @@ function openRug(k,list=shownR){bigR=list;at=Math.max(0,bigR.findIndex(o=>o.k==k
  big.innerHTML=`<div class="rgp"></div><div class="cp"><h2 id="rugh" tabindex="-1"></h2><p id="rugp"></p><p id="rugd"></p><div><button data-go2="-1" aria-label="${w('prev')}" title="${w('prev')}">${CHEV(-1)}</button><button data-go2="1" aria-label="${w('next')}" title="${w('next')}">${CHEV(1)}</button><button data-z="-1" aria-label="${w('zout')}" title="${w('zout')}">${SIGN('')}</button><button data-z="1" aria-label="${w('zin')}" title="${w('zin')}">${SIGN('M12 5v14')}</button><button data-x>${w('close')}</button></div></div>`;big.showModal();showRug();$('#rugh').focus()}
 function showRug(){const o=bigR[at],box=big.querySelector('.rgp'),n=++bigN,alive=()=>n==bigN&&big.open;big.style.setProperty('--pile',o.p.f);$('#rugh').textContent=rn(o);rugMore(o);
  const W1=Math.min(box.offsetWidth,box.offsetHeight*1.5),small=whole&&[...document.querySelectorAll('#wall .rgp')].find(e=>e.dataset.k==o.k)?._shot;empty(box);box._was=1;box.innerHTML=first(o);if(small)unpack(small).then(c=>alive()&&!box.querySelector('canvas')&&layRug(box,c));
- restZ(box,o);hot.length=0;setTimeout(()=>alive()&&rush({alive,make:a=>HANDS[1]({...jobOf(o),entire:1,w:W1,h:W1*2/3,d:Math.min(DPR(),Math.sqrt(5e6/(W1*W1*2/3)))},0,a),done:b=>layRug(box,onCanvas(b))}),60)}
-/* the opened carpet from nearer: two fingers, a wheel, a double tap or the buttons; a drag moves it. The full picture comes with the
-   first step nearer, and nobody gets nearer than it stays sharp: one of its pixels is never larger than a pixel and a half of a fine screen */
+ const rd=Math.min(DPR(),Math.sqrt(5e6/(W1*W1*2/3)));restZ(box,o);hot.length=0;setTimeout(()=>alive()&&rush({alive,make:a=>HANDS[1]({...jobOf(o),entire:1,w:W1,h:W1*2/3,d:rd,knot:Math.max(1,Math.round(W1*rd/1440))},0,a),done:b=>layRug(box,onCanvas(b))}),60)}
+/* the opened carpet from nearer: two fingers, a wheel, a double tap or the buttons; a drag moves it. With the first step nearer the
+   whole carpet is woven again, as fine as at the head of a page; where that fails, the full picture comes instead. Nobody gets nearer
+   than it stays sharp: FINE pixels along the carpet, one for each pixel of the screen. A phone holds no larger canvas than 16.7 million */
+const FINE=5760,fineJob=o=>{const w=on('(pointer:coarse)')?4992:FINE;return{...jobOf(o),entire:1,w,h:w*2/3,d:1,knot:4,fuzz:1}};
 const SIGN=d=>`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14${d}"/></svg>`;
 const layRug=(box,c)=>{box.querySelectorAll(':scope>:not(.hi)').forEach(e=>e.remove());box.prepend(c)};
 let Z=null;const fingers=new Map();
 function restZ(box,o){big.classList.remove('near');fingers.clear();const cw=box.clientWidth,ch=box.clientHeight,W=Math.min(cw,ch*1.5),d=devicePixelRatio||1;
- Z={box,o,w:W,h:W/1.5,x0:(cw-W)/2,y0:(ch-W/1.5)/2,x:0,y:0,z:1,max:Math.max(1,3840/W*Math.min(1,1.5/d))};box.style.setProperty('--w',W+'px');putZ()}
+ Z={box,o,w:W,h:W/1.5,x0:(cw-W)/2,y0:(ch-W/1.5)/2,x:0,y:0,z:1,max:Math.max(1,FINE/W/d)};box.style.setProperty('--w',W+'px');putZ()}
 function putZ(){const{box,z}=Z;if(z<1.005){Z.z=1;Z.x=Z.x0;Z.y=Z.y0;big.classList.remove('near')}else{big.classList.add('near');const f=(p,c,s)=>s<=c?clamp(p,0,c-s):clamp(p,c-s,0);Z.x=f(Z.x,box.clientWidth,Z.w*z);Z.y=f(Z.y,box.clientHeight,Z.h*z);
-  if(!box.querySelector('.hi')){const i=new Image;i.className='hi';i.alt='';i.src=fullOf(Z.o);box.append(i)}}
+  if(!Z.hi){Z.hi=1;const me=Z,put=e=>{if(Z!=me||!big.open)return;e.className='hi';box.append(e)};
+   HANDS[1](fineJob(me.o),0,()=>Z==me&&big.open).then(b=>{if(b)return put(onCanvas(b));const i=new Image;i.alt='';i.src=fullOf(me.o);put(i)})}}
  for(const k of'xy')box.style.setProperty('--'+k,Z[k]+'px');box.style.setProperty('--z',Z.z);
  for(const b of big.querySelectorAll('[data-z]'))b.disabled=b.dataset.z>0?Z.z>=Z.max-.001:Z.z==1}
 function zoomTo(z,px,py){z=clamp(z,1,Z.max);const k=z/Z.z;Z.x=px-(px-Z.x)*k;Z.y=py-(py-Z.y)*k;Z.z=z;putZ()}
