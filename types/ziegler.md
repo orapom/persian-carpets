@@ -56,6 +56,10 @@ Sources differ on fineness: it is finer than Mahal but coarser than city carpets
 - **[Mahal](<mahal.md>)**: Mahal is busier and looser.
 - **[Sultanabad](<sultanabad.md>)**: Sultanabad is the general town name; Ziegler only that firm's commissions.
 
+### Villages, clans, workshops and designs within it
+
+[Alpiger](<https://fa.wikipedia.org/wiki/قالی_اراک>)
+
 <div dir="rtl">
 
 ## زیگلر
@@ -106,6 +110,10 @@ Sources differ on fineness: it is finer than Mahal but coarser than city carpets
 
 - **[محال](<mahal.md>)**: محال نقش شلوغ‌تر و دست شل‌تر دارد.
 - **[سلطان‌آباد](<sultanabad.md>)**: سلطان‌آباد نام کلی شهر است؛ زیگلر تنها سفارش آن شرکت.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[آلپیگر](<https://fa.wikipedia.org/wiki/قالی_اراک>)
 
 
 </div>

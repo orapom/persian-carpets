@@ -52,6 +52,10 @@ Structure depends on the place of weaving.
 - **[Kheshti (panel garden)](<kheshti.md>)**: Kheshti has upright squares; sarv-o-kaj has lozenge or hexagon cells.
 - **[Joshaqan](<joshaqan.md>)**: Joshaghan has small floral diamonds and few standing trees.
 
+### Villages, clans, workshops and designs within it
+
+[Qabqabi: Hasankhani, samovar, papiyoni](<https://rugtherock.com/blogs/magazine/qabqabi-rugs-bakhtiari-frame-designs>)
+
 <div dir="rtl">
 
 ## سرو و کاج
@@ -99,6 +103,10 @@ Structure depends on the place of weaving.
 
 - **[خشتی](<kheshti.md>)**: خشتی چهارگوش راست دارد، سرو و کاج خانهٔ لوزی یا شش‌گوش.
 - **[جوشقان](<joshaqan.md>)**: جوشقان لوزی‌های گل‌دار ریز و پیوسته دارد و درخت ایستاده کم دارد.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[قابقابی: حسن‌خانی، سماوری، پاپیونی](<https://rugtherock.com/blogs/magazine/qabqabi-rugs-bakhtiari-frame-designs>)
 
 
 </div>

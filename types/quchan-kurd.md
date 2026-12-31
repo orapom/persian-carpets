@@ -55,6 +55,10 @@ Hand-spun spring wool on a horizontal loom. No reliable knot count was found in 
 - **[Baluch rugs of Khorasan](<baluch.md>)**: Baluch work is darker, shorter in pile and usually has the asymmetric knot
 - **[Ersari of the Amu Darya](<ersari.md>)**: Ersari guls are more regular and the palette calmer; the Kurdish rug has strong orange and yellow and a looser weave
 
+### Villages, clans, workshops and designs within it
+
+[Shirvan (Khorasan)](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/100>), [Esfarayen](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/100>), [Faruj](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/100>), [Afshar of Khorasan](<https://rjohnhowe.wordpress.com/2009/09/09/afshar-rugs-and-textiles-part-1/>), Zafaranlu
+
 <div dir="rtl">
 
 ## قالیچهٔ کردی قوچان
@@ -68,7 +72,7 @@ Hand-spun spring wool on a horizontal loom. No reliable knot count was found in 
 - بافندگان: زنان کرد کرمانج شمال خراسان، بیشتر از ایل زعفرانلو؛ در درگز و کلات هم خویشاوندان آنان می‌بافند
 - دوره: نمونه‌های شناخته‌شده بیشتر از نیمهٔ دوم سدهٔ نوزدهم به بعدند؛ بافت هنوز هست
 - نقشه: چندترنجی، واگیره‌ای، کناره
-- نقش‌ها: قلاب، لوزی، گل ترکمن، ستاره، گل چندپر
+- نقش‌ها: قلاب، لوزی، گل ترکمن، ستاره، گل چندپر، راه مارپیچ، نقش S
 - چه اندازه مطمئنیم: متوسط: اصل مطلب منبع دارد، ولی شاید جزئیات قطعی نباشد
 
 در روزگار صفوی گروه‌هایی از کردها را از غرب به شمال خراسان کوچاندند تا از مرز نگهبانی کنند. فرزندان آنان، که خود را کرمانج می‌نامند، امروز در قوچان، شیروان، بجنورد، درگز و کلات زندگی می‌کنند. قالیچه‌هایشان داستان همین کوچ است: ترنج‌های قلاب‌دار و لوزی‌هایی که یادآور غرب ایران و قفقازند، در کنار گل‌هایی که از همسایهٔ ترکمن گرفته‌اند و قاب‌هایی که به کار بلوچ نزدیک است. بافنده نقشه‌ای پیش رو نداشت و نقش را از حفظ روی دار زمینی می‌بافت. به همین سبب اندازهٔ ترنج‌ها در یک قالیچه یکی نیست و رنگ حاشیه ناگهان عوض می‌شود. قالیچه زیرانداز چادر و خانه بود و بخشی از جهیزیه. آنچه دوستداران در این بافته‌ها می‌پسندند رنگ زندهٔ آن‌هاست: قرمز روناسی گرم، زرد زعفرانی، سبز و آبی روشن، روی پرزی بلند و نرم. نام درگز و کلات در فهرست‌های فارسی جزو جاهای بافت کردی آمده، ولی نشانه‌ای که کار آن‌ها را از قوچان جدا کند در منابع نیافتیم؛ برای همین همه را در یک مدخل آوردیم.
@@ -104,6 +108,10 @@ Hand-spun spring wool on a horizontal loom. No reliable knot count was found in 
 
 - **[قالیچهٔ بلوچ](<baluch.md>)**: بلوچ تیره‌تر است، پرز کوتاه‌تر دارد و گره آن معمولاً نامتقارن است
 - **[قالی ارساری](<ersari.md>)**: گل ارساری منظم‌تر و زمینه آرام‌تر است؛ کردی نارنجی و زرد تند و بافت شل‌تری دارد
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[شیروان خراسان](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/100>)، [اسفراین](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/100>)، [فاروج](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/100>)، [افشار خراسان](<https://rjohnhowe.wordpress.com/2009/09/09/afshar-rugs-and-textiles-part-1/>)، زعفرانلو
 
 
 </div>

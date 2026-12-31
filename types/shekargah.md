@@ -53,6 +53,10 @@ The Qom rug has 1,470,000 knots in 2.3 square metres.
 - **[Safavid hunting carpets](<safavid-hunting.md>)**: The Safavid court source
 - **[Pictorial carpets](<pictorial.md>)**: Pictorial rugs show one single scene or portrait.
 
+### Villages, clans, workshops and designs within it
+
+[Shekargah derakhti](<https://www.carpetmaster.ir/tarheh-farsh/>), [Shekargah toranjdar](<https://www.carpetmaster.ir/tarheh-farsh/>), [Shekargah qabi](<https://www.carpetmaster.ir/tarheh-farsh/>), [Shekargah sarasari](<https://www.carpetmaster.ir/tarheh-farsh/>)
+
 <div dir="rtl">
 
 ## شکارگاه
@@ -100,6 +104,10 @@ The Qom rug has 1,470,000 knots in 2.3 square metres.
 
 - **[قالی‌های شکارگاه صفوی](<safavid-hunting.md>)**: سرچشمهٔ درباری صفوی
 - **[تصویری](<pictorial.md>)**: تصویری یک صحنه یا چهرهٔ یگانه دارد.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[شکارگاه درختی](<https://www.carpetmaster.ir/tarheh-farsh/>)، [شکارگاه ترنج‌دار](<https://www.carpetmaster.ir/tarheh-farsh/>)، [شکارگاه قابی](<https://www.carpetmaster.ir/tarheh-farsh/>)، [شکارگاه سراسری](<https://www.carpetmaster.ir/tarheh-farsh/>)
 
 
 </div>

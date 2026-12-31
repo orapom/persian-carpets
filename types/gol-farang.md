@@ -8,7 +8,7 @@
 
 **Designs of roses and bouquets shaded in a naturalistic, European manner.**
 
-- Also called: Gul-i farang, Gobelin design, Cabbage rose, گل گوبلن, گوبلن, گل فرنگ بیجار
+- Also called: Gul-i farang, Gobelin design, Cabbage rose, گل گوبلن, گوبلن, گل فرنگ بیجار, Gol-e Mirza Ali
 - Kind: Design family
 - Region: Found in many places
 - Weavers: Bijar, Sanandaj, Kerman, Farahan, Kashan, Bakhtiari; in the Caucasus, Karabagh
@@ -56,13 +56,17 @@ Kerman asymmetric; Bijar and Karabagh symmetric.
 - **[Mostofi design](<mostofi.md>)**: Mostofi is the same flowers on great spirals.
 - **[Zell-e Soltan design](<zell-e-soltan.md>)**: Zell-e Soltan repeats a vase with birds.
 
+### Villages, clans, workshops and designs within it
+
+[Gol-farang gol-o-bolbol](<https://www.carpetmaster.ir/tarheh-farsh/>), [Gol-e sorkh lachak-toranj](<https://saghar-art.blogfa.com/post/16>)
+
 <div dir="rtl">
 
 ## گل‌فرنگ
 
 **طرح‌هایی با گل سرخ و دسته‌گل طبیعی سایه‌دار به شیوهٔ اروپایی.**
 
-- نام‌های دیگر: Gul-i farang، Gobelin design، Cabbage rose، گل گوبلن، گوبلن، گل فرنگ بیجار
+- نام‌های دیگر: Gul-i farang، Gobelin design، Cabbage rose، گل گوبلن، گوبلن، گل فرنگ بیجار، Gol-e Mirza Ali
 - نوع: خانوادهٔ طرح
 - ناحیه: در جاهای بسیار
 - بافندگان: بیجار، سنندج، کرمان، فراهان، کاشان، بختیاری؛ در قفقاز قره‌باغ
@@ -107,6 +111,10 @@ Kerman asymmetric; Bijar and Karabagh symmetric.
 - **[مستوفی](<mostofi.md>)**: مستوفی همین گل‌هاست روی مارپیچ‌های بزرگ.
 - **[ظل‌السلطان (گل و بلبل)](<zell-e-soltan.md>)**: ظل‌السلطان گلدان و مرغ را هم تکرار می‌کند.
 
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[گل‌فرنگ گل و بلبل](<https://www.carpetmaster.ir/tarheh-farsh/>)، [گل سرخ](<https://saghar-art.blogfa.com/post/16>)
+
 
 </div>
 
@@ -114,6 +122,7 @@ Kerman asymmetric; Bijar and Karabagh symmetric.
 
 - Rows of roses, Karabagh · ردیف گل سرخ قره‌باغ: [Antique Caucasian Karabagh rug, BK2055](<https://www.heirloombk.com/products/caucasian-karabaugh-rug-4-x-47>), 1900-1925, Heirloom BK, dealer
 - Gol farang border round a herati field, Bijar · حاشیهٔ گل‌فرنگ گرد متن ماهی، بیجار: [Fine antique Bidjar rug, herati field with gul farang border](<https://douglasstockgallery.com/project/4-4-x-6-7-fine-antique-bidjar-rug-herati-design-circa-1900/>), about 1900, Douglas Stock Gallery, dealer
+- Mirza Ali flower of Bijar on navy · گل میرزاعلی بیجار بر زمینهٔ سرمه‌ای: [Bijar handwoven carpet 220 × 303 cm, ref. 40192](<https://mobashericarpet.com/product/bijar-handwoven-carpet-220-x-303-cm-ref-40192/>), Mobasheri Carpet, dealer
 
 ## Our drawings of it · نقاشی‌های ما از آن
 

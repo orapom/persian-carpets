@@ -56,6 +56,10 @@ About 65 knots per square inch according to a trade guide.
 - **[Heriz](<heriz.md>)**: Heriz is more angular and lighter
 - **[Tabriz](<tabriz.md>)**: Tabriz is finer and follows a cartoon
 
+### Villages, clans, workshops and designs within it
+
+[Khoneyq (Ush-dastak)](<https://goljaam.icsa.ir/article-1-206-fa.pdf>), [Cheshmeh-Vazan](<https://goljaam.icsa.ir/article-1-206-fa.pdf>), [Baliqli](<https://goljaam.icsa.ir/article-1-206-fa.pdf>), [Samadi](<https://goljaam.icsa.ir/article-1-206-fa.pdf>), [Tajeri](<https://goljaam.icsa.ir/article-1-206-fa.pdf>), [Qurchi-Kandi](<https://goljaam.icsa.ir/article-1-206-fa.pdf>), [Baliqli of Mazra'eh Haj Abedin](<https://goljaam.icsa.ir/article-1-206-fa.pdf>), [Samadi of Kaqaleq](<https://goljaam.icsa.ir/article-1-206-fa.pdf>), [Tajeri of Kalhor (Ahar)](<https://goljaam.icsa.ir/article-1-206-fa.pdf>), [Ush-dastak](<https://goljaam.icsa.ir/article-1-206-fa.pdf>), [Khuniq, uch dastak](<https://rugtherock.com/blogs/magazine/ahar-village-rugs-six-designs>), [Qurchi](<https://rugtherock.com/blogs/magazine/ahar-village-rugs-six-designs>), [Balighli](<https://rugtherock.com/blogs/magazine/ahar-village-rugs-six-designs>), [Samadi, Kaqalaq](<https://rugtherock.com/blogs/magazine/ahar-village-rugs-six-designs>)
+
 <div dir="rtl">
 
 ## اهر
@@ -109,6 +113,10 @@ About 65 knots per square inch according to a trade guide.
 - **[هریس](<heriz.md>)**: هریس زاویه‌دارتر و روشن‌تر است
 - **[تبریز](<tabriz.md>)**: تبریز ریزتر و نقشه‌دارتر است
 
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[خونیق، اوش‌دستک](<https://goljaam.icsa.ir/article-1-206-fa.pdf>)، [چشمه‌وزان](<https://goljaam.icsa.ir/article-1-206-fa.pdf>)، [بالیقلی](<https://goljaam.icsa.ir/article-1-206-fa.pdf>)، [صمدی](<https://goljaam.icsa.ir/article-1-206-fa.pdf>)، [تاجری](<https://goljaam.icsa.ir/article-1-206-fa.pdf>)، [قورچی‌کندی](<https://goljaam.icsa.ir/article-1-206-fa.pdf>)، [بالیقلی مزرعهٔ حاج‌عابدین](<https://goljaam.icsa.ir/article-1-206-fa.pdf>)، [صمدی کقالق](<https://goljaam.icsa.ir/article-1-206-fa.pdf>)، [تاجری کلهور](<https://goljaam.icsa.ir/article-1-206-fa.pdf>)، [اوش‌دستک](<https://goljaam.icsa.ir/article-1-206-fa.pdf>)، [خونیق، اوچ دستک](<https://rugtherock.com/blogs/magazine/ahar-village-rugs-six-designs>)، [قورچی](<https://rugtherock.com/blogs/magazine/ahar-village-rugs-six-designs>)، [بالیغلی](<https://rugtherock.com/blogs/magazine/ahar-village-rugs-six-designs>)، [صمدی، کاقالاق](<https://rugtherock.com/blogs/magazine/ahar-village-rugs-six-designs>)
+
 
 </div>
 
@@ -116,6 +124,17 @@ About 65 knots per square inch according to a trade guide.
 
 - Star-flower medallion · ترنج شانزده‌پر: [Ahar rug 1940–50, Oriental Rug Collection](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/ahar-rugs/>), c. 1940–1950, Dealer photograph in Jozan Magazine
 - Dated Ahar-Meshkin long rug · کنارهٔ تاریخ‌دار اهر–مشکین: [Ahar Meshkin rug, Göteborgs Auktionsverk](<https://www.azerbaijanrugs.com/guide/heriz/antique_ahar_rug185.htm>), inscribed date read as 1290 AH (1873); catalogued as mid 19th century, Göteborgs Auktionsverk, 23 May 2011 (235 × 106 cm)
+- Ush-dastak (Khoneyq village) · اوش‌دستک (روستای خونیق): [Ush-dastak carpet of Khoneyq, figures 2 and 3](<https://goljaam.icsa.ir/article-1-206-fa.pdf>), about 1342 (1963), Goljaam 27 (1394), p. 79
+- Cheshmeh-Vazan · چشمه‌وزان: [Carpet of Cheshmeh-Vazan, figures 4 and 5](<https://goljaam.icsa.ir/article-1-206-fa.pdf>), 1391 (2012), Goljaam 27 (1394), p. 82
+- Baliqli, the fish design (Mazraeh-ye Haj Abedin) · بالیقلی (مزرعهٔ حاج‌عابدین): [Baliqli carpet of Mazraeh-ye Haj Abedin, figures 8 and 9](<https://goljaam.icsa.ir/article-1-206-fa.pdf>), about 1362 (1983), Goljaam 27 (1394), p. 87
+- Samadi (Kaqaleq village) · صمدی (روستای کقالق): [Samadi carpet of Kaqaleq, figures 10 and 11](<https://goljaam.icsa.ir/article-1-206-fa.pdf>), 1350 (1971), Goljaam 27 (1394), p. 90
+- Tajeri, the merchant's design (Kalhor village) · تاجری (روستای کلهور): [Tajeri carpet of Kalhor, figures 12 and 13](<https://goljaam.icsa.ir/article-1-206-fa.pdf>), about 1377 (1998), Goljaam 27 (1394), p. 93
+- Uch dastak, Khuniq · اوچ دستک (خونیق): [Uch dastak carpet, Khuniq, Ahar](<https://rugtherock.com/blogs/magazine/ahar-village-rugs-six-designs>), about 1963, After Abdi, Bassam, Mirzaei and Charkhi, Goljaam 27 (2015), as described by Rug the Rock
+- Cheshmeh-vazan · چشمه‌وزان: [Carpet of Cheshmeh-vazan, Ahar](<https://rugtherock.com/blogs/magazine/ahar-village-rugs-six-designs>), 2012, After Goljaam 27 (2015), as described by Rug the Rock
+- Qurchi, from Qurchi-kandi · قورچی (قورچی‌کندی): [Qurchi carpet, Qurchi-kandi, Ahar](<https://rugtherock.com/blogs/magazine/ahar-village-rugs-six-designs>), about 1991, After Goljaam 27 (2015), as described by Rug the Rock
+- Balighli, from Mazra'eh Haj Abedin · بالیغلی (مزرعهٔ حاج‌عابدین): [Balighli carpet, Mazra'eh Haj Abedin, Ahar](<https://rugtherock.com/blogs/magazine/ahar-village-rugs-six-designs>), about 1983, After Goljaam 27 (2015), as described by Rug the Rock
+- Samadi, from Kaqalaq · صمدی (کاقالاق): [Samadi carpet, Kaqalaq, Ahar](<https://rugtherock.com/blogs/magazine/ahar-village-rugs-six-designs>), 1971, After Goljaam 27 (2015), as described by Rug the Rock
+- Tajiri, the trader's design, Kalhor · تاجری (کلهور): [Tajiri carpet, Kalhor, Ahar](<https://rugtherock.com/blogs/magazine/ahar-village-rugs-six-designs>), about 1998, After Goljaam 27 (2015), as described by Rug the Rock
 
 ## Sources · منابع
 

@@ -53,6 +53,10 @@ One dealer gives 120–300 knots per square inch; the rizmahi is usually 40 or 5
 - **[Tabriz Mahi](<tabriz-mahi.md>)**: Tabriz mahi usually has more silk and stronger contrast
 - **[Afshar of Takab](<takab-afshar.md>)**: Takab is more tightly packed and heavier
 
+### Villages, clans, workshops and designs within it
+
+[Moran-Mahi](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/96>)
+
 <div dir="rtl">
 
 ## خوی
@@ -102,6 +106,10 @@ One dealer gives 120–300 knots per square inch; the rizmahi is usually 40 or 5
 
 - **[ماهی تبریز](<tabriz-mahi.md>)**: ماهی تبریز بیشتر ابریشم گل و کنتراست بیشتری دارد
 - **[افشار تکاب](<takab-afshar.md>)**: تکاب کوبیده‌تر و سنگین‌تر است
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[موران‌ماهی](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/96>)
 
 
 </div>

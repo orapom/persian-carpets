@@ -8,7 +8,7 @@
 
 **A single-wefted rug or runner with three small geometric medallions in line, the middle one hooked.**
 
-- Also called: Karadja, Karadja Heriz, Qarajeh, Gharajeh, Garacheh, Karajeh
+- Also called: Karadja, Karadja Heriz, Qarajeh, Gharajeh, Garacheh, Karajeh, Karaje (Hawley, near Hamadan)
 - Kind: Village
 - Region: Azerbaijan, Ardabil and Zanjan
 - Place: Qarajeh, East Azerbaijan, between Heris and Qaradagh
@@ -62,7 +62,7 @@ Iranian sources describe Karaja as single-wefted; no documented knot count was f
 
 **قالیچه و کناره‌ای تک‌پود با سه ترنج کوچک هندسی پشت سر هم، که ترنج میانی قلاب‌دار است.**
 
-- نام‌های دیگر: Karadja، Karadja Heriz، Qarajeh، Gharajeh، Garacheh، Karajeh
+- نام‌های دیگر: Karadja، Karadja Heriz، Qarajeh، Gharajeh، Garacheh، Karajeh، Karaje (Hawley, near Hamadan)
 - نوع: روستایی
 - ناحیه: آذربایجان، اردبیل و زنجان
 - جا: قراجه، آذربایجان شرقی، میان هریس و قره‌داغ

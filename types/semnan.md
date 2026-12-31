@@ -54,6 +54,10 @@ The range is worked out from 25–60 raj over about 6.5 cm.
 - **[Kashan](<kashan.md>)**: Kashan has the asymmetric knot and a more standard diamond medallion.
 - **[Kerman](<kerman.md>)**: Kerman is woven with three wefts.
 
+### Villages, clans, workshops and designs within it
+
+[Shahrud](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/110>), [Damghan](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/110>), [Sorkheh](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/110>), [Shahmirzad](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/110>)
+
 <div dir="rtl">
 
 ## سمنان
@@ -104,6 +108,10 @@ The range is worked out from 25–60 raj over about 6.5 cm.
 
 - **[کاشان](<kashan.md>)**: کاشان گره فارسی و ترنج لوزی استانده‌تری دارد.
 - **[کرمان](<kerman.md>)**: کرمان سه‌پوده است.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[شاهرود](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/110>)، [دامغان](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/110>)، [سرخه](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/110>)، [شهمیرزاد](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/110>)
 
 
 </div>

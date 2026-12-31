@@ -51,6 +51,10 @@ Data from the Met carpet.
 - **[Shrub carpets](<shrub-carpets.md>)**: Small plants, many in a row.
 - **[Derakhti (tree) design](<derakhti.md>)**: Derakhti is the design in carpets from the 19th century on, often with a single tree.
 
+### Villages, clans, workshops and designs within it
+
+[Barbieri tree carpet](<https://www.sothebys.com/en/buy/auction/2020/arts-of-the-islamic-world-india-including-fine-rugs-carpets/a-khorasan-carpet-fragment-east-persia>), [Compartment and tree rug (Philadelphia)](<https://www.rugrabbit.com/content/oriental-carpets-philadelphia-museum-art>)
+
 <div dir="rtl">
 
 ## قالی درختی صفوی
@@ -98,6 +102,10 @@ Data from the Met carpet.
 
 - **[قالی بوته‌ای صفوی (ردیف بوته و سرو)](<shrub-carpets.md>)**: گیاهان کوچک و پرشمار در ردیف.
 - **[درختی](<derakhti.md>)**: درختی نام طرح در قالی‌های سدهٔ سیزدهم تا امروز است و بیشتر یک درخت دارد.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[قالی درختی باربیری](<https://www.sothebys.com/en/buy/auction/2020/arts-of-the-islamic-world-india-including-fine-rugs-carpets/a-khorasan-carpet-fragment-east-persia>)، [قالی قاب و درخت فیلادلفیا](<https://www.rugrabbit.com/content/oriental-carpets-philadelphia-museum-art>)
 
 
 </div>

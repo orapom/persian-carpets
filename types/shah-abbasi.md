@@ -53,6 +53,10 @@ Its curves need a fine weave, so it is mostly town work.
 - **[Khatai design](<khatai.md>)**: Khatai means the stems and small flowers; Shah Abbasi has the large leading palmette.
 - **[Harshang (crab) design](<harshang.md>)**: Harshang is the same flower turned angular and flaming.
 
+### Villages, clans, workshops and designs within it
+
+[Shah Abbasi lachak-toranj](<https://www.carpetmaster.ir/tarheh-farsh/>), [Shah Abbasi derakhti](<https://www.carpetmaster.ir/tarheh-farsh/>), [Shah Abbasi janevari](<https://www.carpetmaster.ir/tarheh-farsh/>), [Shah Abbasi tarredar selseleh-i](<https://saghar-art.blogfa.com/post/16>), [Shah Abbasi tasarrofi](<https://saghar-art.blogfa.com/post/16>), [Shah Abbasi buteh-i](<https://saghar-art.blogfa.com/post/16>), [Shah Abbasi haft-rang](<https://fa.wikipedia.org/wiki/قالی_ایرانی>)
+
 <div dir="rtl">
 
 ## شاه‌عباسی
@@ -65,7 +69,7 @@ Its curves need a fine weave, so it is mostly town work.
 - بافندگان: کارگاه‌های شهری اصفهان، کاشان، نایین، قم، مشهد، تبریز و کرمان
 - دوره: از دورهٔ صفوی تا امروز
 - نقشه: سراسری، لچک‌ترنج
-- نقش‌ها: گل شاه‌عباسی، ختایی، برگ داسی، ابرک، گل چندپر
+- نقش‌ها: گل شاه‌عباسی، ختایی، نیلوفر، برگ داسی، ابرک، گل چندپر
 - چه اندازه مطمئنیم: زیاد: منابع خوب با هم می‌خوانند
 
 گل شاه‌عباسی گلی خیالی است: برشی از نیلوفر یا انار با لایه‌های گلبرگ که از پهلو دیده می‌شود. نامش از شاه عباس یکم است، هرچند این گل پیش از او هم در قالی و کاشی دیده می‌شد. در طبقه‌بندی شرکت سهامی فرش ایران شاه‌عباسی یکی از نوزده گروه اصلی است و زیرگروه‌هایی مانند لچک‌ترنج، افشان، درختی، جانوری و شیخ صفی دارد؛ سیسیل ادواردز هم آن را در نه طرح بزرگ قالی ایران می‌آورد. طراح نخست جای گل‌های درشت را روی نقشه می‌گذارد و سپس بندها را چنان می‌گرداند که هر گل بر ساقه‌ای بنشیند. گل‌ها رو به درون و رو به بیرون یک در میان می‌آیند و همین نفس‌کشیدن متن را زنده نگه می‌دارد. از سدهٔ یازدهم قالی‌های زمینه‌قرمز اصفهان این گل را به همهٔ جهان بردند. امروز هم وقتی کسی می‌گوید «فرش ایرانی»، بیشتر همین گل در ذهن می‌آید. دوست‌داشتنی بودنش در این است که هم باشکوه است و هم آشنا.
@@ -100,6 +104,10 @@ Its curves need a fine weave, so it is mostly town work.
 
 - **[ختایی](<khatai.md>)**: ختایی نام بندها و گل‌های کوچک است؛ شاه‌عباسی گل بزرگ شاخص دارد.
 - **[خرچنگی](<harshang.md>)**: خرچنگی همان گل است که شکسته و شعله‌ور شده.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[لچک‌ترنج شاه‌عباسی](<https://www.carpetmaster.ir/tarheh-farsh/>)، [شاه‌عباسی درختی](<https://www.carpetmaster.ir/tarheh-farsh/>)، [شاه‌عباسی جانوری](<https://www.carpetmaster.ir/tarheh-farsh/>)، [شاه‌عباسی طره‌دار سلسله‌ای](<https://saghar-art.blogfa.com/post/16>)، [شاه‌عباسی تصرفی](<https://saghar-art.blogfa.com/post/16>)، [شاه‌عباسی بوته‌ای](<https://saghar-art.blogfa.com/post/16>)، [شاه‌عباسی هفت‌رنگ](<https://fa.wikipedia.org/wiki/قالی_ایرانی>)
 
 
 </div>

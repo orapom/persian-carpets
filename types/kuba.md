@@ -55,6 +55,10 @@ Range from V&A examples
 - **[Shirvan](<shirvan.md>)**: Shirvan is softer and less ribbed
 - **[Dagestan](<dagestan.md>)**: Dagestan is heavier and woollier
 
+### Villages, clans, workshops and designs within it
+
+[Alpan Kuba](<https://www.jozan.net/rug-lexicon/>)
+
 <div dir="rtl">
 
 ## کوبا (قُبه)
@@ -68,7 +72,7 @@ Range from V&A examples
 - بافندگان: روستاییان آذربایجانی، تات و لزگی ناحیهٔ قبه
 - دوره: از سدهٔ هجدهم، با ریشه در کارگاه‌های کهن‌تر؛ هنوز بافته می‌شود
 - نقشه: سراسری، چندترنجی، واگیره‌ای، کناره
-- نقش‌ها: افشان، واگیره‌ای، حاشیهٔ کوفی، خرچنگی، هشت‌ضلعی، چلیپا
+- نقش‌ها: افشان، زنبق، واگیره‌ای، حاشیهٔ کوفی، خرچنگی، هشت‌ضلعی، چلیپا
 - چه اندازه مطمئنیم: زیاد: منابع خوب با هم می‌خوانند
 - گونه‌های درون آن: [چیچی](<chi-chi.md>)، [قره‌قاشلی](<karagashli.md>)، [قوناق‌کند](<konagkend.md>)، [پرپدیل](<perepedil.md>)، [سیخور](<seichur.md>)، [زیوه (کوبا)](<zejwa.md>)
 
@@ -106,6 +110,10 @@ Range from V&A examples
 
 - **[شیروان](<shirvan.md>)**: شیروان نرم‌تر است و پشتش کمتر شیار دارد
 - **[داغستان](<dagestan.md>)**: داغستان سنگین‌تر و پشمی‌تر است
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[آلپان کوبا](<https://www.jozan.net/rug-lexicon/>)
 
 
 </div>

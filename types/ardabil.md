@@ -56,6 +56,10 @@ Some sales guides give the asymmetric knot, which belongs to the Safavid carpet 
 - **[Meshkin](<meshkin.md>)**: Meshkin is coarser with longer pile
 - **[Shirvan](<shirvan.md>)**: Old Shirvan rugs are on wool and less regular
 
+### Villages, clans, workshops and designs within it
+
+[Mirashraf](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/98>), [Pirmadar](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/98>), [Uch Gul](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/98>), [Salmanabad](<https://rugtherock.com/blogs/magazine/herati-pattern-persian-rugs>)
+
 <div dir="rtl">
 
 ## اردبیل
@@ -69,7 +73,7 @@ Some sales guides give the asymmetric knot, which belongs to the Safavid carpet 
 - بافندگان: بافندگان ترک‌زبان شهر اردبیل و روستاهای آن
 - دوره: قالی امروزی اردبیل بیشتر از میانهٔ سدهٔ بیستم؛ پیشینهٔ بافت در ناحیه کهن‌تر است
 - نقشه: چندترنجی، کناره، لچک‌ترنج
-- نقش‌ها: ستاره، هشت‌ضلعی، شاخ قوچ، ماهی‌درهم (هراتی)، گل چندپر
+- نقش‌ها: ستاره، هشت‌ضلعی، شاخ قوچ، ماهی‌درهم (هراتی)، گل چندپر، نقش S
 - چه اندازه مطمئنیم: متوسط: اصل مطلب منبع دارد، ولی شاید جزئیات قطعی نباشد
 - گونه‌های درون آن: [مشکین (مشگین‌شهر)](<meshkin.md>)
 
@@ -106,6 +110,10 @@ Some sales guides give the asymmetric knot, which belongs to the Safavid carpet 
 
 - **[مشکین (مشگین‌شهر)](<meshkin.md>)**: مشکین درشت‌تر و پرزبلندتر است
 - **[شیروان](<shirvan.md>)**: شیروان کهن بر چلهٔ پشمی و نامنظم‌تر است
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[میراشرف](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/98>)، [پیرمادر](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/98>)، [اوچ گول](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/98>)، [سلمان‌آباد](<https://rugtherock.com/blogs/magazine/herati-pattern-persian-rugs>)
 
 
 </div>

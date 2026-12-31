@@ -6,7 +6,7 @@
 
 **The household flatweaves: a long cloth for bread and a square one laid over the winter korsi.**
 
-- Also called: Ru-korssi, Rukorsi, Soffreh, روکرسی
+- Also called: Ru-korssi, Rukorsi, Soffreh, روکرسی, Siahkar, Shiken (Baluch sofreh)
 - Kind: Flat weave
 - Region: Baluch lands and Sistan
 - Place: Eastern Khorasan
@@ -54,20 +54,24 @@ Plain weave with weft wrapping and extra wefts in the border.
 
 - **[Sofreh-kordi, Kurdish kilim of Quchan](<kordi-sofreh.md>)**: The Kurdish sofreh has rows of animals and finger bars
 
+### Villages, clans, workshops and designs within it
+
+[Jahizi sofreh](<https://goljaam.icsa.ir/article-1-554-fa.pdf>), [Charkhi sofreh of Sistan and Baluchestan](<https://goljaam.icsa.ir/article-1-554-fa.pdf>), [Charkhi-baf sofreh](<https://goljaam.icsa.ir/article-1-554-fa.pdf>), [Charkhi-baf](<https://rugtherock.com/blogs/magazine/baluch-sofreh-sistan-baluchestan>)
+
 <div dir="rtl">
 
 ## سفره و روکرسی بلوچ
 
 **بافته‌های بی‌پرز خانه: سفرهٔ دراز برای نان و روکرسی چهارگوش برای روی کرسی زمستان.**
 
-- نام‌های دیگر: Ru-korssi، Rukorsi، Soffreh، روکرسی
+- نام‌های دیگر: Ru-korssi، Rukorsi، Soffreh، روکرسی، Siahkar، Shiken (Baluch sofreh)
 - نوع: تخت‌بافت
 - ناحیه: بلوچ و سیستان
 - جا: شرق خراسان
 - بافندگان: زنان بلوچ و همسایگانشان
 - دوره: نمونه‌های شناخته‌شده از پایان سدهٔ نوزدهم
 - نقشه: کف‌ساده
-- نقش‌ها: لوزی، جناغی و دندانه
+- نقش‌ها: لوزی، جناغی و دندانه، نقش S
 - چه اندازه مطمئنیم: کم: منابع اندک‌اند یا با هم نمی‌خوانند
 - بخشی از: [قالیچهٔ بلوچ](<baluch.md>)
 
@@ -105,12 +109,20 @@ Plain weave with weft wrapping and extra wefts in the border.
 
 - **[سفره‌کردی (گلیم کردهای خراسان)](<kordi-sofreh.md>)**: سفرهٔ کردی ردیف جانوران و نوار انگشتی دارد
 
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[سفرهٔ جهیزی](<https://goljaam.icsa.ir/article-1-554-fa.pdf>)، [سفرهٔ چرخی‌باف سیستان و بلوچستان](<https://goljaam.icsa.ir/article-1-554-fa.pdf>)، [سفرهٔ چرخی‌باف](<https://goljaam.icsa.ir/article-1-554-fa.pdf>)، [چرخی‌باف](<https://rugtherock.com/blogs/magazine/baluch-sofreh-sistan-baluchestan>)
+
 
 </div>
 
 ## Real examples · نمونه‌های واقعی
 
 - Red ru-korsi with one diamond · روکرسی قرمز با یک لوزی: [Table rug (ru-korssi), 1996.44](<https://collections.discovernewfields.org/art/artwork/21181>), late 19th century, Indianapolis Museum of Art at Newfields, 1996.44
+- Red flour cloth with a jagged edge · سفره آردی سرخ با کارچک: [Two-faced kilim sofreh for flour, Sistan and Baluchestan](<https://goljaam.icsa.ir/article-1-554-fa.pdf>), photographed 1396 (2017–18), Rahimpour and Nemat Shahrbabaki, Goljaam 34, fig. 2
+- Long camel bread cloth with thin bands · سفرهٔ نانی شتری با راه‌های باریک: [Bread sofreh, plain kilim with weft wrapping, Sistan and Baluchestan](<https://goljaam.icsa.ir/article-1-554-fa.pdf>), photographed 1396 (2017–18), Rahimpour and Nemat Shahrbabaki, Goljaam 34, fig. 7
+- Many-coloured lozenges in charkhi weave · سفرهٔ چرخی‌باف با لوزی‌های رنگارنگ: [Bread sofreh in charkhi weave, Sistan and Baluchestan](<https://goljaam.icsa.ir/article-1-554-fa.pdf>), photographed 1396 (2017–18), Rahimpour and Nemat Shahrbabaki, Goljaam 34, fig. 8
+- Dowry cloth with a lozenge pool · سفرهٔ جهیزی با حوض لوزی: [Medallion sofreh for flour, Sistan and Baluchestan](<https://goljaam.icsa.ir/article-1-554-fa.pdf>), photographed 1396 (2017–18), Rahimpour and Nemat Shahrbabaki, Goljaam 34, fig. 15
 
 ## Sources · منابع
 

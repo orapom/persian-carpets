@@ -55,6 +55,10 @@ Density range taken from the V&A examples cited here, about 690 to 1,050 knots p
 - **[Karabagh](<karabagh.md>)**: Karabagh rugs are often longer and their red can lean to pink; Chelaberd and Chondzoresk are sold as Kazaks but were woven in Karabagh
 - **[Gendje](<gendje.md>)**: Gendje rugs are usually long and narrow, with many diagonal rows
 
+### Villages, clans, workshops and designs within it
+
+[Tree Kazak](<https://rugrabbit.com/content/caucasian-rugs-carpets-met>)
+
 <div dir="rtl">
 
 ## قزاق (قفقاز)
@@ -106,6 +110,10 @@ Density range taken from the V&A examples cited here, about 690 to 1,050 knots p
 
 - **[قره‌باغ](<karabagh.md>)**: قالی قره‌باغ اغلب درازتر است و سرخ آن گاهی به صورتی می‌زند؛ چلبرد و خندزورسک با نام قزاق فروخته می‌شوند ولی بافت قره‌باغ‌اند
 - **[گنجه](<gendje.md>)**: گنجه معمولاً دراز و باریک است و ردیف‌های اریب بسیار دارد
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[قزاق درختی](<https://rugrabbit.com/content/caucasian-rugs-carpets-met>)
 
 
 </div>

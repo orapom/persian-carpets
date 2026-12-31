@@ -17,6 +17,7 @@
 - Layout: All-over, Stripes, Compartments, Several medallions
 - Motifs: Lozenge, eye dazzler, chequer, bands, Zigzag, saw teeth, stepped triangle, brick
 - How sure we are: high: good sources agree
+- Types within it: [Gol-barjasteh, raised-flower kilim of Fars (gachmeh)](<gol-barjasteh.md>)
 
 Among the kilims of Iran none is as joyful as that of the Qashqai. The wool of the sheep of Fars is soft and glossy and takes dye deeply: madder red, orange, yellow, green, dark blue, and a white that is sometimes cotton. The designs fall into several groups. In one, stepped diamonds cover the whole field and their colours run in slanting rows; when the lines become sharp and nested, the trade speaks of eye-dazzlers. In another, two or three brick-like medallions sit in the middle. A third has crosswise bands, and a fourth divides the field into compartments. The ends are a good sign: a chequered band and plaited tassels. The kilims were spread in the black tent, laid over loads, and hung as a curtain between two parts of the tent. The weave is thin slit tapestry. Kilims of Lurs and of the Khamseh confederacy are sometimes sold as Qashqai, since they are neighbours and have borrowed from one another.
 
@@ -55,6 +56,10 @@ Slit weave; selvages strengthened with cords
 - **[Luri kilim](<luri-kilim.md>)**: Luri kilims are darker, coarser and thicker
 - **[Varamin kilim](<varamin-kilim.md>)**: Varamin is heavier, with a reciprocal border
 
+### Villages, clans, workshops and designs within it
+
+[Vardasht of Semirom](<https://gerehcarpet.ir/blog/گلیم-قشقایی>), [Aghajari motif](<https://seeiran.ir/گلیم-بافی-کهگیلویه-و-بویراحمد/>), [Haftkel](<https://iranemaa.blogfa.com/author/iranemaa?p=2>), [Charkh weave](<https://payamema.ir/payam/105386>), [Rend weave](<http://www.cgie.org.ir/fa/article/240459/جل>), [Varuneh-chin-bafi, rand-bafi](<https://goljaam.icsa.ir/article-1-361-fa.html>), [Needle-worked kilim (suzani) of the Kashkuli](<https://ethniciran.ir/%D9%82%D9%88%D9%85-%D9%82%D8%B4%D9%82%D8%A7%DB%8C%DB%8C%D8%8C-%D8%B5%D9%86%D8%A7%DB%8C%D8%B9-%D8%AF%D8%B3%D8%AA%DB%8C/>)
+
 <div dir="rtl">
 
 ## گلیم قشقایی
@@ -68,8 +73,9 @@ Slit weave; selvages strengthened with cords
 - بافندگان: زنان ایل قشقایی، از طایفه‌های دره‌شوری، کشکولی، شش‌بلوکی و دیگران
 - دوره: نیمهٔ دوم سدهٔ نوزدهم تا امروز
 - نقشه: سراسری، محرمات، قابی و خشتی، چندترنجی
-- نقش‌ها: لوزی، جناغی و دندانه
+- نقش‌ها: لوزی، لوزی‌های چشم‌نواز، شطرنجی، نوار، جناغی و دندانه، سه‌گوش پله‌ای، خشت
 - چه اندازه مطمئنیم: زیاد: منابع خوب با هم می‌خوانند
+- گونه‌های درون آن: [گلیم گل‌برجسته (گچمه)](<gol-barjasteh.md>)
 
 در میان گلیم‌های ایران هیچ‌کدام به شادی گلیم قشقایی نیست. پشم گوسفندان فارس نرم و براق است و رنگ را ژرف می‌گیرد: لاکی، نارنجی، زرد، سبز، سرمه‌ای و سفیدی که گاه پنبه است. طرح‌ها چند گروه‌اند. در یکی لوزی‌های پله‌ای سراسر متن را می‌پوشاند و رنگ‌هایشان در ردیف‌های اریب می‌دود؛ وقتی خط‌ها تیز و تودرتو شود، بازار آن را چشم‌فریب می‌نامد. در دیگری دو تا سه ترنج خشتی در میان می‌نشیند. در سومی نوارهای عرضی است و در چهارمی متن را به خانه‌ها بخش می‌کنند. دو سر گلیم نشانهٔ خوبی است: نواری شطرنجی و منگوله‌های بافته. گلیم را در سیاه‌چادر پهن می‌کردند، بار را با آن می‌پوشاندند و میان دو بخش چادر می‌آویختند. بافت چاک‌دار و نازک است. گاه گلیم‌های لر و خمسه نیز به نام قشقایی فروخته می‌شود، زیرا همسایه‌اند و نقش‌ها را از هم گرفته‌اند.
 
@@ -105,6 +111,10 @@ Slit weave; selvages strengthened with cords
 - **[گلیم لری](<luri-kilim.md>)**: گلیم لری تیره‌تر، درشت‌تر و کلفت‌تر است
 - **[گلیم ورامین](<varamin-kilim.md>)**: ورامین سنگین‌تر است و حاشیهٔ متقابل دارد
 
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[وردشت سمیرم](<https://gerehcarpet.ir/blog/گلیم-قشقایی>)، [آغاجری](<https://seeiran.ir/گلیم-بافی-کهگیلویه-و-بویراحمد/>)، [هفتکل](<https://iranemaa.blogfa.com/author/iranemaa?p=2>)، [چرخ‌بافی](<https://payamema.ir/payam/105386>)، [رندبافی](<http://www.cgie.org.ir/fa/article/240459/جل>)، [وارونه‌چین‌بافی، رندبافی](<https://goljaam.icsa.ir/article-1-361-fa.html>)، [گلیم سوزنی کشکولی](<https://ethniciran.ir/%D9%82%D9%88%D9%85-%D9%82%D8%B4%D9%82%D8%A7%DB%8C%DB%8C%D8%8C-%D8%B5%D9%86%D8%A7%DB%8C%D8%B9-%D8%AF%D8%B3%D8%AA%DB%8C/>)
+
 
 </div>
 
@@ -126,6 +136,13 @@ New drawings after the type, made in code. They are not pictures of real carpets
 | coral · مرجانی | green · سبز | purple · بنفش | saffron · زعفرانی |
 |:-:|:-:|:-:|:-:|
 | <a href="../images/qashqai-kilim/qashqai-kilim-1.webp"><img src="../images/small/qashqai-kilim-1.webp" width="180" loading="lazy" alt="Qashqai kilim, coral"></a> | <a href="../images/qashqai-kilim/qashqai-kilim-2.webp"><img src="../images/small/qashqai-kilim-2.webp" width="180" loading="lazy" alt="Qashqai kilim, green"></a> | <a href="../images/qashqai-kilim/qashqai-kilim-3.webp"><img src="../images/small/qashqai-kilim-3.webp" width="180" loading="lazy" alt="Qashqai kilim, purple"></a> | <a href="../images/qashqai-kilim/qashqai-kilim-4.webp"><img src="../images/small/qashqai-kilim-4.webp" width="180" loading="lazy" alt="Qashqai kilim, saffron"></a> |
+
+**Raised-flower kilim · گلیم گل‌برجسته**
+
+| cream and navy · کرم و سرمه‌ای | many colours · رنگارنگ | ivory · عاجی | ivory and blue · عاجی و آبی |
+|:-:|:-:|:-:|:-:|
+| <a href="../images/gol-barjasteh/gol-barjasteh-1.webp"><img src="../images/small/gol-barjasteh-1.webp" width="180" loading="lazy" alt="Raised-flower kilim, cream and navy"></a> | <a href="../images/gol-barjasteh/gol-barjasteh-2.webp"><img src="../images/small/gol-barjasteh-2.webp" width="180" loading="lazy" alt="Raised-flower kilim, many colours"></a> | <a href="../images/gol-barjasteh/gol-barjasteh-3.webp"><img src="../images/small/gol-barjasteh-3.webp" width="180" loading="lazy" alt="Raised-flower kilim, ivory"></a> | <a href="../images/gol-barjasteh/gol-barjasteh-4.webp"><img src="../images/small/gol-barjasteh-4.webp" width="180" loading="lazy" alt="Raised-flower kilim, ivory and blue"></a> |
+| [drawn after · کشیده از روی](<https://cdn-newspaper.irandaily.ir/newspaper/1405/05/02/3607b3e8e82ffcfbdb2c3b000c89a2c5.pdf>) | [drawn after · کشیده از روی](<https://golchehcarpet.com/shop/product/گلیم-ریزبافت-با-گل-های-رنگی-برجسته/>) | [drawn after · کشیده از روی](<https://www.nomada.biz/en/producto/antique-qashqai-horse-blanket-or-jol-from-iran-145x145-cms/>) | Varies the type from its documented motifs and follows no single carpet · بر پایهٔ نقش‌های ثبت‌شدهٔ این گونه کشیده شده و از روی قالی معینی نیست |
 
 ## Sources · منابع
 

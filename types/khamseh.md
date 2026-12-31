@@ -15,7 +15,7 @@
 - Weavers: Women of five tribes: Arab, Baseri, Baharlu, Ainalu and Nafar
 - Period: The confederacy dates from 1861–62; rugs are known from the mid nineteenth century
 - Layout: Several medallions, Medallion, All-over, Stripes
-- Motifs: Bird, Boteh, paisley, Tree, Animals, Rosette, Tree, Stripes, Palmette
+- Motifs: Bird, Boteh, paisley, Tree, Animals, Rosette, Stripes, Palmette
 - How sure we are: high: good sources agree
 - Types within it: [Ainalu](<ainalu.md>), [Arab Khamseh](<arab-khamseh.md>), [Baharlu](<baharlu.md>), [Baseri](<baseri.md>), [Khamseh bird rug](<khamseh-bird.md>), [Nafar](<nafar.md>)
 
@@ -56,6 +56,10 @@ Arab, Baharlu and Ainalu weavers mostly tie symmetric knots, Baseri and Nafar mo
 
 - **[Qashqai](<qashqai.md>)**: Qashqai rugs are brighter, have lighter warps and the four-armed emblem in the medallion.
 - **[Luri of Fars](<luri-fars.md>)**: Luri rugs are coarser and emptier.
+
+### Villages, clans, workshops and designs within it
+
+[Deh Bid](<https://reiseniran.de/fa/گلیم-ایرانی/>), [Fasa](<https://gh-ashayer.blogfa.com/post/15>)
 
 <div dir="rtl">
 
@@ -109,6 +113,10 @@ Arab, Baharlu and Ainalu weavers mostly tie symmetric knots, Baseri and Nafar mo
 - **[قشقایی](<qashqai.md>)**: قشقایی روشن‌تر، چله‌اش سفیدتر و نشان چهاربازو در ترنج آن است.
 - **[لری فارس](<luri-fars.md>)**: لری درشت‌بافت‌تر و خلوت‌تر است.
 
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[ده‌بید](<https://reiseniran.de/fa/گلیم-ایرانی/>)، [فسا](<https://gh-ashayer.blogfa.com/post/15>)
+
 
 </div>
 
@@ -144,6 +152,13 @@ New drawings after the type, made in code. They are not pictures of real carpets
 | navy · سرمه‌ای | ivory · عاجی | turquoise · فیروزه‌ای | red · سرخ |
 |:-:|:-:|:-:|:-:|
 | <a href="../images/khamseh-birds/khamseh-birds-1.webp"><img src="../images/small/khamseh-birds-1.webp" width="180" loading="lazy" alt="Khamseh bird carpet, navy"></a> | <a href="../images/khamseh-birds/khamseh-birds-2.webp"><img src="../images/small/khamseh-birds-2.webp" width="180" loading="lazy" alt="Khamseh bird carpet, ivory"></a> | <a href="../images/khamseh-birds/khamseh-birds-3.webp"><img src="../images/small/khamseh-birds-3.webp" width="180" loading="lazy" alt="Khamseh bird carpet, turquoise"></a> | <a href="../images/khamseh-birds/khamseh-birds-4.webp"><img src="../images/small/khamseh-birds-4.webp" width="180" loading="lazy" alt="Khamseh bird carpet, red"></a> |
+
+**Shariatmadar design of Ij · هور شریعتمدار ایج**
+
+| red and navy · سرخ و سرمه‌ای | brown · قهوه‌ای | brick and aubergine · آجری و بادمجانی | ivory · عاجی |
+|:-:|:-:|:-:|:-:|
+| <a href="../images/ij-estahban/ij-estahban-1.webp"><img src="../images/small/ij-estahban-1.webp" width="180" loading="lazy" alt="Shariatmadar design of Ij, red and navy"></a> | <a href="../images/ij-estahban/ij-estahban-2.webp"><img src="../images/small/ij-estahban-2.webp" width="180" loading="lazy" alt="Shariatmadar design of Ij, brown"></a> | <a href="../images/ij-estahban/ij-estahban-3.webp"><img src="../images/small/ij-estahban-3.webp" width="180" loading="lazy" alt="Shariatmadar design of Ij, brick and aubergine"></a> | <a href="../images/ij-estahban/ij-estahban-4.webp"><img src="../images/small/ij-estahban-4.webp" width="180" loading="lazy" alt="Shariatmadar design of Ij, ivory"></a> |
+| [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-405-fa.pdf>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-405-fa.pdf>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-405-fa.pdf>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-405-fa.pdf>) |
 
 ## Sources · منابع
 

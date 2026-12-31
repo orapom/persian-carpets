@@ -55,6 +55,10 @@ Range taken from V&A examples
 - **[Kuba](<kuba.md>)**: Kuba is stiffer and more ribbed on the back, often with a blue selvage
 - **[Baku](<baku.md>)**: Baku has quieter colours, turquoise and botehs
 
+### Villages, clans, workshops and designs within it
+
+[Chajli](<https://www.jozan.net/rug-lexicon/>)
+
 <div dir="rtl">
 
 ## شیروان
@@ -106,6 +110,10 @@ Range taken from V&A examples
 
 - **[کوبا (قُبه)](<kuba.md>)**: پشت کوبا شیاردارتر و سفت‌تر است و شیرازهٔ آبی دارد
 - **[باکو](<baku.md>)**: باکو رنگ‌های خاموش‌تر، فیروزه‌ای و بته دارد
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[چایلی](<https://www.jozan.net/rug-lexicon/>)
 
 
 </div>

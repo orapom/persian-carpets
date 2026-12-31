@@ -108,6 +108,8 @@ No documented structural analysis was found.
 
 - Three turreted guls on brown · سه گل برج‌دار روی قهوه‌ای: [Antique Salar Khani Baluch rug, turreted gul design (MS11-11)](<http://knightsantiques.co.uk/772984/antique-salar-khani-baluch-rug-turreted-gul-design-circa-1900/>), c. 1900, Knights Antiques, dealer
 - Three guls on red with purple border · سه گل روی قرمز با حاشیهٔ بنفش: [Baluch with turreted Salor guls](<https://ne-rugsociety.org/newsletter/fringe-v20n4-04-2013.pdf>), not dated in the newsletter, New England Rug Society, View from the Fringe 20/4 (2013), fig. 4
+- Four turreted guls on aubergine · چهار گول برج‌دار بر بادمجانی: [Antique Baluch rug, Salar Khani tribe](<https://www.sellingantiques.co.uk/772980/antique-baluch-rug-salar-khani-tribe-circa-1900/>), about 1900, Cotswold Oriental Rugs, stock MS11-10
+- Two rows of guls with white-lined minor guls · دو ردیف گول با گول‌های فرعی سفیدخط: [Antique Salar Khani Baluch rug, large gul design, D-0891](<https://knightsantiques.co.uk/1076425/antique-salar-khani-baluch-rug-large-gul-design-circa-1900/>), about 1900, Knights Antiques
 
 ## Sources · منابع
 

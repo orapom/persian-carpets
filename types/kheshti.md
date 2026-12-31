@@ -54,6 +54,10 @@ Structure depends on the village, not on the design.
 - **[Sarv-o-kaj (cypress and pine lattice)](<sarv-o-kaj.md>)**: There the cells are lozenges or hexagons; here they are upright squares.
 - **[Garden carpets (chahar bagh)](<garden-carpets.md>)**: The old Kurdistan garden carpets draw the water channels and pool plainly.
 
+### Villages, clans, workshops and designs within it
+
+[Ben](<https://carpetour.net/news/909/>), [Vardanjan](<https://carpetour.net/news/909/>)
+
 <div dir="rtl">
 
 ## خشتی
@@ -103,6 +107,10 @@ Structure depends on the village, not on the design.
 - **[سرو و کاج](<sarv-o-kaj.md>)**: آنجا خانه‌ها لوزی یا شش‌گوش‌اند، اینجا چهارگوش راست.
 - **[قالی باغی (چهارباغ)](<garden-carpets.md>)**: در باغی‌های کهن کردستان جوی و حوض به‌روشنی کشیده شده است.
 
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[بن](<https://carpetour.net/news/909/>)، [وردنجان](<https://carpetour.net/news/909/>)
+
 
 </div>
 
@@ -127,9 +135,10 @@ New drawings after the type, made in code. They are not pictures of real carpets
 
 **Bakhtiari garden panels · باغچه‌های خشتی بختیاری**
 
-| red · سرخ | navy · سرمه‌ای | green · سبز | brown · قهوه‌ای |
-|:-:|:-:|:-:|:-:|
-| <a href="../images/khesti-garden/khesti-garden-1.webp"><img src="../images/small/khesti-garden-1.webp" width="180" loading="lazy" alt="Bakhtiari garden panels, red"></a> | <a href="../images/khesti-garden/khesti-garden-2.webp"><img src="../images/small/khesti-garden-2.webp" width="180" loading="lazy" alt="Bakhtiari garden panels, navy"></a> | <a href="../images/khesti-garden/khesti-garden-3.webp"><img src="../images/small/khesti-garden-3.webp" width="180" loading="lazy" alt="Bakhtiari garden panels, green"></a> | <a href="../images/khesti-garden/khesti-garden-4.webp"><img src="../images/small/khesti-garden-4.webp" width="180" loading="lazy" alt="Bakhtiari garden panels, brown"></a> |
+| red · سرخ | navy · سرمه‌ای | green · سبز | brown · قهوه‌ای | crimson · لاکی<br>Lozenge garden panels, Bakhtiari · خشتی لوزی (قابی) بختیاری |
+|:-:|:-:|:-:|:-:|:-:|
+| <a href="../images/khesti-garden/khesti-garden-1.webp"><img src="../images/small/khesti-garden-1.webp" width="180" loading="lazy" alt="Bakhtiari garden panels, red"></a> | <a href="../images/khesti-garden/khesti-garden-2.webp"><img src="../images/small/khesti-garden-2.webp" width="180" loading="lazy" alt="Bakhtiari garden panels, navy"></a> | <a href="../images/khesti-garden/khesti-garden-3.webp"><img src="../images/small/khesti-garden-3.webp" width="180" loading="lazy" alt="Bakhtiari garden panels, green"></a> | <a href="../images/khesti-garden/khesti-garden-4.webp"><img src="../images/small/khesti-garden-4.webp" width="180" loading="lazy" alt="Bakhtiari garden panels, brown"></a> | <a href="../images/khesti-garden/khesti-garden-5.webp"><img src="../images/small/khesti-garden-5.webp" width="180" loading="lazy" alt="Lozenge garden panels, Bakhtiari, crimson"></a> |
+|  |  |  |  | a real carpet near this one · قالی واقعیِ نزدیک به آن: [Antique Bakhtiari carpet with interlocking lozenges, first quarter of the 20th century, 307 x 204 cm](<https://www.christopherleggeorientalcarpets.com/products/view/antique-persian-bakhtiari-carpet/>), [Carpet, compartmental garden design, Bakhtiari, 1850-1900 (square panels)](<https://collections.vam.ac.uk/item/O147462/carpet-unknown/>) |
 
 ## Sources · منابع
 

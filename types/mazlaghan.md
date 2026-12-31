@@ -8,7 +8,7 @@
 
 **A rug whose medallion and corners are cut by jagged lines like lightning.**
 
-- Also called: Maslaghan, Mazlagan, Nobaran, Noberan, نوبران, Kerdar, کردر, lightning rug
+- Also called: Maslaghan, Mazlagan, Nobaran, Noberan, نوبران, Kerdar, کردر, lightning rug, Barqi design
 - Kind: Village
 - Region: Hamadan and Malayer
 - Place: Mazlaghan and Nobaran, between Hamadan and Saveh
@@ -57,20 +57,24 @@ Guides say single weft; the museum piece has two.
 - **[Kakaberu](<kakaberu.md>)**: The lightning line sometimes occurs in Kakaberu rugs, in darker colours.
 - **Zarand rugs**: Zarand, near Saveh, is said to have a softer version of the outline.
 
+### Villages, clans, workshops and designs within it
+
+[Ahmadkhani](<https://goljaam.icsa.ir/article-1-251-fa.pdf>), [Bigdeli Mazlaqani design](<https://pazirikco.com/mag/آشنایی-با-فرش-دستباف-اراک-و-انواع-آن/>), [Chahar-mahi (Saveh)](<https://rugtherock.com/blogs/magazine/mazlagan-rugs-saveh-village-design>)
+
 <div dir="rtl">
 
 ## مزلقان
 
 **قالیچه‌ای با ترنج و لچک‌هایی که خط آذرخشی دندانه‌دار آن‌ها را می‌بُرد.**
 
-- نام‌های دیگر: Maslaghan، Mazlagan، Nobaran، Noberan، نوبران، Kerdar، کردر، lightning rug
+- نام‌های دیگر: Maslaghan، Mazlagan، Nobaran، Noberan، نوبران، Kerdar، کردر، lightning rug، Barqi design
 - نوع: روستایی
 - ناحیه: همدان و ملایر
 - جا: مزلقان و نوبران، میان همدان و ساوه
 - بافندگان: زنان روستاهای مزلقان، نوبران و کردر
 - دوره: نمونه‌ی موزه‌ای از سده‌ی نوزدهم؛ بافت در سده‌ی بیستم ادامه داشته است
 - نقشه: لچک‌ترنج
-- نقش‌ها: جناغی و دندانه، گل چندپر
+- نقش‌ها: جناغی و دندانه، ستون‌های گل، گل چندپر، نوارهای اریب
 - چه اندازه مطمئنیم: زیاد: منابع خوب با هم می‌خوانند
 - بخشی از: [همدان](<hamadan.md>)
 
@@ -108,6 +112,10 @@ Guides say single weft; the museum piece has two.
 
 - **[کاکابرو](<kakaberu.md>)**: گاه همین خط آذرخشی در کار کاکابرو دیده شده، با رنگ‌های تیره‌تر.
 - **Zarand rugs**: گفته‌اند زرند ساوه طرحی نرم‌تر از همین خط دارد.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[احمدخانی](<https://goljaam.icsa.ir/article-1-251-fa.pdf>)، [بیگدلی مزلقانی](<https://pazirikco.com/mag/آشنایی-با-فرش-دستباف-اراک-و-انواع-آن/>)، [چهارماهی](<https://rugtherock.com/blogs/magazine/mazlagan-rugs-saveh-village-design>)
 
 
 </div>

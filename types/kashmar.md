@@ -55,6 +55,10 @@ Mostly the Persian knot, Turkish in some places; 30 to 40 raj, up to 50 in fine 
 - **[Mashhad](<mashhad.md>)**: Mashhad favours a round medallion and palmettes; vessels are rare
 - **Tabriz zir khaki**: Tabriz versions are finer and always in the Turkish knot
 
+### Villages, clans, workshops and designs within it
+
+[Bardaskan](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/119>), [Maharallat (Mahvalat)](<https://persianrugvillage.com/persian-rugs/>)
+
 <div dir="rtl">
 
 ## قالی کاشمر
@@ -106,6 +110,10 @@ Mostly the Persian knot, Turkish in some places; 30 to 40 raj, up to 50 in fine 
 
 - **[قالی مشهد](<mashhad.md>)**: مشهد بیشتر ترنج گرد و گل شاه‌عباسی دارد و ظرف در آن کمیاب است
 - **Tabriz zir khaki**: تبریز ریزبافت‌تر است و همیشه گره ترکی دارد
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[بردسکن](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/119>)، [مه‌ولات](<https://persianrugvillage.com/persian-rugs/>)
 
 
 </div>

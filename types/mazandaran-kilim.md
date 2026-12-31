@@ -6,9 +6,9 @@
 
 **Very plain kilims, striped, single-coloured or black and white, like minimalist painting.**
 
-- Also called: Hezar Jarib kilim, Kiasar kilim, Rufarshi, گلیم هزارجریب, گلیم کیاسر, روفرشی, گلیچ
+- Also called: Hezar Jarib kilim, Kiasar kilim, Rufarshi, گلیم هزارجریب, گلیم کیاسر, روفرشی, گلیچ, Gelij
 - Kind: Flat weave
-- Region: Found in many places
+- Region: Gilan and Mazandaran
 - Place: Hezar Jarib and Kiasar, hills of Sari
 - Weavers: Hill villagers of eastern Mazandaran
 - Period: Nineteenth century to today; known abroad since 1998
@@ -53,19 +53,24 @@ Plain weft-faced weave
 - **[Palas](<palas.md>)**: Palas is rougher and more everyday
 - **[Gelimcheh](<gelimcheh.md>)**: Motkazin of the same district has small extra-weft motifs
 
+### Villages, clans, workshops and designs within it
+
+[Dodangeh and Chahardangeh](<https://goljaam.icsa.ir/article-1-349-fa.pdf>), [Langar, Mohammadabad, Dodangeh kilims](<https://rugtherock.com/blogs/magazine/matkazin-gelimcheh-east-mazandaran>), [Chahar Dangeh](<https://dyadartisans.com/guide>), [Khalil Mahalleh](<https://www.jozan.net/mazandaran-kilims/>)
+
 <div dir="rtl">
 
 ## گلیم مازندران
 
 **گلیم‌های بسیار ساده؛ راه‌راه، یک‌رنگ یا سیاه و سفید، مانند نقاشی مینیمال.**
 
-- نام‌های دیگر: Hezar Jarib kilim، Kiasar kilim، Rufarshi، گلیم هزارجریب، گلیم کیاسر، روفرشی، گلیچ
+- نام‌های دیگر: Hezar Jarib kilim، Kiasar kilim، Rufarshi، گلیم هزارجریب، گلیم کیاسر، روفرشی، گلیچ، Gelij
 - نوع: تخت‌بافت
-- ناحیه: در جاهای بسیار
+- ناحیه: گیلان و مازندران
 - جا: هزارجریب و کیاسر، چهاردانگهٔ ساری
 - بافندگان: روستاییان کوهستان شرق مازندران
 - دوره: سدهٔ نوزدهم تا امروز؛ شناخته‌شده در جهان از ۱۹۹۸
 - نقشه: محرمات، کف‌ساده
+- نقش‌ها: راه، شطرنجی، ایکاتی
 - چه اندازه مطمئنیم: متوسط: اصل مطلب منبع دارد، ولی شاید جزئیات قطعی نباشد
 
 تا پایان سدهٔ بیستم کمتر کسی بیرون از ایران از گلیم مازندران خبر داشت. در ۱۹۹۸ پرویز تناولی خاستگاه گروهی گلیم سادهٔ بی‌نام را در کوهستان مازندران یافت و نوشت که در کاخ‌های قاجاری آن‌ها را بر قالی‌های گران‌بها می‌کشیدند تا سالم بماند؛ برای همین «روفرشی» هم خوانده شده‌اند. خود روستاییان از کاربردهای دیگر می‌گویند: پوشاندن نمد، آویختن بر دیوار برای گرما و پرده. بیشتر آن‌ها از هزارجریب و کیاسر است، در مرز سمنان. آن‌ها را به چهار دسته بخش کرده‌اند: راه‌راه، یک‌رنگ، مینیمال و ابرگونه مانند ایکات. نوار بلندی بر دار زمینی می‌بافند، می‌برند و دو یا سه تخته را به هم می‌دوزند. خط‌ها سر جای خود نمی‌مانند و همین لغزش کوچک زیبایی کار است. هنر نو به چشم ما یاد داد که این سادگی را ببینیم، ولی بافندگان آن را از پیش می‌دانستند.
@@ -101,6 +106,10 @@ Plain weft-faced weave
 
 - **[پلاس](<palas.md>)**: پلاس زبرتر و خانگی‌تر است
 - **[گلیمچه](<gelimcheh.md>)**: متکازین همین ناحیه نقش ریز با پود اضافه دارد
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[دودانگه و چهاردانگه](<https://goljaam.icsa.ir/article-1-349-fa.pdf>)، [گلیم لنگر، محمدآباد، دودانگه](<https://rugtherock.com/blogs/magazine/matkazin-gelimcheh-east-mazandaran>)، [چهاردانگه](<https://dyadartisans.com/guide>)، [خلیل‌محله](<https://www.jozan.net/mazandaran-kilims/>)
 
 
 </div>

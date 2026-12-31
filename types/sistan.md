@@ -6,7 +6,7 @@
 
 **Rugs of the farmers by Lake Hamun, with the great Fathollahi medallion, rows of vases and the sugar-bowl design.**
 
-- Also called: Seistan, Zabol, Zabol Baluch, Fathollahi, فتح‌اللهی, قالی زابل, مددخانی
+- Also called: Seistan, Zabol, Zabol Baluch, Fathollahi, فتح‌اللهی, قالی زابل, مددخانی, Fathollah-khani
 - Kind: Tribal
 - Region: Baluch lands and Sistan
 - Place: Zabol
@@ -52,20 +52,24 @@ Old pieces symmetric, middle and new mostly asymmetric. One source gives up to 2
 
 - **[Baluch rugs of Khorasan](<baluch.md>)**: Khorasan Baluch rugs have smaller drawing and smaller size
 
+### Villages, clans, workshops and designs within it
+
+[Golpanjei](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/107>), Ali-Mirzai
+
 <div dir="rtl">
 
 ## قالی سیستان
 
 **قالیچه‌های کشاورزان کنار هامون با ترنج بزرگ فتح‌اللهی، گلدان‌های ردیفی و قندانی.**
 
-- نام‌های دیگر: Seistan، Zabol، Zabol Baluch، Fathollahi، فتح‌اللهی، قالی زابل، مددخانی
+- نام‌های دیگر: Seistan، Zabol، Zabol Baluch، Fathollahi، فتح‌اللهی، قالی زابل، مددخانی، Fathollah-khani
 - نوع: ایلی
 - ناحیه: بلوچ و سیستان
 - جا: زابل
 - بافندگان: زنان سیستانی روستاهای زابل، و همسایگان بلوچشان
 - دوره: منابع محلی سه دورهٔ کهن، میانه و نو می‌شناسند؛ بافت ادامه دارد
 - نقشه: ترنج‌دار، چندترنجی، گلدانی، واگیره‌ای، محرابی
-- نقش‌ها: گلدانی، هشت‌ضلعی، جانوران، سگ‌دوان
+- نقش‌ها: گلدانی، قندان، پنج‌انگشتی، هشت‌ضلعی، جانوران، سگ‌دوان
 - چه اندازه مطمئنیم: متوسط: اصل مطلب منبع دارد، ولی شاید جزئیات قطعی نباشد
 
 سیستان دشتی است کنار دریاچهٔ هامون و رود هیرمند، و مردمش کشاورز و دامدارند. قالی آن را بازار بیشتر با نام بلوچ فروخته است، ولی سیستانی و بلوچ دو مردم‌اند و نقش‌های سیستان نام و داستان خود را دارد. منابع محلی بافته‌ها را سه دسته می‌کنند. کهن‌ها تا آغاز سدهٔ چهاردهم هجری تمام‌پشم‌اند، گره متقارن دارند و خشت‌های بزرگ یک، دو یا سه‌تایی زمینه را پر می‌کنند. در دورهٔ میانه لچک و ترنج، جنگلی، گل قندانی، چپات اشتر و مددخانی آمد و گره فارسی رواج یافت. نامورترین نقش فتح‌اللهی است: ترنجی یکپارچه به رنگ روناس که سراسر متن را می‌گیرد، با گلدانی در دل و خطی سفید در کناره، و آن را به روستای فتح‌الله نسبت می‌دهند. رنگ سرمه‌ای زمینهٔ بسیاری از آن‌هاست. ادعای پیشینهٔ دوهزارساله که در برخی نوشته‌های محلی هست سندی استوار ندارد؛ یافته‌های پارچهٔ شهر سوخته کهن‌اند، ولی قالی نیستند. آنچه در این قالیچه‌ها دلنشین است درشتی و صراحت نقش است.
@@ -100,6 +104,10 @@ Old pieces symmetric, middle and new mostly asymmetric. One source gives up to 2
 ### با چه اشتباه می‌شود
 
 - **[قالیچهٔ بلوچ](<baluch.md>)**: بلوچ خراسان نقش ریزتر و قطع کوچک‌تر دارد
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[گل‌پنجه‌ای](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/107>)، علی‌میرزایی
 
 
 </div>

@@ -53,6 +53,10 @@ Based on one lecture report
 
 - **[Shahr-e Babak](<shahr-e-babak.md>)**: The blue weft sets Dehaj apart.
 
+### Villages, clans, workshops and designs within it
+
+[Arabs of Dehaj](<https://rjohnhowe.wordpress.com/2009/09/09/afshar-rugs-and-textiles-part-1/>)
+
 <div dir="rtl">
 
 ## دهج
@@ -66,7 +70,7 @@ Based on one lecture report
 - بافندگان: روستاییان یک‌جانشین که در نوشته‌های غربی عرب خوانده شده‌اند
 - دوره: نمونه‌های شناخته از آغاز سدهٔ بیستم‌اند.
 - نقشه: چندترنجی، ترنج میله‌ای، سراسری
-- نقش‌ها: بته‌جقه، لوزی، ستاره
+- نقش‌ها: بته‌جقه، لوزی، سرچلیپا، ستاره
 - چه اندازه مطمئنیم: کم: منابع اندک‌اند یا با هم نمی‌خوانند
 - بخشی از: [شهربابک](<shahr-e-babak.md>)
 
@@ -102,6 +106,10 @@ Based on one lecture report
 ### با چه اشتباه می‌شود
 
 - **[شهربابک](<shahr-e-babak.md>)**: پود آبی دهج را جدا می‌کند.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[عرب‌های دهج](<https://rjohnhowe.wordpress.com/2009/09/09/afshar-rugs-and-textiles-part-1/>)
 
 
 </div>

@@ -8,7 +8,7 @@
 
 **The red Turkmen carpet of Afghanistan with very large octagonal guls, called elephant's foot.**
 
-- Also called: Afghan carpet, Filpai, Fil-pai, Elephant's foot, Golden Afghan, Purdah, قالی افغانی, فیل‌پای, پای‌پیل
+- Also called: Afghan carpet, Filpai, Fil-pai, Elephant's foot, Golden Afghan, Purdah, قالی افغانی, فیل‌پای, پای‌پیل, Khiva, Khiva-Bokhara
 - Kind: Tribal
 - Region: Afghanistan
 - Place: Northern Afghanistan, between the Amu Darya and the Hindu Kush
@@ -57,20 +57,24 @@ Range from Afghan carpets in the V&A, about 28 to 75 knots per square inch
 - **[Kizil Ayak](<kizil-ayak.md>)**: Kizil Ayak is finer and uses the bird-filled tauk nuska gul
 - **[Khal Mohammadi](<khal-mohammadi.md>)**: Khal Mohammadi is modern, dark red and on cotton
 
+### Villages, clans, workshops and designs within it
+
+[Charschango](<https://www.azerbaijanrugs.com/glossary.htm>), [Kowdani](<https://www.azerbaijanrugs.com/glossary.htm>)
+
 <div dir="rtl">
 
 ## افغانی ارساری (فیل‌پای)
 
 **قالی سرخ ترکمنی افغانستان با گل‌های هشت‌ضلعی بسیار بزرگ، مشهور به فیل‌پای.**
 
-- نام‌های دیگر: Afghan carpet، Filpai، Fil-pai، Elephant's foot، Golden Afghan، Purdah، قالی افغانی، فیل‌پای، پای‌پیل
+- نام‌های دیگر: Afghan carpet، Filpai، Fil-pai، Elephant's foot، Golden Afghan، Purdah، قالی افغانی، فیل‌پای، پای‌پیل، Khiva, Khiva-Bokhara
 - نوع: ایلی
 - ناحیه: افغانستان
 - جا: شمال افغانستان، میان آمودریا و هندوکش
 - بافندگان: ترکمن‌های ارساری و شاخه‌هایشان
 - دوره: سدهٔ نوزدهم تا امروز
 - نقشه: واگیره‌ای، قابی و خشتی
-- نقش‌ها: گل ترکمن، هشت‌ضلعی، انسی، برگ درشت، ستاره، بته‌جقه
+- نقش‌ها: گل ترکمن، هشت‌ضلعی، انسی، برگ درشت، ستاره، حاشیهٔ خورشیدی، بته‌جقه
 - چه اندازه مطمئنیم: زیاد: منابع خوب با هم می‌خوانند
 - گونه‌های درون آن: [اندخوی](<andkhoy.md>)، [آقچه](<aqcha.md>)، [چکش](<chakesh.md>)، [چوب‌باش](<chob-bash.md>)، [دولت‌آباد (افغانستان)](<daulatabad.md>)، [قزل‌ایاغ](<kizil-ayak.md>)، [قندوز](<kunduz.md>)
 
@@ -108,6 +112,10 @@ Range from Afghan carpets in the V&A, about 28 to 75 knots per square inch
 
 - **[قزل‌ایاغ](<kizil-ayak.md>)**: قزل‌ایاغ ریزبافت‌تر است و گل پرنده‌دار (تاوق‌نسقه) دارد
 - **[خال‌محمدی](<khal-mohammadi.md>)**: خال‌محمدی نو، سرخ تیره و با تار پنبه است
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[چارشنگو](<https://www.azerbaijanrugs.com/glossary.htm>)، [کودانی](<https://www.azerbaijanrugs.com/glossary.htm>)
 
 
 </div>

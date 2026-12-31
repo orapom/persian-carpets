@@ -53,6 +53,10 @@ Knots open to the left.
 
 - **[Isfahan red-ground carpets (Herat, Indo-Persian)](<isfahan-red-ground.md>)**: Isfahan red-ground carpets have the same spirals and palmettes but few or no animals.
 
+### Villages, clans, workshops and designs within it
+
+[Coronation Carpet](<https://www.jozan.net/rug-lexicon/>), [Farsh-e Mantes](<https://fa.wikipedia.org/wiki/رده:قالی_ایرانی>), [Hamburg animal carpet](<https://islamicart.museumwnf.org/database_item.php?id=object%3BEPM%3Bde%3BMus21%3B19%3Ben>), [Vienna animal and floral carpet](<https://en.wikipedia.org/wiki/Persian_carpet>), [Ardabil-Sarre animal carpets](<https://commons.wikimedia.org/wiki/Category:Safavid_carpets>)
+
 <div dir="rtl">
 
 ## قالی‌های جانور و پیچک (گروه قالی امپراتور)
@@ -66,7 +70,7 @@ Knots open to the left.
 - بافندگان: کارگاه‌های درباری یا شهری که از یک نقشهٔ مشترک کار می‌کردند
 - دوره: نیمهٔ دوم سدهٔ دهم هجری
 - نقشه: سراسری
-- نقش‌ها: گل نیم‌رخ (پالمت)، ابرک، ختایی، اژدها و جانوران افسانه‌ای
+- نقش‌ها: نبرد جانوران، گل نیم‌رخ (پالمت)، ابرک، ختایی، اژدها و جانوران افسانه‌ای، نیلوفر
 - چه اندازه مطمئنیم: زیاد: منابع خوب با هم می‌خوانند
 
 نام‌آورترین عضو این گروه جفت «قالی امپراتور» است: یکی در موزهٔ متروپولیتن و جفتش در وین. این قالی‌ها در کاخ تابستانی هابسبورگ‌ها بوده‌اند و روایتی اثبات‌نشده می‌گوید پتر کبیر آن‌ها را به لئوپولد اول بخشیده است. موزهٔ ویکتوریا و آلبرت نیز قالی بزرگی از همین خانواده دارد که در آتش‌سوزی سال ۱۸۹۱ آسیب دید و مرمت شد. پارهٔ دیگری در آن موزه زمانی وسیلهٔ صحنهٔ نقاشی آتیلیو سیمونتی، نقاش ایتالیایی، بود. در این قالی‌ها از ترنج و شکارچی خبری نیست. دو ساقهٔ گردان، یکی پررنگ و دیگری نازک، متن را می‌پوشانند و گوزن، گرگ، پلنگ، شیر، گاو خال‌دار، اژدها و چیلین میان آن‌ها جفت‌جفت ایستاده‌اند. در نوار باریک کنار متن قالی نیویورک شعری از ظهیر فاریابی آمده که باغ بهاری را به بهشت مانند می‌کند. نقشه همیشه از چپ به راست آینه می‌شود. آنچه دلپذیر است همین پیدا و پنهان است: از دور فرشی پرگل می‌بینید و از نزدیک جنگلی پر از چشم.
@@ -103,6 +107,10 @@ Knots open to the left.
 
 - **[قالی زمینه‌قرمز اصفهان (هرات، هندوایرانی)](<isfahan-red-ground.md>)**: قالی‌های زمینه‌قرمز اصفهان همین پیچک و گل را دارند، ولی جانور ندارند یا کم دارند.
 
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[فرش تاج‌گذاری](<https://www.jozan.net/rug-lexicon/>)، [فرش مانتس](<https://fa.wikipedia.org/wiki/رده:قالی_ایرانی>)، [قالی جانوری هامبورگ](<https://islamicart.museumwnf.org/database_item.php?id=object%3BEPM%3Bde%3BMus21%3B19%3Ben>)، [قالی جانور و گل وین](<https://en.wikipedia.org/wiki/Persian_carpet>)، [قالی جانوری اردبیل (زاره)](<https://commons.wikimedia.org/wiki/Category:Safavid_carpets>)
+
 
 </div>
 
@@ -112,6 +120,7 @@ Knots open to the left.
 - The Brunton carpet: blue vine, white border · قالی برانتون: پیچک سرمه‌ای با حاشیهٔ سفید: [Carpet 601-1894](<https://collections.vam.ac.uk/item/O98838/>), 1550-1600, V&A, London, 601-1894
 - The Simonetti fragment: green vine, dark green border · پارهٔ سیمونتی: پیچک سبز با حاشیهٔ سبز تیره: [Carpet fragment 579-1884](<https://collections.vam.ac.uk/item/O67199/>), 1550-1600, V&A, London, 579-1884
 - All-wool piece with buffalo and dragons · پارهٔ تمام‌پشم با گاومیش و اژدها: [Carpet fragment 670-1896](<https://collections.vam.ac.uk/item/O67294/>), 1500-1600, V&A, London, 670-1896
+- Hamburg carpet with a dark green border · نیم‌قالی هامبورگ با حاشیهٔ سبز تیره: [Safavid carpet with animals and spiral stems](<https://islamicart.museumwnf.org/database_item.php?id=object%3BEPM%3Bde%3BMus21%3B19%3Ben>), mid-16th century (940–980 AH), Museum für Kunst und Gewerbe, Hamburg, 1967.123 and 2011.556
 
 ## Sources · منابع
 

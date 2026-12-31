@@ -56,6 +56,10 @@ From two V&A prayer rugs; knots open left.
 - **[Dokhtar-e Qazi](<dokhtar-qazi.md>)**: Dokhtar-e Qazi is dark with small uniform shrubs
 - **[Arab rugs of Ferdows](<ferdows-arab.md>)**: The Ferdows tree has large varied flowers and no arch
 
+### Villages, clans, workshops and designs within it
+
+[Parjalaki](<https://hsi.kashanu.ac.ir/article_114222.html>), [Baluch saph](<https://goljaam.icsa.ir/article-1-235-fa.pdf>)
+
 <div dir="rtl">
 
 ## سجادهٔ بلوچ با درخت
@@ -68,7 +72,7 @@ From two V&A prayer rugs; knots open left.
 - بافندگان: طایفه‌های بلوچ و تیموری؛ منابع ایرانی خواف را جای بهترین محرابی‌ها می‌دانند
 - دوره: از نیمهٔ سدهٔ نوزدهم تا امروز
 - نقشه: محرابی، درختی
-- نقش‌ها: درختی، ستاره، جانوران، شانه، گل چندپر
+- نقش‌ها: درختی، برگ مو، ستاره، جانوران، شانه، گل چندپر
 - چه اندازه مطمئنیم: زیاد: منابع خوب با هم می‌خوانند
 - بخشی از: [قالیچهٔ بلوچ](<baluch.md>)
 
@@ -106,6 +110,10 @@ From two V&A prayer rugs; knots open left.
 
 - **[سجادهٔ دختر قاضی](<dokhtar-qazi.md>)**: دختر قاضی تیره است و درختچه‌های ریز یک‌شکل دارد
 - **[قالیچهٔ عربی فردوس](<ferdows-arab.md>)**: درخت فردوس گل‌های درشت گوناگون دارد و محراب ندارد
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[پرجلکی](<https://hsi.kashanu.ac.ir/article_114222.html>)، [سجادهٔ صف بلوچ](<https://goljaam.icsa.ir/article-1-235-fa.pdf>)
 
 
 </div>

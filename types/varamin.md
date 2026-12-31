@@ -17,6 +17,7 @@
 - Layout: All-over, Repeat, Medallion and corners
 - Motifs: Mina khani, Zell-e Soltan, Shah Abbasi palmettes, Rosette, Bird, Herati, mahi
 - How sure we are: high: good sources agree
+- Types within it: [Bags of the Varamin plain](<varamin-bags.md>)
 
 The Varamin plain south-east of Tehran is a place where different groups have lived side by side: villagers, Lors, Pazuki Kurds, Turks and Arabs. The workshop and village carpet of the plain is known above all for the mina-khani design. In it large round flowers are joined by curved stems, and between them four white, narcissus-like flowers stand around a small one. The lattice has no end; the border only cuts it. The mina-khani of Varamin is on Iran's national heritage list. The origin of the name is not known. Zell ol-Soltan, Shah Abbasi, 'pool', and medallion-and-corner designs are woven as well. The nomads of the same plain made rugs with geometric flowers and small birds, and also kilims and soumak, which are a different story. The knot is asymmetric in workshops and sometimes symmetric among nomads. The ground is mostly dark navy, and the flowers shine on it like lamps. Varamin carpets are liked for their calm repeat, warm colour and great durability.
 
@@ -55,6 +56,10 @@ Wikipedia gives the asymmetric knot for villages and workshops and either knot f
 - **[Tehran](<tehran.md>)**: Tehran is finer and more curving.
 - **[Mushkabad](<mushkabad.md>)**: Mushkabad's mina-khani is larger and more loosely woven.
 
+### Villages, clans, workshops and designs within it
+
+Hadavand Lors, Borbor, Burbur, [Darakhali (Varamin design)](<https://lisbon-express.wipo.int/pdf/CRTINF_6273_Current%20information%20-%20AO-1035.pdf>), [Hadavand (Varamin)](<https://en.wikipedia.org/wiki/Hadavand_tribe>)
+
 <div dir="rtl">
 
 ## ورامین
@@ -70,6 +75,7 @@ Wikipedia gives the asymmetric knot for villages and workshops and either knot f
 - نقشه: سراسری، واگیره‌ای، لچک‌ترنج
 - نقش‌ها: میناخانی، ظل‌السلطانی، گل شاه‌عباسی، گل چندپر، مرغ و پرنده، ماهی‌درهم (هراتی)
 - چه اندازه مطمئنیم: زیاد: منابع خوب با هم می‌خوانند
+- گونه‌های درون آن: [خورجین و کیسه‌های دشت ورامین](<varamin-bags.md>)
 
 دشت ورامین در جنوب شرقی تهران جایی است که گروه‌های گوناگون در کنار هم زندگی کرده‌اند: روستاییان، لرها، کردهای پازوکی، ترک‌ها و عرب‌ها. قالی کارگاهی و روستایی این دشت بیش از هر چیز با نقشهٔ میناخانی شناخته می‌شود. در این نقشه گل‌های گرد درشت با شاخه‌های خمیده به هم می‌پیوندند و میان آنها چهار گل سفید مانند نرگس دور یک گل کوچک می‌نشینند. این شبکه بی‌پایان است و حاشیه تنها آن را می‌برد. نقشهٔ میناخانی ورامین در فهرست میراث ملی ایران ثبت شده است. ریشهٔ نام آن روشن نیست. نقشه‌های ظل‌السلطان، شاه‌عباسی، حوضی، پشت‌اره‌ای و لچک‌ترنج هم بافته می‌شود. عشایر همین دشت قالیچه‌هایی با گل‌های هندسی و مرغ‌های کوچک، و گلیم و سوماک هم دارند که داستان دیگری است. گره در کارگاه‌ها فارسی و در میان عشایر گاه ترکی است. زمینه بیشتر سرمه‌ای تیره است و گل‌ها روی آن مانند چراغ می‌درخشند. قالی ورامین را برای تکرار آرام، رنگ گرم و دوام بسیارش می‌پسندند.
 
@@ -105,6 +111,10 @@ Wikipedia gives the asymmetric knot for villages and workshops and either knot f
 - **[تهران](<tehran.md>)**: تهران ریزتر و نقشه‌هایش گردان‌تر است.
 - **[مشک‌آباد](<mushkabad.md>)**: میناخانی مشک‌آباد درشت‌تر و بافتش شل‌تر است.
 
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+لر هداوند، بربور، بوربور، [دارخالی](<https://lisbon-express.wipo.int/pdf/CRTINF_6273_Current%20information%20-%20AO-1035.pdf>)، [هداوند](<https://en.wikipedia.org/wiki/Hadavand_tribe>)
+
 
 </div>
 
@@ -126,6 +136,13 @@ New drawings after the type, made in code. They are not pictures of real carpets
 | red · سرخ | navy · سرمه‌ای | gold · طلایی | brown · قهوه‌ای |
 |:-:|:-:|:-:|:-:|
 | <a href="../images/varamin-sarrow/varamin-sarrow-1.webp"><img src="../images/small/varamin-sarrow-1.webp" width="180" loading="lazy" alt="Varamin Shah Abbasi, red"></a> | <a href="../images/varamin-sarrow/varamin-sarrow-2.webp"><img src="../images/small/varamin-sarrow-2.webp" width="180" loading="lazy" alt="Varamin Shah Abbasi, navy"></a> | <a href="../images/varamin-sarrow/varamin-sarrow-3.webp"><img src="../images/small/varamin-sarrow-3.webp" width="180" loading="lazy" alt="Varamin Shah Abbasi, gold"></a> | <a href="../images/varamin-sarrow/varamin-sarrow-4.webp"><img src="../images/small/varamin-sarrow-4.webp" width="180" loading="lazy" alt="Varamin Shah Abbasi, brown"></a> |
+
+**Bags of the Varamin plain · خورجین دشت ورامین**
+
+| many colours · رنگارنگ | navy · سرمه‌ای | pistachio · پسته‌ای | red · سرخ |
+|:-:|:-:|:-:|:-:|
+| <a href="../images/varamin-bags/varamin-bags-1.webp"><img src="../images/small/varamin-bags-1.webp" width="180" loading="lazy" alt="Bags of the Varamin plain, many colours"></a> | <a href="../images/varamin-bags/varamin-bags-2.webp"><img src="../images/small/varamin-bags-2.webp" width="180" loading="lazy" alt="Bags of the Varamin plain, navy"></a> | <a href="../images/varamin-bags/varamin-bags-3.webp"><img src="../images/small/varamin-bags-3.webp" width="180" loading="lazy" alt="Bags of the Varamin plain, pistachio"></a> | <a href="../images/varamin-bags/varamin-bags-4.webp"><img src="../images/small/varamin-bags-4.webp" width="180" loading="lazy" alt="Bags of the Varamin plain, red"></a> |
+| [drawn after · کشیده از روی](<https://rjohnhowe.wordpress.com/2014/09/26/a-potpourri-of-khorjin-saddlebags-by-bob-emry-part-2/>) | [drawn after · کشیده از روی](<http://www.turkotek.com/mini_salon_00017/ms_17_t5.htm>) | [drawn after · کشیده از روی](<https://www.knightsantiques.co.uk/662410/antique-kurdish-varamin-region-khorjin-saddlebags-great-colour-circa-1900/>) | Varies the type from its documented motifs and follows no single carpet · بر پایهٔ نقش‌های ثبت‌شدهٔ این گونه کشیده شده و از روی قالی معینی نیست |
 
 ## Sources · منابع
 

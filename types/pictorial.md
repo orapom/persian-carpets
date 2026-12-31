@@ -53,6 +53,10 @@ The Tehran Mashahir carpet is 60 raj.
 - **[Ancient monuments design](<ancient-monuments.md>)**: That group is for buildings and reliefs.
 - **[Shekargah (hunting) design](<shekargah.md>)**: The hunting design repeats its figures.
 
+### Villages, clans, workshops and designs within it
+
+[Hushang Shah pictorial carpets](<https://goljaam.icsa.ir/article-1-797-fa.html>), [Qab-e tasviri](<https://fa.wikipedia.org/wiki/قالی_ایرانی>)
+
 <div dir="rtl">
 
 ## تصویری
@@ -65,7 +69,7 @@ The Tehran Mashahir carpet is 60 raj.
 - بافندگان: کرمان و راور، کاشان، تبریز، اصفهان، ایل‌های فارس
 - دوره: دورهٔ قاجار تا امروز
 - نقشه: تصویری، قابی و خشتی، یک‌سویه
-- نقش‌ها: پیکرهٔ آدمی، نوشته، جانوران
+- نقش‌ها: پیکرهٔ آدمی، نوشته، بنا، جانوران
 - چه اندازه مطمئنیم: زیاد: منابع خوب با هم می‌خوانند
 
 پیکره در قالی صفوی هم بود، ولی قالی تصویری به معنای تابلویی یگانه در دورهٔ قاجار پدید آمد، هنگامی که عکس، چاپ سنگی و سکه به خانه‌ها راه یافت. در کرمان عبدالحسین‌میرزا فرمانفرما کارگاه‌ها را به بافت چهره‌ها و نقاشی‌های اروپایی برانگیخت. نامدارترین دسته «مشاهیر» است: ده‌ها شاه، پیامبر و دانشمند جهان با نام و شماره کنار هم. قالی مشاهیر موزهٔ فرش ایران، بافتهٔ استاد علی کرمانی در ۱۲۹۰ خورشیدی، ۱۰۹ شاه و ۵۶ پیامبر و نام‌آور دارد. محمد ارجمند کرمانی کارهای نخست خود را «محمد بن جعفر» امضا می‌کرد. در کنار این‌ها داستان‌های شاهنامه، هوشنگ‌شاه، لیلی و مجنون، آدم و حوا و گذر سیاوش از آتش بافته شده است. در ایل، بافنده همین موضوع‌ها را با چند خط راست و طنزی ناخواسته بازگفته است. تناولی این قالی‌ها را در کتابی گرد آورد. قالی تصویری دفتر خاطرات یک روزگار است؛ می‌گوید مردم چه کسانی را بزرگ می‌داشتند.
@@ -103,6 +107,10 @@ The Tehran Mashahir carpet is 60 raj.
 - **[آثار باستانی و بناها](<ancient-monuments.md>)**: آن گروه ویژهٔ بناها و نقش‌برجسته‌هاست.
 - **[شکارگاه](<shekargah.md>)**: شکارگاه نقش تکرارشونده دارد.
 
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[قالی هوشنگ‌شاه](<https://goljaam.icsa.ir/article-1-797-fa.html>)، [قاب تصویری](<https://fa.wikipedia.org/wiki/قالی_ایرانی>)
+
 
 </div>
 
@@ -111,7 +119,7 @@ The Tehran Mashahir carpet is 60 raj.
 - Mashahir of Ravar, signed Mohammad ibn Jafar · مشاهیر راور با امضای محمد بن جعفر: [Lavar Kerman Mashahir rug](<https://commons.wikimedia.org/wiki/File:Lavar_Kerman_Mashahir_Rug_Design_Signed_by_Mohamad_Ibn_Jafar_ca._1880.jpg>), about 1880, Rugs of London no. 363927; Wikimedia Commons
 - Shahnameh carpet with 25 panels, Tabriz · قالی شاهنامه با ۲۵ خانه، تبریز: [Shahnameh carpet](<https://www.cpersia.com/mag/fa/%D9%82%D8%A7%D9%84%DB%8C-%D9%87%D8%A7%DB%8C-%D8%AA%D8%B5%D9%88%DB%8C%D8%B1%DB%8C-%D8%AA%D8%A7%D8%B1%DB%8C%D8%AE%DB%8C-%D8%AF%D8%B1-%D9%85%D9%88%D8%B2%D9%87-%D9%81%D8%B1%D8%B4-%D8%A7%DB%8C%D8%B1%D8%A7/>), 20th century, date not given, Carpet Museum of Iran, Tehran
 - Men in hats and bird trees, Qashqai · مردان کلاه‌دار و درخت پرنده، قشقایی: [Carpet T.9-1945](<https://collections.vam.ac.uk/item/O147484/>), 1875-1925, V&A, London, T.9-1945, Qashqai
-- Adam and Eve with a lion, Qashqai · آدم و حوا با شیر، قشقایی: [Carpet T.136-1997](<https://collections.vam.ac.uk/item/O117634/>), 1996, V&A, London, T.136-1997, Qashqai
+- Adam and Eve with lion and sun, Qashqai · آدم و حوا و شیر و خورشید، قشقایی: [Carpet T.136-1997](<https://collections.vam.ac.uk/item/O117634/>), 1996, V&A, London, T.136-1997, Qashqai
 
 ## Sources · منابع
 

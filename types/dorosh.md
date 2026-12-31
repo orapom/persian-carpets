@@ -6,7 +6,7 @@
 
 **A small village whose large, fine 19th-century carpets travelled as far as the French market.**
 
-- Also called: Doroksh, Dorokhsh, Darakhsh, Durukhsh
+- Also called: Doroksh, Dorokhsh, Darakhsh, Durukhsh, Qohestan
 - Kind: Village
 - Region: Khorasan
 - Place: Dorokhsh, north-east of Birjand
@@ -56,13 +56,17 @@ The knot type is reported by the trade.
 - **[Birjand](<birjand.md>)**: Birjand is later and coarser
 - **[Qain and Qainat](<qain.md>)**: The trade name 'Khorassan' covers both; Dorokhsh is held to be finer and to favour medallions
 
+### Villages, clans, workshops and designs within it
+
+[Asiaban](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/103>), [Qohestan](<https://www.incc.ir/پژوهش/مالکیت-معنوی>)
+
 <div dir="rtl">
 
 ## قالی درخش
 
 **روستایی کوچک که قالی‌های بزرگ و ریزبافت سدهٔ نوزدهمش تا بازار فرانسه رفت.**
 
-- نام‌های دیگر: Doroksh، Dorokhsh، Darakhsh، Durukhsh
+- نام‌های دیگر: Doroksh، Dorokhsh، Darakhsh، Durukhsh، Qohestan
 - نوع: روستایی
 - ناحیه: خراسان
 - جا: درخش، شمال شرقی بیرجند
@@ -108,6 +112,10 @@ The knot type is reported by the trade.
 
 - **[قالی بیرجند](<birjand.md>)**: بیرجند تازه‌تر و درشت‌بافت‌تر است
 - **[قالی قاین و قاینات](<qain.md>)**: نام «خراسان» در بازار هر دو را می‌پوشاند؛ درخش ریزبافت‌تر و ترنج‌دارتر دانسته می‌شود
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[آسیابان](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/103>)، [قهستان](<https://www.incc.ir/پژوهش/مالکیت-معنوی>)
 
 
 </div>

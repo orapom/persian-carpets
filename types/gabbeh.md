@@ -56,6 +56,10 @@ The blanket gabbeh (gabbeh-ye patui), with pile on both faces, is a separate kin
 - **Khersak (Bakhtiari)**: The same weave under a Bakhtiari name and with Bakhtiari designs.
 - **[Modern gabbeh (Zollanvari type)](<zollanvari-gabbeh.md>)**: The modern gabbeh is finer, richer in colour and made to order.
 
+### Villages, clans, workshops and designs within it
+
+[Gabbeh-ye patui](<https://persianrugvillage.com/persian-rugs/>)
+
 <div dir="rtl">
 
 ## گبه
@@ -69,7 +73,7 @@ The blanket gabbeh (gabbeh-ye patui), with pile on both faces, is a separate kin
 - بافندگان: زنان لر، قشقایی، بختیاری و کرد
 - دوره: نامش در فرمانی از شاه تهماسب، سدهٔ دهم هجری، آمده؛ نمونه‌های مانده از سدهٔ نوزدهم است
 - نقشه: کف‌ساده، ترنج‌دار، چندترنجی، قابی و خشتی، محرمات، سراسری
-- نقش‌ها: لوزی، شطرنجی، جانوران، درختی، آب، جوی و حوض
+- نقش‌ها: لوزی، شطرنجی، جانوران، درختی، آب، جوی و حوض، چنگ
 - چه اندازه مطمئنیم: زیاد: منابع خوب با هم می‌خوانند
 - گونه‌های درون آن: [گبهٔ بوشهر و شول](<bushehr-gabbeh.md>)، [گبهٔ شیری](<lion-gabbeh.md>)، [گبهٔ نو (ذوالانواری)](<zollanvari-gabbeh.md>)
 
@@ -106,6 +110,10 @@ The blanket gabbeh (gabbeh-ye patui), with pile on both faces, is a separate kin
 
 - **khersak (Bakhtiari)**: همان بافت است با نام و نقش بختیاری.
 - **[گبهٔ نو (ذوالانواری)](<zollanvari-gabbeh.md>)**: گبهٔ نو ریزبافت‌تر، پررنگ‌تر و سفارشی است.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[گبهٔ پتویی](<https://persianrugvillage.com/persian-rugs/>)
 
 
 </div>

@@ -56,6 +56,10 @@ One guide gives asymmetric knots for the Hamadan-like group, which other sources
 - **[Hamadan](<hamadan.md>)**: Only structure and wool separate them; the designs are shared
 - **[Qoltuq](<qoltuq.md>)**: Qoltuq is double-wefted and firmer
 
+### Villages, clans, workshops and designs within it
+
+[Hendi Kandi (Tarom)](<https://goljaam.icsa.ir/article-1-391-fa.pdf>), [Garmab](<https://goljaam.icsa.ir/article-1-391-fa.pdf>), [Orta Qamesh](<https://goljaam.icsa.ir/article-1-391-fa.pdf>), [Hajrud](<https://goljaam.icsa.ir/article-1-391-fa.pdf>), [Valayer](<https://goljaam.icsa.ir/article-1-391-fa.pdf>), [Zanjan silk](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/108>), [Tarom](<https://dyadartisans.com/guide>), [Behesht va jahannam](<https://rugtherock.com/blogs/magazine/zanjan-rugs-village-wool-silk>), [Houpa](<https://rugtherock.com/blogs/magazine/zanjan-rugs-village-wool-silk>), [Ortaqomish, Hejrud, Valayer, Garmab](<https://rugtherock.com/blogs/magazine/zanjan-rugs-village-wool-silk>)
+
 <div dir="rtl">
 
 ## زنجان
@@ -106,6 +110,10 @@ One guide gives asymmetric knots for the Hamadan-like group, which other sources
 
 - **[همدان](<hamadan.md>)**: تنها ساختار و پشم جدا می‌کند؛ نقش‌ها مشترک‌اند
 - **[قلتوق](<qoltuq.md>)**: قلتوق دوپود و سفت‌تر است
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[هندی‌کندی طارم](<https://goljaam.icsa.ir/article-1-391-fa.pdf>)، [گرماب](<https://goljaam.icsa.ir/article-1-391-fa.pdf>)، [اورتا قمش](<https://goljaam.icsa.ir/article-1-391-fa.pdf>)، [هجرود](<https://goljaam.icsa.ir/article-1-391-fa.pdf>)، [والایر](<https://goljaam.icsa.ir/article-1-391-fa.pdf>)، [ابریشمی زنجان](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/108>)، [طارم](<https://dyadartisans.com/guide>)، [بهشت و جهنم](<https://rugtherock.com/blogs/magazine/zanjan-rugs-village-wool-silk>)، [هوپا](<https://rugtherock.com/blogs/magazine/zanjan-rugs-village-wool-silk>)، [اورتاقمیش، هجرود، ولایر، گرماب](<https://rugtherock.com/blogs/magazine/zanjan-rugs-village-wool-silk>)
 
 
 </div>

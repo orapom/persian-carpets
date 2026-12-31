@@ -50,6 +50,10 @@ London examples have 4,400 to 6,630 knots per square decimetre.
 
 - **[Vagireh (repeat) designs](<vagireh.md>)**: In a vagireh design a visible unit repeats; in afshan the unit is hidden.
 
+### Villages, clans, workshops and designs within it
+
+[Afshan islimi](<https://www.carpetmaster.ir/tarheh-farsh/>), [Afshan khatai](<https://www.carpetmaster.ir/tarheh-farsh/>), [Afshan bandi](<https://www.carpetmaster.ir/tarheh-farsh/>), [Afshan shekasteh](<https://www.carpetmaster.ir/tarheh-farsh/>), [Afshan gol-anari](<https://www.carpetmaster.ir/tarheh-farsh/>), [Afshan shakheh-pich](<https://www.carpetmaster.ir/tarheh-farsh/>), [Afshan heyvandar](<https://www.carpetmaster.ir/tarheh-farsh/>), [Afshan toranjdar](<https://www.carpetmaster.ir/tarheh-farsh/>)
+
 <div dir="rtl">
 
 ## افشان
@@ -96,6 +100,10 @@ London examples have 4,400 to 6,630 knots per square decimetre.
 ### با چه اشتباه می‌شود
 
 - **[واگیره‌ای (بندی)](<vagireh.md>)**: در واگیره‌ای یک واحد پیدا تکرار می‌شود؛ در افشان واحد پنهان است.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[افشان اسلیمی](<https://www.carpetmaster.ir/tarheh-farsh/>)، [افشان ختایی](<https://www.carpetmaster.ir/tarheh-farsh/>)، [افشان بندی](<https://www.carpetmaster.ir/tarheh-farsh/>)، [افشان شکسته](<https://www.carpetmaster.ir/tarheh-farsh/>)، [افشان گل‌اناری](<https://www.carpetmaster.ir/tarheh-farsh/>)، [افشان شاخه‌پیچ](<https://www.carpetmaster.ir/tarheh-farsh/>)، [افشان حیوان‌دار](<https://www.carpetmaster.ir/tarheh-farsh/>)، [افشان ترنج‌دار](<https://www.carpetmaster.ir/tarheh-farsh/>)
 
 
 </div>

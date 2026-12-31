@@ -53,6 +53,10 @@ Some khorjin faces have no pile and are woven in soumak.
 
 - **[Chuval and torba](<turkmen-bags.md>)**: The Turkmen chuval is wider, redder and has regular guls
 
+### Villages, clans, workshops and designs within it
+
+[Jaz Murian bags](<https://dyadartisans.com/guide>)
+
 <div dir="rtl">
 
 ## خورجین و پشتی و بالشت بلوچ
@@ -66,7 +70,7 @@ Some khorjin faces have no pile and are woven in soumak.
 - بافندگان: زنان بلوچ، تیموری و عرب
 - دوره: نمونه‌های موزه‌ای از سدهٔ نوزدهم
 - نقشه: ترنج‌دار، قابی و خشتی، واگیره‌ای، محرمات
-- نقش‌ها: ستاره، هشت‌ضلعی، قلاب، برگ درشت، شانه، درختی
+- نقش‌ها: ستاره، هشت‌ضلعی، قلاب، نقش S، برگ درشت، شانه، درختی
 - چه اندازه مطمئنیم: زیاد: منابع خوب با هم می‌خوانند
 - بخشی از: [قالیچهٔ بلوچ](<baluch.md>)
 
@@ -102,6 +106,10 @@ Some khorjin faces have no pile and are woven in soumak.
 ### با چه اشتباه می‌شود
 
 - **[چووال و توربا](<turkmen-bags.md>)**: چووال ترکمن پهن‌تر و قرمزتر است و گل‌های منظم دارد
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[جازموریان](<https://dyadartisans.com/guide>)
 
 
 </div>

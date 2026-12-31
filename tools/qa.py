@@ -9,9 +9,10 @@ Flagged are empty blocks (80 pixels wide, deviation of the light under 1.2), emp
 almost black or washed out, and two carpets that look nearly the same (a difference hash of 256 bits).
 A plain ground can belong to a type. Look at what is flagged; if it is right, name the carpet in metadata/plain-grounds.txt,
 one to a line, with the reason after a #. That silences the empty blocks, rows and columns of this carpet and nothing else.
+If the reason begins with “dark:”, a carpet that is dark on purpose is let through as well.
 check.py runs all this too.
 """
-import os, sys
+import os, re, sys
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
@@ -73,12 +74,13 @@ def look(job):
 def run(only=()):
     """→ (problems, carpets with a plain ground that is allowed, number looked at)"""
     p = ROOT / 'metadata/plain-grounds.txt'
-    allowed = {x.split('#')[0].strip() for x in p.read_text(encoding='utf-8').splitlines()} if p.exists() else set()
+    lines = p.read_text(encoding='utf-8').splitlines() if p.exists() else []
+    allowed, dark = {x.split('#')[0].strip() for x in lines}, {x.split('#')[0].strip() for x in lines if re.search(r'#\s*dark:', x)} - {''}
     jobs = [(f'{c["id"]}-{v["n"]}', *names(c['id'], v['n'])) for c in read()['carpets'] for v in c['variants'] if not only or c['id'] in only or f'{c["id"]}-{v["n"]}' in only]
     bad, fine, seen = [], [], []
     with ProcessPoolExecutor(max(2, min(8, (os.cpu_count() or 4) - 2))) as pool:
         for k, b, plain, h in pool.map(look, jobs, chunksize=4):
-            bad += b
+            bad += [x for x in b if not (k in dark and 'almost black' in x)]
             if plain:
                 fine.append(k) if k in allowed else bad.append(f'{k}: ' + ', '.join(plain))
             if h:

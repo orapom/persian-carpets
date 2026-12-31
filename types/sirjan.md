@@ -52,6 +52,10 @@ Row counts of 15 to 25 are reported.
 
 - **[Shahr-e Babak](<shahr-e-babak.md>)**: Shahr-e Babak is more often single-wefted, with a rosy brown.
 
+### Villages, clans, workshops and designs within it
+
+[Bochaqchi](<https://zenodo.org/records/21267814>), [Qarai of Sirjan](<https://zenodo.org/records/21267814>), [Khajui](<https://zenodo.org/records/21267814>), [Khorasani of Sirjan](<https://zenodo.org/records/21267814>), [Lori of Kuh-Panj](<https://zenodo.org/records/21267814>), [Shul of Sirjan](<https://zenodo.org/records/21267814>), [Al-e Sadi](<https://zenodo.org/records/21267814>), [Zeydabad](<https://zenodo.org/records/21267814>), [Mahmudabad of Sirjan](<https://zenodo.org/records/21267814>), [Buchakchi and Doragahi (Edwards)](<https://www.jozan.net/afshar-rugs-textiles/>), [Doragahi](<https://rjohnhowe.wordpress.com/2009/09/09/afshar-rugs-and-textiles-part-1/>), [Buchaqchi](<https://zenodo.org/records/21267814>), [Raini](<https://zenodo.org/records/21267814>), [Lori Kuhpanji](<https://zenodo.org/records/21267814>)
+
 <div dir="rtl">
 
 ## سیرجان
@@ -100,6 +104,10 @@ Row counts of 15 to 25 are reported.
 ### با چه اشتباه می‌شود
 
 - **[شهربابک](<shahr-e-babak.md>)**: شهربابک بیشتر تک‌پود است و سرخ قهوه‌ای گل‌فام دارد.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[بچاقچی](<https://zenodo.org/records/21267814>)، [قرایی سیرجان](<https://zenodo.org/records/21267814>)، [خواجویی](<https://zenodo.org/records/21267814>)، [خراسانی سیرجان](<https://zenodo.org/records/21267814>)، [لری کوه‌پنج](<https://zenodo.org/records/21267814>)، [شول سیرجان](<https://zenodo.org/records/21267814>)، [آل‌سعدی](<https://zenodo.org/records/21267814>)، [زیدآباد](<https://zenodo.org/records/21267814>)، [محمودآباد سیرجان](<https://zenodo.org/records/21267814>)، [بچاقچی و دورگاهی](<https://www.jozan.net/afshar-rugs-textiles/>)، [درآگاهی](<https://rjohnhowe.wordpress.com/2009/09/09/afshar-rugs-and-textiles-part-1/>)، [بوچاقچی](<https://zenodo.org/records/21267814>)، [رائینی](<https://zenodo.org/records/21267814>)، [لری کوه‌پنجی](<https://zenodo.org/records/21267814>)
 
 
 </div>

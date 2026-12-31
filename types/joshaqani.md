@@ -125,6 +125,13 @@ New drawings after the type, made in code. They are not pictures of real carpets
 | <a href="../images/joshaqani/joshaqani-1.webp"><img src="../images/small/joshaqani-1.webp" width="180" loading="lazy" alt="Joshaqani, red and navy"></a> | <a href="../images/joshaqani/joshaqani-2.webp"><img src="../images/small/joshaqani-2.webp" width="180" loading="lazy" alt="Joshaqani, red with green border"></a> | <a href="../images/joshaqani/joshaqani-3.webp"><img src="../images/small/joshaqani-3.webp" width="180" loading="lazy" alt="Joshaqani, madder red"></a> | <a href="../images/joshaqani/joshaqani-4.webp"><img src="../images/small/joshaqani-4.webp" width="180" loading="lazy" alt="Joshaqani, red with gold border"></a> |
 | [drawn after · کشیده از روی](<https://commons.wikimedia.org/wiki/File:Joshaghan_carpet_ca._1900.jpg>) | [drawn after · کشیده از روی](<https://collections.vam.ac.uk/item/O139084/>) | [drawn after · کشیده از روی](<https://collections.vam.ac.uk/item/O139080/>) | [drawn after · کشیده از روی](<https://collections.vam.ac.uk/item/O139092/>) |
 
+**Joshaqani, angular flowering shrubs · جوشقانی (بوته‌های شکسته)**
+
+| petrol blue · آبی نفتی |
+|:-:|
+| <a href="../images/joshaqani-shrubs/joshaqani-shrubs-1.webp"><img src="../images/small/joshaqani-shrubs-1.webp" width="180" loading="lazy" alt="Joshaqani, angular flowering shrubs, petrol blue"></a> |
+| a real carpet near this one · قالی واقعیِ نزدیک به آن: [Carpet, possibly Joshaqan, 1870-1880](<https://collections.vam.ac.uk/item/O139084/>), [Carpet with lozenges of flowers, Jawshaqan or Farahan district, 1800-1880](<https://collections.vam.ac.uk/item/O139092/>) |
+
 ## Sources · منابع
 
 - [کارایان، طرح جوشقانی به نقل از ادواردز، قالی ایران، ص ۵۹](<https://www.karayan.ir/1398/04/24/>)

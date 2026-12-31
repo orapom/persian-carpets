@@ -55,6 +55,10 @@ Row counts of 30 to 50 are reported.
 - **[Kerman](<kerman.md>)**: Kerman is finer, three-wefted and uses more colours.
 - **[Ardakan](<ardakan.md>)**: Ardakan keeps to the red Kashan medallion.
 
+### Villages, clans, workshops and designs within it
+
+[Zarch](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/122>), [Mehriz](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/122>), [Taft](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/122>), [Abarkuh](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/122>), [Khatam (Harat and Marvast)](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/122>), [Bafq](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/122>), [Saduq (Ashkezar)](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/122>), [Sardar-e Jangal design](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/122>), [Ahmad Mohammadabadi design](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/122>)
+
 <div dir="rtl">
 
 ## یزد
@@ -104,6 +108,10 @@ Row counts of 30 to 50 are reported.
 
 - **[کرمان](<kerman.md>)**: کرمان ریزتر است، سه پود دارد و رنگ‌هایش بیشتر است.
 - **[اردکان](<ardakan.md>)**: اردکان به ترنج سرخ کاشانی پایبند است.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[زارچ](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/122>)، [مهریز](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/122>)، [تفت](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/122>)، [ابرکوه](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/122>)، [خاتم (هرات و مروست)](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/122>)، [بافق](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/122>)، [صدوق (اشکذر)](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/122>)، [نقشهٔ سردار جنگل](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/122>)، [نقشهٔ احمد محمدآبادی](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/122>)
 
 
 </div>

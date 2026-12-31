@@ -56,6 +56,10 @@ Silver strip on white silk reads as silver, on yellow silk as gold.
 - **[Silk Kashan](<kashan-silk.md>)**: Silk Kashans are smaller in drawing and stronger in colour, without wide metal grounds.
 - **[Isfahan red-ground carpets (Herat, Indo-Persian)](<isfahan-red-ground.md>)**: The same flowers in wool on a red ground.
 
+### Villages, clans, workshops and designs within it
+
+[Coronation carpet (Copenhagen)](<https://en.wikipedia.org/wiki/Coronation_Carpet>), [Czartoryski carpet](<https://rugrabbit.com/content/classical-safavid-carpets-metropolitan-museum-art-new-york>), [Doria carpets](<https://rugrabbit.com/content/classical-safavid-carpets-metropolitan-museum-art-new-york>), [Armorial carpets with Polish arms](<https://www.jozan.net/polonaise-carpet-exhibition-at-iran-carpet-museum/>), [Silk Kashan carpets, late 16th century, New York 43.84](<https://commons.wikimedia.org/wiki/Category:Rugs_and_carpets_of_Kashan>), [Najaf strapwork Polonaise](<https://collections.vam.ac.uk/item/O85114/polonaise-carpet-carpet-unknown>)
+
 <div dir="rtl">
 
 ## قالی پولونز (لهستانی)
@@ -69,7 +73,7 @@ Silver strip on white silk reads as silver, on yellow silk as gold.
 - بافندگان: کارگاه‌های شاهی و تجاری دورهٔ شاه عباس یکم و پس از او
 - دوره: سدهٔ یازدهم هجری
 - نقشه: سراسری، ترنج‌دار
-- نقش‌ها: اسلیمی، گل نیم‌رخ (پالمت)، برگ داسی، گل چندپر، ابرک
+- نقش‌ها: اسلیمی، گل نیم‌رخ (پالمت)، نیلوفر، برگ داسی، گل چندپر، ابرک
 - چه اندازه مطمئنیم: زیاد: منابع خوب با هم می‌خوانند
 
 نام این گروه از یک اشتباه مانده است. در نمایشگاه پاریس ۱۸۷۸ قالی‌هایی از خاندان چارتوریسکی به نمایش درآمد و بینندگان نشان روی آن‌ها را لهستانی خواندند و گمان کردند در لهستان بافته شده‌اند. امروز می‌دانیم کار ایران‌اند و بیشتر به اصفهان نسبت داده می‌شوند؛ کورت اردمان نام «قالی شاه‌عباسی» را پیشنهاد کرد. بیش از دویست نمونه مانده است. پرز ابریشم است و جاهایی از زمینه بی‌پرز مانده و با نخ زر و سیم پر شده است، پس گل‌ها برجسته بر فلز می‌نشینند. شمار زیادی را سفیران به اروپا بردند و سفر مراتوویچ، بازرگان ارمنی، سفارش‌هایی را سامان داد؛ خریدار ایرانی هم داشت. نقشه‌ها درشت و روان است: ترنج‌های کشیده، نیلوفرهای دونیم‌شده، اسلیمی و بندهایی که در هم می‌پیچند. رنگ امروزشان صدفی و پریده است، ولی پشت کار نشان می‌دهد سبز و آبی و نارنجی تندی داشته‌اند. قالی‌ای تقریباً همانند یکی از نمونه‌های لندن به حرم نجف پیشکش شده است.
@@ -106,6 +110,10 @@ Silver strip on white silk reads as silver, on yellow silk as gold.
 
 - **[کاشان ابریشمی](<kashan-silk.md>)**: ابریشمی کاشان ریزنقش‌تر و پررنگ‌تر است و زمینهٔ فلزی گسترده ندارد.
 - **[قالی زمینه‌قرمز اصفهان (هرات، هندوایرانی)](<isfahan-red-ground.md>)**: همان گل‌ها با پرز پشمی و زمینهٔ قرمز.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[قالی تاج‌گذاری کپنهاگ](<https://en.wikipedia.org/wiki/Coronation_Carpet>)، [قالی چارتوریسکی](<https://rugrabbit.com/content/classical-safavid-carpets-metropolitan-museum-art-new-york>)، [قالی دوریا](<https://rugrabbit.com/content/classical-safavid-carpets-metropolitan-museum-art-new-york>)، [قالی نشان‌دار لهستانی](<https://www.jozan.net/polonaise-carpet-exhibition-at-iran-carpet-museum/>)، [قالی ابریشمی کاشان با درناها](<https://commons.wikimedia.org/wiki/Category:Rugs_and_carpets_of_Kashan>)، [قالی بندی حرم نجف](<https://collections.vam.ac.uk/item/O85114/polonaise-carpet-carpet-unknown>)
 
 
 </div>

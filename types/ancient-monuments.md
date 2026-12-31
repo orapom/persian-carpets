@@ -52,6 +52,10 @@ The Persepolis carpet has asymmetric knots.
 - **[Pictorial carpets](<pictorial.md>)**: Pictorial rugs also cover portraits and stories.
 - **[Gonbadi (dome) design](<gonbadi.md>)**: The dome design shows only a mosque ceiling.
 
+### Villages, clans, workshops and designs within it
+
+[Nami](<https://vernacarpets.com/familiarity-with-tabriz-carpet-designs/>)
+
 <div dir="rtl">
 
 ## آثار باستانی و بناها
@@ -64,7 +68,7 @@ The Persepolis carpet has asymmetric knots.
 - بافندگان: کرمان، تبریز، اصفهان، قم
 - دوره: پایان قاجار تا امروز
 - نقشه: تصویری، قابی و خشتی
-- نقش‌ها: محراب، برجسته‌باف، نوشته
+- نقش‌ها: بنا، محراب، سرباز، برجسته‌باف، فروهر، نوشته
 - چه اندازه مطمئنیم: متوسط: اصل مطلب منبع دارد، ولی شاید جزئیات قطعی نباشد
 - گونه‌های درون آن: [گنبدی](<gonbadi.md>)
 
@@ -98,6 +102,10 @@ The Persepolis carpet has asymmetric knots.
 
 - **[تصویری](<pictorial.md>)**: تصویری چهره و داستان را هم در بر می‌گیرد.
 - **[گنبدی](<gonbadi.md>)**: گنبدی تنها سقف مسجد را می‌آورد.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[نقشهٔ نامی (زیرخاکی)](<https://vernacarpets.com/familiarity-with-tabriz-carpet-designs/>)
 
 
 </div>

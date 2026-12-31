@@ -8,7 +8,7 @@
 
 **Large export carpets of the town of Sultanabad, with oversized flowers and mellow colour.**
 
-- Also called: Soltanabad, سلطان‌آباد اراک
+- Also called: Soltanabad, سلطان‌آباد اراک, Savalan, Extra Modern Persian
 - Kind: Town
 - Region: Arak, Farahan and Sarouk
 - Place: Sultanabad, today Arak
@@ -56,13 +56,17 @@ Knots open to the left, with two wefts after each row. No documented knot count 
 - **[Mahal](<mahal.md>)**: The same district; Mahal is usually busier and coarser.
 - **[Heriz](<heriz.md>)**: Heriz has the symmetric knot and straight lines; Sultanabad is softer and more curving.
 
+### Villages, clans, workshops and designs within it
+
+[Hotz and Son](<https://www.rugtracker.com/2016/09/the-ziegler-renaissance-at-sultanabad.html>)
+
 <div dir="rtl">
 
 ## سلطان‌آباد
 
 **قالی‌های بزرگ صادراتی شهر سلطان‌آباد با گل‌های درشت و رنگ‌های ملایم.**
 
-- نام‌های دیگر: Soltanabad، سلطان‌آباد اراک
+- نام‌های دیگر: Soltanabad، سلطان‌آباد اراک، Savalan، Extra Modern Persian
 - نوع: شهر کوچک
 - ناحیه: اراک، فراهان و ساروق
 - جا: سلطان‌آباد، اراک امروز
@@ -106,6 +110,10 @@ Knots open to the left, with two wefts after each row. No documented knot count 
 
 - **[محال](<mahal.md>)**: همان ناحیه؛ محال معمولاً شلوغ‌تر و درشت‌باف‌تر است.
 - **[هریس](<heriz.md>)**: هریس گره ترکی و خط راست دارد؛ سلطان‌آباد نرم‌تر و خمیده‌تر است.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[هاتس و پسر](<https://www.rugtracker.com/2016/09/the-ziegler-renaissance-at-sultanabad.html>)
 
 
 </div>

@@ -56,6 +56,10 @@ Computed from the range of 225 to 700 knots per square inch given by a trade sou
 
 - **[Saber (Mashhad workshop)](<saber.md>)**: Saber was trained here; the signature is the sure way to tell them apart
 
+### Villages, clans, workshops and designs within it
+
+[Abdolhamid Sanatnegar](<https://kohanjournal.com/طراحان-نقشه-فرش-و-قالی-در-ایران/>)
+
 <div dir="rtl">
 
 ## قالی عمواوغلی
@@ -106,6 +110,10 @@ Computed from the range of 225 to 700 knots per square inch given by a trade sou
 ### با چه اشتباه می‌شود
 
 - **[قالی صابر](<saber.md>)**: صابر شاگرد همین کارگاه بود؛ امضا راه مطمئن جدا کردن است
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[عبدالحمید صنعت‌نگار](<https://kohanjournal.com/طراحان-نقشه-فرش-و-قالی-در-ایران/>)
 
 
 </div>

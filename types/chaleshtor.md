@@ -54,6 +54,10 @@ Row counts of 25 to 40 are reported.
 - **[Shahrekord](<shahrekord.md>)**: Shahrekord is at times closer to Isfahan or more European in its roses; Chaleshtor is redder and more crowded.
 - **[Boldaji](<boldaji.md>)**: Boldaji is coarser and more angular.
 
+### Villages, clans, workshops and designs within it
+
+[Pirbalut and Arjanak](<https://carpetour.net/news/909/>), [Nafech](<https://rugtherock.com/blogs/magazine/qabqabi-rugs-bakhtiari-frame-designs>)
+
 <div dir="rtl">
 
 ## چالشتر
@@ -104,6 +108,10 @@ Row counts of 25 to 40 are reported.
 
 - **[شهرکرد](<shahrekord.md>)**: شهرکرد گاه به اصفهان نزدیک‌تر و گاه فرنگی‌تر است؛ چالشتر سرخ‌تر و پرگل‌تر.
 - **[بلداجی](<boldaji.md>)**: بلداجی درشت‌باف و شکسته است.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[پیربلوط و ارجنک](<https://carpetour.net/news/909/>)، [نافچ](<https://rugtherock.com/blogs/magazine/qabqabi-rugs-bakhtiari-frame-designs>)
 
 
 </div>

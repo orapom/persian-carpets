@@ -56,6 +56,10 @@ No documented knot count for this group was found.
 - **[Silk Qom](<qom-silk.md>)**: Qom silk is from the mid 20th century on, finer, usually signed, often with a round medallion.
 - **[Souf Kashan](<kashan-souf.md>)**: In souf only the pattern has pile and the ground is flat.
 
+### Villages, clans, workshops and designs within it
+
+[Tafazzoli](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/kashan-rugs/kashan-souf/>)
+
 <div dir="rtl">
 
 ## کاشان ابریشمی
@@ -106,6 +110,10 @@ No documented knot count for this group was found.
 
 - **[قم ابریشمی](<qom-silk.md>)**: قم ابریشمی از میانهٔ سدهٔ بیستم به بعد است، ریزتر، امضادار و با ترنج گرد.
 - **[صوف کاشان](<kashan-souf.md>)**: در صوف تنها نقش پرز دارد و زمینه تخت است.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[حاج حسن تفضلی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/kashan-rugs/kashan-souf/>)
 
 
 </div>

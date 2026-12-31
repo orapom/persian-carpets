@@ -57,6 +57,10 @@ Density from trade references (200,000 to 450,000 knots per m²).
 - **[Birjand](<birjand.md>)**: Birjand is coarser and redder
 - **[Bakhtiari](<bakhtiari.md>)**: Bakhtiari tiles are larger, with broader lines and stronger colour
 
+### Villages, clans, workshops and designs within it
+
+[Sadi design](<https://www.ensani.ir/file/download/article/67399faf9dee2-10480-26-3.pdf>), [Kalleh-asbi design](<https://www.ensani.ir/file/download/article/67399faf9dee2-10480-26-3.pdf>), [Kermani design of Mud](<https://www.ensani.ir/file/download/article/67399faf9dee2-10480-26-3.pdf>)
+
 <div dir="rtl">
 
 ## قالی مود
@@ -70,7 +74,7 @@ Density from trade references (200,000 to 450,000 knots per m²).
 - بافندگان: بافندگان خانگی مود و روستاهای سربیشه
 - دوره: از کهن‌ترین جاهای بافت پیرامون بیرجند؛ هنوز بافته می‌شود
 - نقشه: ترنج‌دار، قابی و خشتی، سراسری
-- نقش‌ها: ماهی‌درهم (هراتی)، بید مجنون، گلدانی، بته‌جقه
+- نقش‌ها: ماهی‌درهم (هراتی)، کاشی، بید مجنون، گلدانی، بته‌جقه
 - چه اندازه مطمئنیم: متوسط: اصل مطلب منبع دارد، ولی شاید جزئیات قطعی نباشد
 - بخشی از: [قالی بیرجند](<birjand.md>)
 
@@ -108,6 +112,10 @@ Density from trade references (200,000 to 450,000 knots per m²).
 
 - **[قالی بیرجند](<birjand.md>)**: بیرجند درشت‌بافت‌تر و قرمزتر است
 - **[بختیاری](<bakhtiari.md>)**: خشتی بختیاری خانه‌های درشت‌تر، خط‌های پهن‌تر و رنگ تندتر دارد
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[طرح سعدی](<https://www.ensani.ir/file/download/article/67399faf9dee2-10480-26-3.pdf>)، [طرح کله‌اسبی](<https://www.ensani.ir/file/download/article/67399faf9dee2-10480-26-3.pdf>)، [طرح کرمان مود](<https://www.ensani.ir/file/download/article/67399faf9dee2-10480-26-3.pdf>)
 
 
 </div>

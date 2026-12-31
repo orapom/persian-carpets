@@ -55,6 +55,10 @@ The structure is that of Heriz; it is said to be finer and thinner, but we found
 - **[Heriz](<heriz.md>)**: Same district; later Heriz is busier, thicker and redder
 - **[Bakhshayesh](<bakhshayesh.md>)**: Bakhshayesh is a real place and its drawing is more irregular
 
+### Villages, clans, workshops and designs within it
+
+[Qalandar](<https://rugtherock.com/blogs/magazine/types-of-persian-rugs>)
+
 <div dir="rtl">
 
 ## سراپی
@@ -104,6 +108,10 @@ The structure is that of Heriz; it is said to be finer and thinner, but we found
 
 - **[هریس](<heriz.md>)**: همان ناحیه است؛ هریس تازه‌تر پرکارتر، ضخیم‌تر و قرمزتر است
 - **[بخشایش](<bakhshayesh.md>)**: بخشایش نام جایی واقعی است و نقش آن نامنظم‌تر است
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[قلندر](<https://rugtherock.com/blogs/magazine/types-of-persian-rugs>)
 
 
 </div>

@@ -6,7 +6,7 @@
 
 **Designs made only of straight lines, angles, lozenges, stars and polygons.**
 
-- Also called: Geometric design, Shekasteh, شکسته, خاتم شیرازی, موزاییکی
+- Also called: Geometric design, Shekasteh, شکسته, خاتم شیرازی, موزاییکی, Khatami
 - Kind: Design family
 - Region: Found in many places
 - Weavers: Fars, Hamadan, Heriz, Kurdistan and most villages and tribes
@@ -52,19 +52,23 @@ Coarse knotting suits straight lines.
 
 - **[Ilati (tribal) designs](<ilati.md>)**: Tribal designs are also geometric but free and full of remembered figures.
 
+### Villages, clans, workshops and designs within it
+
+[Lowzi, howzi, shatranji, chalipa](<https://dyadartisans.com/guide>), [Hendesi shakheh-shekasteh](<https://www.carpetmaster.ir/tarheh-farsh/>)
+
 <div dir="rtl">
 
 ## هندسی (شکسته)
 
 **طرح‌هایی که تنها از خط راست، زاویه، لوزی، ستاره و چندضلعی ساخته می‌شوند.**
 
-- نام‌های دیگر: Geometric design، Shekasteh، شکسته، خاتم شیرازی، موزاییکی
+- نام‌های دیگر: Geometric design، Shekasteh، شکسته، خاتم شیرازی، موزاییکی، Khatami
 - نوع: خانوادهٔ طرح
 - ناحیه: در جاهای بسیار
 - بافندگان: فارس، همدان، هریس، کردستان و بیشتر روستاها و ایل‌ها
 - دوره: نقش‌ها بسیار کهن؛ قالی‌های مانده از سدهٔ دوازدهم هجری تا امروز
 - نقشه: واگیره‌ای، چندترنجی، ترنج میله‌ای، ترنج‌دار
-- نقش‌ها: ستاره، لوزی، شش‌ضلعی، هشت‌ضلعی، چلیپا
+- نقش‌ها: ستاره، لوزی، شش‌ضلعی، هشت‌ضلعی، چلیپا، نقش S
 - چه اندازه مطمئنیم: زیاد: منابع خوب با هم می‌خوانند
 
 در زبان قالی دو شیوه هست: گردان و شکسته. شکسته یا هندسی با خط راست، افقی، عمودی و مورب کار می‌کند و با گره‌های درشت هم خواناست، پس بیشتر در روستا و ایل و بی‌نقشهٔ کاغذی بافته می‌شود. شرکت سهامی فرش آن را گروهی جدا می‌شمارد با زیرگروه‌هایی چون کف‌ساده، جوشقان، خاتم شیراز، لچک‌ترنج و قابی؛ ولی این مرز سیال است، زیرا ترکمن، ایلی و بسیاری از واگیره‌ها هم هندسی‌اند. پیش از سدهٔ دهم، بیشتر قالی‌هایی که در نگاره‌ها می‌بینیم چنین بودند. هندسی بودن به معنای سادگی نیست: ستاره‌های هشت‌پر چنان در هم می‌نشینند که جای خالی میانشان خود نقشی دیگر است، و رنگ با جابه‌جایی یک خانه، خط اریب می‌سازد. گاه گلی را چنان ساده کرده‌اند که به هشت‌ضلعی رسیده است. کسانی که هنر نو را دوست دارند در این قالی‌ها خویشاوندی می‌بینند: رنگ و شکل ناب، بی‌داستان.
@@ -100,6 +104,10 @@ Coarse knotting suits straight lines.
 ### با چه اشتباه می‌شود
 
 - **[ایلی و عشایری](<ilati.md>)**: ایلی نیز هندسی است، ولی آزاد و پر از پیکره‌های ذهنی.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[لوزی، حوضی، شطرنجی، چلیپا](<https://dyadartisans.com/guide>)، [هندسی لچک‌ترنج (شاخه‌شکسته)](<https://www.carpetmaster.ir/tarheh-farsh/>)
 
 
 </div>

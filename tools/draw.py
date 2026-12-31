@@ -15,7 +15,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = ROOT / 'carpets.json'
 FULL, SMALL = (3840, 2560), (720, 480)
-WALL = {1: (789, 421), 2: (563, 421), 3: (563, 421), 4: (789, 421)}, 1.5     # the frames of the page's gallery in CSS pixels, and how much finer
+WALL = ((789, 421), (563, 421), (563, 421), (789, 421)), 1.5     # the frames of the page's gallery in CSS pixels, again from the first after the fourth, and how much finer
 WALL_QUALITY, WALL_TARGET = (70, 60, 50, 42), 170_000
 QUALITY, SMALL_QUALITY = (82, 74, 66, 60), 86     # the first that brings a carpet under TARGET bytes, else the last
 TARGET = 2_050_000
@@ -259,7 +259,7 @@ def main():
     known = {c['id']: c for c in data['carpets']}
     want = []
     for id, c in known.items():
-        for v in (x['n'] - 1 for x in c['variants']):         # a design may hold fewer than four; each keeps its number
+        for v in (x['n'] - 1 for x in c['variants']):         # a design holds one variant or many; each keeps its number
             if o.all or id in o.id or f'{id}-{v + 1}' in o.id:
                 want.append((id, v))
     for x in o.id:
@@ -272,8 +272,8 @@ def main():
             jobs.append({'id': id, 'v': v, 'width': size[0], 'height': size[1],
                          **({'units': o.units} if o.units else {}), **({'knot': o.knot} if o.knot else {})})
         if not aside and (o.force or not (ROOT / on_wall(id, v + 1)).exists()):
-            (w, h), d = WALL[0][v + 1], WALL[1]
-            jobs.append({'id': id, 'v': v, 'wall': 1, 'w': w, 'h': h, 'd': d, 'width': round(w * d), 'height': round(h * d)})
+            (w, h), d = WALL[0][v % 4], WALL[1]
+            jobs.append({'id': id, 'v': v, 'wall': 1, 'w': w, 'h': h, 'd': d, 'width': int(w * d + .5), 'height': int(h * d + .5)})         # halves go up, as in the page
     if not jobs:
         print('Nothing is missing.')
     begun, lock = time.time(), threading.Lock()

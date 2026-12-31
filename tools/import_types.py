@@ -5,10 +5,9 @@
     python3 tools/import_types.py ENCYCLOPEDIA_DIR               a folder: every */entries.json (and entries.json) in it
     python3 tools/import_types.py WHERE --dry                    only report, write nothing
     python3 tools/import_types.py WHERE --fix FILE               FILE holds {"rename": {old id: new id}}: old type ids are mended, here and in metadata/links.json
-    python3 tools/import_types.py WHERE --mend FILE              FILE holds {type id: {field: value}}: settled corrections, put in place of what was handed in
     python3 tools/import_types.py WHERE --links FILE             FILE holds {design id: type id}: it is followed where metadata/links.json says something else
 
-What the researchers wrote for themselves stays out: how a look is drawn, their list of photographs, their part of the work,
+What the researchers wrote for themselves stays out: how a look is drawn, their list of photographs, their part of the work, why a part was named,
 and every link that points straight at a picture file. A museum's data address becomes the museum's page. A look keeps its name and the link to the page about that carpet.
 types.json is written anew each time: one entry for every type, sorted by id. Nothing is dropped silently. The report names
   - entries without an id (a file that cannot be read stops the import, and nothing is written), doubles (the fuller one is kept, the other is named),
@@ -26,10 +25,11 @@ TITLE = {'en': 'An open guide to Persian and Afghan carpets', 'fa': 'راهنم�
 NOTE = {'en': 'Researched and written with the help of AI. It may hold mistakes; corrections with a source are very welcome.',
         'fa': 'با کمک هوش مصنوعی پژوهیده و نوشته شده و شاید خطا داشته باشد؛ هر اصلاحی با ذکر منبع بسیار پذیرفته است.'}
 ORDER = ('id fa en aliases kind part_of region place weavers period short about recognise layout motifs borders colours dyes structure sizes similar '
-         'looks sources confidence').split()
+         'parts looks sources confidence').split()
 BOTH = 'weavers short about recognise borders dyes sizes'.split()
 INTERNAL = {'images', 'part'}            # fields that are never taken over; of a look only these are:
 LOOK = ('name', 'example')
+PART = ('name', 'fa', 'source')           # and of a part these
 DEAD = re.compile(r'nikancarpet\.com/.*article/315\b')           # pages that are gone
 
 
@@ -92,6 +92,14 @@ def tidy(types, new, say):
                     say('links', f'{i}: {s["url"]}')
             t['sources'] = [s for s in t['sources'] or [] if not (build.is_picture(s.get('url')) or DEAD.search(s.get('url') or ''))]
             t['sources'] = list({s.get('url') or json.dumps(s): s for s in reversed(t['sources'])}.values())[::-1]      # one page, one line
+        if 'parts' in t:
+            t['parts'] = [{k: x[k] for k in PART if x.get(k)} for x in t['parts'] or []]
+            for x in t['parts']:
+                m = re.match(r'https?://\S+', x.get('source') or '')           # only a page: no remark on where or how it was read
+                if x.pop('source', None) and m and not (build.is_picture(m.group(0)) or build.is_data(m.group(0)) or DEAD.search(m.group(0))):
+                    x['source'] = m.group(0)
+            if not t['parts']:
+                del t['parts']
         if 'similar' in t:
             same = []
             for s in t['similar'] or []:
@@ -145,6 +153,9 @@ def look_over(types, terms, words, say):
         for c in t.get('colours') or []:
             if not re.fullmatch('#[0-9A-Fa-f]{6}', str(c.get('hex'))):
                 say('odd', f'{i}: colour {c.get("hex")!r}')
+        for x in t.get('parts') or []:
+            if not (x.get('name') and x.get('fa')):
+                say('odd', f'{i}: a part wants its name in both languages: {x}')
         for u in [x.get('url') for k in ('sources',) for x in t.get(k) or []] + [(x.get('example') or {}).get('url') for x in t.get('looks') or []]:
             if u and not re.match('https?://', u):
                 say('odd', f'{i}: {u!r} is no web address')
@@ -210,7 +221,6 @@ def main():
     a.add_argument('where', help='entries.json, or a folder with parts')
     a.add_argument('--dry', action='store_true', help='report only')
     a.add_argument('--fix', metavar='FILE', help='settled renames of type ids')
-    a.add_argument('--mend', metavar='FILE', help='settled corrections: {type id: {field: value}}')
     a.add_argument('--links', metavar='FILE', help='design id → type id, the authority over metadata/links.json')
     o = a.parse_args()
     notes = collections.defaultdict(list)
@@ -218,9 +228,6 @@ def main():
     files = parts(o.where)
     new = renames(o.fix)
     types = tidy(dict(sorted(gather(files, say).items())), new, say)
-    for i, x in (json.loads(pathlib.Path(o.mend).read_text(encoding='utf-8')) if o.mend else {}).items():
-        if i in types:
-            types[i].update(x)
     before = {t['id'] for t in build.load('types.json', {'types': []})['types']}
     for i in sorted(before - set(types)):
         say('gone', i)

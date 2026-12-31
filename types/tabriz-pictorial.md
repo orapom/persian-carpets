@@ -52,6 +52,10 @@ The modern Commons example is described as 70 raj on silk.
 - **[Kerman pictorial carpets](<kerman-pictorial.md>)**: Kerman pictorials have asymmetric knots and three wefts
 - **[Tabriz garden and panel carpet](<tabriz-kheshti.md>)**: The kheshti has panels of plants, not scenes with people and buildings
 
+### Villages, clans, workshops and designs within it
+
+[Sardrud](<https://arazfarsh.com/%D8%AA%D8%A7%D8%A8%D9%84%D9%88-%D9%81%D8%B1%D8%B4-%D8%B3%D8%B1%D8%AF%D8%B1%D9%88%D8%AF>), Naqsh-barjasteh of Tabriz, [Mirchooli](<https://www.farmandgallery.com/product/carpets/persian/large-persian/tabriz-signed-mirchooli/>), [Idjadi Four Seasons](<https://www.cpersia.com/mag/fa/%D9%82%D8%A7%D9%84%DB%8C-%D9%87%D8%A7%DB%8C-%D8%AA%D8%B5%D9%88%DB%8C%D8%B1%DB%8C-%D8%AA%D8%A7%D8%B1%DB%8C%D8%AE%DB%8C-%D8%AF%D8%B1-%D9%85%D9%88%D8%B2%D9%87-%D9%81%D8%B1%D8%B4-%D8%A7%DB%8C%D8%B1%D8%A7/>), [Kahnamui of Tabriz](<https://www.cpersia.com/mag/fa/%D9%82%D8%A7%D9%84%DB%8C-%D9%87%D8%A7%DB%8C-%D8%AA%D8%B5%D9%88%DB%8C%D8%B1%DB%8C-%D8%AA%D8%A7%D8%B1%DB%8C%D8%AE%DB%8C-%D8%AF%D8%B1-%D9%85%D9%88%D8%B2%D9%87-%D9%81%D8%B1%D8%B4-%D8%A7%DB%8C%D8%B1%D8%A7/>), [Mir Mosavvar](<https://www.carpet-kashan.ir/%D8%B7%D8%B1%D8%A7%D8%AD%D8%A7%D9%86-%D9%85%D8%B9%D8%A7%D8%B5%D8%B1-%D9%81%D8%B1%D8%B4-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86/>)
+
 <div dir="rtl">
 
 ## چهارفصل و تصویری تبریز
@@ -64,7 +68,7 @@ The modern Commons example is described as 70 raj on silk.
 - بافندگان: طراحان و کارگاه‌های شهری تبریز
 - دوره: از پایان سدهٔ نوزدهم تا امروز
 - نقشه: تصویری، قابی و خشتی
-- نقش‌ها: پیکرهٔ آدمی، گل‌فرنگ، گلدانی، جانوران
+- نقش‌ها: چشم‌انداز، پیکرهٔ آدمی، بنای تاریخی، گل‌فرنگ، گلدانی، جانوران
 - چه اندازه مطمئنیم: متوسط: اصل مطلب منبع دارد، ولی شاید جزئیات قطعی نباشد
 - بخشی از: [تبریز](<tabriz.md>)
 
@@ -100,6 +104,10 @@ The modern Commons example is described as 70 raj on silk.
 
 - **[کرمان تصویری](<kerman-pictorial.md>)**: تصویری کرمان گره نامتقارن و سه پود دارد
 - **[خشتی و باغی تبریز](<tabriz-kheshti.md>)**: خشتی قاب‌های گل و درخت دارد، نه صحنهٔ آدم و بنا
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[سردرود](<https://arazfarsh.com/%D8%AA%D8%A7%D8%A8%D9%84%D9%88-%D9%81%D8%B1%D8%B4-%D8%B3%D8%B1%D8%AF%D8%B1%D9%88%D8%AF>)، برجسته‌باف تبریز، [میرچولی](<https://www.farmandgallery.com/product/carpets/persian/large-persian/tabriz-signed-mirchooli/>)، [کارگاه ایجادی](<https://www.cpersia.com/mag/fa/%D9%82%D8%A7%D9%84%DB%8C-%D9%87%D8%A7%DB%8C-%D8%AA%D8%B5%D9%88%DB%8C%D8%B1%DB%8C-%D8%AA%D8%A7%D8%B1%DB%8C%D8%AE%DB%8C-%D8%AF%D8%B1-%D9%85%D9%88%D8%B2%D9%87-%D9%81%D8%B1%D8%B4-%D8%A7%DB%8C%D8%B1%D8%A7/>)، [کارگاه کهنمویی تبریز](<https://www.cpersia.com/mag/fa/%D9%82%D8%A7%D9%84%DB%8C-%D9%87%D8%A7%DB%8C-%D8%AA%D8%B5%D9%88%DB%8C%D8%B1%DB%8C-%D8%AA%D8%A7%D8%B1%DB%8C%D8%AE%DB%8C-%D8%AF%D8%B1-%D9%85%D9%88%D8%B2%D9%87-%D9%81%D8%B1%D8%B4-%D8%A7%DB%8C%D8%B1%D8%A7/>)، [میر مصور](<https://www.carpet-kashan.ir/%D8%B7%D8%B1%D8%A7%D8%AD%D8%A7%D9%86-%D9%85%D8%B9%D8%A7%D8%B5%D8%B1-%D9%81%D8%B1%D8%B4-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86/>)
 
 
 </div>

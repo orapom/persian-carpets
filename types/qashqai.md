@@ -17,7 +17,7 @@
 - Layout: Medallion, Several medallions, Medallion and corners, All-over, Stripes, Prayer niche, Pictorial, Runner
 - Motifs: qashqai emblem, Boteh, paisley, Herati, mahi, Bird, Animals, Tree, Cypress, Rosette, Star, Checkerboard, Comb
 - How sure we are: high: good sources agree
-- Types within it: [Amaleh](<amaleh.md>), [Darreh-Shuri](<darreh-shuri.md>), [Firuzabad](<firuzabad.md>), [Kashkuli](<kashkuli.md>), [Nazem (Qashqai millefleur)](<nazem.md>), [Qashqai emblem medallion](<qashqai-emblem.md>), [Shekarlu](<shekarlu.md>), [Shesh Boluki](<shesh-boluki.md>)
+- Types within it: [Amaleh](<amaleh.md>), [Darreh-Shuri](<darreh-shuri.md>), [Firuzabad](<firuzabad.md>), [Kashkuli](<kashkuli.md>), [Nazem (Qashqai millefleur)](<nazem.md>), [Qashqai emblem medallion](<qashqai-emblem.md>), [Qashqai horse cover (jol)](<qashqai-jol.md>), [Qashqai mafrash (charkh weave)](<qashqai-mafrash.md>), [Rend (weft-wrapped weave of Fars)](<rend.md>), [Shekarlu](<shekarlu.md>), [Shesh Boluki](<shesh-boluki.md>)
 
 The Qashqai are a Turkic-speaking confederacy of Fars who moved each year between warm winter lands and cool summer lands. The women wove on a ground loom that could be taken apart and carried on the migration. Men sheared the wool and set up the loom; women spun, chose the colours and wove. There was no paper pattern, so no two rugs are the same. The carpet-weaving skills of Fars were placed on UNESCO's list of intangible heritage in 2010. Cyrus Parham, the main Iranian scholar of Fars weaving, divides Qashqai designs into two families: eshkali, angular work from memory whose small details are not mirrored, and montazam, orderly designs touched by town art, which include nazem, stripes, herati, boteh, plant and scattered-flower patterns. A rug furnished the tent, honoured the guest and formed part of a bride's goods; later many went to the Shiraz market, so the trade also called them Shiraz or 'Mecca Shiraz'. People love the glossy wool, the lively madder red and the freedom with which the weaver filled the field: a bird, a goat, a tree or a star wherever there was room. Naming the exact tribe of a rug is difficult, and many specialists are cautious about it.
 
@@ -60,6 +60,10 @@ The density range comes from pieces recorded by the V&A. The knot is mostly asym
 - **[Luri of Fars](<luri-fars.md>)**: Luri rugs are coarser, thicker and less crowded.
 - **[Shiraz](<shiraz.md>)**: Shiraz is a market name and also covers coarser village rugs.
 
+### Villages, clans, workshops and designs within it
+
+[Semirom](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/94>), [Qaracheh (Gharache)](<https://ich.unesco.org/doc/src/07404-EN.pdf>), [Safi-Khani](<https://golchehcarpet.com/با-بهترین-قالیبافان-ایل-قشقایی-آشنا-شو/>), [Rahimlu (Yarahimi)](<https://www.bada.org/object/antique-qashqai-tribal-rug>), [Farsimadan](<https://percarin.com/persian-carpet-styles/traditional/qashqai-rug>), [Qashqai mafrash](<https://goljaam.icsa.ir/article-1-229-fa.html>), [Rahimlu](<https://irancarpet.ir/قالی-قشقایی؛-نگین-دستبافته‌های-فارس/>), [Boteh Qobad-khani](<https://fa.wikipedia.org/wiki/بته_و_فرش>)
+
 <div dir="rtl">
 
 ## قشقایی
@@ -73,9 +77,9 @@ The density range comes from pieces recorded by the V&A. The knot is mostly asym
 - بافندگان: زنان ایل قشقایی؛ شش طایفهٔ بزرگ آن عمله، دره‌شوری، فارسیمدان، کشکولی بزرگ، کشکولی کوچک و شش‌بلوکی است
 - دوره: بیشتر نمونه‌های شناخته‌شده از سدهٔ نوزدهم به بعد است و بافت آن ادامه دارد
 - نقشه: ترنج‌دار، چندترنجی، لچک‌ترنج، سراسری، محرمات، محرابی، تصویری، کناره
-- نقش‌ها: بته‌جقه، ماهی‌درهم (هراتی)، مرغ و پرنده، جانوران، درختی، سرو، گل چندپر، ستاره، شطرنجی، شانه
+- نقش‌ها: نشان قشقایی، بته‌جقه، ماهی‌درهم (هراتی)، مرغ و پرنده، جانوران، درختی، سرو، گل چندپر، ستاره، شطرنجی، شانه
 - چه اندازه مطمئنیم: زیاد: منابع خوب با هم می‌خوانند
-- گونه‌های درون آن: [عمله](<amaleh.md>)، [دره‌شوری](<darreh-shuri.md>)، [فیروزآباد](<firuzabad.md>)، [کشکولی](<kashkuli.md>)، [ناظم](<nazem.md>)، [ترنج قشقایی](<qashqai-emblem.md>)، [شکرلو](<shekarlu.md>)، [شش‌بلوکی](<shesh-boluki.md>)
+- گونه‌های درون آن: [عمله](<amaleh.md>)، [دره‌شوری](<darreh-shuri.md>)، [فیروزآباد](<firuzabad.md>)، [کشکولی](<kashkuli.md>)، [ناظم](<nazem.md>)، [ترنج قشقایی](<qashqai-emblem.md>)، [جل اسب قشقایی](<qashqai-jol.md>)، [مفرش و چرخ‌بافی قشقایی](<qashqai-mafrash.md>)، [رند (سوزنی فارس)](<rend.md>)، [شکرلو](<shekarlu.md>)، [شش‌بلوکی](<shesh-boluki.md>)
 
 قشقایی‌ها ایلی ترک‌زبان در فارس‌اند که سال را میان گرمسیر و سردسیر می‌گذراندند. زنان ایل روی دار زمینی می‌بافتند؛ داری که باز می‌شد و همراه کوچ می‌رفت. مرد پشم را می‌چید و دار را برپا می‌کرد و زن می‌رشت، رنگ برمی‌گزید و می‌بافت. نقشهٔ کاغذی در کار نبود و به همین سبب دو قالی یکسان پیدا نمی‌شود. مهارت سنتی قالی‌بافی فارس در سال ۲۰۱۰ در فهرست میراث ناملموس یونسکو ثبت شد. سیروس پرهام، پژوهشگر قالی فارس، نقش‌های قشقایی را دو دسته می‌داند: «اشکالی» که شکسته و ذهنی است و ریزه‌کاری‌هایش قرینه نیست، و «منتظم» که از هنر شهری اثر گرفته و ناظم، محرمات، ماهی‌درهم، بته‌ای، گیاهی و افشان را در بر می‌گیرد. قالی خانهٔ چادر، زیرانداز مهمان و بخشی از جهیز دختر بود و بعدها به بازار شیراز رسید؛ از همین رو در بازار آن را شیرازی یا «مکه شیراز» هم گفته‌اند. آنچه مردم در آن دوست دارند پشم درخشان، سرخ روناسی زنده و آزادی بافنده در پر کردن زمینه است: پرنده، بز، درخت و ستاره هر جا که جا باشد. نسبت دادن یک قالی به طایفه‌ای معین دشوار است و بسیاری از کارشناسان در این باره احتیاط می‌کنند.
 
@@ -114,6 +118,10 @@ The density range comes from pieces recorded by the V&A. The knot is mostly asym
 - **[خمسه](<khamseh.md>)**: خمسه تیره‌تر است و چلهٔ قهوه‌ای و گره متقارن در آن بیشتر دیده می‌شود.
 - **[لری فارس](<luri-fars.md>)**: قالی لری درشت‌باف‌تر، گوشتی‌تر و کم‌نقش‌تر است.
 - **[شیراز](<shiraz.md>)**: شیراز نام بازار است و قالی روستایی درشت‌تر را هم در بر می‌گیرد.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[سمیرم](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/94>)، [قراچه](<https://ich.unesco.org/doc/src/07404-EN.pdf>)، [صفی‌خانی](<https://golchehcarpet.com/با-بهترین-قالیبافان-ایل-قشقایی-آشنا-شو/>)، [رحیم‌لو (یارحیمی)](<https://www.bada.org/object/antique-qashqai-tribal-rug>)، [فارسیمدان](<https://percarin.com/persian-carpet-styles/traditional/qashqai-rug>)، [مفرش قشقایی](<https://goljaam.icsa.ir/article-1-229-fa.html>)، [رحیم‌لو](<https://irancarpet.ir/قالی-قشقایی؛-نگین-دستبافته‌های-فارس/>)، [بته قبادخانی](<https://fa.wikipedia.org/wiki/بته_و_فرش>)
 
 
 </div>

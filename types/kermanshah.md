@@ -51,6 +51,10 @@ The range is worked out from 20–30 raj. Neighbouring Koliai work is mostly giv
 - **[Koliai](<koliai.md>)**: Most true Kermanshah weaving is Koliai and Sonqor work.
 - **[Kerman](<kerman.md>)**: In the Western trade Kermanshah often means Kerman.
 
+### Villages, clans, workshops and designs within it
+
+[Dargol](<https://www.kojaro.com/shopping/192332-kermanshah-handicrafts-souvenir/>), [Moini](<https://www.kojaro.com/shopping/192332-kermanshah-handicrafts-souvenir/>), [Bazubandi](<https://www.kojaro.com/shopping/192332-kermanshah-handicrafts-souvenir/>), [Kangavar](<https://www.kojaro.com/shopping/192332-kermanshah-handicrafts-souvenir/>), [Sahneh](<https://www.kojaro.com/shopping/192332-kermanshah-handicrafts-souvenir/>)
+
 <div dir="rtl">
 
 ## کرمانشاه
@@ -64,7 +68,7 @@ The range is worked out from 20–30 raj. Neighbouring Koliai work is mostly giv
 - بافندگان: بافندگان روستایی و عشایری استان؛ در شهر، قالی‌های سیدعبداللهی
 - دوره: از قالی کردی منطقه در سده‌ی نوزدهم یاد شده؛ بافت روستایی ادامه دارد
 - نقشه: لچک‌ترنج، واگیره‌ای
-- نقش‌ها: حاشیهٔ سماوری (لاک‌پشتی)، بته‌جقه، نوشته
+- نقش‌ها: بازوبند، حاشیهٔ سماوری (لاک‌پشتی)، بته‌جقه، نوشته
 - چه اندازه مطمئنیم: متوسط: اصل مطلب منبع دارد، ولی شاید جزئیات قطعی نباشد
 
 نام کرمانشاه در فرش گمراه‌کننده است. در بازار آمریکا فرش‌های ظریف کرمان را سال‌ها «کرمانشاه» می‌نامیدند و هنوز هم بسیاری از فرش‌هایی که با این نام می‌آیند کار جنوب شرقی ایران‌اند. فرش راستین این سرزمین چیز دیگری است. بیشتر آن در روستا و میان ایل‌ها بافته می‌شود: پرگوشت، با پرز بلند، گره متقارن و دار ایستاده. مرکز اصلی سنقر است که جداگانه آورده‌ایم؛ کنگاور و دینور هم محل برخورد نقش‌های همدان و کردستان‌اند. نقش‌های محلی نام ده یا چیزهای خانه را دارند: کیونانی، حسین‌آبادی، اکبرآبادی، بازوبندی و سماوری. در شهر نیز تولیدکننده‌ای به نام سیدعبداللهی قالی شهری می‌بافت که از ساروق، کرمان و بیجار الهام می‌گرفت. نویسنده‌ای در مجله‌ی راگ اینسایدر از فرش کهن و کمیاب خود شهر می‌گوید که سفت و پشمی است و به بیجار می‌ماند. نمونه‌ی گالری یوزان، با خط‌نگاره در ترنج، بیشتر به فرش‌های ظریف شهری می‌ماند و جای بافتش را مسلم نمی‌دانیم.
@@ -99,6 +103,10 @@ The range is worked out from 20–30 raj. Neighbouring Koliai work is mostly giv
 
 - **[کلیایی](<koliai.md>)**: بیشتر فرش واقعی کرمانشاه کلیایی و سنقری است.
 - **[کرمان](<kerman.md>)**: «کرمانشاه» در بازار غرب اغلب یعنی کرمان.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[دارگل](<https://www.kojaro.com/shopping/192332-kermanshah-handicrafts-souvenir/>)، [معینی](<https://www.kojaro.com/shopping/192332-kermanshah-handicrafts-souvenir/>)، [بازوبندی](<https://www.kojaro.com/shopping/192332-kermanshah-handicrafts-souvenir/>)، [کنگاور](<https://www.kojaro.com/shopping/192332-kermanshah-handicrafts-souvenir/>)، [صحنه](<https://www.kojaro.com/shopping/192332-kermanshah-handicrafts-souvenir/>)
 
 
 </div>

@@ -6,7 +6,7 @@
 
 **Court flatweaves of silk and metal thread, some bearing the arms of the king of Poland.**
 
-- Also called: Silk kilims of Kashan, Vasa kilims, گلیم ابریشمی کاشان
+- Also called: Silk kilims of Kashan, Vasa kilims, گلیم ابریشمی کاشان, Padishah kilims
 - Kind: Court and classical
 - Region: Historic and court carpets
 - Place: Kashan
@@ -51,20 +51,24 @@ Tapestry weave.
 
 - **[Polonaise carpets](<polonaise.md>)**: Polonaise carpets have silk pile; these have none.
 
+### Villages, clans, workshops and designs within it
+
+[Doistau kilim](<https://www.christies.com.cn/lot/a-safavid-silk-and-metal-thread-kilim-1480032/?intObjectID=1480032&lid=1>), [Figdor kilim](<https://www.christies.com.cn/lot/a-safavid-silk-and-metal-thread-kilim-1480032/?intObjectID=1480032&lid=1>), [Hideyoshi's tabard kilim](<https://www.christies.com.cn/lot/a-safavid-silk-and-metal-thread-kilim-1480032/?intObjectID=1480032&lid=1>), [Yazd silk tapestries](<https://www.christies.com.cn/lot/a-safavid-silk-and-metal-thread-kilim-1480032/?intObjectID=1480032&lid=1>)
+
 <div dir="rtl">
 
 ## گلیم‌های ابریشمی زربفت صفوی
 
 **گلیم‌های درباری از ابریشم و نخ زر و سیم؛ چندتای آن‌ها نشان پادشاه لهستان را بر خود دارد.**
 
-- نام‌های دیگر: Silk kilims of Kashan، Vasa kilims، گلیم ابریشمی کاشان
+- نام‌های دیگر: Silk kilims of Kashan، Vasa kilims، گلیم ابریشمی کاشان، Padishah kilims
 - نوع: درباری و کهن
 - ناحیه: قالی‌های تاریخی و درباری
 - جا: کاشان
 - بافندگان: کارگاه‌های ابریشم‌باف کاشان
 - دوره: پایان سدهٔ دهم و نیمهٔ نخست سدهٔ یازدهم هجری
 - نقشه: لچک‌ترنج، ترنج‌دار
-- نقش‌ها: گل نیم‌رخ (پالمت)، اسلیمی، ابرک
+- نقش‌ها: نشان خانوادگی، گل نیم‌رخ (پالمت)، اسلیمی، ابرک
 - چه اندازه مطمئنیم: کم: منابع اندک‌اند یا با هم نمی‌خوانند
 
 بافندگان کاشان در کنار قالی گره‌دار، گلیم‌هایی از ابریشم و نخ فلزی هم می‌بافتند که پرز ندارد و نقش آن با رنگ به رنگ شدن پود پدید می‌آید. اهمیت آن‌ها برای تاریخ در این است که سندی دارند. زیگیسموند سوم، پادشاه لهستان، در سال ۱۶۰۱ بازرگان ارمنی، سفر مراتوویچ، را به ایران فرستاد و صورت‌حساب سال ۱۶۰۲ از بافت نشان پادشاهی یاد می‌کند. قطعه‌ای با عقاب سفید لهستان و دستهٔ گندم خاندان وازا امروز در کاخ رزیدنتس مونیخ است و گویا با جهیزیهٔ شاهدخت به آنجا رفته. موزهٔ نساجی واشینگتن و موزهٔ متروپولیتن هم گلیم‌هایی از این خانواده دارند. به کمک همین سند است که نسبت کاشان برای کارهای ابریشمی آن روزگار پایهٔ محکم‌تری پیدا کرده است. در فهرست آغازین ما نامی از این گروه نبود و افزوده شد. نقش آن‌ها به قالی‌های پولونز نزدیک است، ولی سطحشان صاف و نازک است و مانند پارچه‌ای گران‌بها می‌درخشد.
@@ -99,12 +103,17 @@ Tapestry weave.
 
 - **[قالی پولونز (لهستانی)](<polonaise.md>)**: پولونز پرز ابریشمی دارد؛ این‌ها بی‌پرزند.
 
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[گلیم دوآستو](<https://www.christies.com.cn/lot/a-safavid-silk-and-metal-thread-kilim-1480032/?intObjectID=1480032&lid=1>)، [گلیم فیگدور](<https://www.christies.com.cn/lot/a-safavid-silk-and-metal-thread-kilim-1480032/?intObjectID=1480032&lid=1>)، [گلیم جامهٔ هیده‌یوشی](<https://www.christies.com.cn/lot/a-safavid-silk-and-metal-thread-kilim-1480032/?intObjectID=1480032&lid=1>)، [گلیم ابریشمی یزد](<https://www.christies.com.cn/lot/a-safavid-silk-and-metal-thread-kilim-1480032/?intObjectID=1480032&lid=1>)
+
 
 </div>
 
 ## Real examples · نمونه‌های واقعی
 
 - Kilim with the Polish eagle · گلیم با عقاب لهستان: [Safavid kilim with Polish Eagle](<https://commons.wikimedia.org/wiki/Category:Safavid_kilim_with_Polish_Eagle_(Residenz_Museum)>), about 1600-1602, Residenz, Munich
+- Silver-grey kilim with four peris in the medallion · گلیم خاکستری نقره‌ای با چهار پری در ترنج: [A Safavid silk and metal thread kilim, Kashan or Yazd](<https://www.christies.com.cn/lot/a-safavid-silk-and-metal-thread-kilim-1480032/?intObjectID=1480032&lid=1>), third quarter of the 16th century, Christie's, lot 189, formerly Rothschild inventory AR2451
 
 ## Sources · منابع
 

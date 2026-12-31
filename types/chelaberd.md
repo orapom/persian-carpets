@@ -6,7 +6,7 @@
 
 **The red Karabagh rug with rayed white and coloured medallions, known in the trade as Eagle Kazak.**
 
-- Also called: Eagle Kazak, Adler Kazak, Sunburst Kazak, Chelebi, Çələbi, Barda, قزاق عقابی, چلبی
+- Also called: Eagle Kazak, Adler Kazak, Sunburst Kazak, Chelebi, Çələbi, Barda, قزاق عقابی, چلبی, Tcherkess
 - Kind: Design family
 - Region: The Caucasus
 - Place: Chelaberd (Jraberd), Karabagh
@@ -60,7 +60,7 @@ Average of 65 knots per square inch according to the Powerhouse Museum
 
 **قالی سرخ قره‌باغ با ترنج‌های پرتودار سفید و رنگین که در بازار «قزاق عقابی» نام گرفته است.**
 
-- نام‌های دیگر: Eagle Kazak، Adler Kazak، Sunburst Kazak، Chelebi، Çələbi، Barda، قزاق عقابی، چلبی
+- نام‌های دیگر: Eagle Kazak، Adler Kazak، Sunburst Kazak، Chelebi، Çələbi، Barda، قزاق عقابی، چلبی، Tcherkess
 - نوع: خانوادهٔ طرح
 - ناحیه: قفقاز
 - جا: چلبرد (جرابرد)، قره‌باغ

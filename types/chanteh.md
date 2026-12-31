@@ -54,6 +54,10 @@ Knot and density are those of a Khamseh piece of the New England Rug Society.
 - **[Khorjin (saddle bag) of Fars](<khorjin-fars.md>)**: A khorjin is a pair and larger.
 - **[Namakdan (salt bag)](<namakdan.md>)**: A salt bag has a narrow neck.
 
+### Villages, clans, workshops and designs within it
+
+[Bashagard chanteh](<https://www.tebyan.net/news/354280/>)
+
 <div dir="rtl">
 
 ## چنته
@@ -67,7 +71,7 @@ Knot and density are those of a Khamseh piece of the New England Rug Society.
 - بافندگان: زنان و دختران قشقایی، خمسه و لر
 - دوره: نمونه‌ها از حدود ۱۸۶۰
 - نقشه: ترنج‌دار، واگیره‌ای، محرمات
-- نقش‌ها: مرغ و پرنده، ستاره، لوزی، بته‌جقه
+- نقش‌ها: مرغ و پرنده، ستاره، پیکان، لوزی، بته‌جقه
 - چه اندازه مطمئنیم: متوسط: اصل مطلب منبع دارد، ولی شاید جزئیات قطعی نباشد
 - بخشی از: [خورجین فارس](<khorjin-fars.md>)
 
@@ -105,6 +109,10 @@ Knot and density are those of a Khamseh piece of the New England Rug Society.
 - **[خورجین فارس](<khorjin-fars.md>)**: خورجین جفت و بزرگ‌تر است.
 - **[نمکدان](<namakdan.md>)**: نمکدان گلوی باریک دارد.
 
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[چنتهٔ بشاگرد](<https://www.tebyan.net/news/354280/>)
+
 
 </div>
 
@@ -113,6 +121,7 @@ Knot and density are those of a Khamseh piece of the New England Rug Society.
 - Four arrows with birds in the corners · چهار پیکان با پرنده در گوشه‌ها: [Khamseh bag face no. 26](<https://ne-rugsociety.org/spbag-exhibit/khamseh-bag-face/>), not stated, New England Rug Society, south Persian bags
 - Diagonal bands with a blue diamond behind · نوارهای مورب با لوزی آبی در پشت: [Vanity bag (chanteh), Qashqa'i](<https://brianmacdonaldantiquerugs.co.uk/1232521/antique-vanitybag-qashqai-tribes-fars-province-southwest-persia/>), c. 1920s, Brian MacDonald Antique Rugs, England, BM2130 (sold)
 - A myriad of eight-pointed stars · انبوه ستارهٔ هشت‌پر: [Chanteh (vanity bag), Qashqa'i](<https://brianmacdonaldantiquerugs.co.uk/stock.asp?c=Antique+TRIBAL+BAGS&t=category>), c. 1860–1870, Brian MacDonald Antique Rugs, England, BM839 (sold)
+- Pouch in shisheh-dermeh with two different faces · چنتهٔ شیشه‌درمه با دو روی ناهمسان: [Qashqai pouch, two faces, fig. 12](<https://goljaam.icsa.ir/mag-articles.php>), 1940s, Sehat and Afsarian, Goljaam 38 (2021), p. 47
 
 ## Sources · منابع
 

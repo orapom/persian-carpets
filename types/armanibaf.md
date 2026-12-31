@@ -54,6 +54,10 @@ Row count 28 to 35; later pictorial pieces up to 42
 - **[Lilihan](<lilihan.md>)**: Lilihan is Armenian work of Kamareh, single-wefted and pinker.
 - **[Boldaji](<boldaji.md>)**: Boldaji lacks Armenian writing and is darker.
 
+### Villages, clans, workshops and designs within it
+
+[Kazaz](<https://paymanonline.ir/>), [Chadegan](<https://ahmadcarpets.com/bakhtyari/>)
+
 <div dir="rtl">
 
 ## ارمنی‌باف فریدن و چهارمحال
@@ -104,6 +108,10 @@ Row count 28 to 35; later pictorial pieces up to 42
 
 - **[لیلیان](<lilihan.md>)**: لیلیهان کار ارمنیان کمره است، تک‌پود و صورتی‌تر.
 - **[بلداجی](<boldaji.md>)**: بلداجی نوشتهٔ ارمنی ندارد و زمینه‌اش تیره‌تر است.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[کزاز](<https://paymanonline.ir/>)، [چادگان](<https://ahmadcarpets.com/bakhtyari/>)
 
 
 </div>

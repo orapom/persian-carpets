@@ -8,7 +8,7 @@
 
 **The heavy, tightly packed carpet of Kurdistan, known as the iron rug.**
 
-- Also called: Bidjar, Bijar Garrus, قالی آهنین, قالی بیجار, Iron rug
+- Also called: Bidjar, Bijar Garrus, قالی آهنین, قالی بیجار, Iron rug, Lule, Sarakhs (old trade)
 - Kind: Town
 - Region: Kurdistan and Kermanshah
 - Place: Bijar and the villages of Garrus, Kurdistan province
@@ -66,7 +66,7 @@ The range comes from four V&A pieces. Some sources speak of three wefts per row 
 
 **قالی سنگین و بسیار فشرده‌ی کردستان که به «قالی آهنین» شناخته می‌شود.**
 
-- نام‌های دیگر: Bidjar، Bijar Garrus، قالی آهنین، قالی بیجار، Iron rug
+- نام‌های دیگر: Bidjar، Bijar Garrus، قالی آهنین، قالی بیجار، Iron rug، Lule, Sarakhs (old trade)
 - نوع: شهر کوچک
 - ناحیه: کردستان و کرمانشاه
 - جا: بیجار و روستاهای گروس، استان کردستان

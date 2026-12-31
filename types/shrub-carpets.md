@@ -114,6 +114,7 @@ Natural dyes, twelve to fifteen colours
 
 - Rows of shrubs and cypress on orange · ردیف بوته و سرو روی نارنجی: [Carpet 3-1887](<https://collections.vam.ac.uk/item/O115747/>), 1600-1700, V&A, London, 3-1887
 - Flower-planted niche on cream · محرابی گل‌کاری‌شده روی کرم: [Carpet 1825-1888](<https://collections.vam.ac.uk/item/O115749/>), 1600-1700, V&A, London, 1825-1888
+- Orange ground with bands of trees, shrubs and cypresses · زمینهٔ نارنجی با ردیف‌های درخت، بوته و سرو: [Carpet fragment with trees and shrubs](<https://collections.vam.ac.uk/item/O115747/carpet/>), 1600–1700, Victoria and Albert Museum, London, 3-1887 (Beattie 1976, no. 14)
 
 ## Sources · منابع
 

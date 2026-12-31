@@ -52,6 +52,10 @@ The Bijar sampler in London has 43 by 30 knots in 10 cm.
 
 - **[Afshan (scattered) design](<afshan.md>)**: In afshan the unit cannot be seen.
 
+### Villages, clans, workshops and designs within it
+
+[Afshar ornak](<https://elmnet.ir/doc/10648387-31551>), [Haft-rang, kahkeshani, shir-o-shekari, shakheh-gavazni](<https://fa.wikipedia.org/wiki/قالی_ایرانی>), [Bandi pichak](<https://www.carpetmaster.ir/tarheh-farsh/>), [Bandi shekasteh](<https://www.carpetmaster.ir/tarheh-farsh/>), [Bandi katibeh-i](<https://www.carpetmaster.ir/tarheh-farsh/>), [Bandi toranjdar](<https://www.carpetmaster.ir/tarheh-farsh/>), [Bandi derakhti](<https://www.carpetmaster.ir/tarheh-farsh/>), [Bandi shir-shekari or bazubandi](<https://www.carpetmaster.ir/tarheh-farsh/>), [Bandi shakheh-gavazni heyvandar](<https://www.carpetmaster.ir/tarheh-farsh/>), [Bandi dasteh-goli](<https://www.carpetmaster.ir/tarheh-farsh/>)
+
 <div dir="rtl">
 
 ## واگیره‌ای (بندی)
@@ -98,6 +102,10 @@ The Bijar sampler in London has 43 by 30 knots in 10 cm.
 ### با چه اشتباه می‌شود
 
 - **[افشان](<afshan.md>)**: در افشان واحد تکرار دیده نمی‌شود.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[ارنک افشار شمال غرب](<https://elmnet.ir/doc/10648387-31551>)، [هفت‌رنگ، کهکشانی، شیر و شکری، شاخه گوزنی](<https://fa.wikipedia.org/wiki/قالی_ایرانی>)، [بندی پیچک](<https://www.carpetmaster.ir/tarheh-farsh/>)، [بندی شکسته](<https://www.carpetmaster.ir/tarheh-farsh/>)، [بندی کتیبه‌ای](<https://www.carpetmaster.ir/tarheh-farsh/>)، [بندی ترنج‌دار](<https://www.carpetmaster.ir/tarheh-farsh/>)، [بندی درختی](<https://www.carpetmaster.ir/tarheh-farsh/>)، [بندی شیرشکری (بازوبندی)](<https://www.carpetmaster.ir/tarheh-farsh/>)، [بندی شاخه‌گوزنی حیوان‌دار](<https://www.carpetmaster.ir/tarheh-farsh/>)، [بندی دسته‌گلی](<https://www.carpetmaster.ir/tarheh-farsh/>)
 
 
 </div>

@@ -53,6 +53,10 @@ Sources disagree on the number of wefts.
 - **[Isfahan](<isfahan.md>)**: Isfahan is far finer, with hair-thin lines.
 - **[Chaleshtor](<chaleshtor.md>)**: Chaleshtor is redder and denser in pattern.
 
+### Villages, clans, workshops and designs within it
+
+[Eshgaftak](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/112>)
+
 <div dir="rtl">
 
 ## شهرکرد
@@ -102,6 +106,10 @@ Sources disagree on the number of wefts.
 
 - **[اصفهان](<isfahan.md>)**: اصفهان بسیار ریزتر است و خط‌های مویی دارد.
 - **[چالشتر](<chaleshtor.md>)**: چالشتر سرخ‌تر و پرنقش‌تر است.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[اشگفتک](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/112>)
 
 
 </div>

@@ -57,6 +57,10 @@ The symmetric knot is stated from Hamadan weaving in general.
 - **[Khamseh](<khamseh.md>)**: The Khamseh of Fars has wool warps and tribal bird designs and comes from the south.
 - **[Zanjan](<zanjan.md>)**: Zanjan is today's name for the district; there is no clear line.
 
+### Villages, clans, workshops and designs within it
+
+[Afshar of Hamadan and Khamseh](<https://rjohnhowe.wordpress.com/2009/09/09/afshar-rugs-and-textiles-part-1/>)
+
 <div dir="rtl">
 
 ## خمسه‌ی همدان
@@ -110,6 +114,10 @@ The symmetric knot is stated from Hamadan weaving in general.
 
 - **[خمسه](<khamseh.md>)**: خمسه‌ی فارس چله‌ی پشمی و نقش عشایری مرغی دارد و جای بافتش جنوب ایران است.
 - **[زنجان](<zanjan.md>)**: زنجان نام امروزی همین ناحیه است و مرز روشنی نیست.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[افشار همدان و خمسه](<https://rjohnhowe.wordpress.com/2009/09/09/afshar-rugs-and-textiles-part-1/>)
 
 
 </div>

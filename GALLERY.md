@@ -1,6 +1,6 @@
 # Gallery · نگارخانه
 
-141 designs, 562 carpets, in the order of the regions. Click a picture for the large one (3840×2560). All of them are new drawings after traditional types, not pictures of real carpets.
+186 designs, 733 carpets, in the order of the regions. Click a picture for the large one (3840×2560). All of them are new drawings after traditional types, not pictures of real carpets.
 
 [All types](types/README.md) · [Glossary](GLOSSARY.md) · [Home](README.md)
 
@@ -48,9 +48,19 @@
 
 **Heris stepped medallion** · ترنج پله‌ای هریس · `heris-star`
 
-| red · سرخ | turquoise · فیروزه‌ای | brown · قهوه‌ای | navy · سرمه‌ای |
+| red · سرخ | turquoise · فیروزه‌ای | brown · قهوه‌ای | navy · سرمه‌ای | black · سیاه<br>Stepped medallion in the manner of Heriz · ترنج پله‌ای هریس |
+|:-:|:-:|:-:|:-:|:-:|
+| <a href="images/heris-star/heris-star-1.webp"><img src="images/small/heris-star-1.webp" width="200" loading="lazy" alt="Heris stepped medallion, red"></a> | <a href="images/heris-star/heris-star-2.webp"><img src="images/small/heris-star-2.webp" width="200" loading="lazy" alt="Heris stepped medallion, turquoise"></a> | <a href="images/heris-star/heris-star-3.webp"><img src="images/small/heris-star-3.webp" width="200" loading="lazy" alt="Heris stepped medallion, brown"></a> | <a href="images/heris-star/heris-star-4.webp"><img src="images/small/heris-star-4.webp" width="200" loading="lazy" alt="Heris stepped medallion, navy"></a> | <a href="images/heris-star/heris-star-5.webp"><img src="images/small/heris-star-5.webp" width="200" loading="lazy" alt="Stepped medallion in the manner of Heriz, black"></a> |
+|  |  |  |  | a real carpet near this one · قالی واقعیِ نزدیک به آن: [Carpet, probably Heriz, 1850-1875](<https://collections.vam.ac.uk/item/O67190/>) |
+
+### [Javan Amirkhiz Tabriz](types/tabriz-javan.md) · جوان امیرخیزی تبریز
+
+**Javan Amirkhiz Tabriz** · جوان امیرخیزی تبریز · `tabriz-javan`
+
+| navy · سرمه‌ای | raspberry · تمشکی | red with blue border · سرخ با حاشیهٔ آبی | rose red · سرخ گلی |
 |:-:|:-:|:-:|:-:|
-| <a href="images/heris-star/heris-star-1.webp"><img src="images/small/heris-star-1.webp" width="200" loading="lazy" alt="Heris stepped medallion, red"></a> | <a href="images/heris-star/heris-star-2.webp"><img src="images/small/heris-star-2.webp" width="200" loading="lazy" alt="Heris stepped medallion, turquoise"></a> | <a href="images/heris-star/heris-star-3.webp"><img src="images/small/heris-star-3.webp" width="200" loading="lazy" alt="Heris stepped medallion, brown"></a> | <a href="images/heris-star/heris-star-4.webp"><img src="images/small/heris-star-4.webp" width="200" loading="lazy" alt="Heris stepped medallion, navy"></a> |
+| <a href="images/tabriz-javan/tabriz-javan-1.webp"><img src="images/small/tabriz-javan-1.webp" width="200" loading="lazy" alt="Javan Amirkhiz Tabriz, navy"></a> | <a href="images/tabriz-javan/tabriz-javan-2.webp"><img src="images/small/tabriz-javan-2.webp" width="200" loading="lazy" alt="Javan Amirkhiz Tabriz, raspberry"></a> | <a href="images/tabriz-javan/tabriz-javan-3.webp"><img src="images/small/tabriz-javan-3.webp" width="200" loading="lazy" alt="Javan Amirkhiz Tabriz, red with blue border"></a> | <a href="images/tabriz-javan/tabriz-javan-4.webp"><img src="images/small/tabriz-javan-4.webp" width="200" loading="lazy" alt="Javan Amirkhiz Tabriz, rose red"></a> |
+| [drawn after · کشیده از روی](<https://www.nomadicrugs.gallery/product-page/ph-38>) | [drawn after · کشیده از روی](<https://www.knightsantiques.co.uk/1023840/vintage-tabriz-carpet-signed-javan-amirkhis-tabriz-excellent-large-size-circa-1930/>) | [drawn after · کشیده از روی](<https://www.farmandgallery.com/product/carpets/persian/large-persian/javan-amirkhiz/>) | [drawn after · کشیده از روی](<https://www.catalinarug.com/product/tabriz-67-x-95/>) |
 
 ### [Karaja](types/karaja.md) · قراجه
 
@@ -178,6 +188,15 @@
 |:-:|:-:|:-:|:-:|
 | <a href="images/garrus-arabesque/garrus-arabesque-1.webp"><img src="images/small/garrus-arabesque-1.webp" width="200" loading="lazy" alt="Garrus arabesque, navy"></a> | <a href="images/garrus-arabesque/garrus-arabesque-2.webp"><img src="images/small/garrus-arabesque-2.webp" width="200" loading="lazy" alt="Garrus arabesque, red"></a> | <a href="images/garrus-arabesque/garrus-arabesque-3.webp"><img src="images/small/garrus-arabesque-3.webp" width="200" loading="lazy" alt="Garrus arabesque, ivory"></a> | <a href="images/garrus-arabesque/garrus-arabesque-4.webp"><img src="images/small/garrus-arabesque-4.webp" width="200" loading="lazy" alt="Garrus arabesque, green"></a> |
 
+### [Herki](types/herki.md) · هرکی
+
+**Herki runner** · کنارهٔ هرکی · `herki`
+
+| red · سرخ | rose lilac · یاسی گلی | many colours · رنگارنگ | ivory · عاجی |
+|:-:|:-:|:-:|:-:|
+| <a href="images/herki/herki-1.webp"><img src="images/small/herki-1.webp" width="200" loading="lazy" alt="Herki runner, red"></a> | <a href="images/herki/herki-2.webp"><img src="images/small/herki-2.webp" width="200" loading="lazy" alt="Herki runner, rose lilac"></a> | <a href="images/herki/herki-3.webp"><img src="images/small/herki-3.webp" width="200" loading="lazy" alt="Herki runner, many colours"></a> | <a href="images/herki/herki-4.webp"><img src="images/small/herki-4.webp" width="200" loading="lazy" alt="Herki runner, ivory"></a> |
+| [drawn after · کشیده از روی](<https://www.nomada.biz/en/producto/vintage-kurdish-herki-rug-from-irak-393x89-cms/>) | [drawn after · کشیده از روی](<https://www.nomada.biz/en/producto/vintage-herki-kurdish-runner-from-iraq-294x81-cms/>) | [drawn after · کشیده از روی](<https://www.tribalcollectionscarpets.com/product-page/herki-kurdish-hall-rug-1>) | [drawn after · کشیده از روی](<https://storiedrugs.com/blogs/news/iraqi-rugs-guide>) |
+
 ### [Jaff](types/jaff.md) · جاف
 
 **Jaff hooked diamonds** · جاف قلاب‌دار · `jaff-hooks`
@@ -185,6 +204,15 @@
 | orange · نارنجی | purple · بنفش | teal · سبزآبی | brown · قهوه‌ای |
 |:-:|:-:|:-:|:-:|
 | <a href="images/jaff-hooks/jaff-hooks-1.webp"><img src="images/small/jaff-hooks-1.webp" width="200" loading="lazy" alt="Jaff hooked diamonds, orange"></a> | <a href="images/jaff-hooks/jaff-hooks-2.webp"><img src="images/small/jaff-hooks-2.webp" width="200" loading="lazy" alt="Jaff hooked diamonds, purple"></a> | <a href="images/jaff-hooks/jaff-hooks-3.webp"><img src="images/small/jaff-hooks-3.webp" width="200" loading="lazy" alt="Jaff hooked diamonds, teal"></a> | <a href="images/jaff-hooks/jaff-hooks-4.webp"><img src="images/small/jaff-hooks-4.webp" width="200" loading="lazy" alt="Jaff hooked diamonds, brown"></a> |
+
+### [Kermanshah felt](types/kermanshah-namad.md) · نمد کرمانشاه
+
+**Kermanshah felt with wild goats** · نمد بز کوهی کرمانشاه · `kermanshah-namad`
+
+| ivory · عاجی | brown · قهوه‌ای | cream and black · کرم و سیاه | ivory and green · عاجی و سبز |
+|:-:|:-:|:-:|:-:|
+| <a href="images/kermanshah-namad/kermanshah-namad-1.webp"><img src="images/small/kermanshah-namad-1.webp" width="200" loading="lazy" alt="Kermanshah felt with wild goats, ivory"></a> | <a href="images/kermanshah-namad/kermanshah-namad-2.webp"><img src="images/small/kermanshah-namad-2.webp" width="200" loading="lazy" alt="Kermanshah felt with wild goats, brown"></a> | <a href="images/kermanshah-namad/kermanshah-namad-3.webp"><img src="images/small/kermanshah-namad-3.webp" width="200" loading="lazy" alt="Kermanshah felt with wild goats, cream and black"></a> | <a href="images/kermanshah-namad/kermanshah-namad-4.webp"><img src="images/small/kermanshah-namad-4.webp" width="200" loading="lazy" alt="Kermanshah felt with wild goats, ivory and green"></a> |
+| [drawn after · کشیده از روی](<https://rugtherock.com/blogs/magazine/namad-persian-felt-rugs>) | [drawn after · کشیده از روی](<https://iranhamsafar.com/culture-and-history/2570/>) | [drawn after · کشیده از روی](<https://rugtherock.com/blogs/magazine/namad-persian-felt-rugs>) | [drawn after · کشیده از روی](<https://rugtherock.com/blogs/magazine/namad-persian-felt-rugs>) |
 
 ### [Koliai](types/koliai.md) · کلیایی
 
@@ -228,6 +256,15 @@
 |:-:|:-:|:-:|:-:|
 | <a href="images/senneh-kilim/senneh-kilim-1.webp"><img src="images/small/senneh-kilim-1.webp" width="200" loading="lazy" alt="Senneh kilim, red"></a> | <a href="images/senneh-kilim/senneh-kilim-2.webp"><img src="images/small/senneh-kilim-2.webp" width="200" loading="lazy" alt="Senneh kilim, saffron"></a> | <a href="images/senneh-kilim/senneh-kilim-3.webp"><img src="images/small/senneh-kilim-3.webp" width="200" loading="lazy" alt="Senneh kilim, blue"></a> | <a href="images/senneh-kilim/senneh-kilim-4.webp"><img src="images/small/senneh-kilim-4.webp" width="200" loading="lazy" alt="Senneh kilim, turquoise"></a> |
 
+### [Van and Hakkari kilim (Hartushi)](types/van-hakkari-kilim.md) · گلیم وان و هکاری (هرتوشی)
+
+**Van and Hakkari kilim** · گلیم وان و هکاری · `van-hakkari-kilim`
+
+| navy and red · سرمه‌ای و سرخ | wine red · شرابی | red and blue · سرخ و آبی | brown · قهوه‌ای |
+|:-:|:-:|:-:|:-:|
+| <a href="images/van-hakkari-kilim/van-hakkari-kilim-1.webp"><img src="images/small/van-hakkari-kilim-1.webp" width="200" loading="lazy" alt="Van and Hakkari kilim, navy and red"></a> | <a href="images/van-hakkari-kilim/van-hakkari-kilim-2.webp"><img src="images/small/van-hakkari-kilim-2.webp" width="200" loading="lazy" alt="Van and Hakkari kilim, wine red"></a> | <a href="images/van-hakkari-kilim/van-hakkari-kilim-3.webp"><img src="images/small/van-hakkari-kilim-3.webp" width="200" loading="lazy" alt="Van and Hakkari kilim, red and blue"></a> | <a href="images/van-hakkari-kilim/van-hakkari-kilim-4.webp"><img src="images/small/van-hakkari-kilim-4.webp" width="200" loading="lazy" alt="Van and Hakkari kilim, brown"></a> |
+| [drawn after · کشیده از روی](<https://kureansiklopedi.com/tr/detay/hakkari-kilimi-ebc04>) | [drawn after · کشیده از روی](<https://rugrabbit.com/node/226044>) | [drawn after · کشیده از روی](<https://kureansiklopedi.com/tr/detay/hakkari-kilimi-ebc04>) | [drawn after · کشیده از روی](<https://kureansiklopedi.com/tr/detay/hakkari-kilimi-ebc04>) |
+
 ## Hamadan and Malayer · همدان و ملایر
 
 ### [Camel-ground Hamadan](types/hamadan-camel.md) · شتری همدان
@@ -264,6 +301,15 @@
 |:-:|:-:|:-:|:-:|
 | <a href="images/jozan/jozan-1.webp"><img src="images/small/jozan-1.webp" width="200" loading="lazy" alt="Jozan blossoms, yellow"></a> | <a href="images/jozan/jozan-2.webp"><img src="images/small/jozan-2.webp" width="200" loading="lazy" alt="Jozan blossoms, red"></a> | <a href="images/jozan/jozan-3.webp"><img src="images/small/jozan-3.webp" width="200" loading="lazy" alt="Jozan blossoms, black"></a> | <a href="images/jozan/jozan-4.webp"><img src="images/small/jozan-4.webp" width="200" loading="lazy" alt="Jozan blossoms, pistachio"></a> |
 | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/jozan-rugs/>) | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/jozan-rugs/>) | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/jozan-rugs/>) | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/jozan-rugs/>) |
+
+### [Kharaqan](types/kharaqan.md) · خرقان
+
+**Kharaqan village rug** · قالیچهٔ خرقان · `kharaqan`
+
+| gold · طلایی | red and dark green · سرخ و سبز تیره | midnight · سرمه‌ای تیره | ivory · عاجی |
+|:-:|:-:|:-:|:-:|
+| <a href="images/kharaqan/kharaqan-1.webp"><img src="images/small/kharaqan-1.webp" width="200" loading="lazy" alt="Kharaqan village rug, gold"></a> | <a href="images/kharaqan/kharaqan-2.webp"><img src="images/small/kharaqan-2.webp" width="200" loading="lazy" alt="Kharaqan village rug, red and dark green"></a> | <a href="images/kharaqan/kharaqan-3.webp"><img src="images/small/kharaqan-3.webp" width="200" loading="lazy" alt="Kharaqan village rug, midnight"></a> | <a href="images/kharaqan/kharaqan-4.webp"><img src="images/small/kharaqan-4.webp" width="200" loading="lazy" alt="Kharaqan village rug, ivory"></a> |
+| [drawn after · کشیده از روی](<https://khazairugcleaning.com/rug-ebooklets/iran/kharaqan-rugs/>) | Varies the type from its documented motifs and follows no single carpet · بر پایهٔ نقش‌های ثبت‌شدهٔ این گونه کشیده شده و از روی قالی معینی نیست | Varies the type from its documented motifs and follows no single carpet · بر پایهٔ نقش‌های ثبت‌شدهٔ این گونه کشیده شده و از روی قالی معینی نیست | Varies the type from its documented motifs and follows no single carpet · بر پایهٔ نقش‌های ثبت‌شدهٔ این گونه کشیده شده و از روی قالی معینی نیست |
 
 ### [Malayer](types/malayer.md) · ملایر
 
@@ -380,6 +426,15 @@
 
 ## Kashan, Qom and Tehran · کاشان، قم و تهران
 
+### [Bags of the Varamin plain](types/varamin-bags.md) · خورجین و کیسه‌های دشت ورامین
+
+**Bags of the Varamin plain** · خورجین دشت ورامین · `varamin-bags`
+
+| many colours · رنگارنگ | navy · سرمه‌ای | pistachio · پسته‌ای | red · سرخ |
+|:-:|:-:|:-:|:-:|
+| <a href="images/varamin-bags/varamin-bags-1.webp"><img src="images/small/varamin-bags-1.webp" width="200" loading="lazy" alt="Bags of the Varamin plain, many colours"></a> | <a href="images/varamin-bags/varamin-bags-2.webp"><img src="images/small/varamin-bags-2.webp" width="200" loading="lazy" alt="Bags of the Varamin plain, navy"></a> | <a href="images/varamin-bags/varamin-bags-3.webp"><img src="images/small/varamin-bags-3.webp" width="200" loading="lazy" alt="Bags of the Varamin plain, pistachio"></a> | <a href="images/varamin-bags/varamin-bags-4.webp"><img src="images/small/varamin-bags-4.webp" width="200" loading="lazy" alt="Bags of the Varamin plain, red"></a> |
+| [drawn after · کشیده از روی](<https://rjohnhowe.wordpress.com/2014/09/26/a-potpourri-of-khorjin-saddlebags-by-bob-emry-part-2/>) | [drawn after · کشیده از روی](<http://www.turkotek.com/mini_salon_00017/ms_17_t5.htm>) | [drawn after · کشیده از روی](<https://www.knightsantiques.co.uk/662410/antique-kurdish-varamin-region-khorjin-saddlebags-great-colour-circa-1900/>) | Varies the type from its documented motifs and follows no single carpet · بر پایهٔ نقش‌های ثبت‌شدهٔ این گونه کشیده شده و از روی قالی معینی نیست |
+
 ### [Compartment Qom (kheshti)](types/qom-khishti.md) · خشتی قم
 
 **Qom khishti** · خشتی قم · `qom-khishti`
@@ -430,9 +485,10 @@
 
 **Old city medallion** · ترنج شهری کهن · `old-city`
 
-| navy · سرمه‌ای | red · سرخ | green · سبز |
-|:-:|:-:|:-:|
-| <a href="images/old-city/old-city-1.webp"><img src="images/small/old-city-1.webp" width="200" loading="lazy" alt="Old city medallion, navy"></a> | <a href="images/old-city/old-city-2.webp"><img src="images/small/old-city-2.webp" width="200" loading="lazy" alt="Old city medallion, red"></a> | <a href="images/old-city/old-city-3.webp"><img src="images/small/old-city-3.webp" width="200" loading="lazy" alt="Old city medallion, green"></a> |
+| navy · سرمه‌ای | red · سرخ | green · سبز | violet · بنفش<br>Kashan medallion with a millefleur field · ترنج‌دار ریزگل کاشان |
+|:-:|:-:|:-:|:-:|
+| <a href="images/old-city/old-city-1.webp"><img src="images/small/old-city-1.webp" width="200" loading="lazy" alt="Old city medallion, navy"></a> | <a href="images/old-city/old-city-2.webp"><img src="images/small/old-city-2.webp" width="200" loading="lazy" alt="Old city medallion, red"></a> | <a href="images/old-city/old-city-3.webp"><img src="images/small/old-city-3.webp" width="200" loading="lazy" alt="Old city medallion, green"></a> | <a href="images/old-city/old-city-4.webp"><img src="images/small/old-city-4.webp" width="200" loading="lazy" alt="Kashan medallion with a millefleur field, violet"></a> |
+|  |  |  | a real carpet near this one · قالی واقعیِ نزدیک به آن: [Kashan, 415 x 316 cm, c. 1940](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/kashan-rugs/more-kashan-rugs/>) |
 
 ### [Mohtasham Kashan](types/kashan-mohtasham.md) · محتشم کاشان
 
@@ -442,6 +498,15 @@
 |:-:|:-:|:-:|:-:|
 | <a href="images/kashan-mohtasham/kashan-mohtasham-1.webp"><img src="images/small/kashan-mohtasham-1.webp" width="200" loading="lazy" alt="Mohtasham Kashan, rose"></a> | <a href="images/kashan-mohtasham/kashan-mohtasham-2.webp"><img src="images/small/kashan-mohtasham-2.webp" width="200" loading="lazy" alt="Mohtasham Kashan, brown"></a> | <a href="images/kashan-mohtasham/kashan-mohtasham-3.webp"><img src="images/small/kashan-mohtasham-3.webp" width="200" loading="lazy" alt="Mohtasham Kashan, purple"></a> | <a href="images/kashan-mohtasham/kashan-mohtasham-4.webp"><img src="images/small/kashan-mohtasham-4.webp" width="200" loading="lazy" alt="Mohtasham Kashan, green"></a> |
 
+### [Qazvin (Etemad company)](types/qazvin.md) · قزوین
+
+**Qazvin, the Etemad manner** · قزوین به شیوهٔ اعتماد · `qazvin`
+
+| ivory and red · عاجی و سرخ | many colours · رنگارنگ | red and dark green · سرخ و سبز تیره | cream and pink · کرم و صورتی |
+|:-:|:-:|:-:|:-:|
+| <a href="images/qazvin/qazvin-1.webp"><img src="images/small/qazvin-1.webp" width="200" loading="lazy" alt="Qazvin, the Etemad manner, ivory and red"></a> | <a href="images/qazvin/qazvin-2.webp"><img src="images/small/qazvin-2.webp" width="200" loading="lazy" alt="Qazvin, the Etemad manner, many colours"></a> | <a href="images/qazvin/qazvin-3.webp"><img src="images/small/qazvin-3.webp" width="200" loading="lazy" alt="Qazvin, the Etemad manner, red and dark green"></a> | <a href="images/qazvin/qazvin-4.webp"><img src="images/small/qazvin-4.webp" width="200" loading="lazy" alt="Qazvin, the Etemad manner, cream and pink"></a> |
+| [drawn after · کشیده از روی](<https://fa.wikipedia.org/wiki/%D9%82%D8%A7%D9%84%DB%8C_%D9%82%D8%B2%D9%88%DB%8C%D9%86>) | [drawn after · کشیده از روی](<https://socialhistory.ihcs.ac.ir/article_8919_9fd7c9fc436c0b439e0b56159eafacc8.pdf>) | [drawn after · کشیده از روی](<https://losangeleshomeofrugs.com/9-2-x-4-9-kazvin-authentic-persian-hand-knotted-area-rug-110235/>) | [drawn after · کشیده از روی](<https://thepersianknot.com/qazvin-1278/>) |
+
 ### [Qom](types/qom.md) · قم
 
 **Qom trees** · درختی قم · `qom-derakhti`
@@ -449,6 +514,24 @@
 | pistachio · پسته‌ای | turquoise · فیروزه‌ای | purple · بنفش | gold · طلایی |
 |:-:|:-:|:-:|:-:|
 | <a href="images/qom-derakhti/qom-derakhti-1.webp"><img src="images/small/qom-derakhti-1.webp" width="200" loading="lazy" alt="Qom trees, pistachio"></a> | <a href="images/qom-derakhti/qom-derakhti-2.webp"><img src="images/small/qom-derakhti-2.webp" width="200" loading="lazy" alt="Qom trees, turquoise"></a> | <a href="images/qom-derakhti/qom-derakhti-3.webp"><img src="images/small/qom-derakhti-3.webp" width="200" loading="lazy" alt="Qom trees, purple"></a> | <a href="images/qom-derakhti/qom-derakhti-4.webp"><img src="images/small/qom-derakhti-4.webp" width="200" loading="lazy" alt="Qom trees, gold"></a> |
+
+### [Rassam Arabzadeh](types/arabzadeh.md) · رسام عرب‌زاده
+
+**Pictures in the manner of Arabzadeh** · تابلوفرش به شیوهٔ رسام عرب‌زاده · `arabzadeh`
+
+| gold · طلایی | turquoise · فیروزه‌ای | blue and ivory · آبی و عاجی | brown · قهوه‌ای |
+|:-:|:-:|:-:|:-:|
+| <a href="images/arabzadeh/arabzadeh-1.webp"><img src="images/small/arabzadeh-1.webp" width="200" loading="lazy" alt="Pictures in the manner of Arabzadeh, gold"></a> | <a href="images/arabzadeh/arabzadeh-2.webp"><img src="images/small/arabzadeh-2.webp" width="200" loading="lazy" alt="Pictures in the manner of Arabzadeh, turquoise"></a> | <a href="images/arabzadeh/arabzadeh-3.webp"><img src="images/small/arabzadeh-3.webp" width="200" loading="lazy" alt="Pictures in the manner of Arabzadeh, blue and ivory"></a> | <a href="images/arabzadeh/arabzadeh-4.webp"><img src="images/small/arabzadeh-4.webp" width="200" loading="lazy" alt="Pictures in the manner of Arabzadeh, brown"></a> |
+| [drawn after · کشیده از روی](<http://www.caroun.com/Museums/IranMuseum/TehranMuseum/RassamCarpetMuseum.htm>) | [drawn after · کشیده از روی](<https://rasammuseum.com/collection/catalog/>) | [drawn after · کشیده از روی](<https://rasammuseum.com/collection/catalog/>) | [drawn after · کشیده از روی](<https://rasammuseum.com/collection/catalog/>) |
+
+### [Sangsar (undyed khodrang carpet)](types/sangsar.md) · سنگسر (قالی خودرنگ)
+
+**Sangsar niches** · محرابی سنگسر · `sangsar`
+
+| red · سرخ | navy · سرمه‌ای | beige · بژ | brown and camel · قهوه‌ای و شتری |
+|:-:|:-:|:-:|:-:|
+| <a href="images/sangsar/sangsar-1.webp"><img src="images/small/sangsar-1.webp" width="200" loading="lazy" alt="Sangsar niches, red"></a> | <a href="images/sangsar/sangsar-2.webp"><img src="images/small/sangsar-2.webp" width="200" loading="lazy" alt="Sangsar niches, navy"></a> | <a href="images/sangsar/sangsar-3.webp"><img src="images/small/sangsar-3.webp" width="200" loading="lazy" alt="Sangsar niches, beige"></a> | <a href="images/sangsar/sangsar-4.webp"><img src="images/small/sangsar-4.webp" width="200" loading="lazy" alt="Sangsar niches, brown and camel"></a> |
+| [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-793-fa.pdf>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-793-fa.pdf>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-793-fa.pdf>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-793-fa.pdf>) |
 
 ### [Silk Kashan](types/kashan-silk.md) · کاشان ابریشمی
 
@@ -482,6 +565,15 @@
 |:-:|:-:|:-:|:-:|
 | <a href="images/kashan-souf/kashan-souf-1.webp"><img src="images/small/kashan-souf-1.webp" width="200" loading="lazy" alt="Kashan souf silk, gold"></a> | <a href="images/kashan-souf/kashan-souf-2.webp"><img src="images/small/kashan-souf-2.webp" width="200" loading="lazy" alt="Kashan souf silk, rose"></a> | <a href="images/kashan-souf/kashan-souf-3.webp"><img src="images/small/kashan-souf-3.webp" width="200" loading="lazy" alt="Kashan souf silk, blue"></a> | <a href="images/kashan-souf/kashan-souf-4.webp"><img src="images/small/kashan-souf-4.webp" width="200" loading="lazy" alt="Kashan souf silk, grey beige"></a> |
 | Varies the type from its documented motifs and follows no single carpet · بر پایهٔ نقش‌های ثبت‌شدهٔ این گونه کشیده شده و از روی قالی معینی نیست | Varies the type from its documented motifs and follows no single carpet · بر پایهٔ نقش‌های ثبت‌شدهٔ این گونه کشیده شده و از روی قالی معینی نیست | Varies the type from its documented motifs and follows no single carpet · بر پایهٔ نقش‌های ثبت‌شدهٔ این گونه کشیده شده و از روی قالی معینی نیست | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/kashan-rugs/kashan-souf/>) |
+
+### [Taleqan](types/taleqan.md) · طالقان
+
+**Taleqan mountain rug** · قالی کوهستانی طالقان · `taleqan`
+
+| copper · مسی | navy · سرمه‌ای | purple · بنفش | black and brown · سیاه و قهوه‌ای |
+|:-:|:-:|:-:|:-:|
+| <a href="images/taleqan/taleqan-1.webp"><img src="images/small/taleqan-1.webp" width="200" loading="lazy" alt="Taleqan mountain rug, copper"></a> | <a href="images/taleqan/taleqan-2.webp"><img src="images/small/taleqan-2.webp" width="200" loading="lazy" alt="Taleqan mountain rug, navy"></a> | <a href="images/taleqan/taleqan-3.webp"><img src="images/small/taleqan-3.webp" width="200" loading="lazy" alt="Taleqan mountain rug, purple"></a> | <a href="images/taleqan/taleqan-4.webp"><img src="images/small/taleqan-4.webp" width="200" loading="lazy" alt="Taleqan mountain rug, black and brown"></a> |
+| [drawn after · کشیده از روی](<https://dyadartisans.com/rugs/antique-persian-rugs/antique-taleghan-double-tree-of-life-carpet-c-1910>) | [drawn after · کشیده از روی](<https://ensani.ir/fa/article/download/331119>) | [drawn after · کشیده از روی](<https://turkestan.es/en/blog/virtual-visit-nomadic-looms-collection/>) | [drawn after · کشیده از روی](<https://ensani.ir/fa/article/download/331119>) |
 
 ### [Tehran](types/tehran.md) · تهران
 
@@ -543,6 +635,15 @@
 
 ## Chaharmahal and Bakhtiari · چهارمحال و بختیاری
 
+### [Baba Heydar](types/baba-heydar.md) · باباحیدر
+
+**Baba Heydar pools** · حوض‌های باباحیدر · `baba-heydar`
+
+| navy · سرمه‌ای | red and navy · سرخ و سرمه‌ای | navy and red · سرمه‌ای و سرخ | blue · آبی |
+|:-:|:-:|:-:|:-:|
+| <a href="images/baba-heydar/baba-heydar-1.webp"><img src="images/small/baba-heydar-1.webp" width="200" loading="lazy" alt="Baba Heydar pools, navy"></a> | <a href="images/baba-heydar/baba-heydar-2.webp"><img src="images/small/baba-heydar-2.webp" width="200" loading="lazy" alt="Baba Heydar pools, red and navy"></a> | <a href="images/baba-heydar/baba-heydar-3.webp"><img src="images/small/baba-heydar-3.webp" width="200" loading="lazy" alt="Baba Heydar pools, navy and red"></a> | <a href="images/baba-heydar/baba-heydar-4.webp"><img src="images/small/baba-heydar-4.webp" width="200" loading="lazy" alt="Baba Heydar pools, blue"></a> |
+| [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-935-fa.pdf>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-935-fa.pdf>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-935-fa.html>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-935-fa.pdf>) |
+
 ### [Bakhtiari](types/bakhtiari.md) · بختیاری
 
 **Bakhtiari khesht** · خشتی بختیاری · `bakhtiari-khesht`
@@ -550,6 +651,15 @@
 | red · سرخ | blue · آبی | green · سبز | gold · طلایی |
 |:-:|:-:|:-:|:-:|
 | <a href="images/bakhtiari-khesht/bakhtiari-khesht-1.webp"><img src="images/small/bakhtiari-khesht-1.webp" width="200" loading="lazy" alt="Bakhtiari khesht, red"></a> | <a href="images/bakhtiari-khesht/bakhtiari-khesht-2.webp"><img src="images/small/bakhtiari-khesht-2.webp" width="200" loading="lazy" alt="Bakhtiari khesht, blue"></a> | <a href="images/bakhtiari-khesht/bakhtiari-khesht-3.webp"><img src="images/small/bakhtiari-khesht-3.webp" width="200" loading="lazy" alt="Bakhtiari khesht, green"></a> | <a href="images/bakhtiari-khesht/bakhtiari-khesht-4.webp"><img src="images/small/bakhtiari-khesht-4.webp" width="200" loading="lazy" alt="Bakhtiari khesht, gold"></a> |
+
+### [Bakhtiari and Lori bags](types/bakhtiari-bags.md) · خورجین و کیسه‌های بختیاری و لری
+
+**Bakhtiari and Lori bags** · خورجین بختیاری و لری · `bakhtiari-bags`
+
+| ivory · عاجی | white and brown · سفید و قهوه‌ای | blue · آبی | red and brown · سرخ و قهوه‌ای |
+|:-:|:-:|:-:|:-:|
+| <a href="images/bakhtiari-bags/bakhtiari-bags-1.webp"><img src="images/small/bakhtiari-bags-1.webp" width="200" loading="lazy" alt="Bakhtiari and Lori bags, ivory"></a> | <a href="images/bakhtiari-bags/bakhtiari-bags-2.webp"><img src="images/small/bakhtiari-bags-2.webp" width="200" loading="lazy" alt="Bakhtiari and Lori bags, white and brown"></a> | <a href="images/bakhtiari-bags/bakhtiari-bags-3.webp"><img src="images/small/bakhtiari-bags-3.webp" width="200" loading="lazy" alt="Bakhtiari and Lori bags, blue"></a> | <a href="images/bakhtiari-bags/bakhtiari-bags-4.webp"><img src="images/small/bakhtiari-bags-4.webp" width="200" loading="lazy" alt="Bakhtiari and Lori bags, red and brown"></a> |
+| [drawn after · کشیده از روی](<http://www.turkotek.com/mini_salon_00017/ms_17_t5.htm>) | [drawn after · کشیده از روی](<https://www.metmuseum.org/art/collection/search/681582>) | [drawn after · کشیده از روی](<https://ne-rugsociety.org/spbag-exhibit/luri-bakhtiyari-bag-face-28/>) | [drawn after · کشیده از روی](<https://rjohnhowe.wordpress.com/2014/09/26/a-potpourri-of-khorjin-saddlebags-by-bob-emry-part-2/>) |
 
 ### [Bibibaff](types/bibibaff.md) · بی‌بی‌باف
 
@@ -570,9 +680,10 @@
 
 **Bakhtiari garden panels** · باغچه‌های خشتی بختیاری · `khesti-garden`
 
-| red · سرخ | navy · سرمه‌ای | green · سبز | brown · قهوه‌ای |
-|:-:|:-:|:-:|:-:|
-| <a href="images/khesti-garden/khesti-garden-1.webp"><img src="images/small/khesti-garden-1.webp" width="200" loading="lazy" alt="Bakhtiari garden panels, red"></a> | <a href="images/khesti-garden/khesti-garden-2.webp"><img src="images/small/khesti-garden-2.webp" width="200" loading="lazy" alt="Bakhtiari garden panels, navy"></a> | <a href="images/khesti-garden/khesti-garden-3.webp"><img src="images/small/khesti-garden-3.webp" width="200" loading="lazy" alt="Bakhtiari garden panels, green"></a> | <a href="images/khesti-garden/khesti-garden-4.webp"><img src="images/small/khesti-garden-4.webp" width="200" loading="lazy" alt="Bakhtiari garden panels, brown"></a> |
+| red · سرخ | navy · سرمه‌ای | green · سبز | brown · قهوه‌ای | crimson · لاکی<br>Lozenge garden panels, Bakhtiari · خشتی لوزی (قابی) بختیاری |
+|:-:|:-:|:-:|:-:|:-:|
+| <a href="images/khesti-garden/khesti-garden-1.webp"><img src="images/small/khesti-garden-1.webp" width="200" loading="lazy" alt="Bakhtiari garden panels, red"></a> | <a href="images/khesti-garden/khesti-garden-2.webp"><img src="images/small/khesti-garden-2.webp" width="200" loading="lazy" alt="Bakhtiari garden panels, navy"></a> | <a href="images/khesti-garden/khesti-garden-3.webp"><img src="images/small/khesti-garden-3.webp" width="200" loading="lazy" alt="Bakhtiari garden panels, green"></a> | <a href="images/khesti-garden/khesti-garden-4.webp"><img src="images/small/khesti-garden-4.webp" width="200" loading="lazy" alt="Bakhtiari garden panels, brown"></a> | <a href="images/khesti-garden/khesti-garden-5.webp"><img src="images/small/khesti-garden-5.webp" width="200" loading="lazy" alt="Lozenge garden panels, Bakhtiari, crimson"></a> |
+|  |  |  |  | a real carpet near this one · قالی واقعیِ نزدیک به آن: [Antique Bakhtiari carpet with interlocking lozenges, first quarter of the 20th century, 307 x 204 cm](<https://www.christopherleggeorientalcarpets.com/products/view/antique-persian-bakhtiari-carpet/>), [Carpet, compartmental garden design, Bakhtiari, 1850-1900 (square panels)](<https://collections.vam.ac.uk/item/O147462/carpet-unknown/>) |
 
 ### [Sarv-o-kaj (cypress and pine lattice)](types/sarv-o-kaj.md) · سرو و کاج
 
@@ -591,6 +702,42 @@
 | ivory · عاجی | navy · سرمه‌ای | green · سبز | copper · مسی |
 |:-:|:-:|:-:|:-:|
 | <a href="images/afshar-roses/afshar-roses-1.webp"><img src="images/small/afshar-roses-1.webp" width="200" loading="lazy" alt="Afshar roses, ivory"></a> | <a href="images/afshar-roses/afshar-roses-2.webp"><img src="images/small/afshar-roses-2.webp" width="200" loading="lazy" alt="Afshar roses, navy"></a> | <a href="images/afshar-roses/afshar-roses-3.webp"><img src="images/small/afshar-roses-3.webp" width="200" loading="lazy" alt="Afshar roses, green"></a> | <a href="images/afshar-roses/afshar-roses-4.webp"><img src="images/small/afshar-roses-4.webp" width="200" loading="lazy" alt="Afshar roses, copper"></a> |
+
+### [Afshar bags](types/afshar-bags.md) · خورجین، چنته و نمکدان افشار
+
+**Afshar bags** · خورجین و چنتهٔ افشار · `afshar-bags`
+
+| red and green · سرخ و سبز | navy · سرمه‌ای | dark blue and red · سرمه‌ای و سرخ | blue · آبی |
+|:-:|:-:|:-:|:-:|
+| <a href="images/afshar-bags/afshar-bags-1.webp"><img src="images/small/afshar-bags-1.webp" width="200" loading="lazy" alt="Afshar bags, red and green"></a> | <a href="images/afshar-bags/afshar-bags-2.webp"><img src="images/small/afshar-bags-2.webp" width="200" loading="lazy" alt="Afshar bags, navy"></a> | <a href="images/afshar-bags/afshar-bags-3.webp"><img src="images/small/afshar-bags-3.webp" width="200" loading="lazy" alt="Afshar bags, dark blue and red"></a> | <a href="images/afshar-bags/afshar-bags-4.webp"><img src="images/small/afshar-bags-4.webp" width="200" loading="lazy" alt="Afshar bags, blue"></a> |
+| [drawn after · کشیده از روی](<https://ne-rugsociety.org/spbag-exhibit/afshar-bag-face-plate-6/>) | [drawn after · کشیده از روی](<https://ne-rugsociety.org/spbag-exhibit/afshar-bag-2/>) | [drawn after · کشیده از روی](<https://www.christopherleggeorientalcarpets.com/products/view/late-19th-century-afshar-khorjin/>) | [drawn after · کشیده از روی](<https://ne-rugsociety.org/spbag-exhibit/afshar-bag-face-25/>) |
+
+### [Arjmand Kermani](types/kerman-arjmand.md) · ارجمند کرمانی
+
+**Kerman, the Arjmand manner** · کرمان به شیوهٔ ارجمند · `kerman-arjmand`
+
+| rose · گلی | copper · مسی | navy · سرمه‌ای | wine red · شرابی |
+|:-:|:-:|:-:|:-:|
+| <a href="images/kerman-arjmand/kerman-arjmand-1.webp"><img src="images/small/kerman-arjmand-1.webp" width="200" loading="lazy" alt="Kerman, the Arjmand manner, rose"></a> | <a href="images/kerman-arjmand/kerman-arjmand-2.webp"><img src="images/small/kerman-arjmand-2.webp" width="200" loading="lazy" alt="Kerman, the Arjmand manner, copper"></a> | <a href="images/kerman-arjmand/kerman-arjmand-3.webp"><img src="images/small/kerman-arjmand-3.webp" width="200" loading="lazy" alt="Kerman, the Arjmand manner, navy"></a> | <a href="images/kerman-arjmand/kerman-arjmand-4.webp"><img src="images/small/kerman-arjmand-4.webp" width="200" loading="lazy" alt="Kerman, the Arjmand manner, wine red"></a> |
+| [drawn after · کشیده از روی](<https://commons.wikimedia.org/wiki/File:A_Kirman_pictorial_rug,_signed_Muhammad_ibn_Ja'far,_south_east_Persia,_circa_1900.jpg>) | [drawn after · کشیده از روی](<https://hsi.kashanu.ac.ir/article_113790_5b826e3d30aa3dedd6adaedc848e3249.pdf>) | [drawn after · کشیده از روی](<https://hsi.kashanu.ac.ir/article_113790_5b826e3d30aa3dedd6adaedc848e3249.pdf>) | [drawn after · کشیده از روی](<https://hsi.kashanu.ac.ir/article_113790_5b826e3d30aa3dedd6adaedc848e3249.pdf>) |
+
+### [Chehel-mashuleh kilim (Baft)](types/chehel-mashuleh.md) · گلیم چهل‌ماشوله
+
+**Chehel-mashuleh kilim** · گلیم چهل‌ماشوله · `chehel-mashuleh`
+
+| red and navy · سرخ و سرمه‌ای | ivory and red · عاجی و سرخ | scarlet · سرخ آتشین | dark purple · بنفش تیره |
+|:-:|:-:|:-:|:-:|
+| <a href="images/chehel-mashuleh/chehel-mashuleh-1.webp"><img src="images/small/chehel-mashuleh-1.webp" width="200" loading="lazy" alt="Chehel-mashuleh kilim, red and navy"></a> | <a href="images/chehel-mashuleh/chehel-mashuleh-2.webp"><img src="images/small/chehel-mashuleh-2.webp" width="200" loading="lazy" alt="Chehel-mashuleh kilim, ivory and red"></a> | <a href="images/chehel-mashuleh/chehel-mashuleh-3.webp"><img src="images/small/chehel-mashuleh-3.webp" width="200" loading="lazy" alt="Chehel-mashuleh kilim, scarlet"></a> | <a href="images/chehel-mashuleh/chehel-mashuleh-4.webp"><img src="images/small/chehel-mashuleh-4.webp" width="200" loading="lazy" alt="Chehel-mashuleh kilim, dark purple"></a> |
+| [drawn after · کشیده از روی](<https://jfava.ut.ac.ir/article_93896_b9680590ac9e34668f03800a499e9538.pdf>) | [drawn after · کشیده از روی](<https://jfava.ut.ac.ir/article_93896_b9680590ac9e34668f03800a499e9538.pdf>) | [drawn after · کشیده از روی](<https://jfava.ut.ac.ir/article_93896_b9680590ac9e34668f03800a499e9538.pdf>) | [drawn after · کشیده از روی](<https://jfava.ut.ac.ir/article_93896_b9680590ac9e34668f03800a499e9538.pdf>) |
+
+### [Ehrami of Yazd and Khuzestan](types/ehrami.md) · احرامی
+
+**Ehrami cloth** · احرامی · `ehrami`
+
+| ivory · عاجی | purple · بنفش | blue · آبی | black and white · سیاه و سفید |
+|:-:|:-:|:-:|:-:|
+| <a href="images/ehrami/ehrami-1.webp"><img src="images/small/ehrami-1.webp" width="200" loading="lazy" alt="Ehrami cloth, ivory"></a> | <a href="images/ehrami/ehrami-2.webp"><img src="images/small/ehrami-2.webp" width="200" loading="lazy" alt="Ehrami cloth, purple"></a> | <a href="images/ehrami/ehrami-3.webp"><img src="images/small/ehrami-3.webp" width="200" loading="lazy" alt="Ehrami cloth, blue"></a> | <a href="images/ehrami/ehrami-4.webp"><img src="images/small/ehrami-4.webp" width="200" loading="lazy" alt="Ehrami cloth, black and white"></a> |
+| [drawn after · کشیده از روی](<https://delgarm.com/احرامی-بافی.a255423>) | [drawn after · کشیده از روی](<https://www.visitiran.ir/fa/handicraft/احرامی-بافی-خوزستان>) | [drawn after · کشیده از روی](<https://kevare.ir/ehrami-bafi-yazd/>) | [drawn after · کشیده از روی](<https://delgarm.com/احرامی-بافی.a255423>) |
 
 ### [Kerman](types/kerman.md) · کرمان
 
@@ -614,6 +761,15 @@
 |:-:|:-:|:-:|:-:|
 | <a href="images/kerman-lavar/kerman-lavar-1.webp"><img src="images/small/kerman-lavar-1.webp" width="200" loading="lazy" alt="Kerman Lavar, ivory"></a> | <a href="images/kerman-lavar/kerman-lavar-2.webp"><img src="images/small/kerman-lavar-2.webp" width="200" loading="lazy" alt="Kerman Lavar, blue"></a> | <a href="images/kerman-lavar/kerman-lavar-3.webp"><img src="images/small/kerman-lavar-3.webp" width="200" loading="lazy" alt="Kerman Lavar, pistachio"></a> | <a href="images/kerman-lavar/kerman-lavar-4.webp"><img src="images/small/kerman-lavar-4.webp" width="200" loading="lazy" alt="Kerman Lavar, purple"></a> |
 
+### [Raviz](types/raviz.md) · راویز
+
+**Raviz cypress rug** · قالیچهٔ سروی راویز · `raviz`
+
+| ivory · عاجی | ivory and green · عاجی و سبز | ivory with navy border · عاجی با حاشیهٔ سرمه‌ای | ivory and red · عاجی و سرخ |
+|:-:|:-:|:-:|:-:|
+| <a href="images/raviz/raviz-1.webp"><img src="images/small/raviz-1.webp" width="200" loading="lazy" alt="Raviz cypress rug, ivory"></a> | <a href="images/raviz/raviz-2.webp"><img src="images/small/raviz-2.webp" width="200" loading="lazy" alt="Raviz cypress rug, ivory and green"></a> | <a href="images/raviz/raviz-3.webp"><img src="images/small/raviz-3.webp" width="200" loading="lazy" alt="Raviz cypress rug, ivory with navy border"></a> | <a href="images/raviz/raviz-4.webp"><img src="images/small/raviz-4.webp" width="200" loading="lazy" alt="Raviz cypress rug, ivory and red"></a> |
+| [drawn after · کشیده از روی](<https://rugtherock.com/blogs/magazine/raviz-cypress-forest-rugs>) | [drawn after · کشیده از روی](<https://rugtherock.com/blogs/magazine/raviz-cypress-forest-rugs>) | [drawn after · کشیده از روی](<https://rugtherock.com/blogs/magazine/raviz-cypress-forest-rugs>) | [drawn after · کشیده از روی](<https://rugtherock.com/blogs/magazine/raviz-cypress-forest-rugs>) |
+
 ### [Sanguszko carpets](types/sanguszko.md) · قالی‌های سانگوشکو
 
 **Safavid cartouches and stars** · قاب و ستارهٔ صفوی · `safavid-sanguszko`
@@ -630,6 +786,13 @@
 |:-:|:-:|:-:|:-:|
 | <a href="images/sickle-leaf/sickle-leaf-1.webp"><img src="images/small/sickle-leaf-1.webp" width="200" loading="lazy" alt="Kerman sickle leaves, red"></a> | <a href="images/sickle-leaf/sickle-leaf-2.webp"><img src="images/small/sickle-leaf-2.webp" width="200" loading="lazy" alt="Kerman sickle leaves, dark blue"></a> | <a href="images/sickle-leaf/sickle-leaf-3.webp"><img src="images/small/sickle-leaf-3.webp" width="200" loading="lazy" alt="Kerman sickle leaves, blue"></a> | <a href="images/sickle-leaf/sickle-leaf-4.webp"><img src="images/small/sickle-leaf-4.webp" width="200" loading="lazy" alt="Kerman sickle leaves, turquoise"></a> |
 | [drawn after · کشیده از روی](<https://www.azerbaijanrugs.com/safavid/the_clark_safavid_sickle_leaf_carpet_corcoran.htm>) | [drawn after · کشیده از روی](<https://collections.vam.ac.uk/item/O115755/>) | [drawn after · کشیده از روی](<https://www.azerbaijanrugs.com/safavid/the_clark_safavid_sickle_leaf_carpet_corcoran.htm>) | Varies the type from its documented motifs and follows no single carpet · بر پایهٔ نقش‌های ثبت‌شدهٔ این گونه کشیده شده و از روی قالی معینی نیست |
+
+**Sickle-leaf carpet of Kerman** · برگ‌داسی کرمان · `sickle-mirrored`
+
+| deep turquoise · فیروزه‌ای تیره |
+|:-:|
+| <a href="images/sickle-mirrored/sickle-mirrored-1.webp"><img src="images/small/sickle-mirrored-1.webp" width="200" loading="lazy" alt="Sickle-leaf carpet of Kerman, deep turquoise"></a> |
+| a real carpet near this one · قالی واقعیِ نزدیک به آن: [Carpet fragment with cypress and sickle leaves, Kirman, 1600-1700](<https://collections.vam.ac.uk/item/O115755/>), [The Clark sickle-leaf carpet, probably Kirman, 17th century](<https://iconotheca.com/artworks/unknown-kirman-vase-workshop/the-clark-sickle-leaf-carpet/>) |
 
 ### [Vase-technique carpets of Kerman](types/vase-technique.md) · قالی‌های گلدانی کرمان (بافت گلدانی)
 
@@ -683,6 +846,24 @@
 |:-:|:-:|:-:|:-:|
 | <a href="images/gabbeh-abrash/gabbeh-abrash-1.webp"><img src="images/small/gabbeh-abrash-1.webp" width="200" loading="lazy" alt="Gabbeh, orange-red"></a> | <a href="images/gabbeh-abrash/gabbeh-abrash-2.webp"><img src="images/small/gabbeh-abrash-2.webp" width="200" loading="lazy" alt="Gabbeh, green"></a> | <a href="images/gabbeh-abrash/gabbeh-abrash-3.webp"><img src="images/small/gabbeh-abrash-3.webp" width="200" loading="lazy" alt="Gabbeh, red on navy"></a> | <a href="images/gabbeh-abrash/gabbeh-abrash-4.webp"><img src="images/small/gabbeh-abrash-4.webp" width="200" loading="lazy" alt="Gabbeh, ivory"></a> |
 | [drawn after · کشیده از روی](<https://rajshomar.birjand.ac.ir/article_1781_f54f5fe97b4881dca328067eeacb9281.pdf>) | Varies the type from its documented motifs and follows no single carpet · بر پایهٔ نقش‌های ثبت‌شدهٔ این گونه کشیده شده و از روی قالی معینی نیست | [drawn after · کشیده از روی](<https://rajshomar.birjand.ac.ir/article_1781_f54f5fe97b4881dca328067eeacb9281.pdf>) | Varies the type from its documented motifs and follows no single carpet · بر پایهٔ نقش‌های ثبت‌شدهٔ این گونه کشیده شده و از روی قالی معینی نیست |
+
+### [Gol-barjasteh, raised-flower kilim of Fars (gachmeh)](types/gol-barjasteh.md) · گلیم گل‌برجسته (گچمه)
+
+**Raised-flower kilim** · گلیم گل‌برجسته · `gol-barjasteh`
+
+| cream and navy · کرم و سرمه‌ای | many colours · رنگارنگ | ivory · عاجی | ivory and blue · عاجی و آبی |
+|:-:|:-:|:-:|:-:|
+| <a href="images/gol-barjasteh/gol-barjasteh-1.webp"><img src="images/small/gol-barjasteh-1.webp" width="200" loading="lazy" alt="Raised-flower kilim, cream and navy"></a> | <a href="images/gol-barjasteh/gol-barjasteh-2.webp"><img src="images/small/gol-barjasteh-2.webp" width="200" loading="lazy" alt="Raised-flower kilim, many colours"></a> | <a href="images/gol-barjasteh/gol-barjasteh-3.webp"><img src="images/small/gol-barjasteh-3.webp" width="200" loading="lazy" alt="Raised-flower kilim, ivory"></a> | <a href="images/gol-barjasteh/gol-barjasteh-4.webp"><img src="images/small/gol-barjasteh-4.webp" width="200" loading="lazy" alt="Raised-flower kilim, ivory and blue"></a> |
+| [drawn after · کشیده از روی](<https://cdn-newspaper.irandaily.ir/newspaper/1405/05/02/3607b3e8e82ffcfbdb2c3b000c89a2c5.pdf>) | [drawn after · کشیده از روی](<https://golchehcarpet.com/shop/product/گلیم-ریزبافت-با-گل-های-رنگی-برجسته/>) | [drawn after · کشیده از روی](<https://www.nomada.biz/en/producto/antique-qashqai-horse-blanket-or-jol-from-iran-145x145-cms/>) | Varies the type from its documented motifs and follows no single carpet · بر پایهٔ نقش‌های ثبت‌شدهٔ این گونه کشیده شده و از روی قالی معینی نیست |
+
+### [Hur-e Shariatmadar (Ij, Estahban)](types/ij-estahban.md) · هور شریعتمدار (ایج)
+
+**Shariatmadar design of Ij** · هور شریعتمدار ایج · `ij-estahban`
+
+| red and navy · سرخ و سرمه‌ای | brown · قهوه‌ای | brick and aubergine · آجری و بادمجانی | ivory · عاجی |
+|:-:|:-:|:-:|:-:|
+| <a href="images/ij-estahban/ij-estahban-1.webp"><img src="images/small/ij-estahban-1.webp" width="200" loading="lazy" alt="Shariatmadar design of Ij, red and navy"></a> | <a href="images/ij-estahban/ij-estahban-2.webp"><img src="images/small/ij-estahban-2.webp" width="200" loading="lazy" alt="Shariatmadar design of Ij, brown"></a> | <a href="images/ij-estahban/ij-estahban-3.webp"><img src="images/small/ij-estahban-3.webp" width="200" loading="lazy" alt="Shariatmadar design of Ij, brick and aubergine"></a> | <a href="images/ij-estahban/ij-estahban-4.webp"><img src="images/small/ij-estahban-4.webp" width="200" loading="lazy" alt="Shariatmadar design of Ij, ivory"></a> |
+| [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-405-fa.pdf>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-405-fa.pdf>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-405-fa.pdf>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-405-fa.pdf>) |
 
 ### [Kashkuli](types/kashkuli.md) · کشکولی
 
@@ -762,6 +943,15 @@
 | <a href="images/qashqai-emblem/qashqai-emblem-1.webp"><img src="images/small/qashqai-emblem-1.webp" width="200" loading="lazy" alt="Qashqai emblem, ivory"></a> | <a href="images/qashqai-emblem/qashqai-emblem-2.webp"><img src="images/small/qashqai-emblem-2.webp" width="200" loading="lazy" alt="Qashqai emblem, navy"></a> | <a href="images/qashqai-emblem/qashqai-emblem-3.webp"><img src="images/small/qashqai-emblem-3.webp" width="200" loading="lazy" alt="Qashqai emblem, red"></a> | <a href="images/qashqai-emblem/qashqai-emblem-4.webp"><img src="images/small/qashqai-emblem-4.webp" width="200" loading="lazy" alt="Qashqai emblem, aubergine"></a> |
 | [drawn after · کشیده از روی](<https://knightsantiques.co.uk/stock.asp?c=Persian-Tribal-Village-Workshop-Rugs&t=category>) | [drawn after · کشیده از روی](<https://collections.vam.ac.uk/item/O67583/>) | [drawn after · کشیده از روی](<https://knightsantiques.co.uk/stock.asp?c=Persian-Tribal-Village-Workshop-Rugs&t=category>) | [drawn after · کشیده از روی](<https://knightsantiques.co.uk/stock.asp?c=Persian-Tribal-Village-Workshop-Rugs&t=category>) |
 
+### [Qashqai jajim (moj)](types/qashqai-jajim.md) · جاجیم قشقایی
+
+**Qashqai jajim, moj** · موج قشقایی · `qashqai-jajim`
+
+| striped · راه‌راه | many colours · رنگارنگ | saffron and red · زعفرانی و سرخ | raspberry · تمشکی |
+|:-:|:-:|:-:|:-:|
+| <a href="images/qashqai-jajim/qashqai-jajim-1.webp"><img src="images/small/qashqai-jajim-1.webp" width="200" loading="lazy" alt="Qashqai jajim, moj, striped"></a> | <a href="images/qashqai-jajim/qashqai-jajim-2.webp"><img src="images/small/qashqai-jajim-2.webp" width="200" loading="lazy" alt="Qashqai jajim, moj, many colours"></a> | <a href="images/qashqai-jajim/qashqai-jajim-3.webp"><img src="images/small/qashqai-jajim-3.webp" width="200" loading="lazy" alt="Qashqai jajim, moj, saffron and red"></a> | <a href="images/qashqai-jajim/qashqai-jajim-4.webp"><img src="images/small/qashqai-jajim-4.webp" width="200" loading="lazy" alt="Qashqai jajim, moj, raspberry"></a> |
+| [drawn after · کشیده از روی](<https://www.albertolevi.com/rugs/antique-qashqai-jajim/>) | [drawn after · کشیده از روی](<https://brianmacdonaldantiquerugs.co.uk/782219/antique-jajim-qashqai-nomads-fars-province-southwest-persia/>) | [drawn after · کشیده از روی](<https://rugrabbit.com/node/248685>) | [drawn after · کشیده از روی](<https://www.albertolevi.com/rugs/antique-qashqai-jajim-9/>) |
+
 ### [Qashqai kilim](types/qashqai-kilim.md) · گلیم قشقایی
 
 **Qashqai kilim** · گلیم قشقایی · `qashqai-kilim`
@@ -788,7 +978,43 @@
 | <a href="images/shiraz/shiraz-1.webp"><img src="images/small/shiraz-1.webp" width="200" loading="lazy" alt="Shiraz of the bazaar, navy"></a> | <a href="images/shiraz/shiraz-2.webp"><img src="images/small/shiraz-2.webp" width="200" loading="lazy" alt="Shiraz of the bazaar, ivory"></a> | <a href="images/shiraz/shiraz-3.webp"><img src="images/small/shiraz-3.webp" width="200" loading="lazy" alt="Shiraz of the bazaar, brown"></a> | <a href="images/shiraz/shiraz-4.webp"><img src="images/small/shiraz-4.webp" width="200" loading="lazy" alt="Shiraz of the bazaar, copper"></a> |
 | [drawn after · کشیده از روی](<https://collections.vam.ac.uk/item/O117610/>) | [drawn after · کشیده از روی](<https://collections.vam.ac.uk/item/O147529/>) | [drawn after · کشیده از روی](<https://collections.vam.ac.uk/item/O115733/>) | [drawn after · کشیده از روی](<https://knightsantiques.co.uk/stock.asp?c=Persian-Tribal-Village-Workshop-Rugs&t=category>) |
 
+### [Shisheh-dermeh](types/shisheh-dermeh.md) · شیشه‌درمه
+
+**Shisheh-dermeh of the Qashqai** · شیشه‌درمهٔ قشقایی · `shisheh-dermeh`
+
+| navy · سرمه‌ای | ivory and navy · عاجی و سرمه‌ای | blue and white · آبی و سفید | black and white · سیاه و سفید |
+|:-:|:-:|:-:|:-:|
+| <a href="images/shisheh-dermeh/shisheh-dermeh-1.webp"><img src="images/small/shisheh-dermeh-1.webp" width="200" loading="lazy" alt="Shisheh-dermeh of the Qashqai, navy"></a> | <a href="images/shisheh-dermeh/shisheh-dermeh-2.webp"><img src="images/small/shisheh-dermeh-2.webp" width="200" loading="lazy" alt="Shisheh-dermeh of the Qashqai, ivory and navy"></a> | <a href="images/shisheh-dermeh/shisheh-dermeh-3.webp"><img src="images/small/shisheh-dermeh-3.webp" width="200" loading="lazy" alt="Shisheh-dermeh of the Qashqai, blue and white"></a> | <a href="images/shisheh-dermeh/shisheh-dermeh-4.webp"><img src="images/small/shisheh-dermeh-4.webp" width="200" loading="lazy" alt="Shisheh-dermeh of the Qashqai, black and white"></a> |
+| [drawn after · کشیده از روی](<https://jis.ut.ac.ir/article_77305_22ae925acb67532be75bdb9f54a75b06.pdf>) | [drawn after · کشیده از روی](<https://aaj.semnan.ac.ir/article_2584_98079784dba8bfd469d2313cdebe8fcb.pdf>) | [drawn after · کشیده از روی](<https://ne-rugsociety.org/spbag-exhibit/qashqai-bag-plate-3/>) | [drawn after · کشیده از روی](<https://ne-rugsociety.org/spbag-exhibit/qashqai-bag-27/>) |
+
 ## Lorestan and Khuzestan · لرستان و خوزستان
+
+### [Borujerd](types/borujerd.md) · بروجرد
+
+**Borujerd village carpets** · قالی روستاهای بروجرد · `borujerd`
+
+| red · سرخ | red with ivory border · سرخ با حاشیهٔ عاجی | navy · سرمه‌ای | blue · آبی |
+|:-:|:-:|:-:|:-:|
+| <a href="images/borujerd/borujerd-1.webp"><img src="images/small/borujerd-1.webp" width="200" loading="lazy" alt="Borujerd village carpets, red"></a> | <a href="images/borujerd/borujerd-2.webp"><img src="images/small/borujerd-2.webp" width="200" loading="lazy" alt="Borujerd village carpets, red with ivory border"></a> | <a href="images/borujerd/borujerd-3.webp"><img src="images/small/borujerd-3.webp" width="200" loading="lazy" alt="Borujerd village carpets, navy"></a> | <a href="images/borujerd/borujerd-4.webp"><img src="images/small/borujerd-4.webp" width="200" loading="lazy" alt="Borujerd village carpets, blue"></a> |
+| [drawn after · کشیده از روی](<https://abadis.ir/fatofa/چهاربره/>) | [drawn after · کشیده از روی](<https://fa.wikipedia.org/wiki/قالی_بروجرد>) | [drawn after · کشیده از روی](<https://ahmadcarpets.com/borujerd/>) | [drawn after · کشیده از روی](<https://rugtherock.com/blogs/magazine/herati-pattern-persian-rugs>) |
+
+### [Ilam (howz-o-jamak)](types/ilam.md) · ایلام
+
+**Ilam, pools and jamak** · حوض و جامک ایلام · `ilam`
+
+| crimson and black · لاکی و سیاه | red · سرخ | red and navy · سرخ و سرمه‌ای | camel · شتری |
+|:-:|:-:|:-:|:-:|
+| <a href="images/ilam/ilam-1.webp"><img src="images/small/ilam-1.webp" width="200" loading="lazy" alt="Ilam, pools and jamak, crimson and black"></a> | <a href="images/ilam/ilam-2.webp"><img src="images/small/ilam-2.webp" width="200" loading="lazy" alt="Ilam, pools and jamak, red"></a> | <a href="images/ilam/ilam-3.webp"><img src="images/small/ilam-3.webp" width="200" loading="lazy" alt="Ilam, pools and jamak, red and navy"></a> | <a href="images/ilam/ilam-4.webp"><img src="images/small/ilam-4.webp" width="200" loading="lazy" alt="Ilam, pools and jamak, camel"></a> |
+| [drawn after · کشیده از روی](<https://hsi.kashanu.ac.ir/article_112038_7a72a98051fff0f8a81c2ac32423ba2c.pdf>) | [drawn after · کشیده از روی](<https://hsi.kashanu.ac.ir/article_112038_7a72a98051fff0f8a81c2ac32423ba2c.pdf>) | [drawn after · کشیده از روی](<https://hsi.kashanu.ac.ir/article_112038_7a72a98051fff0f8a81c2ac32423ba2c.pdf>) | [drawn after · کشیده از روی](<https://hsi.kashanu.ac.ir/article_112038_7a72a98051fff0f8a81c2ac32423ba2c.pdf>) |
+
+### [Kuhdasht kilim](types/kuhdasht-kilim.md) · گلیم کوهدشت
+
+**Kuhdasht pool kilim** · گلیم حوض کوهدشت · `kuhdasht-kilim`
+
+| ivory · عاجی | raspberry · تمشکی | red and ivory · سرخ و عاجی | crimson · قرمز |
+|:-:|:-:|:-:|:-:|
+| <a href="images/kuhdasht-kilim/kuhdasht-kilim-1.webp"><img src="images/small/kuhdasht-kilim-1.webp" width="200" loading="lazy" alt="Kuhdasht pool kilim, ivory"></a> | <a href="images/kuhdasht-kilim/kuhdasht-kilim-2.webp"><img src="images/small/kuhdasht-kilim-2.webp" width="200" loading="lazy" alt="Kuhdasht pool kilim, raspberry"></a> | <a href="images/kuhdasht-kilim/kuhdasht-kilim-3.webp"><img src="images/small/kuhdasht-kilim-3.webp" width="200" loading="lazy" alt="Kuhdasht pool kilim, red and ivory"></a> | <a href="images/kuhdasht-kilim/kuhdasht-kilim-4.webp"><img src="images/small/kuhdasht-kilim-4.webp" width="200" loading="lazy" alt="Kuhdasht pool kilim, crimson"></a> |
+| [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-768-fa.html>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-768-fa.html>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-768-fa.html>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-768-fa.html>) |
 
 ### [Lori of Lorestan (Khorramabad)](types/khorramabad-lori.md) · لری لرستان (خرم‌آباد)
 
@@ -797,6 +1023,26 @@
 | navy · سرمه‌ای | orange · نارنجی | gold · طلایی | rose · گلی |
 |:-:|:-:|:-:|:-:|
 | <a href="images/luri-octagons/luri-octagons-1.webp"><img src="images/small/luri-octagons-1.webp" width="200" loading="lazy" alt="Luri octagons, navy"></a> | <a href="images/luri-octagons/luri-octagons-2.webp"><img src="images/small/luri-octagons-2.webp" width="200" loading="lazy" alt="Luri octagons, orange"></a> | <a href="images/luri-octagons/luri-octagons-3.webp"><img src="images/small/luri-octagons-3.webp" width="200" loading="lazy" alt="Luri octagons, gold"></a> | <a href="images/luri-octagons/luri-octagons-4.webp"><img src="images/small/luri-octagons-4.webp" width="200" loading="lazy" alt="Luri octagons, rose"></a> |
+
+## Gilan and Mazandaran · گیلان و مازندران
+
+### [Gilan kilim (Talesh and Astara)](types/gilan-kilim.md) · گلیم گیلان (تالش و آستارا)
+
+**Gilan kilim** · گلیم گیلان · `gilan-kilim`
+
+| white · سفید | purple · بنفش | ivory and red · عاجی و سرخ | dark red · سرخ تیره |
+|:-:|:-:|:-:|:-:|
+| <a href="images/gilan-kilim/gilan-kilim-1.webp"><img src="images/small/gilan-kilim-1.webp" width="200" loading="lazy" alt="Gilan kilim, white"></a> | <a href="images/gilan-kilim/gilan-kilim-2.webp"><img src="images/small/gilan-kilim-2.webp" width="200" loading="lazy" alt="Gilan kilim, purple"></a> | <a href="images/gilan-kilim/gilan-kilim-3.webp"><img src="images/small/gilan-kilim-3.webp" width="200" loading="lazy" alt="Gilan kilim, ivory and red"></a> | <a href="images/gilan-kilim/gilan-kilim-4.webp"><img src="images/small/gilan-kilim-4.webp" width="200" loading="lazy" alt="Gilan kilim, dark red"></a> |
+| [drawn after · کشیده از روی](<https://hsi.kashanu.ac.ir/article_111662.html>) | [drawn after · کشیده از روی](<https://hsi.kashanu.ac.ir/article_111662_44c93a9c7503efaf778e6873b07380fb.pdf>) | [drawn after · کشیده از روی](<https://hsi.kashanu.ac.ir/article_111662_44c93a9c7503efaf778e6873b07380fb.pdf>) | [drawn after · کشیده از روی](<https://hsi.kashanu.ac.ir/article_111662_44c93a9c7503efaf778e6873b07380fb.pdf>) |
+
+### [Kelardasht](types/kelardasht.md) · کلاردشت
+
+**Kelardasht mountain rug** · قالی کوهستانی کلاردشت · `kelardasht`
+
+| copper · مسی | red · سرخ | red and navy · سرخ و سرمه‌ای | red with camel border · سرخ با حاشیهٔ شتری |
+|:-:|:-:|:-:|:-:|
+| <a href="images/kelardasht/kelardasht-1.webp"><img src="images/small/kelardasht-1.webp" width="200" loading="lazy" alt="Kelardasht mountain rug, copper"></a> | <a href="images/kelardasht/kelardasht-2.webp"><img src="images/small/kelardasht-2.webp" width="200" loading="lazy" alt="Kelardasht mountain rug, red"></a> | <a href="images/kelardasht/kelardasht-3.webp"><img src="images/small/kelardasht-3.webp" width="200" loading="lazy" alt="Kelardasht mountain rug, red and navy"></a> | <a href="images/kelardasht/kelardasht-4.webp"><img src="images/small/kelardasht-4.webp" width="200" loading="lazy" alt="Kelardasht mountain rug, red with camel border"></a> |
+| [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-376-fa.pdf>) | [drawn after · کشیده از روی](<https://dingo.gallery/product/large-persian-kurdish-kelardasht-rug-10-ft-3-in-by-6-ft-6-in/>) | [drawn after · کشیده از روی](<https://www.rugrabbit.com/node/158151>) | [drawn after · کشیده از روی](<https://dingo.gallery/product/kurdish-kelardasht-rug-6-ft-5-in-by-4-ft-5-in/>) |
 
 ## Khorasan · خراسان
 
@@ -827,6 +1073,24 @@
 | <a href="images/birjand/birjand-1.webp"><img src="images/small/birjand-1.webp" width="200" loading="lazy" alt="Birjand sun and tiles, rose red"></a> | <a href="images/birjand/birjand-2.webp"><img src="images/small/birjand-2.webp" width="200" loading="lazy" alt="Birjand sun and tiles, light blue"></a> | <a href="images/birjand/birjand-3.webp"><img src="images/small/birjand-3.webp" width="200" loading="lazy" alt="Birjand sun and tiles, tiled"></a> | <a href="images/birjand/birjand-4.webp"><img src="images/small/birjand-4.webp" width="200" loading="lazy" alt="Birjand sun and tiles, ivory"></a> |
 | [drawn after · کشیده از روی](<https://niamag.birjand.ac.ir/article_2406_de7092ba6df4276921d27a3704c57998.pdf>) | [drawn after · کشیده از روی](<https://www.knightsantiques.co.uk/620475/antique-persian-birjand-carpet-with-superb-colour-great-furnishing-carpet-circa-1900/>) | [drawn after · کشیده از روی](<https://niamag.birjand.ac.ir/article_2406_de7092ba6df4276921d27a3704c57998.pdf>) | [drawn after · کشیده از روی](<https://niamag.birjand.ac.ir/article_2406_de7092ba6df4276921d27a3704c57998.pdf>) |
 
+### [Classical Khorasan carpets](types/khorasan-classical.md) · قالی‌های کهن خراسان
+
+**Classical Khorasan** · قالی کهن خراسان · `khorasan-classical`
+
+| raspberry · تمشکی | brick red · سرخ آجری | red with ivory border · سرخ با حاشیهٔ عاجی | many colours · رنگارنگ |
+|:-:|:-:|:-:|:-:|
+| <a href="images/khorasan-classical/khorasan-classical-1.webp"><img src="images/small/khorasan-classical-1.webp" width="200" loading="lazy" alt="Classical Khorasan, raspberry"></a> | <a href="images/khorasan-classical/khorasan-classical-2.webp"><img src="images/small/khorasan-classical-2.webp" width="200" loading="lazy" alt="Classical Khorasan, brick red"></a> | <a href="images/khorasan-classical/khorasan-classical-3.webp"><img src="images/small/khorasan-classical-3.webp" width="200" loading="lazy" alt="Classical Khorasan, red with ivory border"></a> | <a href="images/khorasan-classical/khorasan-classical-4.webp"><img src="images/small/khorasan-classical-4.webp" width="200" loading="lazy" alt="Classical Khorasan, many colours"></a> |
+| [drawn after · کشیده از روی](<https://www2.gwu.edu/~textile/pieces/objects3.html>) | [drawn after · کشیده از روی](<https://www2.gwu.edu/~textile/pieces/objects4.html>) | [drawn after · کشیده از روی](<https://www.sothebys.com/en/auctions/ecatalogue/2015/rugs-sale-l15872/lot.105.html>) | [drawn after · کشیده از روی](<https://www2.gwu.edu/~textile/pieces/objects5.html>) |
+
+### [Flour sofreh of Qaenat](types/sofreh-ardi-qaen.md) · سفره آردی قاینات
+
+**Flour sofreh of Qaenat** · سفرهٔ آردی قاینات · `sofreh-ardi-qaen`
+
+| ivory · عاجی | natural white · سفید خودرنگ | red · سرخ | terracotta · سفالی |
+|:-:|:-:|:-:|:-:|
+| <a href="images/sofreh-ardi-qaen/sofreh-ardi-qaen-1.webp"><img src="images/small/sofreh-ardi-qaen-1.webp" width="200" loading="lazy" alt="Flour sofreh of Qaenat, ivory"></a> | <a href="images/sofreh-ardi-qaen/sofreh-ardi-qaen-2.webp"><img src="images/small/sofreh-ardi-qaen-2.webp" width="200" loading="lazy" alt="Flour sofreh of Qaenat, natural white"></a> | <a href="images/sofreh-ardi-qaen/sofreh-ardi-qaen-3.webp"><img src="images/small/sofreh-ardi-qaen-3.webp" width="200" loading="lazy" alt="Flour sofreh of Qaenat, red"></a> | <a href="images/sofreh-ardi-qaen/sofreh-ardi-qaen-4.webp"><img src="images/small/sofreh-ardi-qaen-4.webp" width="200" loading="lazy" alt="Flour sofreh of Qaenat, terracotta"></a> |
+| [drawn after · کشیده از روی](<https://rajshomar.birjand.ac.ir/article_1394_8fd759b88cccf6f1a5bb3e1d2ce74284.pdf>) | [drawn after · کشیده از روی](<https://rajshomar.birjand.ac.ir/article_1394_8fd759b88cccf6f1a5bb3e1d2ce74284.pdf>) | [drawn after · کشیده از روی](<https://rajshomar.birjand.ac.ir/article_1394_8fd759b88cccf6f1a5bb3e1d2ce74284.pdf>) | [drawn after · کشیده از روی](<https://rajshomar.birjand.ac.ir/article_1394_8fd759b88cccf6f1a5bb3e1d2ce74284.pdf>) |
+
 ### [Gonabad](types/gonabad.md) · پشتی و قالیچهٔ گناباد
 
 **Gonabad, life at the desert's edge** · گناباد، زندگی کنار کویر · `gonabad`
@@ -835,6 +1099,15 @@
 |:-:|:-:|:-:|:-:|
 | <a href="images/gonabad/gonabad-1.webp"><img src="images/small/gonabad-1.webp" width="200" loading="lazy" alt="Gonabad, life at the desert&#x27;s edge, white"></a> | <a href="images/gonabad/gonabad-2.webp"><img src="images/small/gonabad-2.webp" width="200" loading="lazy" alt="Gonabad, life at the desert&#x27;s edge, red"></a> | <a href="images/gonabad/gonabad-3.webp"><img src="images/small/gonabad-3.webp" width="200" loading="lazy" alt="Gonabad, life at the desert&#x27;s edge, crimson"></a> | <a href="images/gonabad/gonabad-4.webp"><img src="images/small/gonabad-4.webp" width="200" loading="lazy" alt="Gonabad, life at the desert&#x27;s edge, henna"></a> |
 | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-676-fa.pdf>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-676-fa.pdf>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-676-fa.pdf>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-676-fa.pdf>) |
+
+### [Kalat palas (Aqdash)](types/kalat-palas.md) · پلاس کلات (آقداش)
+
+**Kalat palas** · پلاس کلات · `kalat-palas`
+
+| red and orange · سرخ و نارنجی | orange · نارنجی | aubergine · بادمجانی | copper · مسی |
+|:-:|:-:|:-:|:-:|
+| <a href="images/kalat-palas/kalat-palas-1.webp"><img src="images/small/kalat-palas-1.webp" width="200" loading="lazy" alt="Kalat palas, red and orange"></a> | <a href="images/kalat-palas/kalat-palas-2.webp"><img src="images/small/kalat-palas-2.webp" width="200" loading="lazy" alt="Kalat palas, orange"></a> | <a href="images/kalat-palas/kalat-palas-3.webp"><img src="images/small/kalat-palas-3.webp" width="200" loading="lazy" alt="Kalat palas, aubergine"></a> | <a href="images/kalat-palas/kalat-palas-4.webp"><img src="images/small/kalat-palas-4.webp" width="200" loading="lazy" alt="Kalat palas, copper"></a> |
+| [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-566-fa.pdf>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-566-fa.pdf>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-566-fa.pdf>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-566-fa.pdf>) |
 
 ### [Mashhad](types/mashhad.md) · قالی مشهد
 
@@ -912,6 +1185,13 @@
 | <a href="images/salor/salor-1.webp"><img src="images/small/salor-1.webp" width="200" loading="lazy" alt="Salor, orange-red"></a> | <a href="images/salor/salor-2.webp"><img src="images/small/salor-2.webp" width="200" loading="lazy" alt="Salor, red and magenta"></a> | <a href="images/salor/salor-3.webp"><img src="images/small/salor-3.webp" width="200" loading="lazy" alt="Salor, deep red"></a> | <a href="images/salor/salor-4.webp"><img src="images/small/salor-4.webp" width="200" loading="lazy" alt="Salor, dark red"></a> |
 | [drawn after · کشیده از روی](<https://www.metmuseum.org/art/collection/search/452598>) | [drawn after · کشیده از روی](<https://commons.wikimedia.org/wiki/File:Detail_of_a_Salor_Turkmen_ceremonial_camel_trapping.jpg>) | [drawn after · کشیده از روی](<https://collections.vam.ac.uk/item/O67196/>) | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/turkmen-rugs/salor-rugs/>) |
 
+**Salor main carpet layout** · گل سالور (ترکمن) · `salor-rows`
+
+| red · سرخ |
+|:-:|
+| <a href="images/salor-rows/salor-rows-1.webp"><img src="images/small/salor-rows-1.webp" width="200" loading="lazy" alt="Salor main carpet layout, red"></a> |
+| a real carpet near this one · قالی واقعیِ نزدیک به آن: [Salor Main Carpet, late 18th to early 19th century](<https://www.metmuseum.org/art/collection/search/452598>), [A Khotan carpet, coffer-gul variant](<https://www.sothebys.com/en/auctions/ecatalogue/2015/carpets-textiles-n09323/lot.106.html>) |
+
 ### [Saryk](types/saryk.md) · قالی ساریق
 
 **Saryk guls** · ساریق، گل ترکمن · `saryk`
@@ -929,6 +1209,24 @@
 |:-:|:-:|:-:|:-:|
 | <a href="images/tekke-gol/tekke-gol-1.webp"><img src="images/small/tekke-gol-1.webp" width="200" loading="lazy" alt="Tekke main göl, brick red"></a> | <a href="images/tekke-gol/tekke-gol-2.webp"><img src="images/small/tekke-gol-2.webp" width="200" loading="lazy" alt="Tekke main göl, red-brown"></a> | <a href="images/tekke-gol/tekke-gol-3.webp"><img src="images/small/tekke-gol-3.webp" width="200" loading="lazy" alt="Tekke main göl, red and blue"></a> | <a href="images/tekke-gol/tekke-gol-4.webp"><img src="images/small/tekke-gol-4.webp" width="200" loading="lazy" alt="Tekke main göl, white and crimson"></a> |
 | [drawn after · کشیده از روی](<https://www.metmuseum.org/art/collection/search/447504>) | [drawn after · کشیده از روی](<https://www.rugrabbit.com/content/turkmen-rugs-metropolitan-museum-art-new-york>) | [drawn after · کشیده از روی](<https://www.rugrabbit.com/content/turkmen-rugs-metropolitan-museum-art-new-york>) | [drawn after · کشیده از روی](<https://www.rugrabbit.com/content/turkmen-rugs-metropolitan-museum-art-new-york>) |
+
+### [Turkmen felt (keche)](types/turkmen-namad.md) · نمد ترکمن (کچه)
+
+**Turkmen felt, keche** · نمد ترکمن، کچه · `turkmen-namad`
+
+| orange and green · نارنجی و سبز | brown · قهوه‌ای | red · سرخ | ivory · عاجی |
+|:-:|:-:|:-:|:-:|
+| <a href="images/turkmen-namad/turkmen-namad-1.webp"><img src="images/small/turkmen-namad-1.webp" width="200" loading="lazy" alt="Turkmen felt, keche, orange and green"></a> | <a href="images/turkmen-namad/turkmen-namad-2.webp"><img src="images/small/turkmen-namad-2.webp" width="200" loading="lazy" alt="Turkmen felt, keche, brown"></a> | <a href="images/turkmen-namad/turkmen-namad-3.webp"><img src="images/small/turkmen-namad-3.webp" width="200" loading="lazy" alt="Turkmen felt, keche, red"></a> | <a href="images/turkmen-namad/turkmen-namad-4.webp"><img src="images/small/turkmen-namad-4.webp" width="200" loading="lazy" alt="Turkmen felt, keche, ivory"></a> |
+| [drawn after · کشیده از روی](<https://fa.wikipedia.org/wiki/نمد_ترکمن>) | [drawn after · کشیده از روی](<https://www.sellingantiques.co.uk/1230329/antique-yomut-turkmen-embroidered-ceremonial-felt-horse-blanket-circa-1900/>) | [drawn after · کشیده از روی](<https://fa.wikipedia.org/wiki/نمد_ترکمن>) | [drawn after · کشیده از روی](<https://fa.wikipedia.org/wiki/نمد_ترکمن>) |
+
+### [Turkmen tent band (ak yup)](types/turkmen-tent-band.md) · نوار آلاچیق ترکمن (آق‌یوپ)
+
+**White tent band, ak yup** · نوار سفید آلاچیق، آق‌یوپ · `turkmen-tent-band`
+
+| straw · کاهی | ivory · عاجی | ivory and magenta · عاجی و سرخابی | red-brown · سرخ‌قهوه‌ای |
+|:-:|:-:|:-:|:-:|
+| <a href="images/turkmen-tent-band/turkmen-tent-band-1.webp"><img src="images/small/turkmen-tent-band-1.webp" width="200" loading="lazy" alt="White tent band, ak yup, straw"></a> | <a href="images/turkmen-tent-band/turkmen-tent-band-2.webp"><img src="images/small/turkmen-tent-band-2.webp" width="200" loading="lazy" alt="White tent band, ak yup, ivory"></a> | <a href="images/turkmen-tent-band/turkmen-tent-band-3.webp"><img src="images/small/turkmen-tent-band-3.webp" width="200" loading="lazy" alt="White tent band, ak yup, ivory and magenta"></a> | <a href="images/turkmen-tent-band/turkmen-tent-band-4.webp"><img src="images/small/turkmen-tent-band-4.webp" width="200" loading="lazy" alt="White tent band, ak yup, red-brown"></a> |
+| [drawn after · کشیده از روی](<https://www.bidsquare.com/online-auctions/artemis-gallery/early-19th-c-saryk-tribe-textile-tent-band-1066263>) | [drawn after · کشیده از روی](<https://collection.powerhouse.com.au/object/467442>) | [drawn after · کشیده از روی](<https://collection.powerhouse.com.au/object/467441>) | [drawn after · کشیده از روی](<https://collection.powerhouse.com.au/object/37196>) |
 
 ### [Yomut](types/yomut.md) · قالی یموت
 
@@ -978,6 +1276,15 @@
 
 ## Afghanistan · افغانستان
 
+### [Julkhyr (bear-skin rug)](types/julkhyr.md) · جل‌خرس
+
+**Julkhyr, the bear-skin rug** · جل‌خرس · `julkhyr`
+
+| brown and blue · قهوه‌ای و آبی | orange · نارنجی | blue and red · آبی و سرخ | brown · قهوه‌ای |
+|:-:|:-:|:-:|:-:|
+| <a href="images/julkhyr/julkhyr-1.webp"><img src="images/small/julkhyr-1.webp" width="200" loading="lazy" alt="Julkhyr, the bear-skin rug, brown and blue"></a> | <a href="images/julkhyr/julkhyr-2.webp"><img src="images/small/julkhyr-2.webp" width="200" loading="lazy" alt="Julkhyr, the bear-skin rug, orange"></a> | <a href="images/julkhyr/julkhyr-3.webp"><img src="images/small/julkhyr-3.webp" width="200" loading="lazy" alt="Julkhyr, the bear-skin rug, blue and red"></a> | <a href="images/julkhyr/julkhyr-4.webp"><img src="images/small/julkhyr-4.webp" width="200" loading="lazy" alt="Julkhyr, the bear-skin rug, brown"></a> |
+| [drawn after · کشیده از روی](<https://warpandweft.club/portfolio-item/afghanistan-central-asia-item-37/>) | [drawn after · کشیده از روی](<https://knightsantiques.co.uk/1167848/antique-uzbek-julkyrs-dschulchir-yurt-rug-woven-in-4-strips-circa-190020/>) | [drawn after · کشیده از روی](<https://www.christopherleggeorientalcarpets.com/products/view/vintage-dulchir-julkhyr/>) | Varies the type from its documented motifs and follows no single carpet · بر پایهٔ نقش‌های ثبت‌شدهٔ این گونه کشیده شده و از روی قالی معینی نیست |
+
 ### [Kizil Ayak](types/kizil-ayak.md) · قزل‌ایاغ
 
 **Kizil Ayak** · قزل‌ایاغ · `kizil-ayak`
@@ -986,6 +1293,17 @@
 |:-:|:-:|:-:|:-:|
 | <a href="images/kizil-ayak/kizil-ayak-1.webp"><img src="images/small/kizil-ayak-1.webp" width="200" loading="lazy" alt="Kizil Ayak, red"></a> | <a href="images/kizil-ayak/kizil-ayak-2.webp"><img src="images/small/kizil-ayak-2.webp" width="200" loading="lazy" alt="Kizil Ayak, wine"></a> | <a href="images/kizil-ayak/kizil-ayak-3.webp"><img src="images/small/kizil-ayak-3.webp" width="200" loading="lazy" alt="Kizil Ayak, copper"></a> | <a href="images/kizil-ayak/kizil-ayak-4.webp"><img src="images/small/kizil-ayak-4.webp" width="200" loading="lazy" alt="Kizil Ayak, rust"></a> |
 | [drawn after · کشیده از روی](<https://www.knightsantiques.co.uk/657503/antique-kizil-ayak-turkmen-main-carpet-excellent-condition-and-colour-circa-1900/>) | [drawn after · کشیده از روی](<https://www.bada.org/object/antique-turkoman-kizil-ayak-main-carpet>) | [drawn after · کشیده از روی](<https://knightsantiques.co.uk/691069/anrtique-afghan-kizyl-ayak-mosque-prayer-rug-dated-1333-1915/>) | [drawn after · کشیده از روی](<https://knightsantiques.co.uk/1074818/antique-afghan-kizil-ayak-turkmen-prayer-rug-dated-and-inscribed-circa-1892/>) |
+
+## The Caucasus · قفقاز
+
+### [Caucasian blossom carpets](types/caucasian-blossom.md) · قالی‌های گلدار کهن قفقاز
+
+**Caucasian blossom carpet** · قالی گلدار کهن قفقاز · `caucasian-blossom`
+
+| red · سرخ | navy · سرمه‌ای | red with ivory border · سرخ با حاشیهٔ عاجی | blue · آبی |
+|:-:|:-:|:-:|:-:|
+| <a href="images/caucasian-blossom/caucasian-blossom-1.webp"><img src="images/small/caucasian-blossom-1.webp" width="200" loading="lazy" alt="Caucasian blossom carpet, red"></a> | <a href="images/caucasian-blossom/caucasian-blossom-2.webp"><img src="images/small/caucasian-blossom-2.webp" width="200" loading="lazy" alt="Caucasian blossom carpet, navy"></a> | <a href="images/caucasian-blossom/caucasian-blossom-3.webp"><img src="images/small/caucasian-blossom-3.webp" width="200" loading="lazy" alt="Caucasian blossom carpet, red with ivory border"></a> | <a href="images/caucasian-blossom/caucasian-blossom-4.webp"><img src="images/small/caucasian-blossom-4.webp" width="200" loading="lazy" alt="Caucasian blossom carpet, blue"></a> |
+| [drawn after · کشیده از روی](<https://www.azerbaijanrugs.com/guide/kuba/kuba-pre19th/antique_caucasian_kuba_pre19th_rug74.htm>) | [drawn after · کشیده از روی](<https://collections.vam.ac.uk/item/O153309/carpet>) | [drawn after · کشیده از روی](<https://www.azerbaijanrugs.com/guide/early-azerbaijan/early_karabagh_rug33.htm>) | [drawn after · کشیده از روی](<https://collections.vam.ac.uk/item/O67269/carpet-unknown>) |
 
 ## Historic and court carpets · قالی‌های تاریخی و درباری
 
@@ -1044,6 +1362,42 @@
 |:-:|:-:|:-:|:-:|
 | <a href="images/ardabil-sun/ardabil-sun-1.webp"><img src="images/small/ardabil-sun-1.webp" width="200" loading="lazy" alt="Ardabil sunburst, navy"></a> | <a href="images/ardabil-sun/ardabil-sun-2.webp"><img src="images/small/ardabil-sun-2.webp" width="200" loading="lazy" alt="Ardabil sunburst, gold"></a> | <a href="images/ardabil-sun/ardabil-sun-3.webp"><img src="images/small/ardabil-sun-3.webp" width="200" loading="lazy" alt="Ardabil sunburst, purple"></a> | <a href="images/ardabil-sun/ardabil-sun-4.webp"><img src="images/small/ardabil-sun-4.webp" width="200" loading="lazy" alt="Ardabil sunburst, pistachio"></a> |
 
+### [Safavid multiple-medallion carpets](types/safavid-multiple-medallion.md) · قالی چندترنج صفوی
+
+**Safavid many medallions** · قالی چندترنج صفوی · `safavid-multiple-medallion`
+
+| red · سرخ | wine red · شرابی | navy · سرمه‌ای | black · سیاه |
+|:-:|:-:|:-:|:-:|
+| <a href="images/safavid-multiple-medallion/safavid-multiple-medallion-1.webp"><img src="images/small/safavid-multiple-medallion-1.webp" width="200" loading="lazy" alt="Safavid many medallions, red"></a> | <a href="images/safavid-multiple-medallion/safavid-multiple-medallion-2.webp"><img src="images/small/safavid-multiple-medallion-2.webp" width="200" loading="lazy" alt="Safavid many medallions, wine red"></a> | <a href="images/safavid-multiple-medallion/safavid-multiple-medallion-3.webp"><img src="images/small/safavid-multiple-medallion-3.webp" width="200" loading="lazy" alt="Safavid many medallions, navy"></a> | <a href="images/safavid-multiple-medallion/safavid-multiple-medallion-4.webp"><img src="images/small/safavid-multiple-medallion-4.webp" width="200" loading="lazy" alt="Safavid many medallions, black"></a> |
+| [drawn after · کشیده از روی](<https://collections.vam.ac.uk/item/O85144/the-chelsea-carpet-carpet-unknown/>) | [drawn after · کشیده از روی](<https://www2.gwu.edu/~textile/pieces/objects2.html>) | Varies the type from its documented motifs and follows no single carpet · بر پایهٔ نقش‌های ثبت‌شدهٔ این گونه کشیده شده و از روی قالی معینی نیست | Varies the type from its documented motifs and follows no single carpet · بر پایهٔ نقش‌های ثبت‌شدهٔ این گونه کشیده شده و از روی قالی معینی نیست |
+
+### [Safavid saph (carpet with rows of niches)](types/safavid-saph.md) · سجادهٔ صف صفوی
+
+**Safavid saph** · سجادهٔ صف صفوی · `safavid-saph`
+
+| orange red · سرخ نارنجی | gold · طلایی | red and green · سرخ و سبز | ivory and navy · عاجی و سرمه‌ای |
+|:-:|:-:|:-:|:-:|
+| <a href="images/safavid-saph/safavid-saph-1.webp"><img src="images/small/safavid-saph-1.webp" width="200" loading="lazy" alt="Safavid saph, orange red"></a> | <a href="images/safavid-saph/safavid-saph-2.webp"><img src="images/small/safavid-saph-2.webp" width="200" loading="lazy" alt="Safavid saph, gold"></a> | <a href="images/safavid-saph/safavid-saph-3.webp"><img src="images/small/safavid-saph-3.webp" width="200" loading="lazy" alt="Safavid saph, red and green"></a> | <a href="images/safavid-saph/safavid-saph-4.webp"><img src="images/small/safavid-saph-4.webp" width="200" loading="lazy" alt="Safavid saph, ivory and navy"></a> |
+| [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-235-fa.pdf>) | [drawn after · کشیده از روی](<https://www.rugtracker.com/2014/12/doors-of-jannah-caucasus-and-persia.html>) | [drawn after · کشیده از روی](<https://www.sothebys.com/en/auctions/ecatalogue/2010/carpets-n08683/lot.90.html>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-235-fa.pdf>) |
+
+### [Small silk Kashan rugs (Safavid)](types/small-silk-kashan.md) · قالیچه‌های ابریشمی کوچک کاشان (صفوی)
+
+**Small silk Kashan** · قالیچهٔ ابریشمی کاشان · `small-silk-kashan`
+
+| red with navy border · سرخ با حاشیهٔ سرمه‌ای | rose red · سرخ گلی | navy · سرمه‌ای | salmon · گلی‌نارنجی |
+|:-:|:-:|:-:|:-:|
+| <a href="images/small-silk-kashan/small-silk-kashan-1.webp"><img src="images/small/small-silk-kashan-1.webp" width="200" loading="lazy" alt="Small silk Kashan, red with navy border"></a> | <a href="images/small-silk-kashan/small-silk-kashan-2.webp"><img src="images/small/small-silk-kashan-2.webp" width="200" loading="lazy" alt="Small silk Kashan, rose red"></a> | <a href="images/small-silk-kashan/small-silk-kashan-3.webp"><img src="images/small/small-silk-kashan-3.webp" width="200" loading="lazy" alt="Small silk Kashan, navy"></a> | <a href="images/small-silk-kashan/small-silk-kashan-4.webp"><img src="images/small/small-silk-kashan-4.webp" width="200" loading="lazy" alt="Small silk Kashan, salmon"></a> |
+| [drawn after · کشیده از روی](<https://commons.wikimedia.org/wiki/File:%27Animal_fighting%27_carpet_(MCG_T100).jpg>) | [drawn after · کشیده از روی](<https://www.metmuseum.org/art/collection/search/446636>) | [drawn after · کشیده از روی](<http://animalcarpets.blogspot.com/2011/>) | [drawn after · کشیده از روی](<https://www.metmuseum.org/art/collection/search/446642>) |
+
+### [Turkmen-period carpets of Tabriz (Aq Qoyunlu)](types/aq-qoyunlu-tabriz.md) · قالی‌های تبریز در دورهٔ آق‌قویونلو
+
+**Star carpets of early Tabriz** · قالی ستاره‌ای تبریز کهن · `aq-qoyunlu-tabriz`
+
+| red with navy border · سرخ با حاشیهٔ سرمه‌ای | blue and gold · آبی و طلایی | red and ivory · سرخ و عاجی | red · سرخ |
+|:-:|:-:|:-:|:-:|
+| <a href="images/aq-qoyunlu-tabriz/aq-qoyunlu-tabriz-1.webp"><img src="images/small/aq-qoyunlu-tabriz-1.webp" width="200" loading="lazy" alt="Star carpets of early Tabriz, red with navy border"></a> | <a href="images/aq-qoyunlu-tabriz/aq-qoyunlu-tabriz-2.webp"><img src="images/small/aq-qoyunlu-tabriz-2.webp" width="200" loading="lazy" alt="Star carpets of early Tabriz, blue and gold"></a> | <a href="images/aq-qoyunlu-tabriz/aq-qoyunlu-tabriz-3.webp"><img src="images/small/aq-qoyunlu-tabriz-3.webp" width="200" loading="lazy" alt="Star carpets of early Tabriz, red and ivory"></a> | <a href="images/aq-qoyunlu-tabriz/aq-qoyunlu-tabriz-4.webp"><img src="images/small/aq-qoyunlu-tabriz-4.webp" width="200" loading="lazy" alt="Star carpets of early Tabriz, red"></a> |
+| [drawn after · کشیده از روی](<https://aris.gov.tr/tam-metin/774/eng>) | [drawn after · کشیده از روی](<https://www.azerbaijanrugs.com/historic/aqqoyunlu_medallion_carpet_museum_of_fine_arts_boston.htm>) | [drawn after · کشیده از روی](<https://aris.gov.tr/tam-metin/774/eng>) | Varies the type from its documented motifs and follows no single carpet · بر پایهٔ نقش‌های ثبت‌شدهٔ این گونه کشیده شده و از روی قالی معینی نیست |
+
 ## Found in many places · در جاهای بسیار
 
 ### [Ancient monuments design](types/ancient-monuments.md) · آثار باستانی و بناها
@@ -1053,6 +1407,15 @@
 | black · سیاه | ivory · عاجی | brown · قهوه‌ای | turquoise · فیروزه‌ای |
 |:-:|:-:|:-:|:-:|
 | <a href="images/kashmar-zirkhaki/kashmar-zirkhaki-1.webp"><img src="images/small/kashmar-zirkhaki-1.webp" width="200" loading="lazy" alt="Kashmar zir-khaki, black"></a> | <a href="images/kashmar-zirkhaki/kashmar-zirkhaki-2.webp"><img src="images/small/kashmar-zirkhaki-2.webp" width="200" loading="lazy" alt="Kashmar zir-khaki, ivory"></a> | <a href="images/kashmar-zirkhaki/kashmar-zirkhaki-3.webp"><img src="images/small/kashmar-zirkhaki-3.webp" width="200" loading="lazy" alt="Kashmar zir-khaki, brown"></a> | <a href="images/kashmar-zirkhaki/kashmar-zirkhaki-4.webp"><img src="images/small/kashmar-zirkhaki-4.webp" width="200" loading="lazy" alt="Kashmar zir-khaki, turquoise"></a> |
+
+### [Audience carpet (triclinium)](types/audience-carpet.md) · فرش تالاری (میان‌فرش، کلگی و دو کناره)
+
+**Audience carpet** · فرش تالاری · `audience-carpet`
+
+| saffron · زعفرانی | gold · طلایی | red · سرخ | navy and ivory · سرمه‌ای و عاجی |
+|:-:|:-:|:-:|:-:|
+| <a href="images/audience-carpet/audience-carpet-1.webp"><img src="images/small/audience-carpet-1.webp" width="200" loading="lazy" alt="Audience carpet, saffron"></a> | <a href="images/audience-carpet/audience-carpet-2.webp"><img src="images/small/audience-carpet-2.webp" width="200" loading="lazy" alt="Audience carpet, gold"></a> | <a href="images/audience-carpet/audience-carpet-3.webp"><img src="images/small/audience-carpet-3.webp" width="200" loading="lazy" alt="Audience carpet, red"></a> | <a href="images/audience-carpet/audience-carpet-4.webp"><img src="images/small/audience-carpet-4.webp" width="200" loading="lazy" alt="Audience carpet, navy and ivory"></a> |
+| [drawn after · کشیده از روی](<https://peterpap.com/product/afshar-triclinnium/>) | [drawn after · کشیده از روی](<https://rugandkilim.com/blogs/of-royal-culture-and-inheritance-the-silk-heriz-triclinium-carpet-of-1868-perhaps-the-finest-surviving-example-in-the-world/>) | [drawn after · کشیده از روی](<https://www.parviznemati.com/carpets>) | Varies the type from its documented motifs and follows no single carpet · بر پایهٔ نقش‌های ثبت‌شدهٔ این گونه کشیده شده و از روی قالی معینی نیست |
 
 ### [Bid majnun (weeping willow)](types/bid-majnun.md) · بید مجنون
 
@@ -1126,6 +1489,15 @@
 | <a href="images/gonbadi/gonbadi-1.webp"><img src="images/small/gonbadi-1.webp" width="200" loading="lazy" alt="Dome carpets, ivory"></a> | <a href="images/gonbadi/gonbadi-2.webp"><img src="images/small/gonbadi-2.webp" width="200" loading="lazy" alt="Dome carpets, turquoise"></a> | <a href="images/gonbadi/gonbadi-3.webp"><img src="images/small/gonbadi-3.webp" width="200" loading="lazy" alt="Dome carpets, navy and cream"></a> | <a href="images/gonbadi/gonbadi-4.webp"><img src="images/small/gonbadi-4.webp" width="200" loading="lazy" alt="Dome carpets, navy"></a> |
 | [drawn after · کشیده از روی](<https://rugsonnet.com/classic-ivory-floral-gonbad-medallion-pattern-fine-antique-persian-tabriz-rug/>) | [drawn after · کشیده از روی](<https://www.essiecarpets.com/product/persian-tabriz-carpet-mosque-dome-gonbad-design-fine-silk-and-wool/>) | [drawn after · کشیده از روی](<https://iran-carpet.com/product/h-sold/%D8%B0%D8%B1%D8%B9-%D9%88-%D9%86%DB%8C%D9%85-%D8%AF%D8%B3%D8%AA%D8%A8%D8%A7%D9%81-%D8%AA%D8%A8%D8%B1%DB%8C%D8%B2-%D8%B7%D8%B1%D8%AD-%DA%AF%D9%86%D8%A8%D8%AF-%D8%B4%DB%8C%D8%AE-%D9%84%D8%B7%D9%81/>) | [drawn after · کشیده از روی](<https://carpetavenue.com/oriental-carpets-tabriz-gombad-206x310-van146975>) |
 
+### [Horse cover and saddle rug (jol, zin-push)](types/horse-cover.md) · جل اسب و روزینی
+
+**Horse covers and a saddle rug** · جل اسب و روزینی · `horse-cover`
+
+| red · سرخ | red and green · سرخ و سبز | navy · سرمه‌ای | brown · قهوه‌ای |
+|:-:|:-:|:-:|:-:|
+| <a href="images/horse-cover/horse-cover-1.webp"><img src="images/small/horse-cover-1.webp" width="200" loading="lazy" alt="Horse covers and a saddle rug, red"></a> | <a href="images/horse-cover/horse-cover-2.webp"><img src="images/small/horse-cover-2.webp" width="200" loading="lazy" alt="Horse covers and a saddle rug, red and green"></a> | <a href="images/horse-cover/horse-cover-3.webp"><img src="images/small/horse-cover-3.webp" width="200" loading="lazy" alt="Horse covers and a saddle rug, navy"></a> | <a href="images/horse-cover/horse-cover-4.webp"><img src="images/small/horse-cover-4.webp" width="200" loading="lazy" alt="Horse covers and a saddle rug, brown"></a> |
+| [drawn after · کشیده از روی](<https://jis.ut.ac.ir/article_77305_22ae925acb67532be75bdb9f54a75b06.pdf>) | [drawn after · کشیده از روی](<http://www.cgie.org.ir/fa/article/240459/%D8%AC%D9%84>) | [drawn after · کشیده از روی](<https://collections.vam.ac.uk/item/O115745/saddle-cover-unknown/>) | [drawn after · کشیده از روی](<https://rjohnhowe.wordpress.com/2020/03/29/fred-mushkat-on-warp-faced-textiles-of-the-nomads-of-iran/>) |
+
 ### [Jajim](types/jajim.md) · جاجیم
 
 **Jajim** · جاجیم · `jajim-stripes`
@@ -1142,6 +1514,22 @@
 |:-:|:-:|:-:|:-:|
 | <a href="images/joshaqani/joshaqani-1.webp"><img src="images/small/joshaqani-1.webp" width="200" loading="lazy" alt="Joshaqani, red and navy"></a> | <a href="images/joshaqani/joshaqani-2.webp"><img src="images/small/joshaqani-2.webp" width="200" loading="lazy" alt="Joshaqani, red with green border"></a> | <a href="images/joshaqani/joshaqani-3.webp"><img src="images/small/joshaqani-3.webp" width="200" loading="lazy" alt="Joshaqani, madder red"></a> | <a href="images/joshaqani/joshaqani-4.webp"><img src="images/small/joshaqani-4.webp" width="200" loading="lazy" alt="Joshaqani, red with gold border"></a> |
 | [drawn after · کشیده از روی](<https://commons.wikimedia.org/wiki/File:Joshaghan_carpet_ca._1900.jpg>) | [drawn after · کشیده از روی](<https://collections.vam.ac.uk/item/O139084/>) | [drawn after · کشیده از روی](<https://collections.vam.ac.uk/item/O139080/>) | [drawn after · کشیده از روی](<https://collections.vam.ac.uk/item/O139092/>) |
+
+**Joshaqani, angular flowering shrubs** · جوشقانی (بوته‌های شکسته) · `joshaqani-shrubs`
+
+| petrol blue · آبی نفتی |
+|:-:|
+| <a href="images/joshaqani-shrubs/joshaqani-shrubs-1.webp"><img src="images/small/joshaqani-shrubs-1.webp" width="200" loading="lazy" alt="Joshaqani, angular flowering shrubs, petrol blue"></a> |
+| a real carpet near this one · قالی واقعیِ نزدیک به آن: [Carpet, possibly Joshaqan, 1870-1880](<https://collections.vam.ac.uk/item/O139084/>), [Carpet with lozenges of flowers, Jawshaqan or Farahan district, 1800-1880](<https://collections.vam.ac.uk/item/O139092/>) |
+
+### [Malband (nomads' pack band)](types/malband.md) · مال‌بند (وریس)
+
+**Pack bands of the nomads** · مال‌بند عشایر · `malband`
+
+| navy · سرمه‌ای | red and navy · سرخ و سرمه‌ای | blue and ivory · آبی و عاجی | black and white · سیاه و سفید |
+|:-:|:-:|:-:|:-:|
+| <a href="images/malband/malband-1.webp"><img src="images/small/malband-1.webp" width="200" loading="lazy" alt="Pack bands of the nomads, navy"></a> | <a href="images/malband/malband-2.webp"><img src="images/small/malband-2.webp" width="200" loading="lazy" alt="Pack bands of the nomads, red and navy"></a> | <a href="images/malband/malband-3.webp"><img src="images/small/malband-3.webp" width="200" loading="lazy" alt="Pack bands of the nomads, blue and ivory"></a> | <a href="images/malband/malband-4.webp"><img src="images/small/malband-4.webp" width="200" loading="lazy" alt="Pack bands of the nomads, black and white"></a> |
+| [drawn after · کشیده از روی](<https://rjohnhowe.wordpress.com/2020/03/29/fred-mushkat-on-warp-faced-textiles-of-the-nomads-of-iran/>) | [drawn after · کشیده از روی](<https://aaj.semnan.ac.ir/article_2584_98079784dba8bfd469d2313cdebe8fcb.pdf>) | [drawn after · کشیده از روی](<https://rjohnhowe.wordpress.com/2014/01/12/mike-tschebull-on-bags-from-sw-and-ne-iran/>) | [drawn after · کشیده از روی](<https://jis.ut.ac.ir/article_62827_ea84cbe047b3f33ed79a02cd264cb22b.pdf>) |
 
 ### [Mehrabi (niche) design](types/mehrabi.md) · محرابی
 
@@ -1197,3 +1585,39 @@
 | ivory · عاجی | red · سرخ | turquoise · فیروزه‌ای | navy · سرمه‌ای |
 |:-:|:-:|:-:|:-:|
 | <a href="images/zell-e-soltan/zell-e-soltan-1.webp"><img src="images/small/zell-e-soltan-1.webp" width="200" loading="lazy" alt="Zell-e Soltan vases, ivory"></a> | <a href="images/zell-e-soltan/zell-e-soltan-2.webp"><img src="images/small/zell-e-soltan-2.webp" width="200" loading="lazy" alt="Zell-e Soltan vases, red"></a> | <a href="images/zell-e-soltan/zell-e-soltan-3.webp"><img src="images/small/zell-e-soltan-3.webp" width="200" loading="lazy" alt="Zell-e Soltan vases, turquoise"></a> | <a href="images/zell-e-soltan/zell-e-soltan-4.webp"><img src="images/small/zell-e-soltan-4.webp" width="200" loading="lazy" alt="Zell-e Soltan vases, navy"></a> |
+
+## Other carpets · فرش‌های دیگر
+
+**Khotan** · ختن · Khotan, East Turkestan · `khotan`
+
+*This type is not in the encyclopedia yet* · *این نوع هنوز در دانشنامه نیست*
+
+Khotan is an oasis town on the old Silk Road, at the edge of the Taklamakan desert, and a traveller wrote of its carpets as early as the seventh century. Its drawing stands between two worlds: key fret and cloud heads from China, pomegranates and lattices shared with lands to the west. The round medallion on a quiet ground, alone, in pairs or in threes, is one of its best-known plans.
+
+<div dir="rtl">
+
+ختن شهری است در واحه‌ای بر راه ابریشم کهن، در کنار بیابان تکله‌مکان، و مسافری در سدهٔ هفتم میلادی از فرش آن یاد کرده است. نقش ختن میان دو جهان ایستاده است: خط کلید و سر ابر از چین، و انار و شبکه که با سرزمین‌های غربی‌تر مشترک است. ترنج گرد بر زمینه‌ای آرام، تنها یا دوتایی یا سه‌تایی، از شناخته‌ترین نقشه‌های آن است.
+
+</div>
+
+| navy · سرمه‌ای | blue · آبی | black · سیاه | red · سرخ |
+|:-:|:-:|:-:|:-:|
+| <a href="images/khotan/khotan-1.webp"><img src="images/small/khotan-1.webp" width="200" loading="lazy" alt="Khotan, navy"></a> | <a href="images/khotan/khotan-2.webp"><img src="images/small/khotan-2.webp" width="200" loading="lazy" alt="Khotan, blue"></a> | <a href="images/khotan/khotan-3.webp"><img src="images/small/khotan-3.webp" width="200" loading="lazy" alt="Khotan, black"></a> | <a href="images/khotan/khotan-4.webp"><img src="images/small/khotan-4.webp" width="200" loading="lazy" alt="Khotan, red"></a> |
+| [drawn after · کشیده از روی](<https://rugandkilim.com/product/antique/antique-samarkand-khotan-geometric-rug-37404/>) | [drawn after · کشیده از روی](<https://rugandkilim.com/product/default/antique-khotan-geometric-medallion-rug-37888/>) | [drawn after · کشیده از روی](<https://www.flickr.com/photos/nazmiyalcollection/4558167873/>) | [drawn after · کشیده از روی](<https://www.sothebys.com/en/auctions/ecatalogue/2014/rug-collection-sale-n09104/lot.161.html>) |
+
+**Fret and cloud-head lattice of Khotan** · شبکهٔ کلیددار ختن (ترکستان شرقی) · Khotan, East Turkestan · `khotan-fret`
+
+*This type is not in the encyclopedia yet* · *این نوع هنوز در دانشنامه نیست*
+
+Khotan is an oasis town on the old Silk Road, at the edge of the Taklamakan desert. Its weavers knew both the key fret and the cloud head of China, and set them into lattices like this. Here rows of lozenges filled with fret take turns with rows of four-lobed flowers whose tips curl like clouds. Whole lozenges of fret in the field, and a carpet all in grey, are not known from the old pieces.
+
+<div dir="rtl">
+
+ختن شهری است در واحه‌ای بر راه ابریشم کهن، در کنار بیابان تکله‌مکان. بافندگانش هم خط کلید چینی را می‌شناختند و هم سر ابر را، و آن‌ها را در شبکه‌هایی مانند این می‌نشاندند. اینجا ردیفی از لوزی‌های پر از خط کلید با ردیفی از گل‌های چهارپره، که نوکشان مثل ابر پیچیده است، به نوبت می‌آید. لوزی سراسر پر از کلید در زمینه، و قالی یکسره خاکستری، در نمونه‌های کهن دیده نشده است.
+
+</div>
+
+| ash grey · خاکستری |
+|:-:|
+| <a href="images/khotan-fret/khotan-fret-1.webp"><img src="images/small/khotan-fret-1.webp" width="200" loading="lazy" alt="Fret and cloud-head lattice of Khotan, ash grey"></a> |
+| a real carpet near this one · قالی واقعیِ نزدیک به آن: [Samarkand Khotan carpet with indigo and red lattice, 1870s, 246 x 399 cm](<https://rugandkilim.com/product/antique/antique-samarkand-khotan-geometric-rug-37404/>), [Khotan rug with a fretwork medallion and key-fret corners, 1870s](<https://rugandkilim.com/product/default/antique-khotan-geometric-medallion-rug-37888/>) |

@@ -57,6 +57,10 @@ Two V&A carpets: one symmetric at about 2,450 knots per dm², the other asymmetr
 - **[Bijar](<bijar.md>)**: Bijar is heavy, stiff and deep-piled; Senneh is thin and light.
 - **[Malayer](<malayer.md>)**: Malayer also uses herati, but larger in scale and usually single-wefted.
 
+### Villages, clans, workshops and designs within it
+
+[Gol-e Vakili](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/111>), [Gol-e Mirza Ali](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/111>), [Arus va Damad](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/111>), [Boteh of Sanandaj](<https://www.carpetmaster.ir/tarheh-farsh/>), [Gol-e Mohammadi of Kurdistan](<https://www.carpet-kashan.ir/طرح-فرش-ایران-مشهوربه-ایلات-عشایر-و-اقو/>), [Mahi of Senneh or Kurdistan](<https://rugtherock.com/blogs/magazine/herati-pattern-persian-rugs>), [Sag-mahi](<https://rugtherock.com/blogs/magazine/herati-pattern-persian-rugs>)
+
 <div dir="rtl">
 
 ## سنه
@@ -108,6 +112,10 @@ Two V&A carpets: one symmetric at about 2,450 knots per dm², the other asymmetr
 
 - **[بیجار](<bijar.md>)**: بیجار سنگین، سفت و پرپشت است؛ سنه نازک و سبک.
 - **[ملایر](<malayer.md>)**: ملایر هم ماهی‌درهم دارد ولی درشت‌تر و معمولاً تک‌پود است.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[گل وکیلی](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/111>)، [گل میرزاعلی](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/111>)، [عروس و داماد](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/111>)، [بته سنندج](<https://www.carpetmaster.ir/tarheh-farsh/>)، [گل محمدی کردستان](<https://www.carpet-kashan.ir/طرح-فرش-ایران-مشهوربه-ایلات-عشایر-و-اقو/>)، [ماهی سنه (کردستان)](<https://rugtherock.com/blogs/magazine/herati-pattern-persian-rugs>)، [سگ‌ماهی](<https://rugtherock.com/blogs/magazine/herati-pattern-persian-rugs>)
 
 
 </div>

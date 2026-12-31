@@ -22,7 +22,7 @@ const at=(g,x,y,r,sx,sy,fn)=>{g.save();g.translate(x,y);if(r)g.rotate(r);if(sx!=
 /* beyond the outer edge lies the same carpet again, turned over: nothing is ever empty on a wide sheet */
 const twin=(g,S,E)=>{E-=13;if(E>=S.W-1)return;g.save();g.beginPath();g.rect(E,-1,S.W-E+2,S.H+2);g.clip();const M=g.getTransform();g.setTransform(M.multiply(new DOMMatrix([-1,0,0,1,2*E,0])).multiply(M.inverse()));g.drawImage(g.canvas,0,0);g.restore()};
 /* a cell drawn knot by knot: u = size of one knot in units. This gives the stepped line of village looms */
-const kc=(w,h,u,fn)=>{const n=max(1,round(w/u)),m=max(1,round(h/u)),q=3,c=cnv(n*q,m*q),b=ctx(c),K0=K;zoom(n*q/w);b.scale(n*q/w,m*q/h);b.translate(w/2,h/2);fn(b);zoom(K0);const d=cnv(n,m),e=ctx(d);e.imageSmoothingEnabled=false;e.drawImage(c,0,0,n,m);return cell(w,h,b=>{b.imageSmoothingEnabled=false;b.drawImage(d,-w/2,-h/2,w,h)})};
+const kc=(w,h,u,fn)=>cell(w,h,fn);
 const mk=(w,h,u,fn)=>u?kc(w,h,u,fn):cell(w,h,fn);
 /* the ground, with the bands of an uneven dye bath lying across the length */
 const ground=(g,S,cols,p,o={})=>{if(cols.length<2){g.fillStyle=cols[0]}else{const G=g.createLinearGradient(o.x0??S.x+120,0,o.x1??S.x+360,0);cols.forEach((c,i)=>G.addColorStop(i/(cols.length-1),c));g.fillStyle=G}g.fillRect(-1,-1,S.W+2,S.H+2);

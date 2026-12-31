@@ -17,7 +17,7 @@
 - Layout: Repeat, Medallion, Several medallions, Vase, All-over, Directional
 - Motifs: Boteh, paisley, tulip, Bird, Vase, Gol-farang, foreign flower, Lozenge, Star, Rosette
 - How sure we are: high: good sources agree
-- Types within it: [Afshar boteh](<afshar-boteh.md>), [Afshar kheshti (compartment design)](<afshar-kheshti.md>), [Afshar morghi (bird design)](<afshar-morghi.md>), [Baft](<baft.md>), [Heshmat](<heshmat.md>), [Jiroft and Esfandagheh](<jiroft.md>), [Musa-khani](<musakhani.md>), [Se-kalleh (three heads)](<se-kalleh.md>), [Shahr-e Babak](<shahr-e-babak.md>), [Sirjan](<sirjan.md>)
+- Types within it: [Afshar bags](<afshar-bags.md>), [Afshar boteh](<afshar-boteh.md>), [Afshar kheshti (compartment design)](<afshar-kheshti.md>), [Afshar morghi (bird design)](<afshar-morghi.md>), [Baft](<baft.md>), [Chehel-mashuleh kilim (Baft)](<chehel-mashuleh.md>), [Heshmat](<heshmat.md>), [Jiroft and Esfandagheh](<jiroft.md>), [Musa-khani](<musakhani.md>), [Se-kalleh (three heads)](<se-kalleh.md>), [Shahr-e Babak](<shahr-e-babak.md>), [Sirjan](<sirjan.md>)
 
 The Afshar are Turkic-speaking tribes, groups of whom were settled in Kerman from the time of Shah Tahmasp and later of Nader Shah. Summer was spent below Mount Lalehzar and winter in the warm land of Hajiabad, and a large part stayed in villages. Living next to one of the greatest carpet cities of Iran, the women of the tribe took the boteh, the vase and the European rose from shawls and city carpets and wove them freely in angular shapes and bright colour; beside these they kept their own diamonds, birds and hooks. Few tribes therefore have so many designs: boteh, tulip lattice, birds, vases, se-kalleh, Heshmat, Musa-khani and gol-farang. In the trade almost every tribal or village rug of Kerman is called Afshar; Aghil Sistani, who has done years of research in the region, reminds us that many are the work of other tribes. The rugs are mostly small and nearly square. Soft wool, warm red, a brilliant blue, red or orange wefts, and strips of flatweave at the ends make them easy to know.
 
@@ -56,6 +56,10 @@ The symmetric knot is taken as more tribal, the asymmetric as village work; row 
 - **[Qashqai](<qashqai.md>)**: Qashqai rugs are suppler, with smaller scattered figures.
 - **[Khamseh](<khamseh.md>)**: Khamseh rugs are darker red and more often on brown warps.
 
+### Villages, clans, workshops and designs within it
+
+[Raini](<https://jfava.ut.ac.ir/article_93896_b9680590ac9e34668f03800a499e9538.pdf>), [Hajiabad and Dartujan (Hormozgan)](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/101>), [Khersak of Dartujan](<https://www.parnoun.com/blog/handicrafts/hormozgan-crafts>), [Gol-e samavari](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/101>), [Lak of Kerman](<https://ashayersirjan.blogfa.com/post/12>), [Bardsir](<https://zenodo.org/records/21162175>), [Lak Bakhtiari of Kerman](<https://zenodo.org/records/21163231>), [Barakallah](<https://zenodo.org/records/21162175>)
+
 <div dir="rtl">
 
 ## افشار
@@ -69,9 +73,9 @@ The symmetric knot is taken as more tribal, the asymmetric as village work; row 
 - بافندگان: ایل ترک‌تبار افشار و همسایگانش: بچاقچی، رائینی، لری، مهنی، جبال‌بارزی و روستاییان فارس
 - دوره: کوچ به کرمان از دورهٔ صفوی؛ قالی‌های شناخته از سدهٔ نوزدهم‌اند و بافت ادامه دارد.
 - نقشه: واگیره‌ای، ترنج‌دار، چندترنجی، گلدانی، سراسری، یک‌سویه
-- نقش‌ها: بته‌جقه، مرغ و پرنده، گلدانی، گل‌فرنگ، لوزی، ستاره، گل چندپر
+- نقش‌ها: بته‌جقه، لاله، مرغ و پرنده، گلدانی، گل‌فرنگ، لوزی، ستاره، گل چندپر
 - چه اندازه مطمئنیم: زیاد: منابع خوب با هم می‌خوانند
-- گونه‌های درون آن: [بته‌ای افشار](<afshar-boteh.md>)، [خشتی افشار](<afshar-kheshti.md>)، [مرغی افشار](<afshar-morghi.md>)، [بافت](<baft.md>)، [حشمت](<heshmat.md>)، [جیرفت و اسفندقه](<jiroft.md>)، [موسی‌خانی](<musakhani.md>)، [سه‌کله](<se-kalleh.md>)، [شهربابک](<shahr-e-babak.md>)، [سیرجان](<sirjan.md>)
+- گونه‌های درون آن: [خورجین، چنته و نمکدان افشار](<afshar-bags.md>)، [بته‌ای افشار](<afshar-boteh.md>)، [خشتی افشار](<afshar-kheshti.md>)، [مرغی افشار](<afshar-morghi.md>)، [بافت](<baft.md>)، [گلیم چهل‌ماشوله](<chehel-mashuleh.md>)، [حشمت](<heshmat.md>)، [جیرفت و اسفندقه](<jiroft.md>)، [موسی‌خانی](<musakhani.md>)، [سه‌کله](<se-kalleh.md>)، [شهربابک](<shahr-e-babak.md>)، [سیرجان](<sirjan.md>)
 
 افشارها از ایل‌های ترک‌زبان‌اند که از روزگار شاه تهماسب و سپس نادرشاه گروه‌هایی از آنان در کرمان جای گرفتند. تابستان در دامنهٔ لاله‌زار و زمستان در گرمسیر حاجی‌آباد می‌گذشت و گروه بزرگی در روستاها ماندگار شد. در همسایگی یکی از بزرگ‌ترین شهرهای قالی ایران، زنان ایل بته، گلدان و گل فرنگ را از شال و قالی شهری گرفتند و با دست آزاد به شکل‌های شکسته و رنگ‌های درخشان بافتند؛ در کنار آن لوزی‌ها و پرنده‌ها و پیچک‌های ایلی خود را هم نگه داشتند. به همین سبب کمتر ایلی این‌همه نقشهٔ گوناگون دارد: بته‌ای، لاله و شبکه، مرغی، گلدانی، سه‌کله، حشمت، موسی‌خانی و گل فرنگ. در بازار تقریباً هر قالیچهٔ ایلی و روستایی کرمان را افشار می‌خوانند؛ عقیل سیستانی، که سال‌ها در این منطقه پژوهش کرده، یادآور می‌شود که بسیاری از آن‌ها کار ایل‌های دیگر است. اندازه بیشتر کوچک و نزدیک به مربع است. پشم نرم، سرخ گرم، آبی درخشان و پودهای سرخ یا نارنجی، همراه با نوارهای گلیم در دو سر، این قالیچه‌ها را شناختنی می‌کند.
 
@@ -107,6 +111,10 @@ The symmetric knot is taken as more tribal, the asymmetric as village work; row 
 - **[قشقایی](<qashqai.md>)**: قشقایی چلهٔ پشمی نرم‌تر و نقش‌های ریزتر پراکنده دارد.
 - **[خمسه](<khamseh.md>)**: خمسه سرخ تیره‌تر و چلهٔ قهوه‌ای بیشتر دارد.
 
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[رائینی](<https://jfava.ut.ac.ir/article_93896_b9680590ac9e34668f03800a499e9538.pdf>)، [حاجی‌آباد و درتوجان هرمزگان](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/101>)، [خرسک درتوجان](<https://www.parnoun.com/blog/handicrafts/hormozgan-crafts>)، [گل سماوری](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/101>)، [لک کرمان](<https://ashayersirjan.blogfa.com/post/12>)، [بردسیر](<https://zenodo.org/records/21162175>)، [لک بختیاری کرمان](<https://zenodo.org/records/21163231>)، [برک‌الله](<https://zenodo.org/records/21162175>)
+
 
 </div>
 
@@ -129,6 +137,20 @@ New drawings after the type, made in code. They are not pictures of real carpets
 | ivory · عاجی | navy · سرمه‌ای | green · سبز | copper · مسی |
 |:-:|:-:|:-:|:-:|
 | <a href="../images/afshar-roses/afshar-roses-1.webp"><img src="../images/small/afshar-roses-1.webp" width="180" loading="lazy" alt="Afshar roses, ivory"></a> | <a href="../images/afshar-roses/afshar-roses-2.webp"><img src="../images/small/afshar-roses-2.webp" width="180" loading="lazy" alt="Afshar roses, navy"></a> | <a href="../images/afshar-roses/afshar-roses-3.webp"><img src="../images/small/afshar-roses-3.webp" width="180" loading="lazy" alt="Afshar roses, green"></a> | <a href="../images/afshar-roses/afshar-roses-4.webp"><img src="../images/small/afshar-roses-4.webp" width="180" loading="lazy" alt="Afshar roses, copper"></a> |
+
+**Afshar bags · خورجین و چنتهٔ افشار**
+
+| red and green · سرخ و سبز | navy · سرمه‌ای | dark blue and red · سرمه‌ای و سرخ | blue · آبی |
+|:-:|:-:|:-:|:-:|
+| <a href="../images/afshar-bags/afshar-bags-1.webp"><img src="../images/small/afshar-bags-1.webp" width="180" loading="lazy" alt="Afshar bags, red and green"></a> | <a href="../images/afshar-bags/afshar-bags-2.webp"><img src="../images/small/afshar-bags-2.webp" width="180" loading="lazy" alt="Afshar bags, navy"></a> | <a href="../images/afshar-bags/afshar-bags-3.webp"><img src="../images/small/afshar-bags-3.webp" width="180" loading="lazy" alt="Afshar bags, dark blue and red"></a> | <a href="../images/afshar-bags/afshar-bags-4.webp"><img src="../images/small/afshar-bags-4.webp" width="180" loading="lazy" alt="Afshar bags, blue"></a> |
+| [drawn after · کشیده از روی](<https://ne-rugsociety.org/spbag-exhibit/afshar-bag-face-plate-6/>) | [drawn after · کشیده از روی](<https://ne-rugsociety.org/spbag-exhibit/afshar-bag-2/>) | [drawn after · کشیده از روی](<https://www.christopherleggeorientalcarpets.com/products/view/late-19th-century-afshar-khorjin/>) | [drawn after · کشیده از روی](<https://ne-rugsociety.org/spbag-exhibit/afshar-bag-face-25/>) |
+
+**Chehel-mashuleh kilim · گلیم چهل‌ماشوله**
+
+| red and navy · سرخ و سرمه‌ای | ivory and red · عاجی و سرخ | scarlet · سرخ آتشین | dark purple · بنفش تیره |
+|:-:|:-:|:-:|:-:|
+| <a href="../images/chehel-mashuleh/chehel-mashuleh-1.webp"><img src="../images/small/chehel-mashuleh-1.webp" width="180" loading="lazy" alt="Chehel-mashuleh kilim, red and navy"></a> | <a href="../images/chehel-mashuleh/chehel-mashuleh-2.webp"><img src="../images/small/chehel-mashuleh-2.webp" width="180" loading="lazy" alt="Chehel-mashuleh kilim, ivory and red"></a> | <a href="../images/chehel-mashuleh/chehel-mashuleh-3.webp"><img src="../images/small/chehel-mashuleh-3.webp" width="180" loading="lazy" alt="Chehel-mashuleh kilim, scarlet"></a> | <a href="../images/chehel-mashuleh/chehel-mashuleh-4.webp"><img src="../images/small/chehel-mashuleh-4.webp" width="180" loading="lazy" alt="Chehel-mashuleh kilim, dark purple"></a> |
+| [drawn after · کشیده از روی](<https://jfava.ut.ac.ir/article_93896_b9680590ac9e34668f03800a499e9538.pdf>) | [drawn after · کشیده از روی](<https://jfava.ut.ac.ir/article_93896_b9680590ac9e34668f03800a499e9538.pdf>) | [drawn after · کشیده از روی](<https://jfava.ut.ac.ir/article_93896_b9680590ac9e34668f03800a499e9538.pdf>) | [drawn after · کشیده از روی](<https://jfava.ut.ac.ir/article_93896_b9680590ac9e34668f03800a499e9538.pdf>) |
 
 ## Sources · منابع
 

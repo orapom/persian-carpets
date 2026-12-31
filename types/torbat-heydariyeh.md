@@ -53,6 +53,10 @@ Warp depression is the chief mark of the group, with exceptions.
 - **[Bahluli](<bahluli.md>)**: Bahluli rugs have the symmetric knot
 - **[Timuri](<timuri.md>)**: Timuri rugs use less white and have level warps
 
+### Villages, clans, workshops and designs within it
+
+[Jan-Mirzai](<https://irancarpet.ir/دست-بافته‌های-بلوچ/>), [Rahim-Khani](<https://fa.wikipedia.org/wiki/بلوچ‌های_خراسان>), [Bayazidi](<https://fa.wikipedia.org/wiki/بلوچ‌های_خراسان>), [Ali-Ek](<http://www.caroun.com/Rug/CountriesRug/IranRug/BaluchRug/2-BaluchRug-Weavers.html>)
+
 <div dir="rtl">
 
 ## قالیچهٔ تربت حیدریه
@@ -66,7 +70,7 @@ Warp depression is the chief mark of the group, with exceptions.
 - بافندگان: طایفه‌های بلوچ و همسایگانشان؛ بخشی از این بافته‌ها در غرب به قرایی‌ها نسبت داده می‌شود
 - دوره: نمونه‌های گردآوری‌شده بیشتر از سدهٔ نوزدهم و آغاز بیستم
 - نقشه: واگیره‌ای، سراسری، محرابی
-- نقش‌ها: میناخانی، گل چندپر، تاک پیچان
+- نقش‌ها: میناخانی، گل چندپر، تاک پیچان، نقش S
 - چه اندازه مطمئنیم: متوسط: اصل مطلب منبع دارد، ولی شاید جزئیات قطعی نباشد
 - بخشی از: [قالیچهٔ بلوچ](<baluch.md>)
 
@@ -102,6 +106,10 @@ Warp depression is the chief mark of the group, with exceptions.
 
 - **[قالیچهٔ بهلولی](<bahluli.md>)**: بهلولی گره متقارن دارد
 - **[قالیچهٔ تیموری](<timuri.md>)**: تیموری کمتر سفید دارد و تارش هم‌سطح است
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[جان‌میرزایی](<https://irancarpet.ir/دست-بافته‌های-بلوچ/>)، [رحیم‌خانی](<https://fa.wikipedia.org/wiki/بلوچ‌های_خراسان>)، [بایزیدی](<https://fa.wikipedia.org/wiki/بلوچ‌های_خراسان>)، [علی‌اِک](<http://www.caroun.com/Rug/CountriesRug/IranRug/BaluchRug/2-BaluchRug-Weavers.html>)
 
 
 </div>

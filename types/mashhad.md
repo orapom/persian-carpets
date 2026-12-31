@@ -17,7 +17,7 @@
 - Layout: Medallion and corners, All-over, Pictorial
 - Motifs: Shah Abbasi palmettes, Eslimi, arabesque, Sickle leaf, Herati, mahi, Hunting scene, Human figure
 - How sure we are: high: good sources agree
-- Types within it: [Amoghli (Mashhad workshop)](<amoghli.md>), [Saber (Mashhad workshop)](<saber.md>)
+- Types within it: [Amoghli (Mashhad workshop)](<amoghli.md>), [Astan-e Qods carpets](<mashhad-astan-quds.md>), [Makhmalbaf Mashhad](<mashhad-makhmalbaf.md>), [Saber (Mashhad workshop)](<saber.md>)
 
 Mashhad is a city of pilgrimage, and its carpets have always been tied to the shrine of Imam Reza and the caravans of pilgrims. Shah Abbas is said to have given a carpet to the shrine, though no clear record of Safavid weaving in the city itself survives. Export grew in the 19th century, and around 1900 merchants from Tabriz opened workshops. From then two ways of weaving stood side by side: Farsbaf, with the local asymmetric knot, sometimes jufti, and Turkbaf, with the symmetric knot and the Tabriz hook. These names mean techniques, not designs, so they have no separate entries here. In 1910 about 1,500 Farsbaf and 500 Turkbaf looms were counted. The red of Mashhad, called laki, comes from cochineal and leans slightly to violet. Mohammad-Ebrahim Makhmalbaf and Haj Ali Khamenei were well-known makers, but we found no signed carpet of theirs that could be seen. A weaver's work is counted in moqat, a unit of twelve thousand knots. People value the size, the deep colour and the complete order of the design.
 
@@ -58,6 +58,10 @@ Mostly 30 to 35 raj, sometimes 40; jufti knots occur in Farsbaf work.
 - **[Amoghli (Mashhad workshop)](<amoghli.md>)**: Amoghli work is far finer and draws on Safavid carpets
 - **[Kashan](<kashan.md>)**: Kashan has a longer medallion and finer foundation; Mashhad has a rounder medallion and a bluer red
 
+### Villages, clans, workshops and designs within it
+
+[Torqabeh](<https://fa.wikipedia.org/wiki/قالی_ایرانی>), [Mahmoud Ghazikhani](<https://fa.wikipedia.org/wiki/قالی_مشهد>), [Ali and Qasem Khamenei](<https://fa.wikipedia.org/wiki/قالی_مشهد>), [Khalil Khadivi](<https://fa.wikipedia.org/wiki/قالی_مشهد>), [Makhmalbaf Tabasi (Gholamhossein Makhmali and sons)](<https://fa.wikipedia.org/wiki/قالی_مشهد>), [Kazem Sheshgelani](<https://fa.wikipedia.org/wiki/قالی_مشهد>), [Akhavan Nassaj](<https://fa.wikipedia.org/wiki/قالی_مشهد>), [Heydar Kafipour (Kafi)](<https://fa.wikipedia.org/wiki/قالی_مشهد>), [Sekhavati](<https://fa.wikipedia.org/wiki/قالی_مشهد>), [Ghayuri](<https://fa.wikipedia.org/wiki/قالی_مشهد>), [Sheikh Gholam Burangi](<https://fa.wikipedia.org/wiki/قالی_مشهد>), [Abdol Momeni](<https://fa.wikipedia.org/wiki/قالی_مشهد>), [Zarrineh](<https://fa.wikipedia.org/wiki/قالی_مشهد>), [Shushtari](<https://fa.wikipedia.org/wiki/قالی_مشهد>), [Abbas Naderi](<https://fa.wikipedia.org/wiki/قالی_مشهد>), [Hossein and Reza Derakhshi](<https://fa.wikipedia.org/wiki/قالی_مشهد>), [Shandiz](<https://fa.wikipedia.org/wiki/قالی_مشهد>), [Zoshk](<https://fa.wikipedia.org/wiki/قالی_مشهد>), [Jagharq](<https://fa.wikipedia.org/wiki/قالی_مشهد>), [Nowghand](<https://fa.wikipedia.org/wiki/قالی_مشهد>), [Khadivi (signed carpets)](<https://www.catalinarug.com/product/signature-mashad-rug-10-x-137/>), [Fakour Neyshaburi](<https://www.carpet-kashan.ir/%D9%81%D8%B1%D8%B4-%D9%85%D8%B4%D9%87%D8%AF/>), [Sepahdari (Sepahsalari) design](<https://www.carpet-kashan.ir/%D9%81%D8%B1%D8%B4-%D9%85%D8%B4%D9%87%D8%AF/>), [Kuzehkanani design](<https://www.carpet-kashan.ir/%D9%81%D8%B1%D8%B4-%D9%85%D8%B4%D9%87%D8%AF/>), [Samourad design](<https://www.carpet-kashan.ir/%D9%81%D8%B1%D8%B4-%D9%85%D8%B4%D9%87%D8%AF/>)
+
 <div dir="rtl">
 
 ## قالی مشهد
@@ -73,7 +77,7 @@ Mostly 30 to 35 raj, sometimes 40; jufti knots occur in Farsbaf work.
 - نقشه: لچک‌ترنج، سراسری، تصویری
 - نقش‌ها: گل شاه‌عباسی، اسلیمی، برگ داسی، ماهی‌درهم (هراتی)، شکارگاه، پیکرهٔ آدمی
 - چه اندازه مطمئنیم: زیاد: منابع خوب با هم می‌خوانند
-- گونه‌های درون آن: [قالی عمواوغلی](<amoghli.md>)، [قالی صابر](<saber.md>)
+- گونه‌های درون آن: [قالی عمواوغلی](<amoghli.md>)، [قالی آستان قدس](<mashhad-astan-quds.md>)، [مخملباف مشهد](<mashhad-makhmalbaf.md>)، [قالی صابر](<saber.md>)
 
 مشهد شهر زیارت است و قالی آن همیشه با بارگاه امام رضا و کاروان زائران پیوند داشته است. می‌گویند شاه‌عباس قالی‌ای به حرم پیشکش کرد، هرچند سند روشنی از بافت دورهٔ صفوی در خود شهر نمانده است. صادرات از سدهٔ نوزدهم جان گرفت و بازرگانان تبریزی نزدیک سال ۱۹۰۰ کارگاه‌هایی زدند. از همان روز دو شیوه کنار هم ماند: فارسی‌باف با گره نامتقارن محلی، که گاه جفتی است، و ترکی‌باف با گره متقارن و قلاب تبریزی. این دو نام شیوهٔ بافت‌اند، نه دو نوع نقش، و برای همین اینجا مدخل جدا ندارند. در سال ۱۲۸۹ خورشیدی حدود ۱۵۰۰ دار فارسی‌باف و ۵۰۰ دار ترکی‌باف در شهر شمرده‌اند. قرمز مشهد، که لاکی گفته می‌شود، از قرمزدانه می‌آید و اندکی به بنفش می‌زند. محمدابراهیم مخملباف و حاج‌علی خامنه‌ای از نامداران شهر بودند، ولی قالی امضاداری از آنان که بتوان دید نیافتیم. در مشهد، واحد شمارش کار بافنده مقاط است که دوازده هزار گره دارد. دوستداران بزرگی، رنگ ژرف و نظم کامل نقشه را در این قالی می‌پسندند.
 
@@ -110,6 +114,10 @@ Mostly 30 to 35 raj, sometimes 40; jufti knots occur in Farsbaf work.
 
 - **[قالی عمواوغلی](<amoghli.md>)**: کار عمواوغلی بسیار ریزبافت‌تر است و طرحش از قالی‌های صفوی می‌آید
 - **[کاشان](<kashan.md>)**: کاشان ترنج کشیده‌تر و چلهٔ ظریف‌تر دارد؛ مشهد ترنج گردتر و قرمزی کبودتر
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[طرقبه](<https://fa.wikipedia.org/wiki/قالی_ایرانی>)، [محمود قاضی‌خانی](<https://fa.wikipedia.org/wiki/قالی_مشهد>)، [علی و قاسم خامنه‌ای](<https://fa.wikipedia.org/wiki/قالی_مشهد>)، [خلیل خدیوی](<https://fa.wikipedia.org/wiki/قالی_مشهد>)، [مخملباف طبسی](<https://fa.wikipedia.org/wiki/قالی_مشهد>)، [کاظم ششگلانی](<https://fa.wikipedia.org/wiki/قالی_مشهد>)، [غلامرضا اخوان نساج](<https://fa.wikipedia.org/wiki/قالی_مشهد>)، [حیدر کافی‌پور (کافی)](<https://fa.wikipedia.org/wiki/قالی_مشهد>)، [سید مصطفی سخاوتی](<https://fa.wikipedia.org/wiki/قالی_مشهد>)، [محمدحسین غیوری](<https://fa.wikipedia.org/wiki/قالی_مشهد>)، [شیخ غلام بورنگی](<https://fa.wikipedia.org/wiki/قالی_مشهد>)، [عبدل مومنی](<https://fa.wikipedia.org/wiki/قالی_مشهد>)، [زرینه](<https://fa.wikipedia.org/wiki/قالی_مشهد>)، [شوشتری](<https://fa.wikipedia.org/wiki/قالی_مشهد>)، [عباس نادری](<https://fa.wikipedia.org/wiki/قالی_مشهد>)، [حسین و رضا درخشی](<https://fa.wikipedia.org/wiki/قالی_مشهد>)، [شاندیز](<https://fa.wikipedia.org/wiki/قالی_مشهد>)، [زشک](<https://fa.wikipedia.org/wiki/قالی_مشهد>)، [جاغرق](<https://fa.wikipedia.org/wiki/قالی_مشهد>)، [نوغند](<https://fa.wikipedia.org/wiki/قالی_مشهد>)، [خدیوی مشهد](<https://www.catalinarug.com/product/signature-mashad-rug-10-x-137/>)، [فکور نیشابوری](<https://www.carpet-kashan.ir/%D9%81%D8%B1%D8%B4-%D9%85%D8%B4%D9%87%D8%AF/>)، [طرح سپهداری یا سپهسالاری](<https://www.carpet-kashan.ir/%D9%81%D8%B1%D8%B4-%D9%85%D8%B4%D9%87%D8%AF/>)، [طرح کوزه‌کنانی](<https://www.carpet-kashan.ir/%D9%81%D8%B1%D8%B4-%D9%85%D8%B4%D9%87%D8%AF/>)، [طرح سامورد](<https://www.carpet-kashan.ir/%D9%81%D8%B1%D8%B4-%D9%85%D8%B4%D9%87%D8%AF/>)
 
 
 </div>

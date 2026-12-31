@@ -57,6 +57,10 @@ The range converts 45–80 knots per square inch quoted in the Turkotek discussi
 - **[Old Kurdish carpets of Kurdistan](<kurdistan-old.md>)**: The line between the two depends largely on expert opinion.
 - **[Jaff](<jaff.md>)**: Jaf also has hooked diamonds, but mostly on bags.
 
+### Villages, clans, workshops and designs within it
+
+[Gork, Mamash, Mangur, Piran, Mokri, Dehbokri](<https://rugtherock.com/blogs/magazine/savojbolagh-kurdish-rugs-mahabad>), [Bukan](<https://fa.wikipedia.org/wiki/قالی_ایرانی>)
+
 <div dir="rtl">
 
 ## ساوجبلاغ مهاباد
@@ -108,6 +112,10 @@ The range converts 45–80 knots per square inch quoted in the Turkotek discussi
 
 - **[قالی کهن کردستان](<kurdistan-old.md>)**: مرز این دو بیشتر به نظر کارشناس بسته است.
 - **[جاف](<jaff.md>)**: جاف هم لوزی قلاب‌دار دارد، ولی بیشتر در کیسه.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[گورک، مامش، منگور، پیران، مکری، دهبکری](<https://rugtherock.com/blogs/magazine/savojbolagh-kurdish-rugs-mahabad>)، [بوکان](<https://fa.wikipedia.org/wiki/قالی_ایرانی>)
 
 
 </div>

@@ -8,7 +8,7 @@
 
 **Rounded quartered guls in strict rows on warm red, the design the world market calls Bukhara.**
 
-- Also called: Teke, Tekke Bukhara, Bokhara, Akhal, Mary, آخال, بخارا, تکهٔ خراسان
+- Also called: Teke, Tekke Bukhara, Bokhara, Akhal, Mary, آخال, بخارا, تکهٔ خراسان, Royal Bokhara, Princess Bokhara
 - Kind: Tribal
 - Region: Turkmen lands
 - Place: The Akhal and Merv oases; in Iran, villages of northern Khorasan
@@ -56,13 +56,17 @@ Persian sources report the Turkish knot and up to 40 or 50 raj for the Tekke of 
 - **[Salor](<salor.md>)**: The Salor gul is rounder, has no linking lines and stands on a more open ground
 - **[Saryk](<saryk.md>)**: Saryk work has symmetric knots and may use white cotton in the pile
 
+### Villages, clans, workshops and designs within it
+
+[Mari Gol](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/118>)
+
 <div dir="rtl">
 
 ## قالی تکه
 
 **گل گرد چهاربخشی در ردیف‌های منظم روی سرخ گرم؛ نقشی که بازار جهان آن را بخارا می‌نامد.**
 
-- نام‌های دیگر: Teke، Tekke Bukhara، Bokhara، Akhal، Mary، آخال، بخارا، تکهٔ خراسان
+- نام‌های دیگر: Teke، Tekke Bukhara، Bokhara، Akhal، Mary، آخال، بخارا، تکهٔ خراسان، Royal Bokhara, Princess Bokhara
 - نوع: ایلی
 - ناحیه: سرزمین‌های ترکمن
 - جا: واحهٔ آخال و مرو؛ در ایران روستاهای شمال خراسان
@@ -106,6 +110,10 @@ Persian sources report the Turkish knot and up to 40 or 50 raj for the Tekke of 
 
 - **[قالی سالور](<salor.md>)**: گل سالور گردتر است، خط پیوند ندارد و زمینه خالی‌تر است
 - **[قالی ساریق](<saryk.md>)**: ساریق گره متقارن دارد و پنبهٔ سفید در پرزش می‌آید
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[ماری گول](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/118>)
 
 
 </div>

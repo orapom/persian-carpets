@@ -50,6 +50,10 @@ Its technical structure is not given in the sources seen; the symmetric knot is 
 
 - **[Zanjan](<zanjan.md>)**: Zanjan is more often single-medallion and coarser
 
+### Villages, clans, workshops and designs within it
+
+[Shaqaqi](<https://dyadartisans.com/guide>)
+
 <div dir="rtl">
 
 ## میانه
@@ -98,6 +102,10 @@ Its technical structure is not given in the sources seen; the symmetric knot is 
 ### با چه اشتباه می‌شود
 
 - **[زنجان](<zanjan.md>)**: زنجان بیشتر تک‌ترنج و درشت‌تر است
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[شقاقی](<https://dyadartisans.com/guide>)
 
 
 </div>

@@ -56,6 +56,10 @@ From V&A IS.962-1883: knots open right, 612 per dm².
 
 - **[Beshir](<beshir.md>)**: Beshir is a sub-group with garden and cloud designs in long format
 
+### Villages, clans, workshops and designs within it
+
+[Ali-Eli](<https://rjohnhowe.wordpress.com/2017/11/>), [Khalatch](<https://www.gutenberg.org/files/30025/30025-h/30025-h.htm>)
+
 <div dir="rtl">
 
 ## قالی ارساری
@@ -69,7 +73,7 @@ From V&A IS.962-1883: knots open right, 612 per dm².
 - بافندگان: زنان ارساری و همسایگانشان در روستاهای کنار رود
 - دوره: نمونه‌های موزه‌ای از سدهٔ نوزدهم؛ بافت در افغانستان ادامه دارد
 - نقشه: واگیره‌ای، سراسری، ترنج‌دار
-- نقش‌ها: گل ترکمن، ماهی‌درهم (هراتی)، گل چندپر، میناخانی، ستاره
+- نقش‌ها: گل ترکمن، ماهی‌درهم (هراتی)، گل چندپر، میناخانی، ستاره، نقش S
 - چه اندازه مطمئنیم: زیاد: منابع خوب با هم می‌خوانند
 - گونه‌های درون آن: [قالی بشیر](<beshir.md>)
 
@@ -106,6 +110,10 @@ From V&A IS.962-1883: knots open right, 612 per dm².
 ### با چه اشتباه می‌شود
 
 - **[قالی بشیر](<beshir.md>)**: بشیر زیرگروهی با نقش باغی و ابری و قطع دراز است
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[علی‌ایلی](<https://rjohnhowe.wordpress.com/2017/11/>)، [خلج ارساری (هولت)](<https://www.gutenberg.org/files/30025/30025-h/30025-h.htm>)
 
 
 </div>

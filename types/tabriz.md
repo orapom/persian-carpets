@@ -17,7 +17,7 @@
 - Layout: Medallion, Medallion and corners, All-over, Prayer niche, Tree, Pictorial, Compartments, Vase
 - Motifs: Herati, mahi, Shah Abbasi palmettes, Eslimi, arabesque, Palmette, Tree, Vase, Animals, Writing
 - How sure we are: high: good sources agree
-- Types within it: [Alabaf Tabriz](<tabriz-alabaf.md>), [Benlian Tabriz](<tabriz-benlian.md>), [Haji Jalili Tabriz](<haji-jalili.md>), [Khatibi Tabriz](<tabriz-khatibi.md>), [Modern fine Tabriz (50–70 raj)](<tabriz-modern.md>), [Petag Tabriz](<tabriz-petag.md>), [Tabriz Four Seasons and pictorial](<tabriz-pictorial.md>), [Tabriz Mahi](<tabriz-mahi.md>), [Tabriz garden and panel carpet](<tabriz-kheshti.md>), [Tabriz hunting carpet](<tabriz-hunting.md>)
+- Types within it: [Alabaf Tabriz](<tabriz-alabaf.md>), [Azarshahr](<azarshahr.md>), [Benlian Tabriz](<tabriz-benlian.md>), [Haji Jalili Tabriz](<haji-jalili.md>), [Javan Amirkhiz Tabriz](<tabriz-javan.md>), [Khatibi Tabriz](<tabriz-khatibi.md>), [Modern fine Tabriz (50–70 raj)](<tabriz-modern.md>), [Petag Tabriz](<tabriz-petag.md>), [Tabatabai Tabriz](<tabriz-tabatabai.md>), [Tabriz Four Seasons and pictorial](<tabriz-pictorial.md>), [Tabriz Mahi](<tabriz-mahi.md>), [Tabriz garden and panel carpet](<tabriz-kheshti.md>), [Tabriz hunting carpet](<tabriz-hunting.md>)
 
 Tabriz is among the oldest carpet centres of Iran. After a slack 18th century, Tabriz merchants began in the mid-19th century to send carpets to Europe through Turkey, and set up workshops in the city and in Mashhad, Kerman and Kashan. For this reason no single design defines a Tabriz: medallion and corners, herati, prayer niche, tree, hunt, panels, four seasons and portraits are all found, and Tabriz designers also take patterns from other cities and rework them. What stays the same is the method: a squared cartoon, a symmetric knot tied with a hook, two wefts, cotton or silk warps and a short even pile. Fineness is counted in raj, the number of knots in about seven centimetres. Tabriz carpets have been made for houses, palaces and mosques and, in our time, for walls. People admire the exact line, the endless variety and the named designers. Marand and Maragheh weave in the same city manner and are sold as Tabriz. Its main sub-types have their own entries in this guide.
 
@@ -58,6 +58,10 @@ Figures are from pieces in the V&A: a wool-pile prayer rug at about 3,600 and a 
 - **[Heriz](<heriz.md>)**: Heriz has the same medallion idea in broken lines and coarse weave
 - **[Kashan](<kashan.md>)**: Kashan uses the asymmetric knot and a more constant medallion scheme
 
+### Villages, clans, workshops and designs within it
+
+[Bonab](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/93>), [Azarshahr](<https://fa.wikipedia.org/wiki/رده:قالی_ایرانی>), [Torabi](<https://www.carpet-wiki.com/persian-master-knotters>), [Sadaqiani](<https://ahmadcarpets.com/tabriz/>), [Ipekchi](<https://ahmadcarpets.com/tabriz/>), [Emad](<https://www.carpet-kashan.ir/%D8%B7%D8%B1%D8%A7%D8%AD%D8%A7%D9%86-%D9%85%D8%B9%D8%A7%D8%B5%D8%B1-%D9%81%D8%B1%D8%B4-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86/>), [Salmasi, Antikchi, Ahrabi, Alinasab, Etemadi, Heydarzadeh and Naqqashpur](<https://seeiran.ir/%DA%A9%D8%A7%D8%B1%DA%AF%D8%A7%D9%87-%D9%82%D8%AF%DB%8C%D9%85%DB%8C-%D9%81%D8%B1%D8%B4-%D8%A8%D8%A7%D9%81%DB%8C-%D8%AC%D9%88%D8%A7%D9%86-%D8%AA%D8%A8%D8%B1%DB%8C%D8%B2/>)
+
 <div dir="rtl">
 
 ## تبریز
@@ -73,7 +77,7 @@ Figures are from pieces in the V&A: a wool-pile prayer rug at about 3,600 and a 
 - نقشه: ترنج‌دار، لچک‌ترنج، سراسری، محرابی، درختی، تصویری، قابی و خشتی، گلدانی
 - نقش‌ها: ماهی‌درهم (هراتی)، گل شاه‌عباسی، اسلیمی، گل نیم‌رخ (پالمت)، درخت، گلدانی، جانوران، نوشته
 - چه اندازه مطمئنیم: زیاد: منابع خوب با هم می‌خوانند
-- گونه‌های درون آن: [علاباف تبریز](<tabriz-alabaf.md>)، [تبریز بن‌لیان](<tabriz-benlian.md>)، [حاجی جلیلی](<haji-jalili.md>)، [نقشهٔ خطیبی تبریز](<tabriz-khatibi.md>)، [تبریز ریزبافت امروزی](<tabriz-modern.md>)، [تبریز پتاگ](<tabriz-petag.md>)، [چهارفصل و تصویری تبریز](<tabriz-pictorial.md>)، [ماهی تبریز](<tabriz-mahi.md>)، [خشتی و باغی تبریز](<tabriz-kheshti.md>)، [شکارگاه تبریز](<tabriz-hunting.md>)
+- گونه‌های درون آن: [علاباف تبریز](<tabriz-alabaf.md>)، [آذرشهر](<azarshahr.md>)، [تبریز بن‌لیان](<tabriz-benlian.md>)، [حاجی جلیلی](<haji-jalili.md>)، [جوان امیرخیزی تبریز](<tabriz-javan.md>)، [نقشهٔ خطیبی تبریز](<tabriz-khatibi.md>)، [تبریز ریزبافت امروزی](<tabriz-modern.md>)، [تبریز پتاگ](<tabriz-petag.md>)، [طباطبایی تبریز](<tabriz-tabatabai.md>)، [چهارفصل و تصویری تبریز](<tabriz-pictorial.md>)، [ماهی تبریز](<tabriz-mahi.md>)، [خشتی و باغی تبریز](<tabriz-kheshti.md>)، [شکارگاه تبریز](<tabriz-hunting.md>)
 
 تبریز از کهن‌ترین مرکزهای قالی ایران است. پس از رکود سدهٔ هجدهم، بازرگانان تبریزی از میانهٔ سدهٔ نوزدهم قالی را از راه ترکیه به اروپا فرستادند و در خود شهر و در مشهد، کرمان و کاشان کارگاه زدند. به همین سبب در قالی تبریز نمی‌توان از یک طرح سخن گفت: لچک‌ترنج، ماهی‌درهم، محرابی، درختی، شکارگاه، خشتی، چهارفصل و تابلوی چهره همه در آن هست، و طراح تبریزی گاه نقش شهرهای دیگر را هم می‌گیرد و از نو می‌سازد. آنچه یکی می‌ماند روش کار است: نقشهٔ شطرنجی، گره متقارن با قلاب، دو پود، چلهٔ پنبه یا ابریشم و پرز کوتاه و یکدست. ریزی بافت را با رج می‌سنجند، یعنی شمار گره در نزدیک هفت سانتی‌متر. قالی تبریز برای خانه، کاخ، مسجد و در روزگار ما برای دیوار هم بافته شده است. دوستدارانش دقت خط، گوناگونی بی‌پایان طرح و نام طراحانش را می‌ستایند. قالی مرند و مراغه نیز به همین شیوهٔ شهری است و با نام تبریز فروخته می‌شود. زیرگونه‌های مهم آن در این راهنما مدخل جداگانه دارند.
 
@@ -111,6 +115,10 @@ Figures are from pieces in the V&A: a wool-pile prayer rug at about 3,600 and a 
 - **[هریس](<heriz.md>)**: هریس همان طرح ترنجی را با خط شکسته و بافت درشت دارد
 - **[کاشان](<kashan.md>)**: کاشان گره نامتقارن دارد و لچک‌ترنج آن ثابت‌تر است
 
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[بناب](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/93>)، [آذرشهر](<https://fa.wikipedia.org/wiki/رده:قالی_ایرانی>)، [ترابی](<https://www.carpet-wiki.com/persian-master-knotters>)، [صدقیانی](<https://ahmadcarpets.com/tabriz/>)، [ایپکچی](<https://ahmadcarpets.com/tabriz/>)، [احمد عماد](<https://www.carpet-kashan.ir/%D8%B7%D8%B1%D8%A7%D8%AD%D8%A7%D9%86-%D9%85%D8%B9%D8%A7%D8%B5%D8%B1-%D9%81%D8%B1%D8%B4-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86/>)، [سلماسی، آنتیکچی، احرابی، عالی‌نسب، اعتمادی، حیدرزاده، نقاش‌پور](<https://seeiran.ir/%DA%A9%D8%A7%D8%B1%DA%AF%D8%A7%D9%87-%D9%82%D8%AF%DB%8C%D9%85%DB%8C-%D9%81%D8%B1%D8%B4-%D8%A8%D8%A7%D9%81%DB%8C-%D8%AC%D9%88%D8%A7%D9%86-%D8%AA%D8%A8%D8%B1%DB%8C%D8%B2/>)
+
 
 </div>
 
@@ -132,6 +140,13 @@ New drawings after the type, made in code. They are not pictures of real carpets
 | turquoise · فیروزه‌ای | red · سرخ | saffron · زعفرانی | grey · خاکستری |
 |:-:|:-:|:-:|:-:|
 | <a href="../images/hall-two-medallions/hall-two-medallions-1.webp"><img src="../images/small/hall-two-medallions-1.webp" width="180" loading="lazy" alt="Hall carpet, two medallions, turquoise"></a> | <a href="../images/hall-two-medallions/hall-two-medallions-2.webp"><img src="../images/small/hall-two-medallions-2.webp" width="180" loading="lazy" alt="Hall carpet, two medallions, red"></a> | <a href="../images/hall-two-medallions/hall-two-medallions-3.webp"><img src="../images/small/hall-two-medallions-3.webp" width="180" loading="lazy" alt="Hall carpet, two medallions, saffron"></a> | <a href="../images/hall-two-medallions/hall-two-medallions-4.webp"><img src="../images/small/hall-two-medallions-4.webp" width="180" loading="lazy" alt="Hall carpet, two medallions, grey"></a> |
+
+**Javan Amirkhiz Tabriz · جوان امیرخیزی تبریز**
+
+| navy · سرمه‌ای | raspberry · تمشکی | red with blue border · سرخ با حاشیهٔ آبی | rose red · سرخ گلی |
+|:-:|:-:|:-:|:-:|
+| <a href="../images/tabriz-javan/tabriz-javan-1.webp"><img src="../images/small/tabriz-javan-1.webp" width="180" loading="lazy" alt="Javan Amirkhiz Tabriz, navy"></a> | <a href="../images/tabriz-javan/tabriz-javan-2.webp"><img src="../images/small/tabriz-javan-2.webp" width="180" loading="lazy" alt="Javan Amirkhiz Tabriz, raspberry"></a> | <a href="../images/tabriz-javan/tabriz-javan-3.webp"><img src="../images/small/tabriz-javan-3.webp" width="180" loading="lazy" alt="Javan Amirkhiz Tabriz, red with blue border"></a> | <a href="../images/tabriz-javan/tabriz-javan-4.webp"><img src="../images/small/tabriz-javan-4.webp" width="180" loading="lazy" alt="Javan Amirkhiz Tabriz, rose red"></a> |
+| [drawn after · کشیده از روی](<https://www.nomadicrugs.gallery/product-page/ph-38>) | [drawn after · کشیده از روی](<https://www.knightsantiques.co.uk/1023840/vintage-tabriz-carpet-signed-javan-amirkhis-tabriz-excellent-large-size-circa-1930/>) | [drawn after · کشیده از روی](<https://www.farmandgallery.com/product/carpets/persian/large-persian/javan-amirkhiz/>) | [drawn after · کشیده از روی](<https://www.catalinarug.com/product/tabriz-67-x-95/>) |
 
 **Tabriz roses · گل‌سرخ تبریز**
 

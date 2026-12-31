@@ -8,7 +8,7 @@
 
 **Rugs of eastern Fars with trees and birds on light grounds, between the traditions of Fars and the Kerman Afshar.**
 
-- Also called: Niriz, Neiriz, Neriz, Afshar Neyriz, قالی نی‌ریز, سه‌کنده, طرح جنگل
+- Also called: Niriz, Neiriz, Neriz, Afshar Neyriz, قالی نی‌ریز, سه‌کنده, طرح جنگل, Laristan, Luristan (old trade)
 - Kind: Town
 - Region: Fars
 - Place: Neyriz, beside Lake Bakhtegan
@@ -55,13 +55,17 @@ Persian-speaking weavers tie the asymmetric knot, Arabs the symmetric one.
 - **[Afshar](<afshar.md>)**: Kerman Afshar rugs often have orange-red wefts and an almost square format.
 - **[Shiraz](<shiraz.md>)**: The red of Neyriz is brighter than that of Shiraz.
 
+### Villages, clans, workshops and designs within it
+
+Dehchah of Neyriz
+
 <div dir="rtl">
 
 ## نی‌ریز
 
 **قالی خاور فارس با درخت و پرنده بر زمینهٔ روشن، میان سنت فارس و افشار کرمان.**
 
-- نام‌های دیگر: Niriz، Neiriz، Neriz، Afshar Neyriz، قالی نی‌ریز، سه‌کنده، طرح جنگل
+- نام‌های دیگر: Niriz، Neiriz، Neriz، Afshar Neyriz، قالی نی‌ریز، سه‌کنده، طرح جنگل، Laristan, Luristan (old trade)
 - نوع: شهر کوچک
 - ناحیه: فارس
 - جا: نی‌ریز، کنار دریاچهٔ بختگان
@@ -104,6 +108,10 @@ Persian-speaking weavers tie the asymmetric knot, Arabs the symmetric one.
 
 - **[افشار](<afshar.md>)**: افشار کرمان بیشتر پود نارنجی و سرخ و قطع نزدیک به مربع دارد.
 - **[شیراز](<shiraz.md>)**: سرخ نی‌ریز روشن‌تر از شیراز است.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+ده‌چاه نی‌ریز
 
 
 </div>

@@ -53,6 +53,10 @@ The density is computed from one carpet: 20 million knots in 425×321 cm.
 
 - **[Amoghli (Mashhad workshop)](<amoghli.md>)**: Amoghli is bolder, with great arabesques and trees; Saber is calmer and more even
 
+### Villages, clans, workshops and designs within it
+
+[Ahmad Bazmi](<https://www.cpersia.com/mag/fa/%D9%82%D8%A7%D9%84%DB%8C-%D8%B5%D8%A7%D8%A8%D8%B1-%D9%86%D8%A7%D9%85%DB%8C-%D8%AF%D8%B1%D8%AE%D8%B4%D8%A7%D9%86-%D8%AF%D8%B1-%D9%81%D8%B1%D8%B4%D8%A8%D8%A7%D9%81%DB%8C-%D9%85%D8%B9%D8%A7%D8%B5%D8%B1/>)
+
 <div dir="rtl">
 
 ## قالی صابر
@@ -103,12 +107,17 @@ The density is computed from one carpet: 20 million knots in 425×321 cm.
 
 - **[قالی عمواوغلی](<amoghli.md>)**: عمواوغلی خطرپذیرتر است: اسلیمی بزرگ و طرح درختی؛ صابر آرام‌تر و یکدست‌تر
 
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[احمد بزمی](<https://www.cpersia.com/mag/fa/%D9%82%D8%A7%D9%84%DB%8C-%D8%B5%D8%A7%D8%A8%D8%B1-%D9%86%D8%A7%D9%85%DB%8C-%D8%AF%D8%B1%D8%AE%D8%B4%D8%A7%D9%86-%D8%AF%D8%B1-%D9%81%D8%B1%D8%B4%D8%A8%D8%A7%D9%81%DB%8C-%D9%85%D8%B9%D8%A7%D8%B5%D8%B1/>)
+
 
 </div>
 
 ## Real examples · نمونه‌های واقعی
 
 - Blue field, wine medallion, boteh corners · سرمه‌ای با ترنج زرشکی و لچک بته‌ای: [Very Fine Old Persian Mashad Saber Signed Carpet (no. 749)](<https://www.essiecarpets.com/product/old-mashad-saber/>), early 20th century according to the dealer; Persian sources place the workshop after about 1931, Essie Carpets, London, dealer
+- Lac red arabesque all-over · افشان اسلیمی لاکی: [Islimi afshan carpet, Saber workshop](<https://www.cpersia.com/mag/fa/%D9%82%D8%A7%D9%84%DB%8C-%D8%B5%D8%A7%D8%A8%D8%B1-%D9%86%D8%A7%D9%85%DB%8C-%D8%AF%D8%B1%D8%AE%D8%B4%D8%A7%D9%86-%D8%AF%D8%B1-%D9%81%D8%B1%D8%B4%D8%A8%D8%A7%D9%81%DB%8C-%D9%85%D8%B9%D8%A7%D8%B5%D8%B1/>), 1350 / 1971, Malek National Museum, Tehran, as described by CPersia
 
 ## Sources · منابع
 

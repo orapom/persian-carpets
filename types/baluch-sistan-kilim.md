@@ -53,6 +53,10 @@ Weft-faced plain weave with weft-float patterning; counts from two V&A pieces
 - **[Shahsavan kilim](<shahsevan-kilim.md>)**: Shahsavan kilims have larger figures and clearer colours
 - **[Sofreh (tribal bread and flour cloth)](<sofreh.md>)**: The Baluch sofreh has a plain camel centre
 
+### Villages, clans, workshops and designs within it
+
+[Needle kilim of South Khorasan](<https://sk.mcth.ir/news/handicrafts/20518/>), [Suzani kilim of Nehbandan and Qaen](<https://sk.mcth.ir/handicrafts/handicraft-fields/>), [Saravan and Bampusht kilim](<https://iranhamsafar.com/souvenirs-and-handicrafts/52302/>)
+
 <div dir="rtl">
 
 ## گلیم بلوچ و سیستان
@@ -66,7 +70,7 @@ Weft-faced plain weave with weft-float patterning; counts from two V&A pieces
 - بافندگان: زنان سیستانی و بلوچ
 - دوره: سدهٔ نوزدهم تا امروز
 - نقشه: محرمات، سراسری
-- نقش‌ها: هشت‌ضلعی، لوزی، جناغی و دندانه، چلیپا، ستاره
+- نقش‌ها: هشت‌ضلعی، لوزی، ضربدر، جناغی و دندانه، چلیپا، سه‌گوش شاخ‌دار، ستاره
 - چه اندازه مطمئنیم: زیاد: منابع خوب با هم می‌خوانند
 
 در سیستان به گلیم «شال» می‌گویند و شال در آن‌جا بیش از یک زیرانداز است: در جشن و سوگ پهن می‌شد، نزدش آشتی می‌کردند و چیزی پاک به شمار می‌رفت. شال‌های مجلسی دوتخته بود و گاه به پانزده تا بیست متر می‌رسید. نقش‌ها را «مهر» می‌نامند. گلیم بلوچ نیز همین ساخت را دارد: نوارهای عرضی، یکی ساده و یکی پرنقش، و هر نوار با نقشی دیگر. نقش‌ها با پودهای شناور ساخته می‌شود، چنان ریز که از دور تنها سایه‌ای از رنگ دیده می‌شود. رنگ‌ها شب بیابان است؛ قهوه‌ای، سرخ تیره، شتری، سرمه‌ای با چند خال سفید. لبه‌ها را با صدف، که در محل کُچک نام دارد، مهره و منگوله می‌آرایند. موزهٔ ویکتوریا و آلبرت دو نمونهٔ عالی از سیستان دارد که یکی از آن‌ها برای کشیدن روی رختخواب‌ها بوده و نقشش از پهلو خوانده می‌شود. مرز میان بلوچ ایران و افغانستان در این بافته‌ها پیدا نیست.
@@ -102,6 +106,10 @@ Weft-faced plain weave with weft-float patterning; counts from two V&A pieces
 
 - **[گلیم شاهسون](<shahsevan-kilim.md>)**: شاهسون نقش درشت و رنگ روشن‌تر دارد
 - **[سفرهٔ عشایری (سفرهٔ آردی و نان)](<sofreh.md>)**: سفرهٔ بلوچ متن ساده و شتری دارد
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[گلیم سوزنی خراسان جنوبی](<https://sk.mcth.ir/news/handicrafts/20518/>)، [گلیم سوزنی نهبندان و قاین](<https://sk.mcth.ir/handicrafts/handicraft-fields/>)، [گلیم سراوان و بم‌پشت](<https://iranhamsafar.com/souvenirs-and-handicrafts/52302/>)
 
 
 </div>

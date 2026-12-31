@@ -42,14 +42,14 @@ const designs = {};
 {
 designs['little-stars'] = {
   fa: 'ستاره‌های ریز', en: 'Little stars', from: 'Tabriz', type: 'tabriz',   // type: an id of types.json
-  tone: ['red', 'blue', 'ivory', 'green'],          // the colour name of each variant
+  tone: ['red', 'blue', 'ivory', 'green'],          // the colour name of each variant: one, or as many as you like
   dyes: [                                           // one pot for each variant
     { k: '#19070C', f: '#6E0C1C', g: '#A01426', t: '#B52638', u: '#860E1E', d: '#111F4A',
       a: '#E3BF85', b: '#1D3A74', c: '#5E93B4', s: '#B9A05E', t2: '#4E7A62', i: '#F6E8CB' },
     // … three more
   ],
   *draw(g, w, h, p, o) {                            // canvas context, size in units, dyes, options
-    const { cx, cy, v } = o;                        // centre and variant, 0 to 3
+    const { cx, cy, v } = o;                        // centre and variant, counted from 0
     g.fillStyle = p.g;
     g.fillRect(0, 0, w, h);
     under(g, 0, 0, w, h, p);                        // shadowy sprigs in the ground
@@ -67,7 +67,8 @@ export default designs;
 - Draw a real type, after its description. Fantasies are lovely, but here people come to learn.
 - Set everything out from `cx, cy`, and cover all of `w`×`h`. The longer side is about 1100 units.
 - What the letters of a dye pot mean stands at the top of `src/loom.js`, and so do the helpers.
-- The four variants should differ in drawing, not only in colour.
+- The variants of a design should differ in drawing, not only in colour.
+- Woven writing can stand in a table at the top of the file, `WOVEN['name'] = { d, w, h }`: the outline as an SVG path and its size.
 
 Then
 

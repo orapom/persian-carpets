@@ -53,6 +53,10 @@ Density converted from a dealer's figure of about 200 knots per square inch.
 
 - **[Joshaqan](<joshaqan.md>)**: Joshaqan is coarser and its drawing more open.
 
+### Villages, clans, workshops and designs within it
+
+[Khosrowabad (near Meymeh)](<http://www.karayan.ir/esfahan/joghesfa/>)
+
 <div dir="rtl">
 
 ## میمه
@@ -102,6 +106,10 @@ Density converted from a dealer's figure of about 200 knots per square inch.
 ### با چه اشتباه می‌شود
 
 - **[جوشقان](<joshaqan.md>)**: جوشقان درشت‌باف‌تر و نقش آن بازتر است.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[خسروآباد میمه](<http://www.karayan.ir/esfahan/joghesfa/>)
 
 
 </div>

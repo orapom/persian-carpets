@@ -49,6 +49,10 @@ Structure follows the village that wove it.
 
 - **[Bibibaff](<bibibaff.md>)**: Bibibaff is known by its fineness, a khan carpet by its inscription and commission.
 
+### Villages, clans, workshops and designs within it
+
+[Farrokhshahr (Qahfarrokh)](<https://carpetour.net/news/909/>)
+
 <div dir="rtl">
 
 ## قالی خانی بختیاری
@@ -95,6 +99,10 @@ Structure follows the village that wove it.
 ### با چه اشتباه می‌شود
 
 - **[بی‌بی‌باف](<bibibaff.md>)**: بی‌بی‌باف را از ریزی بافت می‌شناسند، خانی را از نوشته و سفارش.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[فرخ‌شهر](<https://carpetour.net/news/909/>)
 
 
 </div>

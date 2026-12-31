@@ -52,6 +52,10 @@ Kilims are plain weave with embroidery, two panels sewn together
 - **[Taimani](<taimani.md>)**: The Taimani are a branch of the same group
 - **[Herat Baluch](<herat-baluch.md>)**: Baluch rugs use asymmetric knots
 
+### Villages, clans, workshops and designs within it
+
+[Aimaq latch-hook rug (owzi)](<https://bagface.co.uk/carpets/580-wonderful-aimaq-or-baluch-latch-hook-rug>)
+
 <div dir="rtl">
 
 ## چهار ایماق
@@ -100,6 +104,10 @@ Kilims are plain weave with embroidery, two panels sewn together
 
 - **[تایمنی](<taimani.md>)**: تایمنی شاخه‌ای از همین گروه است
 - **[بلوچ هرات](<herat-baluch.md>)**: بلوچ گره نامتقارن دارد
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[قالیچهٔ چنگکی ایماق](<https://bagface.co.uk/carpets/580-wonderful-aimaq-or-baluch-latch-hook-rug>)
 
 
 </div>

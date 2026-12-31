@@ -57,6 +57,10 @@ Some older pieces are double-wefted.
 - **[Nahavand](<nahavand.md>)**: Nahavand is more floral, with vases of three-flower branches.
 - **[Koliai](<koliai.md>)**: Koliai often has a brown lattice ground and a knobblier back.
 
+### Villages, clans, workshops and designs within it
+
+[Aqa-Sadeqi](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/120>)
+
 <div dir="rtl">
 
 ## تویسرکان
@@ -70,7 +74,7 @@ Some older pieces are double-wefted.
 - بافندگان: بیشتر زنان روستاهای پیرامون تویسرکان
 - دوره: از آغاز سده‌ی بیستم در بازار شناخته شده است؛ هنوز بافته می‌شود
 - نقشه: لچک‌ترنج، ترنج‌دار
-- نقش‌ها: قلاب، سرترنج، مرغ و پرنده، گل چندپر
+- نقش‌ها: قلاب، سرترنج، مرغ و پرنده، گل چندپر، گل‌های پیکانی
 - چه اندازه مطمئنیم: متوسط: اصل مطلب منبع دارد، ولی شاید جزئیات قطعی نباشد
 - بخشی از: [همدان](<hamadan.md>)
 
@@ -108,6 +112,10 @@ Some older pieces are double-wefted.
 
 - **[نهاوند](<nahavand.md>)**: نهاوند گل‌دارتر است و گلدان با شاخه‌ی سه‌گل دارد.
 - **[کلیایی](<koliai.md>)**: کلیایی اغلب زمینه‌ی قهوه‌ای بندی و پشت زبرتر دارد.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[آصادقی](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/120>)
 
 
 </div>

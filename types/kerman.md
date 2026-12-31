@@ -8,7 +8,7 @@
 
 **The many-coloured, flower-rich carpet of a city that went from shawls to carpets and changed its face many times in four centuries.**
 
-- Also called: Kirman, Kermani, قالی کرمان
+- Also called: Kirman, Kermani, قالی کرمان, Kermanshah (Kirmanshah, old trade)
 - Kind: City
 - Region: Yazd and Kerman
 - Place: Kerman
@@ -17,7 +17,7 @@
 - Layout: Medallion and corners, All-over, Tree, Vase, Prayer niche, Pictorial, Open field, Garden plan, Repeat
 - Motifs: Boteh, paisley, Rose, Gol-farang, foreign flower, Vase, Cypress, Weeping willow, Shah Abbasi palmettes, Eslimi, arabesque, Human figure, Bird
 - How sure we are: high: good sources agree
-- Types within it: [American Kerman (Gobelin and open field)](<kerman-american.md>), [Dilmaghani (Kerman)](<kerman-dilmaghani.md>), [Kerman pictorial carpets](<kerman-pictorial.md>), [Kerman shawl design](<kerman-shawl.md>), [Milani (Kerman)](<kerman-milani.md>), [Rafsanjan](<rafsanjan.md>), [Ravar (Laver Kerman)](<ravar.md>), [Kerman vase carpets (vase technique)](<kerman-vase.md>)
+- Types within it: [American Kerman (Gobelin and open field)](<kerman-american.md>), [Arjmand Kermani](<kerman-arjmand.md>), [Dilmaghani (Kerman)](<kerman-dilmaghani.md>), [Kerman pictorial carpets](<kerman-pictorial.md>), [Kerman shawl design](<kerman-shawl.md>), [Milani (Kerman)](<kerman-milani.md>), [OCM Kerman](<kerman-ocm.md>), [Rafsanjan](<rafsanjan.md>), [Rashid Farrokhi Kerman](<kerman-farrokhi.md>), [Ravar (Laver Kerman)](<ravar.md>), [Kerman vase carpets (vase technique)](<kerman-vase.md>)
 
 Kerman, on the edge of the desert, with its white wool and soft down, has woven carpets at least since Safavid times. Then came a century in which the city was better known for shawls; when the shawl market collapsed, the shawl designers and weavers turned to carpets. Iranian writers divide the story of the modern Kerman carpet into periods: the termeh period with small botehs; the Baharestan period with trees, gardens and portraits; the return to Safavid patterns; the covered-field period with flowers everywhere; and, after the Second World War, the Gobelin period with roses and French frames. Foreign firms, European and above all American, had their part in these changes, and Kerman was always quick to hear what the buyer wanted. The dyers of the city are famous for the number of their shades; fifteen to thirty in one carpet is no surprise. The knot is asymmetric, and in the old Kerman structure three wefts pass between the rows. What makes Kerman unique is the softness of its colour: flowers are built not with lines but with shades, as if a painter had worked with crayons.
 
@@ -58,13 +58,17 @@ A pictorial carpet of 1909 in the V&A has 17,820 knots per dm²; another there o
 - **[Ravar (Laver Kerman)](<ravar.md>)**: Ravar is finer and tied to 19th-century work; the trade gives the name Laver to any good old Kerman.
 - **[Yazd](<yazd.md>)**: Yazd has a plainer line and fewer colours.
 
+### Villages, clans, workshops and designs within it
+
+[Mahan, Jupar and Chatrud](<https://fa.wikipedia.org/wiki/استان_کرمان>), [Golbaf](<http://www.karayan.ir/kermancar/joghker/>), [Zarand (Kerman)](<http://www.karayan.ir/kermancar/joghker/>), [Mahan](<https://fa.wikipedia.org/wiki/قالی_ایرانی>), [Khusheh-anguri](<https://zenodo.org/records/21267814>), [Shrine curtain carpets of Mashhad (qali-ye parde'i)](<https://fa.wikipedia.org/wiki/%D9%85%D9%88%D8%B2%D9%87%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A2%D8%B3%D8%AA%D8%A7%D9%86_%D9%82%D8%AF%D8%B3_%D8%B1%D8%B6%D9%88%DB%8C>), [Arjomand Kermani carpets](<https://fa.wikipedia.org/wiki/%D9%85%D9%88%D8%B2%D9%87%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A2%D8%B3%D8%AA%D8%A7%D9%86_%D9%82%D8%AF%D8%B3_%D8%B1%D8%B6%D9%88%DB%8C>), [Gol sorkhi of Kerman](<https://en.wikipedia.org/wiki/Kerman_carpet>), [Ustad Hossein Kermani](<https://irancarpet.ir/%D8%A7%D8%B2-%D9%87%D8%B2%D8%A7%D8%B1-%DA%AF%D9%84-%D9%82%D8%A7%D9%84%DB%8C-%DA%A9%D8%B1%D9%85%D8%A7%D9%86-%D8%AA%D8%A7-%D8%B3%D8%B1%D9%88/>), [Hasan-khani design](<https://irancarpet.ir/%D8%A7%D8%B2-%D9%87%D8%B2%D8%A7%D8%B1-%DA%AF%D9%84-%D9%82%D8%A7%D9%84%DB%8C-%DA%A9%D8%B1%D9%85%D8%A7%D9%86-%D8%AA%D8%A7-%D8%B3%D8%B1%D9%88/>), [Saram design](<https://irancarpet.ir/%D8%A7%D8%B2-%D9%87%D8%B2%D8%A7%D8%B1-%DA%AF%D9%84-%D9%82%D8%A7%D9%84%DB%8C-%DA%A9%D8%B1%D9%85%D8%A7%D9%86-%D8%AA%D8%A7-%D8%B3%D8%B1%D9%88/>), [Azhdari brothers](<https://irancarpet.ir/%D8%A7%D8%B2-%D9%87%D8%B2%D8%A7%D8%B1-%DA%AF%D9%84-%D9%82%D8%A7%D9%84%DB%8C-%DA%A9%D8%B1%D9%85%D8%A7%D9%86-%D8%AA%D8%A7-%D8%B3%D8%B1%D9%88/>), [Nearco Castelli and Brothers](<https://irancarpet.ir/%D8%A7%D8%B2-%D9%87%D8%B2%D8%A7%D8%B1-%DA%AF%D9%84-%D9%82%D8%A7%D9%84%DB%8C-%DA%A9%D8%B1%D9%85%D8%A7%D9%86-%D8%AA%D8%A7-%D8%B3%D8%B1%D9%88/>), [Kastikian](<https://www.jozan.net/live-auction-with-carpets-at-bruun-rasmussen/>), [Bardsir and Qaryat al-Arab](<http://www.karayan.ir/kermancar/joghker/>), [Jupar, Langar and Mohiabad of Mahan](<http://www.karayan.ir/kermancar/joghker/>)
+
 <div dir="rtl">
 
 ## کرمان
 
 **قالی پررنگ و پرگل شهری که از شال به قالی رسید و در چهار سده بارها چهره عوض کرد.**
 
-- نام‌های دیگر: Kirman، Kermani، قالی کرمان
+- نام‌های دیگر: Kirman، Kermani، قالی کرمان، Kermanshah (Kirmanshah, old trade)
 - نوع: شهری
 - ناحیه: یزد و کرمان
 - جا: کرمان
@@ -73,7 +77,7 @@ A pictorial carpet of 1909 in the V&A has 17,820 knots per dm²; another there o
 - نقشه: لچک‌ترنج، سراسری، درختی، گلدانی، محرابی، تصویری، کف‌ساده، باغی، واگیره‌ای
 - نقش‌ها: بته‌جقه، گل سرخ، گل‌فرنگ، گلدانی، سرو، بید مجنون، گل شاه‌عباسی، اسلیمی، پیکرهٔ آدمی، مرغ و پرنده
 - چه اندازه مطمئنیم: زیاد: منابع خوب با هم می‌خوانند
-- گونه‌های درون آن: [کرمان آمریکایی (گوبلن و کف‌ساده)](<kerman-american.md>)، [دیلمقانی](<kerman-dilmaghani.md>)، [کرمان تصویری](<kerman-pictorial.md>)، [کرمان ترمه‌ای (شالی)](<kerman-shawl.md>)، [میلانی کرمان](<kerman-milani.md>)، [رفسنجان](<rafsanjan.md>)، [راور](<ravar.md>)، [گلدانی صفوی کرمان](<kerman-vase.md>)
+- گونه‌های درون آن: [کرمان آمریکایی (گوبلن و کف‌ساده)](<kerman-american.md>)، [ارجمند کرمانی](<kerman-arjmand.md>)، [دیلمقانی](<kerman-dilmaghani.md>)، [کرمان تصویری](<kerman-pictorial.md>)، [کرمان ترمه‌ای (شالی)](<kerman-shawl.md>)، [میلانی کرمان](<kerman-milani.md>)، [کرمان او‌سی‌ام (قالی شرق)](<kerman-ocm.md>)، [رفسنجان](<rafsanjan.md>)، [رشید فرخی کرمان](<kerman-farrokhi.md>)، [راور](<ravar.md>)، [گلدانی صفوی کرمان](<kerman-vase.md>)
 
 کرمان در کنار کویر، با پشم سفید و کرک نرم، دست‌کم از روزگار صفوی قالی می‌بافد. پس از آن سده‌ای بود که شهر بیشتر به شال نامدار بود؛ وقتی بازار شال فروریخت، نقشه‌کشان و بافندگان شال به قالی روی آوردند. پژوهشگران ایرانی سرگذشت قالی نو کرمان را به دوره‌هایی بخش می‌کنند: دورهٔ ترمه با بته‌های ریز، دورهٔ بهارستان با درخت و باغ و چهره، دورهٔ بازگشت به نقشه‌های صفوی، دورهٔ پوشیده‌متن با زمینه‌ای سراسر گل، و پس از جنگ جهانی دوم دورهٔ گوبلن با رز و قاب فرنگی. شرکت‌های خارجی، بیش از همه اروپایی و آمریکایی، در این دگرگونی دست داشتند و کرمان همیشه خواست خریدار را زود می‌شنید. رنگرزان شهر به شمار رنگ پرآوازه‌اند؛ پانزده تا سی رنگ در یک قالی شگفت نیست. گره نامتقارن است و در ساختار کهن کرمان سه پود میان رج‌ها می‌آید. آنچه کرمان را یگانه می‌کند نرمی گذر رنگ‌هاست: گل‌ها نه با خط، که با سایه ساخته می‌شوند، چنان‌که گویی نقاش با مدادرنگی کار کرده است.
 
@@ -111,6 +115,10 @@ A pictorial carpet of 1909 in the V&A has 17,820 knots per dm²; another there o
 - **[راور](<ravar.md>)**: راور ریزباف‌تر و به بافت سدهٔ نوزدهم وابسته است؛ در بازار نام لاور را به هر کرمان خوب کهنی می‌دهند.
 - **[یزد](<yazd.md>)**: یزد خط ساده‌تر و رنگ کمتر دارد.
 
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[ماهان، جوپار و چترود](<https://fa.wikipedia.org/wiki/استان_کرمان>)، [گلباف](<http://www.karayan.ir/kermancar/joghker/>)، [زرند کرمان](<http://www.karayan.ir/kermancar/joghker/>)، [ماهان](<https://fa.wikipedia.org/wiki/قالی_ایرانی>)، [خوشه‌انگوری](<https://zenodo.org/records/21267814>)، [قالی پرده‌ای حرم رضوی](<https://fa.wikipedia.org/wiki/%D9%85%D9%88%D8%B2%D9%87%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A2%D8%B3%D8%AA%D8%A7%D9%86_%D9%82%D8%AF%D8%B3_%D8%B1%D8%B6%D9%88%DB%8C>)، [قالی ارجمند کرمانی](<https://fa.wikipedia.org/wiki/%D9%85%D9%88%D8%B2%D9%87%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A2%D8%B3%D8%AA%D8%A7%D9%86_%D9%82%D8%AF%D8%B3_%D8%B1%D8%B6%D9%88%DB%8C>)، [گل سرخی کرمان](<https://en.wikipedia.org/wiki/Kerman_carpet>)، [استاد حسین کرمانی](<https://irancarpet.ir/%D8%A7%D8%B2-%D9%87%D8%B2%D8%A7%D8%B1-%DA%AF%D9%84-%D9%82%D8%A7%D9%84%DB%8C-%DA%A9%D8%B1%D9%85%D8%A7%D9%86-%D8%AA%D8%A7-%D8%B3%D8%B1%D9%88/>)، [نقشهٔ حسن‌خانی](<https://irancarpet.ir/%D8%A7%D8%B2-%D9%87%D8%B2%D8%A7%D8%B1-%DA%AF%D9%84-%D9%82%D8%A7%D9%84%DB%8C-%DA%A9%D8%B1%D9%85%D8%A7%D9%86-%D8%AA%D8%A7-%D8%B3%D8%B1%D9%88/>)، [نقشهٔ سرام](<https://irancarpet.ir/%D8%A7%D8%B2-%D9%87%D8%B2%D8%A7%D8%B1-%DA%AF%D9%84-%D9%82%D8%A7%D9%84%DB%8C-%DA%A9%D8%B1%D9%85%D8%A7%D9%86-%D8%AA%D8%A7-%D8%B3%D8%B1%D9%88/>)، [برادران اژدری](<https://irancarpet.ir/%D8%A7%D8%B2-%D9%87%D8%B2%D8%A7%D8%B1-%DA%AF%D9%84-%D9%82%D8%A7%D9%84%DB%8C-%DA%A9%D8%B1%D9%85%D8%A7%D9%86-%D8%AA%D8%A7-%D8%B3%D8%B1%D9%88/>)، [نیرکو کاستلی و برادران](<https://irancarpet.ir/%D8%A7%D8%B2-%D9%87%D8%B2%D8%A7%D8%B1-%DA%AF%D9%84-%D9%82%D8%A7%D9%84%DB%8C-%DA%A9%D8%B1%D9%85%D8%A7%D9%86-%D8%AA%D8%A7-%D8%B3%D8%B1%D9%88/>)، [کاستیکیان](<https://www.jozan.net/live-auction-with-carpets-at-bruun-rasmussen/>)، [بردسیر، قریة‌العرب](<http://www.karayan.ir/kermancar/joghker/>)، [جوپار، لنگر، محی‌آباد](<http://www.karayan.ir/kermancar/joghker/>)
+
 
 </div>
 
@@ -139,11 +147,25 @@ New drawings after the type, made in code. They are not pictures of real carpets
 |:-:|:-:|:-:|:-:|
 | <a href="../images/kerman-ravar-sabzikar/kerman-ravar-sabzikar-1.webp"><img src="../images/small/kerman-ravar-sabzikar-1.webp" width="180" loading="lazy" alt="Ravar garlands of Kerman, rose"></a> | <a href="../images/kerman-ravar-sabzikar/kerman-ravar-sabzikar-2.webp"><img src="../images/small/kerman-ravar-sabzikar-2.webp" width="180" loading="lazy" alt="Ravar garlands of Kerman, ivory"></a> | <a href="../images/kerman-ravar-sabzikar/kerman-ravar-sabzikar-3.webp"><img src="../images/small/kerman-ravar-sabzikar-3.webp" width="180" loading="lazy" alt="Ravar garlands of Kerman, green"></a> | <a href="../images/kerman-ravar-sabzikar/kerman-ravar-sabzikar-4.webp"><img src="../images/small/kerman-ravar-sabzikar-4.webp" width="180" loading="lazy" alt="Ravar garlands of Kerman, navy"></a> |
 
+**Kerman, the Arjmand manner · کرمان به شیوهٔ ارجمند**
+
+| rose · گلی | copper · مسی | navy · سرمه‌ای | wine red · شرابی |
+|:-:|:-:|:-:|:-:|
+| <a href="../images/kerman-arjmand/kerman-arjmand-1.webp"><img src="../images/small/kerman-arjmand-1.webp" width="180" loading="lazy" alt="Kerman, the Arjmand manner, rose"></a> | <a href="../images/kerman-arjmand/kerman-arjmand-2.webp"><img src="../images/small/kerman-arjmand-2.webp" width="180" loading="lazy" alt="Kerman, the Arjmand manner, copper"></a> | <a href="../images/kerman-arjmand/kerman-arjmand-3.webp"><img src="../images/small/kerman-arjmand-3.webp" width="180" loading="lazy" alt="Kerman, the Arjmand manner, navy"></a> | <a href="../images/kerman-arjmand/kerman-arjmand-4.webp"><img src="../images/small/kerman-arjmand-4.webp" width="180" loading="lazy" alt="Kerman, the Arjmand manner, wine red"></a> |
+| [drawn after · کشیده از روی](<https://commons.wikimedia.org/wiki/File:A_Kirman_pictorial_rug,_signed_Muhammad_ibn_Ja'far,_south_east_Persia,_circa_1900.jpg>) | [drawn after · کشیده از روی](<https://hsi.kashanu.ac.ir/article_113790_5b826e3d30aa3dedd6adaedc848e3249.pdf>) | [drawn after · کشیده از روی](<https://hsi.kashanu.ac.ir/article_113790_5b826e3d30aa3dedd6adaedc848e3249.pdf>) | [drawn after · کشیده از روی](<https://hsi.kashanu.ac.ir/article_113790_5b826e3d30aa3dedd6adaedc848e3249.pdf>) |
+
 **Kerman Lavar · لاور کرمان**
 
 | ivory · عاجی | blue · آبی | pistachio · پسته‌ای | purple · بنفش |
 |:-:|:-:|:-:|:-:|
 | <a href="../images/kerman-lavar/kerman-lavar-1.webp"><img src="../images/small/kerman-lavar-1.webp" width="180" loading="lazy" alt="Kerman Lavar, ivory"></a> | <a href="../images/kerman-lavar/kerman-lavar-2.webp"><img src="../images/small/kerman-lavar-2.webp" width="180" loading="lazy" alt="Kerman Lavar, blue"></a> | <a href="../images/kerman-lavar/kerman-lavar-3.webp"><img src="../images/small/kerman-lavar-3.webp" width="180" loading="lazy" alt="Kerman Lavar, pistachio"></a> | <a href="../images/kerman-lavar/kerman-lavar-4.webp"><img src="../images/small/kerman-lavar-4.webp" width="180" loading="lazy" alt="Kerman Lavar, purple"></a> |
+
+**Raviz cypress rug · قالیچهٔ سروی راویز**
+
+| ivory · عاجی | ivory and green · عاجی و سبز | ivory with navy border · عاجی با حاشیهٔ سرمه‌ای | ivory and red · عاجی و سرخ |
+|:-:|:-:|:-:|:-:|
+| <a href="../images/raviz/raviz-1.webp"><img src="../images/small/raviz-1.webp" width="180" loading="lazy" alt="Raviz cypress rug, ivory"></a> | <a href="../images/raviz/raviz-2.webp"><img src="../images/small/raviz-2.webp" width="180" loading="lazy" alt="Raviz cypress rug, ivory and green"></a> | <a href="../images/raviz/raviz-3.webp"><img src="../images/small/raviz-3.webp" width="180" loading="lazy" alt="Raviz cypress rug, ivory with navy border"></a> | <a href="../images/raviz/raviz-4.webp"><img src="../images/small/raviz-4.webp" width="180" loading="lazy" alt="Raviz cypress rug, ivory and red"></a> |
+| [drawn after · کشیده از روی](<https://rugtherock.com/blogs/magazine/raviz-cypress-forest-rugs>) | [drawn after · کشیده از روی](<https://rugtherock.com/blogs/magazine/raviz-cypress-forest-rugs>) | [drawn after · کشیده از روی](<https://rugtherock.com/blogs/magazine/raviz-cypress-forest-rugs>) | [drawn after · کشیده از روی](<https://rugtherock.com/blogs/magazine/raviz-cypress-forest-rugs>) |
 
 ## Sources · منابع
 

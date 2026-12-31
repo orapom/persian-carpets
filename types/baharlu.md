@@ -54,6 +54,10 @@ Some catalogues give asymmetric knots for a few rugs called Baharlu.
 - **[Ainalu](<ainalu.md>)**: Horned deer occur on Ainalu rugs and not on Baharlu ones.
 - **[Arab Khamseh](<arab-khamseh.md>)**: Arab work is darker and the upper bird has a triangular head.
 
+### Villages, clans, workshops and designs within it
+
+[Asadbeigi, Jameh-Bozorgi, Ahmadlu](<https://golchehcarpet.com/1157-2/>)
+
 <div dir="rtl">
 
 ## بهارلو
@@ -67,7 +71,7 @@ Some catalogues give asymmetric knots for a few rugs called Baharlu.
 - بافندگان: زنان ایل ترک‌زبان بهارلو
 - دوره: بیشتر نیمهٔ دوم سدهٔ نوزدهم تا آغاز سدهٔ بیستم
 - نقشه: چندترنجی، ترنج‌دار، سراسری، محرابی
-- نقش‌ها: مرغ و پرنده، درخت، بته‌جقه، ستاره، چلیپا
+- نقش‌ها: مرغ و پرنده، درخت، بته‌جقه، ستاره، چلیپا، گردونهٔ خورشید
 - چه اندازه مطمئنیم: متوسط: اصل مطلب منبع دارد، ولی شاید جزئیات قطعی نباشد
 - بخشی از: [خمسه](<khamseh.md>)
 
@@ -104,6 +108,10 @@ Some catalogues give asymmetric knots for a few rugs called Baharlu.
 
 - **[اینالو](<ainalu.md>)**: آهوی شاخ‌دار در اینالو هست و در بهارلو نیست.
 - **[عرب خمسه](<arab-khamseh.md>)**: عرب تیره‌تر است و سر پرندهٔ بالایی سه‌گوش است.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[اسدبیگی، جامه‌بزرگی، احمدلو](<https://golchehcarpet.com/1157-2/>)
 
 
 </div>

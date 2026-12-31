@@ -105,6 +105,7 @@ The dyes are not recorded; the colours have faded on the front and survive on th
 ## Real examples · نمونه‌های واقعی
 
 - Side carpet with cypress and bird · قالی کنار دیوار با سرو و مرغ: [Carpet T.438-1976](<https://collections.vam.ac.uk/item/O152549/>), 1671-72 (AH 1082), V&A, London, T.438-1976
+- Pale green piece with cypress and bird · تکهٔ سبز روشن با سرو و پرنده: [Carpet from the tomb of Shah Abbas II](<https://collections.vam.ac.uk/item/O152549/carpet/>), 1671–1672 (1082 AH), Victoria and Albert Museum, London, T.438-1976
 
 ## Sources · منابع
 

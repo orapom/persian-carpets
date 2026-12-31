@@ -17,7 +17,7 @@
 - Layout: Medallion and corners, All-over, Repeat
 - Motifs: Herati, mahi, Shah Abbasi palmettes, Gol-henai, henna flower, Boteh, paisley, mostofi, Flower spray, Cypress, Samovar or turtle border
 - How sure we are: high: good sources agree
-- Types within it: [American Sarouk](<american-sarouk.md>), [Mohajeran](<mohajeran.md>)
+- Types within it: [American Sarouk](<american-sarouk.md>), [Jirya](<jirya.md>), [Mohajeran](<mohajeran.md>)
 
 Sarouk is a village north of Arak, inhabited long before Sultanabad was built. In 1913 Hawley described it as a mud-walled place at the western end of the Farahan plain, and thought that hardly one in twenty Sarouks on the market was woven there. So the name became a grade: the best carpet of Arak, above Mahal and Mushkabad. The carpet has had three lives. First the old work with sharp-cornered medallion and short pile, which collectors call Farahan Sarouk. Then the open floral carpets named Mohajeran, and the American Sarouk with its rose ground. Finally today's work from Ghiasabad and other villages, with medallion and corners, Shah Abbasi, shrub and bouquet designs. All three have blue wefts, cotton warps, the asymmetric knot and a firm back. 'Dughi', a red softened to rose with yoghurt, is the famous colour of the district. Designs such as bird-and-fish, Mostofi and curtain are also rooted in the village. People speak of Sarouk as a carpet for a lifetime.
 
@@ -57,6 +57,10 @@ The low end is from 120 knots per square inch, the high end from Hawley. The sym
 - **[Kashan](<kashan.md>)**: Kashan is thinner and more curving.
 - **[Lilihan](<lilihan.md>)**: Lilihan is single-wefted and softer.
 
+### Villages, clans, workshops and designs within it
+
+[Jiria](<https://jiryaonlin.blogfa.com/>), [Atlasi (petunia) design](<https://www.chistorys.ir/article_203508.html>)
+
 <div dir="rtl">
 
 ## ساروق
@@ -70,9 +74,9 @@ The low end is from 120 knots per square inch, the high end from Hawley. The sym
 - بافندگان: بافندگان ساروق، غیاث‌آباد، جیریا و دیگر روستاهای فراهان
 - دوره: میانهٔ سدهٔ نوزدهم تا امروز
 - نقشه: لچک‌ترنج، سراسری، واگیره‌ای
-- نقش‌ها: ماهی‌درهم (هراتی)، گل شاه‌عباسی، گل‌حنایی، بته‌جقه، دسته‌گل و بوته، سرو، حاشیهٔ سماوری (لاک‌پشتی)
+- نقش‌ها: ماهی‌درهم (هراتی)، گل شاه‌عباسی، گل‌حنایی، بته‌جقه، مستوفی، دسته‌گل و بوته، سرو، حاشیهٔ سماوری (لاک‌پشتی)
 - چه اندازه مطمئنیم: زیاد: منابع خوب با هم می‌خوانند
-- گونه‌های درون آن: [ساروق آمریکایی](<american-sarouk.md>)، [مهاجران](<mohajeran.md>)
+- گونه‌های درون آن: [ساروق آمریکایی](<american-sarouk.md>)، [جیریا](<jirya.md>)، [مهاجران](<mohajeran.md>)
 
 ساروق روستایی در شمال اراک است که پیش از ساخته‌شدن سلطان‌آباد هم آباد بود. هاولی در ۱۹۱۳ آن را دهی با دیوار گلی در غرب دشت فراهان می‌نویسد و می‌گوید که از هر بیست ساروقِ بازار شاید یکی هم در خود ده بافته نشده باشد. نام ساروق بدین‌سان نام درجه شد: بهترین قالی اراک، بالاتر از محال و مشک‌آباد. زندگی این قالی سه دوره دارد. نخست کار کهن با ترنج تیزگوشه و پرز کوتاه، که گردآورندگان «فراهان ساروق» می‌خوانند. سپس ساروق‌های گل‌دار باز به نام مهاجران و ساروق آمریکایی با زمینهٔ گلی. و سرانجام کار امروز که در غیاث‌آباد و روستاهای دیگر، با لچک‌ترنج، شاه‌عباسی، گل‌وبوته و دسته‌گل بافته می‌شود. هر سه پود آبی، چلهٔ پنبه‌ای و گره فارسی دارند و پشت قالی سفت است. رنگ «دوغی»، سرخی که با ماست کم‌رنگ و گلی شده، شهرت این ناحیه است. در روستا نقشه‌هایی مانند پرنده و ماهی، مستوفی و پرده‌ای هم ریشه‌دارند. مردم ساروق را قالی «یک عمر» می‌دانند.
 
@@ -108,6 +112,10 @@ The low end is from 120 knots per square inch, the high end from Hawley. The sym
 
 - **[کاشان](<kashan.md>)**: کاشان نازک‌تر و گردان‌تر است.
 - **[لیلیان](<lilihan.md>)**: لیلیان یک‌پوده و نرم‌تر است.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[جیریا](<https://jiryaonlin.blogfa.com/>)، [طرح اطلسی](<https://www.chistorys.ir/article_203508.html>)
 
 
 </div>

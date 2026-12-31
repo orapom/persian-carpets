@@ -58,6 +58,10 @@ Density is converted from 36–80 knots per square inch.
 - **[Qashqai](<qashqai.md>)**: Qashqai rugs are finer and brighter, with asymmetric knots.
 - **[Lori of Lorestan (Khorramabad)](<khorramabad-lori.md>)**: Lori rugs of Lorestan have dark wefts and sometimes cotton warps.
 
+### Villages, clans, workshops and designs within it
+
+[Khangesht](<https://golchehcarpet.com/با-بهترین-قالیبافان-ایل-قشقایی-آشنا-شو/>)
+
 <div dir="rtl">
 
 ## لری فارس
@@ -71,7 +75,7 @@ Density is converted from 36–80 knots per square inch.
 - بافندگان: زنان ایل‌های لر: ممسنی، بویراحمد و طایفه‌های کهگیلویه
 - دوره: نمونهٔ کهن‌تر از میانهٔ سدهٔ نوزدهم بسیار کم است
 - نقشه: ترنج میله‌ای، چندترنجی، سراسری، محرمات
-- نقش‌ها: لوزی، گل چندپر، قلاب، جانوران، مرغ و پرنده، درختی
+- نقش‌ها: لوزی، گل چندپر، قلاب، جانوران، مرغ و پرنده، گلدان پایه‌دار، نقش S، درختی
 - چه اندازه مطمئنیم: زیاد: منابع خوب با هم می‌خوانند
 - گونه‌های درون آن: [بویراحمد](<boyer-ahmad.md>)، [ممسنی](<mamasani.md>)، [بهبهان](<behbahan.md>)
 
@@ -110,6 +114,10 @@ Density is converted from 36–80 knots per square inch.
 
 - **[قشقایی](<qashqai.md>)**: قشقایی ریزتر، روشن‌تر و نامتقارن‌گره است.
 - **[لری لرستان (خرم‌آباد)](<khorramabad-lori.md>)**: لری لرستان پود تیره و چلهٔ گاه پنبه‌ای دارد.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[خنگشت](<https://golchehcarpet.com/با-بهترین-قالیبافان-ایل-قشقایی-آشنا-شو/>)
 
 
 </div>

@@ -58,6 +58,10 @@ Ordinary carpets are given as 30–40 raj and fine ones up to 80; the low end is
 - **[Isfahan](<isfahan.md>)**: Isfahan is finer, more often with a light ground and round medallion.
 - **[Ardakan](<ardakan.md>)**: Ardakan in Yazd weaves the Kashan design, usually more coarsely; 'Ardakan-Kashan' is not a separate type.
 
+### Villages, clans, workshops and designs within it
+
+[Qamsar](<http://www.karayan.ir/esfahan/joghesfa/>), [Farshchi of Kashan](<https://irancarpet.net/post=18313/%D9%87%D9%86%D8%B1%D9%85%D9%86%D8%AF%D8%A7%D9%86-%D9%88-%D9%BE%DB%8C%D8%B4-%DA%A9%D8%B3%D9%88%D8%AA%D8%A7%D9%86-%D9%85%D8%B9%D8%B1%D9%88%D9%81-%D9%81%D8%B1%D8%B4-%DA%A9%D8%A7%D8%B4%D8%A7%D9%86/>), [Ataei, Forutan, Rezvanian, Etminan, Alaqmand and other Kashan producers](<https://irancarpet.net/post=18313/%D9%87%D9%86%D8%B1%D9%85%D9%86%D8%AF%D8%A7%D9%86-%D9%88-%D9%BE%DB%8C%D8%B4-%DA%A9%D8%B3%D9%88%D8%AA%D8%A7%D9%86-%D9%85%D8%B9%D8%B1%D9%88%D9%81-%D9%81%D8%B1%D8%B4-%DA%A9%D8%A7%D8%B4%D8%A7%D9%86/>), [Naqqashzadeh](<https://irancarpet.net/post=18313/%D9%87%D9%86%D8%B1%D9%85%D9%86%D8%AF%D8%A7%D9%86-%D9%88-%D9%BE%DB%8C%D8%B4-%DA%A9%D8%B3%D9%88%D8%AA%D8%A7%D9%86-%D9%85%D8%B9%D8%B1%D9%88%D9%81-%D9%81%D8%B1%D8%B4-%DA%A9%D8%A7%D8%B4%D8%A7%D9%86/>), [Mohammad and Nezam Afsari](<https://irancarpet.net/post=18313/%D9%87%D9%86%D8%B1%D9%85%D9%86%D8%AF%D8%A7%D9%86-%D9%88-%D9%BE%DB%8C%D8%B4-%DA%A9%D8%B3%D9%88%D8%AA%D8%A7%D9%86-%D9%85%D8%B9%D8%B1%D9%88%D9%81-%D9%81%D8%B1%D8%B4-%DA%A9%D8%A7%D8%B4%D8%A7%D9%86/>)
+
 <div dir="rtl">
 
 ## کاشان
@@ -111,6 +115,10 @@ Ordinary carpets are given as 30–40 raj and fine ones up to 80; the low end is
 - **[اصفهان](<isfahan.md>)**: اصفهان ریزتر است و زمینهٔ روشن و ترنج گرد بیشتر دارد.
 - **[اردکان](<ardakan.md>)**: اردکان یزد همان نقشهٔ کاشان را معمولاً درشت‌تر می‌بافد؛ «کاشان اردکانی» نام جداگانه‌ای نیست.
 
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[قمصر](<http://www.karayan.ir/esfahan/joghesfa/>)، [فرشچی کاشان](<https://irancarpet.net/post=18313/%D9%87%D9%86%D8%B1%D9%85%D9%86%D8%AF%D8%A7%D9%86-%D9%88-%D9%BE%DB%8C%D8%B4-%DA%A9%D8%B3%D9%88%D8%AA%D8%A7%D9%86-%D9%85%D8%B9%D8%B1%D9%88%D9%81-%D9%81%D8%B1%D8%B4-%DA%A9%D8%A7%D8%B4%D8%A7%D9%86/>)، [عطایی، فروتن، رضوانیان، اطمینان، علاقمند](<https://irancarpet.net/post=18313/%D9%87%D9%86%D8%B1%D9%85%D9%86%D8%AF%D8%A7%D9%86-%D9%88-%D9%BE%DB%8C%D8%B4-%DA%A9%D8%B3%D9%88%D8%AA%D8%A7%D9%86-%D9%85%D8%B9%D8%B1%D9%88%D9%81-%D9%81%D8%B1%D8%B4-%DA%A9%D8%A7%D8%B4%D8%A7%D9%86/>)، [میرزا نصرالله نقاش‌زاده](<https://irancarpet.net/post=18313/%D9%87%D9%86%D8%B1%D9%85%D9%86%D8%AF%D8%A7%D9%86-%D9%88-%D9%BE%DB%8C%D8%B4-%DA%A9%D8%B3%D9%88%D8%AA%D8%A7%D9%86-%D9%85%D8%B9%D8%B1%D9%88%D9%81-%D9%81%D8%B1%D8%B4-%DA%A9%D8%A7%D8%B4%D8%A7%D9%86/>)، [محمد و نظام افسری](<https://irancarpet.net/post=18313/%D9%87%D9%86%D8%B1%D9%85%D9%86%D8%AF%D8%A7%D9%86-%D9%88-%D9%BE%DB%8C%D8%B4-%DA%A9%D8%B3%D9%88%D8%AA%D8%A7%D9%86-%D9%85%D8%B9%D8%B1%D9%88%D9%81-%D9%81%D8%B1%D8%B4-%DA%A9%D8%A7%D8%B4%D8%A7%D9%86/>)
+
 
 </div>
 
@@ -143,9 +151,10 @@ New drawings after the type, made in code. They are not pictures of real carpets
 
 **Old city medallion · ترنج شهری کهن**
 
-| navy · سرمه‌ای | red · سرخ | green · سبز |
-|:-:|:-:|:-:|
-| <a href="../images/old-city/old-city-1.webp"><img src="../images/small/old-city-1.webp" width="180" loading="lazy" alt="Old city medallion, navy"></a> | <a href="../images/old-city/old-city-2.webp"><img src="../images/small/old-city-2.webp" width="180" loading="lazy" alt="Old city medallion, red"></a> | <a href="../images/old-city/old-city-3.webp"><img src="../images/small/old-city-3.webp" width="180" loading="lazy" alt="Old city medallion, green"></a> |
+| navy · سرمه‌ای | red · سرخ | green · سبز | violet · بنفش<br>Kashan medallion with a millefleur field · ترنج‌دار ریزگل کاشان |
+|:-:|:-:|:-:|:-:|
+| <a href="../images/old-city/old-city-1.webp"><img src="../images/small/old-city-1.webp" width="180" loading="lazy" alt="Old city medallion, navy"></a> | <a href="../images/old-city/old-city-2.webp"><img src="../images/small/old-city-2.webp" width="180" loading="lazy" alt="Old city medallion, red"></a> | <a href="../images/old-city/old-city-3.webp"><img src="../images/small/old-city-3.webp" width="180" loading="lazy" alt="Old city medallion, green"></a> | <a href="../images/old-city/old-city-4.webp"><img src="../images/small/old-city-4.webp" width="180" loading="lazy" alt="Kashan medallion with a millefleur field, violet"></a> |
+|  |  |  | a real carpet near this one · قالی واقعیِ نزدیک به آن: [Kashan, 415 x 316 cm, c. 1940](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/kashan-rugs/more-kashan-rugs/>) |
 
 **Mohtasham Kashan · محتشم کاشان**
 

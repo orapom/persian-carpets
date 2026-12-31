@@ -10,6 +10,7 @@ MATERIAL = [('goat hair', 'موی بز'), ('camel hair', 'پشم شتر'), ('cam
 SOMETIMES = re.compile(r'sometimes|some |later|at times|often with|occasional|increasingly|rarely|now ')
 WEFTS = ((r'\bone\b|single', 'یک'), (r'\btwo\b|double', 'دو'), (r'\bthree\b', 'سه'), (r'several|many', 'چند'))
 WEFT_COLOURS = ((r'blue', 'آبی'), (r'\bred\b|coral', 'سرخ'), (r'pink', 'صورتی'), (r'brown', 'قهوه‌ای'), (r'grey|gray', 'خاکستری'))
+PLAIN = {'none': 'ندارد؛ نمد بافته نیست', 'as in the place of weaving': 'مانند بافته‌های دیگر همان جا', 'split reed, palm leaf, rush or stalks': 'نی شکافته، برگ خرما، جگن یا ساقهٔ گیاه'}      # said as a whole
 HEIGHT = ((r'short', 'کوتاه'), (r'medium', 'متوسط'), (r'long|high', 'بلند'))
 
 
@@ -26,6 +27,10 @@ def material(s, part):
     """The English note, and the same in Persian as far as its words are known."""
     if not s or re.match(r'(unknown|not established|depends)', s):
         return None
+    if part != 'pile' and s in PLAIN:
+        return [PLAIN[s], s[0].upper() + s[1:]]
+    if part == 'pile' and 'felted' in s:
+        return ['ندارد؛ نمد است', 'None; it is felt']
     if part == 'pile' and s.startswith('none'):
         return ['ندارد؛ بافت تخت است', 'None; it is a flatweave']
     b = re.sub(r'\([^)]*\)', '', s).lower()
@@ -108,10 +113,10 @@ def make(b, compact):
         p, d, st = t.get('place') or {}, t.get('period') or {}, t.get('structure') or {}
         for m in t.get('motifs') or []:
             x = page['motifs'].get(m, {})
-            used[m] = [x.get('fa', ''), x.get('group', '')]
+            used[m] = [x.get('fa', ''), x.get('group', ''), *([x['en']] if x.get('en') else [])]
         dyes = [[names.setdefault(tuple(two(c.get('name'))), len(names)), c['hex'], 'gma'.find((c.get('share') or 'a')[0])] for c in t.get('colours') or [] if c.get('hex')]
         types.append({'i': t['id'], 'n': two(t), 'a': t.get('aliases') or [], 'k': t['kind'], 'r': t['region'], 's': two(t.get('short')), 'y': [d.get('from'), d.get('to')], 'l': t.get('layout') or [], 'm': t.get('motifs') or [],
-                      'c': dyes or [[names.setdefault(('', ''), len(names)), '#7A5A44', 0]], 'f': 'lmh'.find((t.get('confidence') or 'm')[0]), **({'o': t['part_of']} if t.get('part_of') in b.types else {}), **({'p': two(p)} if p.get('fa') or p.get('en') else {}),
+                      'c': dyes or [[names.setdefault(('', ''), len(names)), '#7A5A44', 0]], 'f': 'lmh'.find((t.get('confidence') or 'm')[0]), **({'v': list(dict.fromkeys(x for p in t['parts'] for x in (p['fa'], p['name']))) } if t.get('parts') else {}), **({'o': t['part_of']} if t.get('part_of') in b.types else {}), **({'p': two(p)} if p.get('fa') or p.get('en') else {}),
                       **({'g': [round(p['lat'], 2), round(p['lon'], 2)]} if p.get('lat') and p.get('lon') else {})})
         like = []
         for s in t.get('similar') or []:
@@ -122,12 +127,15 @@ def make(b, compact):
         real = [[*two(x.get('name')), ', '.join(str(e[k]) for k in ('title', 'date') if e.get(k)), e['url']] for x in t.get('looks') or [] for e in [x.get('example') or {}] if web(e.get('url'))]
         texts[t['id']] = {'a': two(t.get('about')), 'r': [(t.get('recognise') or {}).get(l) or [] for l in ('fa', 'en')], 'w': two(t.get('weavers')), 'p': two(d), 'b': two(t.get('borders')), 'd': two(t.get('dyes')), 'z': two(t.get('sizes')),
                           'k': st.get('knot'), 'q': density(st.get('density')), 'st': [material(st.get(k), k) for k in ('warp', 'weft', 'pile')], 'n': two(st.get('notes')),
-                          'l': like, 'o': once([[s.get('title') or s['url'], s['url']] for s in t.get('sources') or [] if web(s.get('url'))]), 'i': once(real)}
+                          'l': like, 'o': once([[s.get('title') or s['url'], s['url']] for s in t.get('sources') or [] if web(s.get('url'))]), 'i': once(real),
+                          **({'v': [[p['fa'], p['name'], p.get('source') or ''] for p in t['parts']]} if t.get('parts') else {})}
     rugs, special = [], {}
     for c in b.carpets:
         pot = lambda v: {p['role']: p['hex'] for p in v['palette']}
-        rugs.append([c['id'], c['school'], c['type_id'], *two(c['name']), *two(b.place(c)), [[v['n'], *two(v['tone']), colour_family(v['tone']['en'], pot(v)['field'], page['colours']), pot(v)['field'], v['pile'], *(pot(v).get(f'{k} motif colour', '') for k in ('first', 'second'))] for v in c['variants']]])
-        special[c['id']] = {v['n']: [*two(v.get('differs')), (v.get('after') or {}).get('url') or ''] for v in c['variants']}
+        rugs.append([c['id'], c['school'], c['type_id'], *two(c['name']), *two(b.place(c)), [[v['n'], *two(v['tone']), colour_family(v['tone']['en'], pot(v)['field'], page['colours']), pot(v)['field'], v['pile'], *(pot(v).get(f'{k} motif colour', '') for k in ('first', 'second')), *([two(v['name'])] if v.get('name') else [])] for v in c['variants']]])
+        special[c['id']] = {v['n']: [*two(v.get('differs')), (v.get('after') or {}).get('url') or '', *([[[x['title'], x['where'], x['url']] for x in v['near']]] if v.get('near') else [])] for v in c['variants']}
+        if not c['type_id']:                     # no type speaks for it, so its own text does
+            special[c['id']]['a'] = two(c.get('about'))
     words = []
     for t in sorted(b.terms, key=lambda t: ('word', 'layout', 'motif', 'technique').index(t['kind'])):
         x = page['words'].get(t['id'], {})
@@ -136,7 +144,7 @@ def make(b, compact):
         met = [] if x.get('quiet') else sorted({s for s in say if len(s) > 2})
         words.append([t['id'], t['fa'], t['en'], *two(t['text']), [s for s in met if re.search('[\u0600-\u06ff]', s)], [y for s in met if re.fullmatch(r"[a-zà-ž' -]+", s) for y in (s, s + 's')], x.get('leads_to', '')])
     head = {'name': two(name), 'first': page['first'], 't': types, 'c': [list(k) for k in names], 'm': used, 'mg': named(page['motif_groups']), 'kd': named(page['kinds']), 'ly': named(page['layouts']), 'pd': named(page['periods']),
-            'rg': named(page['regions']), 'fam': {k: [*two(v), v['show']] for k, v in page['colours'].items()}, 'w': words, 'rugs': rugs}
+            'rg': named(page['regions']), 'fam': {k: [*two(v), v['show']] for k, v in page['colours'].items()}, 'w': words, 'rugs': rugs, **({'woven': 1} if b.woven else {})}
     rows = lambda x: '[\n' + ',\n'.join(compact(y) for y in x) + '\n]' if isinstance(x, list) and len(x) > 3 else compact(x)
     lines = lambda x: '{\n' + ',\n'.join(f'{compact(k)}:{compact(v)}' for k, v in x.items()) + '\n}'
     note = '// made by tools/build.py; do not edit\n'

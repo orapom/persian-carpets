@@ -6,7 +6,7 @@
 
 **Wine-red wool carpets with large lotus palmettes, cloudbands and curved leaves, familiar from Dutch paintings.**
 
-- Also called: Herat carpets, Indo-Persian, Indo-Isfahan, Shah Abbas design, Spiral vine and palmette carpets, In-and-out palmette carpets, قالی هرات, قالی هندوایرانی
+- Also called: Herat carpets, Indo-Persian, Indo-Isfahan, Shah Abbas design, Spiral vine and palmette carpets, In-and-out palmette carpets, قالی هرات, قالی هندوایرانی, Rothschild type carpets, Carpets of Iran and India (Astan Quds)
 - Kind: Court and classical
 - Region: Historic and court carpets
 - Place: Isfahan; Herat, Khorasan or India have been proposed for some
@@ -57,20 +57,24 @@ The finest pieces add silver thread.
 - **[Animal and spiral-vine carpets (Emperor's Carpet group)](<safavid-animal-vine.md>)**: That group is full of beasts; here there are at most a few birds.
 - **[Afsharid and Zand period carpets](<afsharid-zand.md>)**: Khorasan carpets of the 18th century repeat the same flowers more stiffly.
 
+### Villages, clans, workshops and designs within it
+
+[Palmette and bird carpet](<https://commons.wikimedia.org/wiki/Category:Safavid_carpets>)
+
 <div dir="rtl">
 
 ## قالی زمینه‌قرمز اصفهان (هرات، هندوایرانی)
 
 **قالی‌های پشمی قرمز شرابی با نیلوفرهای درشت، ابر چینی و برگ خنجری که در نقاشی‌های هلندی هم دیده می‌شوند.**
 
-- نام‌های دیگر: Herat carpets، Indo-Persian، Indo-Isfahan، Shah Abbas design، Spiral vine and palmette carpets، In-and-out palmette carpets، قالی هرات، قالی هندوایرانی
+- نام‌های دیگر: Herat carpets، Indo-Persian، Indo-Isfahan، Shah Abbas design، Spiral vine and palmette carpets، In-and-out palmette carpets، قالی هرات، قالی هندوایرانی، Rothschild type carpets، Carpets of Iran and India (Astan Quds)
 - نوع: درباری و کهن
 - ناحیه: قالی‌های تاریخی و درباری
 - جا: اصفهان؛ برای برخی هرات، خراسان یا هند پیشنهاد شده است
 - بافندگان: کارگاه‌های تجاری شهر، برای بازار داخل و صادرات
 - دوره: پایان سدهٔ دهم تا آغاز سدهٔ دوازدهم هجری
 - نقشه: سراسری
-- نقش‌ها: گل شاه‌عباسی، گل نیم‌رخ (پالمت)، برگ داسی، ابرک، ختایی، مرغ و پرنده
+- نقش‌ها: گل شاه‌عباسی، گل نیم‌رخ (پالمت)، نیلوفر، برگ داسی، ابرک، ختایی، مرغ و پرنده
 - چه اندازه مطمئنیم: زیاد: منابع خوب با هم می‌خوانند
 
 سه نام «هرات»، «هندوایرانی» و «اصفهان» در کتاب‌ها و بازار برای یک خانواده به کار رفته است و ما آن‌ها را در یک مدخل آورده‌ایم. موزهٔ لندن بیشتر نمونه‌هایش را به اصفهان سدهٔ یازدهم نسبت می‌دهد، هرچند هنگام خرید «افغان از جنس هرات»، «لاهور» یا «مغولی» ثبت شده بودند؛ همین نشان می‌دهد نظرها چه اندازه عوض شده است. بر سر بعضی قطعه‌ها هنوز اختلاف هست که کار هندند یا ایران. اصفهان در آن روزگار پایتخت و مرکز ابریشم بود و بازرگانان همهٔ جهان در آن رفت‌وآمد داشتند. این قالی‌ها به شمار زیاد بافته و صادر شدند و بر میز و کف خانه‌های توانگر هلند گسترده شدند، چنان‌که در نقاشی‌های سدهٔ هفدهم میلادی بارها دیده می‌شوند. نقشه ساده و کارآمد است: یک‌چهارم کشیده و سه بار برگردانده می‌شود. رنگ مشکی به سبب آهن، پشم را خورده و دورگیری‌ها امروز فرورفته‌اند، پس گل‌ها برجسته می‌نمایند. زیبایی کار در موج آرام ساقه‌ها و قرمز ژرف زمینه است.
@@ -110,6 +114,10 @@ The finest pieces add silver thread.
 - **[شاه‌عباسی](<shah-abbasi.md>)**: شاه‌عباسی نام عمومی این گل و طرح تا امروز است.
 - **[قالی‌های جانور و پیچک (گروه قالی امپراتور)](<safavid-animal-vine.md>)**: آن گروه پر از جانور است؛ این‌جا جز چند مرغ جانوری نیست.
 - **[قالی‌های دورهٔ افشار و زند](<afsharid-zand.md>)**: قالی‌های خراسان سدهٔ دوازدهم همین گل‌ها را خشک‌تر و تکراری‌تر می‌آورند.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[قالی گل و پرندهٔ صفوی](<https://commons.wikimedia.org/wiki/Category:Safavid_carpets>)
 
 
 </div>

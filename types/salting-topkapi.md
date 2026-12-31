@@ -54,6 +54,10 @@ Silver strip wound on a silk core is brocaded over the warps.
 - **[Polonaise carpets](<polonaise.md>)**: Polonaise carpets are also brocaded, but have silk pile, softer colour and no writing.
 - **[Mehrabi (niche) design](<mehrabi.md>)**: Mehrabi is the general niche design; this group is its inscribed court form.
 
+### Villages, clans, workshops and designs within it
+
+[New York niche rug](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/safavid-carpets/>), [Rudolf Martin niche rug](<https://commons.wikimedia.org/wiki/Category:Safavid_carpets>), [Sultan Ibrahim Mirza workshop](<https://fa.wikipedia.org/wiki/قالی_مشهد>)
+
 <div dir="rtl">
 
 ## گروه سالتینگ و جانمازی‌های توپکاپی
@@ -67,7 +71,7 @@ Silver strip wound on a silk core is brocaded over the warps.
 - بافندگان: کارگاه‌های درباری صفوی؛ نام بافنده‌ای نمانده
 - دوره: نیمهٔ دوم سدهٔ دهم تا آغاز سدهٔ یازدهم هجری
 - نقشه: ترنج‌دار، لچک‌ترنج، محرابی
-- نقش‌ها: ابرک، اسلیمی، مرغ و پرنده، اژدها و جانوران افسانه‌ای، نوشته، گل شاه‌عباسی
+- نقش‌ها: ابرک، اسلیمی، نیلوفر، مرغ و پرنده، اژدها و جانوران افسانه‌ای، نوشته، گل شاه‌عباسی
 - چه اندازه مطمئنیم: زیاد: منابع خوب با هم می‌خوانند
 
 نام گروه از جرج سالتینگ، گردآورندهٔ استرالیایی، می‌آید که قالیچه‌اش را به موزهٔ لندن بخشید. این قالیچه‌ها دو چهره دارند: ترنج‌دار با شعر فارسی در قاب‌های حاشیه، و محرابی با آیه‌های قرآن. پشمشان درخشان و رنگشان چنان تازه است که کورت اردمان آن‌ها را کار ترکیه در پایان سدهٔ نوزدهم دانست. آزمایش کربن چهارده، بررسی بافت و نشستی علمی در سال ۱۹۹۶ نظر را برگرداند و امروز بیشتر پژوهشگران صفوی بودنشان را می‌پذیرند. حدود ۸۹ قالیچهٔ محرابی از این خانواده شناخته شده که نزدیک ۳۵ تای آن هنوز در کاخ توپکاپی استانبول است. گمان می‌رود این‌ها با سفیران صفوی، مانند سفارت سال ۱۵۶۷، یا به غنیمت به آنجا رسیده باشند و پس از جنگ ۱۸۷۷ و ۱۸۷۸ شماری به بازار اروپا راه یافته باشد. نوشته‌های شیعی بر جانمازی‌ها با این داستان سازگار است. شعر حافظ در حاشیهٔ قالیچهٔ لندن از باغ، می، گل سرخ و بلبل می‌گوید؛ نشستن بر آن، نشستن در همان باغ بوده است.
@@ -104,6 +108,10 @@ Silver strip wound on a silk core is brocaded over the warps.
 
 - **[قالی پولونز (لهستانی)](<polonaise.md>)**: پولونز هم زربفت است، ولی پرزش ابریشم و رنگش آرام‌تر است و نوشته ندارد.
 - **[محرابی](<mehrabi.md>)**: محرابی نام عمومی طرح طاق‌دار است؛ این گروه نمونه‌های درباری نوشته‌دار آن است.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[قالیچهٔ محرابی نیویورک](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/safavid-carpets/>)، [قالیچهٔ محرابی رودلف مارتین](<https://commons.wikimedia.org/wiki/Category:Safavid_carpets>)، [کارگاه سلطان ابراهیم میرزا](<https://fa.wikipedia.org/wiki/قالی_مشهد>)
 
 
 </div>

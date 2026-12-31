@@ -52,6 +52,10 @@ Worked out from 40–50 raj over 6.5 cm; most carpets are coarser.
 
 - **[Sultanabad](<sultanabad.md>)**: Sultanabad is the same town in the age of the foreign firms.
 
+### Villages, clans, workshops and designs within it
+
+[Levan Davoodian](<https://www.jozan.net/arak-carpets-by-ehsan-afzalzadeh-naini/>), [Azimi design](<https://www.jozan.net/arak-carpets-by-ehsan-afzalzadeh-naini/>), [Chagani design](<https://www.jozan.net/arak-carpets-by-ehsan-afzalzadeh-naini/>), [Broken Antler design](<https://www.jozan.net/arak-carpets-by-ehsan-afzalzadeh-naini/>)
+
 <div dir="rtl">
 
 ## اراک
@@ -65,7 +69,7 @@ Worked out from 40–50 raj over 6.5 cm; most carpets are coarser.
 - بافندگان: بافندگان شهر اراک و روستاها؛ طراحانی مانند گلباز عشقی، عزت‌الله ابراهیمی و محسن جعفری‌فرد
 - دوره: از حدود ۱۳۱۴ خورشیدی، پس از پایان کار شرکت‌های خارجی، تا امروز
 - نقشه: لچک‌ترنج، سراسری
-- نقش‌ها: گل شاه‌عباسی، ختایی، اسلیمی، مرغ و پرنده، برگ داسی، بته‌جقه
+- نقش‌ها: گل شاه‌عباسی، ختایی، اسلیمی، مرغ و پرنده، برگ داسی، مستوفی، بته‌جقه
 - چه اندازه مطمئنیم: متوسط: اصل مطلب منبع دارد، ولی شاید جزئیات قطعی نباشد
 
 سلطان‌آباد در ۱۳۱۶ اراک نام گرفت. دو سال پیش از آن کار شرکت‌های خارجی پایان یافته و شرکت فرش ایران و بازرگانان ایرانی جای آنها را گرفته بودند. این مدخل برای قالی همین دوره است؛ کار کهن‌تر زیر نام‌های سلطان‌آباد، زیگلر، محال و ساروق آمده است. اراک تا حدود ۱۹۴۰ بزرگ‌ترین مرکز صادرات قالی ایران بود. کارگاه‌های بزرگ شهری قالی‌هایی با ۴۰ تا ۵۰ رج می‌بافتند، ولی پس از ساختن شهرک صنعتی در پایان دههٔ ۱۳۴۰ بیشتر کارگران به کارخانه‌ها رفتند. نقشه‌ها امروز گسترده‌اند: ترنج شاه‌عباسی، شاه‌عباسی سراسری، دسته‌گل، ماهی، بته‌میر، مستوفی، شاخه‌شکسته، شاخ‌بزی و گل‌فرنگ. رنگ دوغی، کرم روشن و سرمه‌ای رایج است و حاشیه‌ای با اسلیمی مارپیچ را نشانهٔ این شهر می‌دانند. گره فارسی، چله پنبه‌ای و شانه محکم است و قالی سنگین می‌شود. ابریشم کم به کار می‌رود. قالی اراک را بیشتر برای کار و دوام می‌شناسند تا برای ریزی.
@@ -100,6 +104,10 @@ Worked out from 40–50 raj over 6.5 cm; most carpets are coarser.
 ### با چه اشتباه می‌شود
 
 - **[سلطان‌آباد](<sultanabad.md>)**: سلطان‌آباد همان شهر در دورهٔ شرکت‌های خارجی است.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[لوان داودیان](<https://www.jozan.net/arak-carpets-by-ehsan-afzalzadeh-naini/>)، [نقشهٔ عظیمی](<https://www.jozan.net/arak-carpets-by-ehsan-afzalzadeh-naini/>)، [نقشهٔ چگنی](<https://www.jozan.net/arak-carpets-by-ehsan-afzalzadeh-naini/>)، [شاخه‌شکسته](<https://www.jozan.net/arak-carpets-by-ehsan-afzalzadeh-naini/>)
 
 
 </div>

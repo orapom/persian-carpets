@@ -52,6 +52,10 @@ By the 18th century this piece has two shoots in place of three.
 
 - **[Garrus arabesque (band-e islimi)](<band-e-islimi.md>)**: The Garrus arabesque is its 19th-century child, with symmetric knots and usually a navy ground.
 
+### Villages, clans, workshops and designs within it
+
+[Burrell Persian arabesque carpet](<https://burrellcollection.com/visit/islamic-carpet-displays/>)
+
 <div dir="rtl">
 
 ## قالی اسلیمی و بندی کرمان
@@ -65,7 +69,7 @@ By the 18th century this piece has two shoots in place of three.
 - بافندگان: کارگاه‌های کرمان
 - دوره: سده‌های یازدهم و دوازدهم هجری
 - نقشه: سراسری، یک‌سویه، واگیره‌ای
-- نقش‌ها: اسلیمی، دسته‌گل و بوته، گل چندپر
+- نقش‌ها: اسلیمی، دسته‌گل و بوته، گل چندپر، یاسمن
 - چه اندازه مطمئنیم: متوسط: اصل مطلب منبع دارد، ولی شاید جزئیات قطعی نباشد
 - بخشی از: [قالی‌های گلدانی کرمان (بافت گلدانی)](<vase-technique.md>)
 
@@ -100,6 +104,10 @@ By the 18th century this piece has two shoots in place of three.
 ### با چه اشتباه می‌شود
 
 - **[بند اسلیمی (اسلیمی گروس)](<band-e-islimi.md>)**: اسلیمی گروس فرزند سدهٔ سیزدهمی این طرح با گره متقارن و زمینهٔ سرمه‌ای است.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[قالی اسلیمی بارل](<https://burrellcollection.com/visit/islamic-carpet-displays/>)
 
 
 </div>

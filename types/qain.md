@@ -6,7 +6,7 @@
 
 **The old carpet land of Quhistan, whose antique pieces the western trade simply calls 'Khorassan'.**
 
-- Also called: Ghain, Qaen, Qainat, Khorassan (trade name), قاینات
+- Also called: Ghain, Qaen, Qainat, Khorassan (trade name), قاینات, Khorassan carpets, 19th century
 - Kind: Town
 - Region: Khorasan
 - Place: Qaen
@@ -55,13 +55,17 @@ Jufti knotting over four warps is common.
 - **[Dorosh (Dorokhsh)](<dorosh.md>)**: Dorokhsh is held to be finer
 - **[Mashhad](<mashhad.md>)**: 20th-century Mashhad has workshop drawing and a more even crimson
 
+### Villages, clans, workshops and designs within it
+
+[Sedeh (Arianshahr)](<https://sk.mcth.ir/handicrafts/>)
+
 <div dir="rtl">
 
 ## قالی قاین و قاینات
 
 **سرزمین کهن قالی قهستان؛ بازار غرب بافته‌های کهنه‌اش را «خراسان» می‌نامد.**
 
-- نام‌های دیگر: Ghain، Qaen، Qainat، Khorassan (trade name)، قاینات
+- نام‌های دیگر: Ghain، Qaen، Qainat، Khorassan (trade name)، قاینات، Khorassan carpets, 19th century
 - نوع: شهر کوچک
 - ناحیه: خراسان
 - جا: قاین
@@ -106,6 +110,10 @@ Jufti knotting over four warps is common.
 
 - **[قالی درخش](<dorosh.md>)**: درخش ریزبافت‌تر دانسته می‌شود
 - **[قالی مشهد](<mashhad.md>)**: مشهد سدهٔ بیستم نقش کارگاهی و لاکی یکدست‌تر دارد
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[سده (آرین‌شهر)](<https://sk.mcth.ir/handicrafts/>)
 
 
 </div>

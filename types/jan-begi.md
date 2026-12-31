@@ -54,6 +54,10 @@ No documented structural analysis was found.
 - **[Torbat-e Heydariyeh Baluch](<torbat-heydariyeh.md>)**: The Torbat group has depressed warps and more isolated flowers
 - **[Salar Khani](<salar-khani.md>)**: Salar Khani has large turreted guls
 
+### Villages, clans, workshops and designs within it
+
+[Gol-e shaftalu](<https://brianmacdonaldantiquerugs.co.uk/337132/antique-baluch-rug-jehan-begi-tribe-khorassan-province-northeast-persia/>)
+
 <div dir="rtl">
 
 ## قالیچهٔ جان‌بیگی
@@ -67,7 +71,7 @@ No documented structural analysis was found.
 - بافندگان: طایفهٔ جان‌بیگی که در منابع فارسی از «بلوچ‌های جدید» شمرده شده است
 - دوره: نمونه‌های شناخته‌شده از پایان سدهٔ نوزدهم
 - نقشه: واگیره‌ای، سراسری
-- نقش‌ها: میناخانی، تاک پیچان، سگ‌دوان
+- نقش‌ها: میناخانی، شکوفهٔ هلو، تاک پیچان، سگ‌دوان
 - چه اندازه مطمئنیم: کم: منابع اندک‌اند یا با هم نمی‌خوانند
 - بخشی از: [قالیچهٔ بلوچ](<baluch.md>)
 
@@ -104,6 +108,10 @@ No documented structural analysis was found.
 
 - **[قالیچهٔ تربت حیدریه](<torbat-heydariyeh.md>)**: گروه تربت تار خوابیده دارد و گل‌هایش جدا از هم‌اند
 - **[قالیچهٔ سالارخانی](<salar-khani.md>)**: سالارخانی ترنج‌های بزرگ برج‌دار دارد
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[گل شفتالو](<https://brianmacdonaldantiquerugs.co.uk/337132/antique-baluch-rug-jehan-begi-tribe-khorassan-province-northeast-persia/>)
 
 
 </div>

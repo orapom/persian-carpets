@@ -55,6 +55,10 @@ The figure is from one dealer's data for two modern pieces. One Iranian source c
 - **[Bijar](<bijar.md>)**: No clear line in the trade; both are sold under one name
 - **[Khoy](<khoy.md>)**: Khoy rizmahi is lighter
 
+### Villages, clans, workshops and designs within it
+
+[Miandoab](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/96>), [Shahin Dezh](<https://fa.wikipedia.org/wiki/%D8%B4%D9%87%D8%B1%D8%B3%D8%AA%D8%A7%D9%86_%D8%B4%D8%A7%D9%87%DB%8C%D9%86%E2%80%8C%D8%AF%DA%98>)
+
 <div dir="rtl">
 
 ## افشار تکاب
@@ -105,6 +109,10 @@ The figure is from one dealer's data for two modern pieces. One Iranian source c
 
 - **[بیجار](<bijar.md>)**: مرز روشنی در بازار نیست؛ هر دو به یک نام فروخته می‌شوند
 - **[خوی](<khoy.md>)**: ریزماهی خوی سبک‌تر است
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[میاندوآب](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/96>)، [شاهین‌دژ](<https://fa.wikipedia.org/wiki/%D8%B4%D9%87%D8%B1%D8%B3%D8%AA%D8%A7%D9%86_%D8%B4%D8%A7%D9%87%DB%8C%D9%86%E2%80%8C%D8%AF%DA%98>)
 
 
 </div>

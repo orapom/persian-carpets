@@ -8,7 +8,7 @@
 
 **The double-wefted city carpet of Hamadan, with medallion, spray and herati designs.**
 
-- Also called: Shahr-baft, Ekbatan, Ecbatana, اکباتان, Alvand quality, شهری‌باف همدان
+- Also called: Shahr-baft, Ekbatan, Ecbatana, اکباتان, Alvand quality, شهری‌باف همدان, Kazvin (American trade), Qazvin, Kasvin, Kazvin (pile carpet), Elvan, Kazvin (trade name for Hamadan city carpets), Kazvin (American trade name)
 - Kind: City
 - Region: Hamadan and Malayer
 - Place: City of Hamadan
@@ -63,7 +63,7 @@ The range is worked out from 35–50 raj per 7 cm, on the assumption of equal co
 
 **قالی دوپود و لول‌باف شهر همدان با لچک‌ترنج، افشان و ماهی.**
 
-- نام‌های دیگر: Shahr-baft، Ekbatan، Ecbatana، اکباتان، Alvand quality، شهری‌باف همدان
+- نام‌های دیگر: Shahr-baft، Ekbatan، Ecbatana، اکباتان، Alvand quality، شهری‌باف همدان، Kazvin (American trade)، Qazvin, Kasvin, Kazvin (pile carpet)، Elvan، Kazvin (trade name for Hamadan city carpets)، Kazvin (American trade name)
 - نوع: شهری
 - ناحیه: همدان و ملایر
 - جا: شهر همدان

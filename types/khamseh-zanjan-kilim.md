@@ -55,6 +55,10 @@ Fine slit weave, sometimes dovetailed
 
 - **[Shahsavan kilim](<shahsevan-kilim.md>)**: Moghan has brighter colours and softer wool
 
+### Villages, clans, workshops and designs within it
+
+[Shahsevan Amir Afshari](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/108>), [Shahsevan Inalu](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/108>)
+
 <div dir="rtl">
 
 ## گلیم خمسهٔ زنجان
@@ -68,7 +72,7 @@ Fine slit weave, sometimes dovetailed
 - بافندگان: شاهسون‌ها و افشارهای خمسه
 - دوره: سدهٔ نوزدهم و بیستم
 - نقشه: محرمات
-- نقش‌ها: جناغی و دندانه، قلاب
+- نقش‌ها: نوار، جناغی و دندانه، قلاب
 - چه اندازه مطمئنیم: کم: منابع اندک‌اند یا با هم نمی‌خوانند
 - بخشی از: [گلیم شاهسون](<shahsevan-kilim.md>)
 
@@ -106,6 +110,10 @@ Fine slit weave, sometimes dovetailed
 ### با چه اشتباه می‌شود
 
 - **[گلیم شاهسون](<shahsevan-kilim.md>)**: مغان رنگ روشن‌تر و پشم نرم‌تر دارد
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[شاهسون امیرافشاری](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/108>)، [شاهسون اینالو](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/108>)
 
 
 </div>

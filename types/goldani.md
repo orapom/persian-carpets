@@ -54,6 +54,10 @@ The London examples have about 2,000 to 3,800 knots per square decimetre.
 - **[Vase-technique carpets of Kerman](<vase-technique.md>)**: A Safavid Kerman weave with lattices and huge blossoms
 - **[Zell-e Soltan design](<zell-e-soltan.md>)**: A small repeated vase with two birds
 
+### Villages, clans, workshops and designs within it
+
+[Goldani khatai](<https://www.carpetmaster.ir/tarheh-farsh/>), [Goldani yek-tarafeh](<https://www.carpetmaster.ir/tarheh-farsh/>), [Goldani lachak-toranj](<https://www.carpetmaster.ir/tarheh-farsh/>)
+
 <div dir="rtl">
 
 ## گلدانی
@@ -102,6 +106,10 @@ The London examples have about 2,000 to 3,800 knots per square decimetre.
 
 - **[قالی‌های گلدانی کرمان (بافت گلدانی)](<vase-technique.md>)**: بافتی از کرمان صفوی با شبکهٔ ساقه و گل عظیم
 - **[ظل‌السلطان (گل و بلبل)](<zell-e-soltan.md>)**: گلدان کوچک تکراری با دو مرغ
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[گلدانی ختایی](<https://www.carpetmaster.ir/tarheh-farsh/>)، [گلدانی یک‌طرفه](<https://www.carpetmaster.ir/tarheh-farsh/>)، [گلدانی لچک‌ترنج](<https://www.carpetmaster.ir/tarheh-farsh/>)
 
 
 </div>

@@ -15,6 +15,7 @@
 - Motifs: Human figure, Writing, throne, Vase, Tree, temple, Boteh, paisley
 - How sure we are: high: good sources agree
 - Belongs to: [Kerman](<kerman.md>)
+- Types within it: [Ustad Ali Kermani](<kerman-ali-kermani.md>)
 
 When photographs, lithographs and postcards reached Qajar Iran, human faces found their way into carpets, and Kerman, with its many colours and fine knot, was the best place for it. Pictorial carpets were mostly hung on the wall and given as presents. The cartoon was drawn full size on squared paper. The best-known type is the Mashahir, the famous men: a crowd of prophets, philosophers, kings and generals of the world, from Alexander to Napoleon, who stand together with a number on their clothes, so that the name can be found in the border. In a study, Sahel Erfanmanesh has shown that the attributes of each person in the carpet of the Milani factory serve to identify him, not to decorate. Another example, ordered from the workshop of Ustad Ali Kermani by Abdolhossein Mirza, governor of Kerman, in 1327 AH (1909), recreates the painting Fêtes vénitiennes by Antoine Watteau. The pleasure of these carpets is to see how a Kerman weaver translated dresses, trees and glances into another language.
 
@@ -54,6 +55,10 @@ The knot is open to the left.
 - **Kashan pictorial**: Kashan uses fewer shades and a clearer line.
 - **[Isfahan Ahmad (Agha Ahmad Ajami)](<isfahan-ahmad.md>)**: Ahmad's work sets separate round portraits on orange arabesque.
 
+### Villages, clans, workshops and designs within it
+
+[Shotor-e Leyli](<https://goljaam.icsa.ir/article-1-743-fa.html>), [Abu'l-Qasim Kermani](<https://www.jozan.net/auction-prices/persian-rugs/kirman/>), [Ustad Mohammad Kermani](<https://www.sothebys.com/en/auctions/ecatalogue/2007/carpets-l07870/lot.16.html>), [Fursat al-Dowleh Shirazi](<https://www.sothebys.com/en/auctions/ecatalogue/2007/carpets-l07870/lot.16.html>), [Mellat carpet](<https://irancarpet.ir/%D8%A7%D8%B2-%D9%87%D8%B2%D8%A7%D8%B1-%DA%AF%D9%84-%D9%82%D8%A7%D9%84%DB%8C-%DA%A9%D8%B1%D9%85%D8%A7%D9%86-%D8%AA%D8%A7-%D8%B3%D8%B1%D9%88/>), [Hasan Khan Shahrokhi](<https://fa.wikipedia.org/wiki/حسن_شاهرخی>)
+
 <div dir="rtl">
 
 ## کرمان تصویری
@@ -66,9 +71,10 @@ The knot is open to the left.
 - بافندگان: کارگاه استاد علی کرمانی، کارخانهٔ میلانی، محمد بن جعفر، ابوالقاسم کرمانی و دیگران
 - دوره: اوج در پایان قاجار، حدود ۱۸۷۰ تا ۱۹۲۵؛ برخی نقشه‌ها در دورهٔ ما هم بازبافی شده‌اند.
 - نقشه: تصویری، یک‌سویه، محرابی
-- نقش‌ها: پیکرهٔ آدمی، نوشته، گلدانی، درختی، بته‌جقه
+- نقش‌ها: پیکرهٔ آدمی، نوشته، تخت شاهی، گلدانی، درختی، معبد، بته‌جقه
 - چه اندازه مطمئنیم: زیاد: منابع خوب با هم می‌خوانند
 - بخشی از: [کرمان](<kerman.md>)
+- گونه‌های درون آن: [استاد علی کرمانی](<kerman-ali-kermani.md>)
 
 با رسیدن عکس، چاپ سنگی و کارت‌پستال به ایران قاجاری، چهرهٔ آدم‌ها به قالی راه یافت و کرمان با رنگ‌های پرشمار و گرهٔ ریز بهترین جای این کار بود. قالی تصویری را بیشتر بر دیوار می‌آویختند و پیشکش می‌کردند. نقشه را به اندازهٔ کامل روی کاغذ شطرنجی می‌کشیدند. مشهورترین گونه «مشاهیر» است: گروهی از پیامبران، فیلسوفان، شاهان و سرداران جهان، از اسکندر تا ناپلئون، که کنار هم ایستاده‌اند و شماره‌ای بر جامه دارند تا نامشان در حاشیه پیدا شود. ساحل عرفان‌منش در پژوهشی نشان داده که نشانه‌های هر چهره در قالی کارخانهٔ میلانی برای شناساندن اوست، نه برای زیبایی. نمونهٔ دیگری که عبدالحسین میرزا، والی کرمان، در ۱۳۲۷ قمری به کارگاه استاد علی کرمانی سفارش داد، نقاشی «جشن‌های ونیزی» آنتوان واتو را بازمی‌سازد. دیدن اینکه بافندهٔ کرمانی جامه‌ها، درختان و نگاه‌ها را چگونه به زبان خود برگردانده، لذت این قالی‌هاست.
 
@@ -104,6 +110,10 @@ The knot is open to the left.
 
 - **Kashan pictorial**: کاشان رنگ کمتر و خط روشن‌تر دارد.
 - **[اصفهان احمد](<isfahan-ahmad.md>)**: کار احمد زمینهٔ اسلیمی نارنجی و چهره‌های گرد جدا دارد.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[شتر لیلی](<https://goljaam.icsa.ir/article-1-743-fa.html>)، [ابوالقاسم کرمانی](<https://www.jozan.net/auction-prices/persian-rugs/kirman/>)، [استاد محمد کرمانی](<https://www.sothebys.com/en/auctions/ecatalogue/2007/carpets-l07870/lot.16.html>)، [فرصت‌الدولهٔ شیرازی](<https://www.sothebys.com/en/auctions/ecatalogue/2007/carpets-l07870/lot.16.html>)، [قالی ملیت](<https://irancarpet.ir/%D8%A7%D8%B2-%D9%87%D8%B2%D8%A7%D8%B1-%DA%AF%D9%84-%D9%82%D8%A7%D9%84%DB%8C-%DA%A9%D8%B1%D9%85%D8%A7%D9%86-%D8%AA%D8%A7-%D8%B3%D8%B1%D9%88/>)، [حسن‌خان شاهرخی](<https://fa.wikipedia.org/wiki/حسن_شاهرخی>)
 
 
 </div>

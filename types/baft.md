@@ -49,6 +49,10 @@ The source for the old piece gives both wool and cotton for the foundation and c
 
 - **[Sirjan](<sirjan.md>)**: The designs are shared; only details of steps and borders differ.
 
+### Villages, clans, workshops and designs within it
+
+[Rabor](<https://zenodo.org/records/21163231>), [Orzuiyeh](<https://zenodo.org/records/21163231>)
+
 <div dir="rtl">
 
 ## بافت
@@ -62,7 +66,7 @@ The source for the old piece gives both wool and cotton for the foundation and c
 - بافندگان: افشار، رائینی، لک، لری، مهنی و روستاییان خبر، گوغر و رابر
 - دوره: نمونه‌های شناخته از آغاز سدهٔ بیستم به بعدند.
 - نقشه: ترنج میله‌ای، چندترنجی
-- نقش‌ها: لوزی، شانه، بته‌جقه، گل چندپر
+- نقش‌ها: سرچلیپا، لوزی، شانه، بته‌جقه، گل چندپر
 - چه اندازه مطمئنیم: متوسط: اصل مطلب منبع دارد، ولی شاید جزئیات قطعی نباشد
 - بخشی از: [افشار](<afshar.md>)
 
@@ -95,6 +99,10 @@ The source for the old piece gives both wool and cotton for the foundation and c
 ### با چه اشتباه می‌شود
 
 - **[سیرجان](<sirjan.md>)**: نقشه‌ها یکی است؛ تنها جزئیات پله‌ها و حاشیه فرق دارد.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[رابر](<https://zenodo.org/records/21163231>)، [ارزوئیه](<https://zenodo.org/records/21163231>)
 
 
 </div>

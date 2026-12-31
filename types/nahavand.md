@@ -53,7 +53,11 @@ The range is worked out from 25 raj in the past to 40 today.
 ### Easily taken for each other
 
 - **[Tuyserkan](<tuyserkan.md>)**: Tuyserkan is more geometric and hooked.
-- **Borujerd**: Borujerd is coarser and darker.
+- **[Borujerd](<borujerd.md>)**: Borujerd is coarser and darker.
+
+### Villages, clans, workshops and designs within it
+
+[Gol-e Heydar](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/120>), [Zaramin](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/106>), [Salari (Gol-e Heydar)](<https://tabnak.ir/fa/news/600625224/>)
 
 <div dir="rtl">
 
@@ -105,7 +109,11 @@ The range is worked out from 25 raj in the past to 40 today.
 ### با چه اشتباه می‌شود
 
 - **[تویسرکان](<tuyserkan.md>)**: تویسرکان هندسی‌تر و قلاب‌دارتر است.
-- **borujerd**: بروجرد درشت‌تر و تیره‌تر است.
+- **[بروجرد](<borujerd.md>)**: بروجرد درشت‌تر و تیره‌تر است.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[گل حیدر](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/120>)، [زرامین](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/106>)، [سالاری، گل حیدر](<https://tabnak.ir/fa/news/600625224/>)
 
 
 </div>

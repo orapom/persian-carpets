@@ -58,6 +58,10 @@ Range as claimed by dealers.
 - **[Silk Kashan](<kashan-silk.md>)**: Silk Kashan is older, less fine and mostly unsigned.
 - **[Jamshidi Qom](<qom-jamshidi.md>)**: Jamshidi is one particular workshop within this group.
 
+### Villages, clans, workshops and designs within it
+
+[Zanjan silk (Legahi, Sohrin, Qareh Poshtlu)](<https://rugtherock.com/blogs/magazine/zanjan-rugs-village-wool-silk>), [Erami](<https://www.carpet-wiki.com/persian-master-knotters>), [Kazemi](<https://www.carpet-wiki.com/persian-master-knotters>), [Mohammadi](<https://www.carpet-wiki.com/persian-master-knotters>), [Djeddi](<https://www.carpet-wiki.com/persian-master-knotters>), [Mohammad Jamshidpour](<https://irancarpet.ir/%D8%A8%D8%B2%D8%B1%DA%AF%D8%AF%D8%A7%D8%B4%D8%AA-%D9%85%D8%B4%D8%A7%D9%87%DB%8C%D8%B1-%D9%88-%D9%86%D8%A7%D9%85-%D8%A2%D9%88%D8%B1%D8%A7%D9%86-%D9%81%D8%B1%D8%B4/>)
+
 <div dir="rtl">
 
 ## قم ابریشمی
@@ -110,6 +114,10 @@ Range as claimed by dealers.
 
 - **[کاشان ابریشمی](<kashan-silk.md>)**: کاشان ابریشمی کهن‌تر، درشت‌تر و بی‌امضاست.
 - **[جمشیدی قم](<qom-jamshidi.md>)**: جمشیدی کارگاه ویژه‌ای در همین گروه است.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[ابریشم زنجان، لگاهی، سهرین، قره‌پشتلو](<https://rugtherock.com/blogs/magazine/zanjan-rugs-village-wool-silk>)، [ارمی](<https://www.carpet-wiki.com/persian-master-knotters>)، [کاظمی](<https://www.carpet-wiki.com/persian-master-knotters>)، [محمدی](<https://www.carpet-wiki.com/persian-master-knotters>)، [جدی](<https://www.carpet-wiki.com/persian-master-knotters>)، [محمد جمشیدپور](<https://irancarpet.ir/%D8%A8%D8%B2%D8%B1%DA%AF%D8%AF%D8%A7%D8%B4%D8%AA-%D9%85%D8%B4%D8%A7%D9%87%DB%8C%D8%B1-%D9%88-%D9%86%D8%A7%D9%85-%D8%A2%D9%88%D8%B1%D8%A7%D9%86-%D9%81%D8%B1%D8%B4/>)
 
 
 </div>

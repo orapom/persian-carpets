@@ -17,7 +17,7 @@
 - Layout: Compartments, Garden plan, Medallion and corners, All-over, Several medallions, Tree, Runner
 - Motifs: Cypress, Weeping willow, Vase, Boteh, paisley, Rosette, Palmette, Gol-farang, foreign flower, Bird, Tree
 - How sure we are: high: good sources agree
-- Types within it: [Armenian weaving of Feridan and Chahar Mahal (Armanibaf)](<armanibaf.md>), [Bakhtiari khan carpet](<bakhtiari-khan.md>), [Bakhtiari khersak (gabbeh)](<bakhtiari-gabbeh.md>), [Bibibaff](<bibibaff.md>), [Boldaji](<boldaji.md>), [Chaleshtor](<chaleshtor.md>), [Faradonbeh](<faradonbeh.md>), [Harchegan](<harchegan.md>), [Kheshti (panel garden)](<kheshti.md>), [Saman](<saman.md>), [Sarv-o-kaj (cypress and pine lattice)](<sarv-o-kaj.md>), [Shahrekord](<shahrekord.md>), [Shalamzar](<shalamzar.md>)
+- Types within it: [Armenian weaving of Feridan and Chahar Mahal (Armanibaf)](<armanibaf.md>), [Baba Heydar](<baba-heydar.md>), [Bakhtiari and Lori bags](<bakhtiari-bags.md>), [Bakhtiari khan carpet](<bakhtiari-khan.md>), [Bakhtiari khersak (gabbeh)](<bakhtiari-gabbeh.md>), [Bibibaff](<bibibaff.md>), [Boldaji](<boldaji.md>), [Chaleshtor](<chaleshtor.md>), [Faradonbeh](<faradonbeh.md>), [Harchegan](<harchegan.md>), [Kheshti (panel garden)](<kheshti.md>), [Saman](<saman.md>), [Sarv-o-kaj (cypress and pine lattice)](<sarv-o-kaj.md>), [Shahrekord](<shahrekord.md>), [Shalamzar](<shalamzar.md>)
 
 In the carpet trade the name Bakhtiari does not mean only the work of the tribe. Most of these carpets were woven in the villages and small towns of Chahar Mahal, west and south-west of Isfahan. In these high, cold valleys Bakhtiari Lurs, Turkic speakers, Persians and Armenians have lived side by side, and each village has its own hand. The women mostly had no drawn pattern; they wove from memory or copied another carpet. The khans of the tribe also ordered large carpets with inscriptions. The famous design is the kheshti: the field is a garden of square panels, each holding a cypress, a weeping willow, a vase or a bird. But there is more than the kheshti: lattices of cypress and plane, medallions, vases, arches and European roses are all common. The carpets were for the house and the guest room and showed the standing of the family. People love the glossy mountain wool, the warm reds, greens and yellows, and the freedom of a weaver who does not repeat even two matching panels exactly. Sources do not agree on structure: the symmetric knot is reported more often, and both one and two wefts between the rows are found.
 
@@ -56,6 +56,10 @@ The symmetric knot is reported more often; the asymmetric is also given for Shah
 - **Hamadan villages**: Hamadan village rugs have one thick visible weft and seldom use the panel garden.
 - **[Yalameh](<yalameh.md>)**: Yalameh has hooked diamonds on an all-wool base; Bakhtiari has trees and vases.
 
+### Villages, clans, workshops and designs within it
+
+[Pir Balut](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/112>), [Arjanak](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/112>), [Vardanjan](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/112>), [Farrokhshahr (Qahfarrokh)](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/112>), [Hirgan](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/112>), [Baba Heydar](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/112>), [Ardal](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/112>), [Qabi samavari](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/112>), [Gol-e mina (Gol ashrafi)](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/112>), [Khomrei vase](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/112>), [Haft Lang](<https://payamema.ir/payam/105386>), Chahar Lang, [Aligudarz](<https://www.roozaligudarz.ir/ghali-aligudarz-carpet/>), [Nasrabad (Luri group)](<https://persianrugvillage.com/persian-rugs/>), [Ben (Bon)](<https://carpetour.net/news/909/>), [Ardal, dig design](<https://carpetour.net/news/909/>), [Hinegun](<https://ahmadcarpets.com/bakhtyari/>), [Sefid Dasht](<https://ahmadcarpets.com/bakhtyari/>), [Lordegan](<https://rugtherock.com/blogs/magazine/types-of-persian-rugs>), [Bandi Bakhtiari](<https://www.carpetmaster.ir/tarheh-farsh/>), [Ashkaftak, Pirbalut, Arjanak, Vardanjan, Farrokhshahr, Bardeh, Hirgan, Babaheydar, Ardal](<https://fa.wikipedia.org/wiki/قالی_ایرانی>)
+
 <div dir="rtl">
 
 ## بختیاری
@@ -71,7 +75,7 @@ The symmetric knot is reported more often; the asymmetric is also given for Shah
 - نقشه: قابی و خشتی، باغی، لچک‌ترنج، سراسری، چندترنجی، درختی، کناره
 - نقش‌ها: سرو، بید مجنون، گلدانی، بته‌جقه، گل چندپر، گل نیم‌رخ (پالمت)، گل‌فرنگ، مرغ و پرنده، درخت
 - چه اندازه مطمئنیم: زیاد: منابع خوب با هم می‌خوانند
-- گونه‌های درون آن: [ارمنی‌باف فریدن و چهارمحال](<armanibaf.md>)، [قالی خانی بختیاری](<bakhtiari-khan.md>)، [خرسک و گبهٔ بختیاری](<bakhtiari-gabbeh.md>)، [بی‌بی‌باف](<bibibaff.md>)، [بلداجی](<boldaji.md>)، [چالشتر](<chaleshtor.md>)، [فرادنبه](<faradonbeh.md>)، [هارچگان](<harchegan.md>)، [خشتی](<kheshti.md>)، [سامان](<saman.md>)، [سرو و کاج](<sarv-o-kaj.md>)، [شهرکرد](<shahrekord.md>)، [شلمزار](<shalamzar.md>)
+- گونه‌های درون آن: [ارمنی‌باف فریدن و چهارمحال](<armanibaf.md>)، [باباحیدر](<baba-heydar.md>)، [خورجین و کیسه‌های بختیاری و لری](<bakhtiari-bags.md>)، [قالی خانی بختیاری](<bakhtiari-khan.md>)، [خرسک و گبهٔ بختیاری](<bakhtiari-gabbeh.md>)، [بی‌بی‌باف](<bibibaff.md>)، [بلداجی](<boldaji.md>)، [چالشتر](<chaleshtor.md>)، [فرادنبه](<faradonbeh.md>)، [هارچگان](<harchegan.md>)، [خشتی](<kheshti.md>)، [سامان](<saman.md>)، [سرو و کاج](<sarv-o-kaj.md>)، [شهرکرد](<shahrekord.md>)، [شلمزار](<shalamzar.md>)
 
 نام بختیاری در بازار فرش تنها به بافته‌های ایل گفته نمی‌شود؛ بیشتر این قالی‌ها در روستاها و شهرک‌های چهارمحال، در باختر و جنوب باختری اصفهان، بافته شده‌اند. در این دره‌های بلند و سرد، بختیاری و ترک‌زبان و فارس و ارمنی کنار هم زندگی کرده‌اند و هر روستا دست‌خط خود را دارد. زنان بیشتر نقشه نداشته‌اند و از یاد یا از روی قالی دیگری می‌بافته‌اند؛ به این شیوه ذهنی‌باف می‌گویند. خان‌های ایل هم قالی‌های بزرگ و نوشته‌دار سفارش می‌دادند. نقش پرآوازه، خشتی است: زمینه مانند باغی از خانه‌های چهارگوش است و در هر خانه سرو، بید مجنون، گلدان یا پرنده‌ای نشسته. اما بختیاری تنها خشتی نیست؛ سرو و کاج، لچک‌ترنج، گلدانی، محرابی و گل‌فرنگ نیز فراوان است. قالی برای خانه و مهمان‌خانه بود و نشانهٔ آبروی خانواده. آنچه دوستداران در آن می‌پسندند پشم براق کوهستان، سرخ و سبز و زرد گرم و آزادی دست بافنده است که دو خشت همسان را هم یکسان نمی‌بافد. دربارهٔ گره و پود، منابع یک‌سخن نیستند؛ گره متقارن رایج‌تر گزارش شده و هم تک‌پود و هم دوپود دیده می‌شود.
 
@@ -107,6 +111,10 @@ The symmetric knot is reported more often; the asymmetric is also given for Shah
 - **Hamadan villages**: همدان یک پود ضخیم و پیدا دارد و خشتی کم می‌بافد.
 - **[یلمه](<yalameh.md>)**: یلمه لوزی قلاب‌دار و گرهٔ پشم بر پشم دارد؛ بختیاری درخت و گلدان.
 
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[پیربلوط](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/112>)، [ارجنک](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/112>)، [وردنجان](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/112>)، [فرخ‌شهر (قهفرخ)](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/112>)، [هیرگان](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/112>)، [باباحیدر](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/112>)، [اردل](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/112>)، [قابی سماوری](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/112>)، [گل مینا (گل اشرفی)](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/112>)، [گلدانی خمره‌ای](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/112>)، [هفت‌لنگ](<https://payamema.ir/payam/105386>)، چهارلنگ، [الیگودرز](<https://www.roozaligudarz.ir/ghali-aligudarz-carpet/>)، [نصرآباد (لری)](<https://persianrugvillage.com/persian-rugs/>)، [بن](<https://carpetour.net/news/909/>)، [اردل، طرح دیگ](<https://carpetour.net/news/909/>)، [هینگون](<https://ahmadcarpets.com/bakhtyari/>)، [سفیددشت](<https://ahmadcarpets.com/bakhtyari/>)، [لردگان](<https://rugtherock.com/blogs/magazine/types-of-persian-rugs>)، [بندی بختیاری](<https://www.carpetmaster.ir/tarheh-farsh/>)، [اشکفتک، پیربلوط، ارجنک، وردنجان، فرخ‌شهر، بارده، هیرگان، باباحیدر، اردل](<https://fa.wikipedia.org/wiki/قالی_ایرانی>)
+
 
 </div>
 
@@ -129,6 +137,20 @@ New drawings after the type, made in code. They are not pictures of real carpets
 |:-:|:-:|:-:|:-:|
 | <a href="../images/bakhtiari-khesht/bakhtiari-khesht-1.webp"><img src="../images/small/bakhtiari-khesht-1.webp" width="180" loading="lazy" alt="Bakhtiari khesht, red"></a> | <a href="../images/bakhtiari-khesht/bakhtiari-khesht-2.webp"><img src="../images/small/bakhtiari-khesht-2.webp" width="180" loading="lazy" alt="Bakhtiari khesht, blue"></a> | <a href="../images/bakhtiari-khesht/bakhtiari-khesht-3.webp"><img src="../images/small/bakhtiari-khesht-3.webp" width="180" loading="lazy" alt="Bakhtiari khesht, green"></a> | <a href="../images/bakhtiari-khesht/bakhtiari-khesht-4.webp"><img src="../images/small/bakhtiari-khesht-4.webp" width="180" loading="lazy" alt="Bakhtiari khesht, gold"></a> |
 
+**Baba Heydar pools · حوض‌های باباحیدر**
+
+| navy · سرمه‌ای | red and navy · سرخ و سرمه‌ای | navy and red · سرمه‌ای و سرخ | blue · آبی |
+|:-:|:-:|:-:|:-:|
+| <a href="../images/baba-heydar/baba-heydar-1.webp"><img src="../images/small/baba-heydar-1.webp" width="180" loading="lazy" alt="Baba Heydar pools, navy"></a> | <a href="../images/baba-heydar/baba-heydar-2.webp"><img src="../images/small/baba-heydar-2.webp" width="180" loading="lazy" alt="Baba Heydar pools, red and navy"></a> | <a href="../images/baba-heydar/baba-heydar-3.webp"><img src="../images/small/baba-heydar-3.webp" width="180" loading="lazy" alt="Baba Heydar pools, navy and red"></a> | <a href="../images/baba-heydar/baba-heydar-4.webp"><img src="../images/small/baba-heydar-4.webp" width="180" loading="lazy" alt="Baba Heydar pools, blue"></a> |
+| [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-935-fa.pdf>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-935-fa.pdf>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-935-fa.html>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-935-fa.pdf>) |
+
+**Bakhtiari and Lori bags · خورجین بختیاری و لری**
+
+| ivory · عاجی | white and brown · سفید و قهوه‌ای | blue · آبی | red and brown · سرخ و قهوه‌ای |
+|:-:|:-:|:-:|:-:|
+| <a href="../images/bakhtiari-bags/bakhtiari-bags-1.webp"><img src="../images/small/bakhtiari-bags-1.webp" width="180" loading="lazy" alt="Bakhtiari and Lori bags, ivory"></a> | <a href="../images/bakhtiari-bags/bakhtiari-bags-2.webp"><img src="../images/small/bakhtiari-bags-2.webp" width="180" loading="lazy" alt="Bakhtiari and Lori bags, white and brown"></a> | <a href="../images/bakhtiari-bags/bakhtiari-bags-3.webp"><img src="../images/small/bakhtiari-bags-3.webp" width="180" loading="lazy" alt="Bakhtiari and Lori bags, blue"></a> | <a href="../images/bakhtiari-bags/bakhtiari-bags-4.webp"><img src="../images/small/bakhtiari-bags-4.webp" width="180" loading="lazy" alt="Bakhtiari and Lori bags, red and brown"></a> |
+| [drawn after · کشیده از روی](<http://www.turkotek.com/mini_salon_00017/ms_17_t5.htm>) | [drawn after · کشیده از روی](<https://www.metmuseum.org/art/collection/search/681582>) | [drawn after · کشیده از روی](<https://ne-rugsociety.org/spbag-exhibit/luri-bakhtiyari-bag-face-28/>) | [drawn after · کشیده از روی](<https://rjohnhowe.wordpress.com/2014/09/26/a-potpourri-of-khorjin-saddlebags-by-bob-emry-part-2/>) |
+
 **Bibibaff shield medallion · سپر بی‌بی‌باف**
 
 | red · سرخ | ivory · عاجی | blue · آبی | green · سبز |
@@ -144,9 +166,10 @@ New drawings after the type, made in code. They are not pictures of real carpets
 
 **Bakhtiari garden panels · باغچه‌های خشتی بختیاری**
 
-| red · سرخ | navy · سرمه‌ای | green · سبز | brown · قهوه‌ای |
-|:-:|:-:|:-:|:-:|
-| <a href="../images/khesti-garden/khesti-garden-1.webp"><img src="../images/small/khesti-garden-1.webp" width="180" loading="lazy" alt="Bakhtiari garden panels, red"></a> | <a href="../images/khesti-garden/khesti-garden-2.webp"><img src="../images/small/khesti-garden-2.webp" width="180" loading="lazy" alt="Bakhtiari garden panels, navy"></a> | <a href="../images/khesti-garden/khesti-garden-3.webp"><img src="../images/small/khesti-garden-3.webp" width="180" loading="lazy" alt="Bakhtiari garden panels, green"></a> | <a href="../images/khesti-garden/khesti-garden-4.webp"><img src="../images/small/khesti-garden-4.webp" width="180" loading="lazy" alt="Bakhtiari garden panels, brown"></a> |
+| red · سرخ | navy · سرمه‌ای | green · سبز | brown · قهوه‌ای | crimson · لاکی<br>Lozenge garden panels, Bakhtiari · خشتی لوزی (قابی) بختیاری |
+|:-:|:-:|:-:|:-:|:-:|
+| <a href="../images/khesti-garden/khesti-garden-1.webp"><img src="../images/small/khesti-garden-1.webp" width="180" loading="lazy" alt="Bakhtiari garden panels, red"></a> | <a href="../images/khesti-garden/khesti-garden-2.webp"><img src="../images/small/khesti-garden-2.webp" width="180" loading="lazy" alt="Bakhtiari garden panels, navy"></a> | <a href="../images/khesti-garden/khesti-garden-3.webp"><img src="../images/small/khesti-garden-3.webp" width="180" loading="lazy" alt="Bakhtiari garden panels, green"></a> | <a href="../images/khesti-garden/khesti-garden-4.webp"><img src="../images/small/khesti-garden-4.webp" width="180" loading="lazy" alt="Bakhtiari garden panels, brown"></a> | <a href="../images/khesti-garden/khesti-garden-5.webp"><img src="../images/small/khesti-garden-5.webp" width="180" loading="lazy" alt="Lozenge garden panels, Bakhtiari, crimson"></a> |
+|  |  |  |  | a real carpet near this one · قالی واقعیِ نزدیک به آن: [Antique Bakhtiari carpet with interlocking lozenges, first quarter of the 20th century, 307 x 204 cm](<https://www.christopherleggeorientalcarpets.com/products/view/antique-persian-bakhtiari-carpet/>), [Carpet, compartmental garden design, Bakhtiari, 1850-1900 (square panels)](<https://collections.vam.ac.uk/item/O147462/carpet-unknown/>) |
 
 **Tabriz cypress and pine · سرو و کاج تبریز**
 

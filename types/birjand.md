@@ -56,6 +56,10 @@ Jufti knotting occurs in commercial work.
 - **[Mud (Moud)](<mud.md>)**: Mud is finer and calmer in colour
 - **[Mashhad](<mashhad.md>)**: Mashhad has heavier crimson and navy and larger flowers
 
+### Villages, clans, workshops and designs within it
+
+[Khusf](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/103>), [Sarbisheh](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/103>), [Nehbandan](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/103>), [Sarayan](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/103>), [Kalleh Asbi](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/103>), [Sa'di design](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/103>), [Meyghan of Nehbandan](<https://www.ensani.ir/file/download/article/67399faf9dee2-10480-26-3.pdf>), [Arabkhaneh of Nehbandan](<https://www.ensani.ir/file/download/article/67399faf9dee2-10480-26-3.pdf>), [Birjand riz-mahi](<https://goljaam.icsa.ir/article-1-196-fa.html>), [Sihdih, Nozad](<https://archive.org/stream/orientalrugs00mumfuoft/orientalrugs00mumfuoft_djvu.txt>), [Saadi medallion of Birjand](<https://fa.wikipedia.org/wiki/قالی_مشهد>), [Shargh Company of Birjand](<https://irancarpet.ir/%D9%81%D8%B1%D8%B4-%D8%A8%DB%8C%D8%B1%D8%AC%D9%86%D8%AF/>), [Rob-e Saadi, sun medallion](<https://irancarpet.ir/%D9%81%D8%B1%D8%B4-%D8%A8%DB%8C%D8%B1%D8%AC%D9%86%D8%AF/>), [Hossein Saadi](<https://irancarpet.ir/%D9%81%D8%B1%D8%B4-%D8%A8%DB%8C%D8%B1%D8%AC%D9%86%D8%AF/>), [Bazargan, Amini, Marghubi, Malek and other Birjand producers](<https://irancarpet.ir/%D9%81%D8%B1%D8%B4-%D8%A8%DB%8C%D8%B1%D8%AC%D9%86%D8%AF/>)
+
 <div dir="rtl">
 
 ## قالی بیرجند
@@ -69,7 +73,7 @@ Jufti knotting occurs in commercial work.
 - بافندگان: بافندگان شهر و روستاهای بیرجند، سربیشه، خوسف و نهبندان؛ شرکت شرق بیرجند از ۱۳۰۸ خورشیدی
 - دوره: از پایان دورهٔ قاجار اهمیت اقتصادی یافت و هنوز بافته می‌شود
 - نقشه: ترنج‌دار، لچک‌ترنج، سراسری، قابی و خشتی
-- نقش‌ها: ماهی‌درهم (هراتی)، گل شاه‌عباسی، بته‌جقه، شمسه
+- نقش‌ها: ماهی‌درهم (هراتی)، گل شاه‌عباسی، بته‌جقه، شمسه، کاشی
 - چه اندازه مطمئنیم: متوسط: اصل مطلب منبع دارد، ولی شاید جزئیات قطعی نباشد
 - گونه‌های درون آن: [قالی درخش](<dorosh.md>)، [قالی مود](<mud.md>)
 
@@ -106,6 +110,10 @@ Jufti knotting occurs in commercial work.
 
 - **[قالی مود](<mud.md>)**: مود ریزبافت‌تر است و رنگ‌های آرام‌تری دارد
 - **[قالی مشهد](<mashhad.md>)**: مشهد لاکی و سرمه‌ای سنگین‌تر و گل درشت‌تر دارد
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[خوسف](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/103>)، [سربیشه](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/103>)، [نهبندان](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/103>)، [سرایان](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/103>)، [کله‌اسبی](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/103>)، [سعدی](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/103>)، [میغان نهبندان](<https://www.ensani.ir/file/download/article/67399faf9dee2-10480-26-3.pdf>)، [عرب‌خانه نهبندان](<https://www.ensani.ir/file/download/article/67399faf9dee2-10480-26-3.pdf>)، [ریزه‌ماهی بیرجند](<https://goljaam.icsa.ir/article-1-196-fa.html>)، [سده، نوزاد](<https://archive.org/stream/orientalrugs00mumfuoft/orientalrugs00mumfuoft_djvu.txt>)، [لچک و ترنج سعدی](<https://fa.wikipedia.org/wiki/قالی_مشهد>)، [شرکت شرق بیرجند](<https://irancarpet.ir/%D9%81%D8%B1%D8%B4-%D8%A8%DB%8C%D8%B1%D8%AC%D9%86%D8%AF/>)، [ربع سعدی، ترنج خورشیدی](<https://irancarpet.ir/%D9%81%D8%B1%D8%B4-%D8%A8%DB%8C%D8%B1%D8%AC%D9%86%D8%AF/>)، [حسین سعدی](<https://irancarpet.ir/%D9%81%D8%B1%D8%B4-%D8%A8%DB%8C%D8%B1%D8%AC%D9%86%D8%AF/>)، [بازرگان، امینی، مرغوبی، ملک](<https://irancarpet.ir/%D9%81%D8%B1%D8%B4-%D8%A8%DB%8C%D8%B1%D8%AC%D9%86%D8%AF/>)
 
 
 </div>

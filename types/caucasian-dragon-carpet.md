@@ -55,6 +55,10 @@ From two V&A examples; a cotton warp is recorded for one Metropolitan Museum car
 - **[Sileh and Verneh (Caucasus)](<sileh-verneh.md>)**: Sileh is a flatweave that has reduced the dragon to an S
 - **[Kuba](<kuba.md>)**: The eighteenth-century Afshan and blossom carpets have no dragons
 
+### Villages, clans, workshops and designs within it
+
+[Persian-knotted dragon rug (Philadelphia)](<https://www.rugrabbit.com/content/oriental-carpets-philadelphia-museum-art>), [Dragonless dragon rug](<https://www.rugrabbit.com/content/oriental-carpets-philadelphia-museum-art>)
+
 <div dir="rtl">
 
 ## قالی اژدهایی قفقاز
@@ -68,7 +72,7 @@ From two V&A examples; a cotton warp is recorded for one Metropolitan Museum car
 - بافندگان: کارگاه‌هایی ناشناخته؛ آذربایجانی و ارمنی هر دو پیشنهاد شده است
 - دوره: سدهٔ هفدهم و هجدهم
 - نقشه: سراسری، قابی و خشتی
-- نقش‌ها: اژدها و جانوران افسانه‌ای، برگ داسی، گل نیم‌رخ (پالمت)، گل چندپر، واگیره‌ای
+- نقش‌ها: اژدها و جانوران افسانه‌ای، برگ داسی، گل نیم‌رخ (پالمت)، گل چندپر، واگیره‌ای، نقش S
 - چه اندازه مطمئنیم: زیاد: منابع خوب با هم می‌خوانند
 
 کهن‌ترین گروه شناخته‌شدهٔ قالی قفقاز همین است و در فهرست نخست نبود؛ چون بسیاری از نقش‌های سدهٔ نوزدهم از آن زاده شده‌اند افزوده شد. برگ‌های بلند و دندانه‌دار شبکه‌ای لوزی می‌سازند و در خانه‌های آن جانورانی دیده می‌شود: اژدهایی S‌مانند با شعله بر شانه، گاه در نبرد با سیمرغ، و جانوران چهارپا. در نمونه‌های دیرتر اژدها چنان ساده می‌شود که تنها چند زاویه و خال از آن می‌ماند. ریشهٔ نقش را در قالی‌های گلدانی و شکارگاه ایران صفوی می‌جویند، اما زبان آن زاویه‌دار و قفقازی است. فرش‌ها دراز و باریک و به اندازهٔ تالار و مسجدند، پس کار کارگاه‌اند. دربارهٔ جای بافت و قوم بافنده بحثی دیرین است و موزه‌ها نیز یک رأی ندارند: قبه، شیروان و قره‌باغ هر سه نوشته شده است. این اژدها ترسناک نیست؛ در هنر این سرزمین نگهبان و نشان آب و برکت است.
@@ -106,6 +110,10 @@ From two V&A examples; a cotton warp is recorded for one Metropolitan Museum car
 
 - **[سیله و ورنهٔ قفقاز](<sileh-verneh.md>)**: سیله بی‌پرز است و اژدها را به S تنها کاسته است
 - **[کوبا (قُبه)](<kuba.md>)**: قالی‌های افشان و گل‌دار سدهٔ هجدهم اژدها ندارند
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[قالی اژدهایی با گره فارسی](<https://www.rugrabbit.com/content/oriental-carpets-philadelphia-museum-art>)، [قالی اژدهایی بی‌اژدها](<https://www.rugrabbit.com/content/oriental-carpets-philadelphia-museum-art>)
 
 
 </div>

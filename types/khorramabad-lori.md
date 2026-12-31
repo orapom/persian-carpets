@@ -57,6 +57,10 @@ Flat back, woven on a horizontal loom.
 - **[Luri of Fars](<luri-fars.md>)**: Luri rugs of Fars have red wefts and brighter colours.
 - **[Owlad](<owlad.md>)**: Owlad rugs are finer and larger.
 
+### Villages, clans, workshops and designs within it
+
+[Azna](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/106>), [Dorud](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/106>), [Aleshtar](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/106>), [Nurabad (Lorestan)](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/106>), [Pol-e Dokhtar](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/106>), [Piranvand](<https://golchehcarpet.com/>)
+
 <div dir="rtl">
 
 ## لری لرستان (خرم‌آباد)
@@ -70,7 +74,7 @@ Flat back, woven on a horizontal loom.
 - بافندگان: زنان لر و لک: نجفوند، سگوند، پاپی، پیرانوند و چگنی؛ حدود ۲۳ هزار بافنده در استان
 - دوره: کهن‌ترین نمونه‌ها از نیمهٔ دوم سدهٔ نوزدهم؛ امروز بافت بومی کم است
 - نقشه: ترنج‌دار، لچک‌ترنج، قابی و خشتی، واگیره‌ای
-- نقش‌ها: پله‌ای، خرچنگی، مرغ و پرنده، شانه، بته‌جقه
+- نقش‌ها: پله‌ای، کله‌مرغی، خوشهٔ گندم، خرچنگی، مرغ و پرنده، شانه، نقش S، بته‌جقه
 - چه اندازه مطمئنیم: متوسط: اصل مطلب منبع دارد، ولی شاید جزئیات قطعی نباشد
 
 لرستان را زادگاه گبه می‌دانند، ولی قالی پرزدار آن کمتر شناخته شده است. امروز بیشتر دارهای استان نقشهٔ کاشان و اراک و اصفهان می‌بافد و نقش بومی تنها در چند ناحیه مانده است. همین نقش‌ها دستهٔ روشنی می‌سازند که در خرم‌آباد، پلدختر و بالاگریوه نام دارند: فراشی یا گندمی که زمینه را خشت‌خشت می‌کند و میان خشت‌ها گندم می‌نشاند؛ نجفوند با ترنج پلکانی بزرگ و دو کله‌مرغی؛ طایی با ترنج چهارگوش و چهار پرنده؛ سگوندی با حاشیهٔ پیکانی «بیلچه»؛ قرژلنگ که به گویش محلی یعنی خرچنگ؛ و بالنی با ترنجی بال‌دار که می‌گویند از دیدن هواپیما پدید آمده است. در سال ۱۳۹۷ پنج نقش لری از جمله نجفوند و حوض سماوری ثبت شد. رنگ‌ها کم و تیره است، بیش از شش رنگ به کار نمی‌رود و سفید کمیاب است. دربارهٔ گره سخن یکی نیست: منابع محلی گره فارسی می‌نویسند و دیگران گره متقارن. در بازار، قالی خرم‌آباد را با قطع پهن ذرع‌ونیم و چلهٔ پنبه‌ای و پشت تیره می‌شناسند. زیبایی آن در زمختی و صراحت است: چند شکل بزرگ، بی‌آرایش، با وقاری کوهستانی.
@@ -108,6 +112,10 @@ Flat back, woven on a horizontal loom.
 
 - **[لری فارس](<luri-fars.md>)**: لری فارس پود سرخ و رنگ روشن‌تر دارد.
 - **[اولاد](<owlad.md>)**: اولاد ریزبافت‌تر و بزرگ‌تر است.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[ازنا](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/106>)، [دورود](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/106>)، [الشتر](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/106>)، [نورآباد لرستان](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/106>)، [پلدختر](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/106>)، [پیرانوند](<https://golchehcarpet.com/>)
 
 
 </div>

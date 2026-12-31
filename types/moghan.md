@@ -53,6 +53,10 @@ No count in the sources opened
 - **[Kazak](<kazak.md>)**: In Kazaks the Memling guls are fewer and larger, with long pile
 - **[Shahsavan soumak (khorjin and mafrash)](<shahsevan-sumak.md>)**: The Shahsavan use the same gul on soumak bags
 
+### Villages, clans, workshops and designs within it
+
+[Memling gul rugs](<https://rugrabbit.com/content/caucasian-rugs-carpets-met>)
+
 <div dir="rtl">
 
 ## مغان
@@ -102,6 +106,10 @@ No count in the sources opened
 
 - **[قزاق (قفقاز)](<kazak.md>)**: در قزاق گل‌های مملینگ اندک و درشت‌ترند و پرز بلند است
 - **[سوماک شاهسون (خورجین و مفرش)](<shahsevan-sumak.md>)**: شاهسون همین گل را بر خورجین سوماک می‌بافد
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[گل مملینگ](<https://rugrabbit.com/content/caucasian-rugs-carpets-met>)
 
 
 </div>

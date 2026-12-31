@@ -56,6 +56,10 @@ Tanavoli, as reported by TurkoTek, mentions 5×6 up to 8×8 knots per inch.
 - **[Qaradagh (Arasbaran)](<qaradagh.md>)**: No sharp line; pink wefts and a supple handle speak for Shahsevan
 - **[Shahsavan soumak (khorjin and mafrash)](<shahsevan-sumak.md>)**: Sumak has no pile
 
+### Villages, clans, workshops and designs within it
+
+[Shahsavan pile bags](<http://peterpap.com/product/shahsevan-khorjin/>)
+
 <div dir="rtl">
 
 ## قالی شاهسون
@@ -69,7 +73,7 @@ Tanavoli, as reported by TurkoTek, mentions 5×6 up to 8×8 knots per inch.
 - بافندگان: زنان ایل‌های شاهسون
 - دوره: نمونه‌های شناخته بیشتر سدهٔ نوزدهم؛ تناولی از فاصله‌ای میان ۱۹۱۰ و دههٔ ۱۹۵۰ سخن گفته است
 - نقشه: قابی و خشتی، چندترنجی، کناره
-- نقش‌ها: قلاب، گل مملینگ، هشت‌ضلعی، جانوران، گل چندپر، خرچنگی
+- نقش‌ها: قلاب، گل مملینگ، هشت‌ضلعی، جانوران، گل چندپر، نقش S، خرچنگی
 - چه اندازه مطمئنیم: متوسط: اصل مطلب منبع دارد، ولی شاید جزئیات قطعی نباشد
 
 شاهسون‌ها اتحادیه‌ای از ایل‌های ترک‌زبان‌اند که زمستان را در دشت مغان و تابستان را در دامنه‌های سبلان می‌گذراندند. زنانشان را بیشتر با گلیم، جاجیم و سوماک می‌شناسند، چنان‌که تا دههٔ ۱۹۷۰ بازار کارشان را «کردی» یا «قفقازی» می‌نامید. قالی پرزدارشان دیرتر شناخته شد. پرویز تناولی در مقاله‌ای در شمارهٔ ۴۵ مجلهٔ هالی (۱۹۸۹) چند قالی را که پیش‌تر کردی یا شمال‌غربی خوانده می‌شد به آنان نسبت داد. نشانه‌هایی که برشمرده‌اند گره متقارن، پشم نرم، قالی انعطاف‌پذیر و دو پود صورتی یا قرمز است؛ پود عاجی یا قهوه‌ای را به گروه‌های هشترود و خمسه نزدیک‌تر دانسته‌اند. نقش‌ها اغلب از بافته‌های تخت آمده‌اند: قاب‌های هشت‌ضلعی، ترنج قلاب‌دار، حاشیهٔ جانوری و خرچنگی. قالیچه و کناره را برای چادر، رختخواب‌پیچ و خورجین می‌بافتند، نه برای فروش. چون نقش‌ها میان همسایگان مشترک است، نسبت بسیاری از قطعه‌ها هنوز گمانی است. مردم در آن سرزندگی رنگ و آزادی دستِ کوچنده را دوست دارند.
@@ -107,6 +111,10 @@ Tanavoli, as reported by TurkoTek, mentions 5×6 up to 8×8 knots per inch.
 - **[قره‌داغ (ارسباران)](<qaradagh.md>)**: مرز روشنی نیست؛ پود صورتی و نرمی قالی به سود شاهسون است
 - **[سوماک شاهسون (خورجین و مفرش)](<shahsevan-sumak.md>)**: سوماک پرز ندارد
 
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[خورجین پرزدار شاهسون](<http://peterpap.com/product/shahsevan-khorjin/>)
+
 
 </div>
 
@@ -114,6 +122,8 @@ Tanavoli, as reported by TurkoTek, mentions 5×6 up to 8×8 knots per inch.
 
 - Two columns of octagons with Memling guls · دو ستون هشت‌ضلعی با گل مملینگ: [Shahsavan rug, Jim Dixon Collection](<https://commons.wikimedia.org/wiki/File:Shahsavan_rug_ca._1870.jpg>), c. 1870, Bonhams Skinner, 27 April 2023, lot 161 (254 × 119 cm), Wikimedia Commons
 - Hooked medallion with animal border · ترنج قلاب‌دار با حاشیهٔ جانوری: [Runner, possibly Shahsavan, shown by James Cohen](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/northwest-persian-rugs/>), c. 1890, Exhibitor photograph in Jozan Magazine (115 × 352 cm)
+- Pile khorjin with red diamonds on indigo · خورجین پرزدار با لوزی‌های سرخ بر نیلی: [Shahsevan khorjin, 17699](<http://peterpap.com/product/shahsevan-khorjin/>), late 19th century, Peter Pap Oriental Rugs
+- Pile bedding-bag panel with bird heads · تختهٔ مفرش پرزدار با سر پرنده: [Pile mafrash panel, sh1](<http://www.turkotek.com/mini_salon_00021/salon.html>), TurkoTek mini-salon 21
 
 ## Our drawings of it · نقاشی‌های ما از آن
 

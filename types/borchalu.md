@@ -6,7 +6,7 @@
 
 **A red, flowery rug from east of Hamadan, softer in drawing than other villages.**
 
-- Also called: Borchelu, Borchelou, Borjalu, Bozchalu, برچلو, بورچلو
+- Also called: Borchelu, Borchelou, Borjalu, Bozchalu, برچلو, بورچلو, Komijan
 - Kind: Tribal
 - Region: Hamadan and Malayer
 - Place: Around Komijan, east of Hamadan
@@ -61,7 +61,7 @@ The figure converts about 65 knots per square inch from one trade guide.
 
 **قالیچه‌ی سرخ و گل‌دار شرق همدان با گل‌هایی نرم‌تر از دیگر روستاها.**
 
-- نام‌های دیگر: Borchelu، Borchelou، Borjalu، Bozchalu، برچلو، بورچلو
+- نام‌های دیگر: Borchelu، Borchelou، Borjalu، Bozchalu، برچلو، بورچلو، Komijan
 - نوع: ایلی
 - ناحیه: همدان و ملایر
 - جا: پیرامون کمیجان، شرق همدان

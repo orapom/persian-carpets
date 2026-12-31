@@ -53,6 +53,10 @@ The curve needs a fine weave.
 - **[Khatai design](<khatai.md>)**: Khatai is thin and carries flowers; islimi is broad and bears none.
 - **[Garrus arabesque (band-e islimi)](<band-e-islimi.md>)**: Band-e islimi is its large angular repeat from Garrus.
 
+### Villages, clans, workshops and designs within it
+
+[Islimi shekasteh](<https://www.carpetmaster.ir/tarheh-farsh/>), [Islimi lachak-toranj](<https://www.carpetmaster.ir/tarheh-farsh/>), [Islimi toranjdar](<https://www.carpetmaster.ir/tarheh-farsh/>), [Islimi kahkeshani](<https://fa.wikipedia.org/wiki/قالی_ایرانی>)
+
 <div dir="rtl">
 
 ## اسلیمی
@@ -100,6 +104,10 @@ The curve needs a fine weave.
 
 - **[ختایی](<khatai.md>)**: ختایی باریک و گل‌دار است؛ اسلیمی پهن و بی‌گل.
 - **[بند اسلیمی (اسلیمی گروس)](<band-e-islimi.md>)**: بند اسلیمی واگیرهٔ شکسته و درشت همین نقش در گروس است.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[اسلیمی شکسته](<https://www.carpetmaster.ir/tarheh-farsh/>)، [اسلیمی لچک‌ترنج](<https://www.carpetmaster.ir/tarheh-farsh/>)، [اسلیمی ترنج‌دار](<https://www.carpetmaster.ir/tarheh-farsh/>)، [اسلیمی کهکشانی](<https://fa.wikipedia.org/wiki/قالی_ایرانی>)
 
 
 </div>

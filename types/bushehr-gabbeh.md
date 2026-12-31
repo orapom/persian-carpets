@@ -51,6 +51,10 @@ The sources do not record the knot.
 - **[Gabbeh](<gabbeh.md>)**: Luri and Qashqai gabbehs are mostly coloured.
 - **[Boyer Ahmad](<boyer-ahmad.md>)**: The undyed gabbeh of Boyer Ahmad is close, with pool and samovar motifs.
 
+### Villages, clans, workshops and designs within it
+
+[Tang-e Eram and Bushkan](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/102>), [Genaveh and Deylam](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/102>)
+
 <div dir="rtl">
 
 ## گبهٔ بوشهر و شول
@@ -64,7 +68,7 @@ The sources do not record the knot.
 - بافندگان: زنان روستایی گناوه، دیلم و دشتستان؛ حدود هزار بافنده در ۱۴۰۴
 - دوره: پیشینه‌ای بلند اما بی‌تاریخ دقیق؛ امروز هم بافته می‌شود
 - نقشه: چندترنجی، کف‌ساده، واگیره‌ای
-- نقش‌ها: درخت، جانوران، پیکرهٔ آدمی، شطرنجی
+- نقش‌ها: لوزی سماوری، چنگ، ماه و خورشید، درخت، جانوران، پیکرهٔ آدمی، شطرنجی
 - چه اندازه مطمئنیم: متوسط: اصل مطلب منبع دارد، ولی شاید جزئیات قطعی نباشد
 - بخشی از: [گبه](<gabbeh.md>)
 
@@ -98,6 +102,10 @@ The sources do not record the knot.
 
 - **[گبه](<gabbeh.md>)**: گبهٔ لری و قشقایی بیشتر رنگین است.
 - **[بویراحمد](<boyer-ahmad.md>)**: گبهٔ خودرنگ بویراحمد نزدیک است و حوض و سماوری دارد.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[تنگ ارم و بوشکان](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/102>)، [گناوه و دیلم](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/102>)
 
 
 </div>

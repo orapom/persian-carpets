@@ -57,6 +57,10 @@ The density is from the Cleveland carpet. Asymmetric knots also occur in the Yom
 - **[Tekke](<tekke.md>)**: Tekke has a round gul, asymmetric knots and linking lines
 - **[Chodor](<chodor.md>)**: Chodor has stepped ertmen guls in a lattice on purple-brown
 
+### Villages, clans, workshops and designs within it
+
+[Gorgan](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/118>), [Gorgan, Astarabad](<https://www.gutenberg.org/files/30025/30025-h/30025-h.htm>), [Torkamani qab-e Yomuti](<https://saghar-art.blogfa.com/post/16>), [Dornaq-gol](<https://www.carpet-kashan.ir/طرح-فرش-ایران-مشهوربه-ایلات-عشایر-و-اقو/>)
+
 <div dir="rtl">
 
 ## قالی یموت
@@ -70,7 +74,7 @@ The density is from the Cleveland carpet. Asymmetric knots also occur in the Yom
 - بافندگان: زنان یموت؛ در ایران بیشتر دو شاخهٔ آتابای و جعفربای
 - دوره: کهن‌ترین نمونه‌های موزه‌ای از پایان سدهٔ هجدهم؛ بافت در ایران زنده است
 - نقشه: واگیره‌ای، سراسری
-- نقش‌ها: گل ترکمن، کپسه، درختی، برگ درشت
+- نقش‌ها: گل ترکمن، کپسه، درختی، برگ درشت، عقاب
 - چه اندازه مطمئنیم: زیاد: منابع خوب با هم می‌خوانند
 - گونه‌های درون آن: [آسمالیق](<asmalyk.md>)، [قره‌داشلی، ایگدیر و ابدال](<yomut-small-groups.md>)، [اوک‌باش](<ok-bash.md>)
 
@@ -108,6 +112,10 @@ The density is from the Cleveland carpet. Asymmetric knots also occur in the Yom
 
 - **[قالی تکه](<tekke.md>)**: تکه گل گرد و گره نامتقارن دارد و خط‌ها گل‌ها را به هم می‌بندند
 - **[قالی چودور](<chodor.md>)**: چودور گل لوزی دندانه‌دار در شبکه و زمینهٔ بنفش‌قهوه‌ای دارد
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[گرگان](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/118>)، [گرگان، استرآباد](<https://www.gutenberg.org/files/30025/30025-h/30025-h.htm>)، [قاب یموتی](<https://saghar-art.blogfa.com/post/16>)، [درناق‌گل](<https://www.carpet-kashan.ir/طرح-فرش-ایران-مشهوربه-ایلات-عشایر-و-اقو/>)
 
 
 </div>

@@ -52,6 +52,10 @@ One-faced weft wrapping of the soumak family
 
 - **Varni and Caucasian soumak**: The varni of Azerbaijan has plainer grounds and large animals.
 
+### Villages, clans, workshops and designs within it
+
+[Buchaqchi](<https://ashayersirjan.blogfa.com/post/12>), [Raeini](<https://golchehcarpet.com/پژوهشی-در-گلیم-شیریکی-‌پیچِ-شهرِ-جهان/>), [Ashuri (Raeini)](<https://golchehcarpet.com/پژوهشی-در-گلیم-شیریکی-‌پیچِ-شهرِ-جهان/>), [Jame-Bozorgi (Afshar)](<https://golchehcarpet.com/پژوهشی-در-گلیم-شیریکی-‌پیچِ-شهرِ-جهان/>), [Qarai of Kerman](<https://golchehcarpet.com/پژوهشی-در-گلیم-شیریکی-‌پیچِ-شهرِ-جهان/>), [Khajui](<https://golchehcarpet.com/پژوهشی-در-گلیم-شیریکی-‌پیچِ-شهرِ-جهان/>), [Shul of Kerman](<https://golchehcarpet.com/پژوهشی-در-گلیم-شیریکی-‌پیچِ-شهرِ-جهان/>), [Al-Sadi](<https://golchehcarpet.com/پژوهشی-در-گلیم-شیریکی-‌پیچِ-شهرِ-جهان/>), [Mirparizi](<https://golchehcarpet.com/پژوهشی-در-گلیم-شیریکی-‌پیچِ-شهرِ-جهان/>), [Gelim-farsh of Sirjan](<https://zenodo.org/records/21267814>)
+
 <div dir="rtl">
 
 ## گلیم شیریکی‌پیچ سیرجان
@@ -65,7 +69,7 @@ One-faced weft wrapping of the soumak family
 - بافندگان: زنان افشار، بچاقچی و روستایی
 - دوره: سدهٔ بیستم تا امروز؛ کهن‌تر بودن آن محتمل است ولی نمونهٔ تاریخ‌داری نیافتیم.
 - نقشه: محرمات، ترنج‌دار، قابی و خشتی، واگیره‌ای
-- نقش‌ها: ستاره، قلاب، جانوران، گل‌فرنگ، بته‌جقه
+- نقش‌ها: ستاره، قلاب، جانوران، گل‌فرنگ، بته‌جقه، دندان‌موشی
 - چه اندازه مطمئنیم: متوسط: اصل مطلب منبع دارد، ولی شاید جزئیات قطعی نباشد
 - بخشی از: [سیرجان](<sirjan.md>)
 
@@ -100,6 +104,10 @@ One-faced weft wrapping of the soumak family
 ### با چه اشتباه می‌شود
 
 - **Varni and Caucasian soumak**: ورنی آذربایجان زمینهٔ ساده‌تر و جانوران درشت دارد.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[بچاقچی](<https://ashayersirjan.blogfa.com/post/12>)، [رایینی](<https://golchehcarpet.com/پژوهشی-در-گلیم-شیریکی-‌پیچِ-شهرِ-جهان/>)، [عاشوری](<https://golchehcarpet.com/پژوهشی-در-گلیم-شیریکی-‌پیچِ-شهرِ-جهان/>)، [جامعه‌بزرگی](<https://golchehcarpet.com/پژوهشی-در-گلیم-شیریکی-‌پیچِ-شهرِ-جهان/>)، [قرایی کرمان](<https://golchehcarpet.com/پژوهشی-در-گلیم-شیریکی-‌پیچِ-شهرِ-جهان/>)، [خواجویی](<https://golchehcarpet.com/پژوهشی-در-گلیم-شیریکی-‌پیچِ-شهرِ-جهان/>)، [شول کرمان](<https://golchehcarpet.com/پژوهشی-در-گلیم-شیریکی-‌پیچِ-شهرِ-جهان/>)، [آل‌سعدی](<https://golchehcarpet.com/پژوهشی-در-گلیم-شیریکی-‌پیچِ-شهرِ-جهان/>)، [میرپاریزی](<https://golchehcarpet.com/پژوهشی-در-گلیم-شیریکی-‌پیچِ-شهرِ-جهان/>)، [گلیم‌فرش سیرجان](<https://zenodo.org/records/21267814>)
 
 
 </div>

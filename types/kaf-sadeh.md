@@ -50,6 +50,10 @@ The Kerman rug is 40 raj; the Farahan piece has 90 to 120 knots to the square in
 
 - **[Lachak-toranj (medallion and corners)](<lachak-toranj.md>)**: The same plan with a flowered field
 
+### Villages, clans, workshops and designs within it
+
+[Shah Abbasi lachak-toranj kaf-sadeh](<https://saghar-art.blogfa.com/post/16>), [Hendesi kaf-sadeh](<https://www.carpetmaster.ir/tarheh-farsh/>)
+
 <div dir="rtl">
 
 ## کف‌ساده
@@ -96,6 +100,10 @@ The Kerman rug is 40 raj; the Farahan piece has 90 to 120 knots to the square in
 ### با چه اشتباه می‌شود
 
 - **[لچک‌ترنج](<lachak-toranj.md>)**: همان نقشه با متن پرگل
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[شاه‌عباسی لچک‌ترنج کف‌ساده](<https://saghar-art.blogfa.com/post/16>)، [هندسی کف‌ساده](<https://www.carpetmaster.ir/tarheh-farsh/>)
 
 
 </div>

@@ -15,6 +15,7 @@
 - Motifs: Shah Abbasi palmettes, Rose, scroll, Pendant, Animals
 - How sure we are: medium: the main points are sourced, details may be uncertain
 - Belongs to: [Tabriz](<tabriz.md>)
+- Types within it: [Shirfar Tabriz](<tabriz-shirfar.md>)
 
 In Tabriz fineness is told in raj, the number of knots in seven centimetres. From the last decades of the 20th century, carpets of fifty, sixty and seventy raj with a pile of fine wool and silk, sometimes on silk warps, became the mark of the city's better market. They are called by the name of the cartoon or designer, not of a village. The sources mention Taghizadeh, whose design is about half a century old and is woven on cream, copper or black with a light border; Shakour Taghizadeh was a pupil of master Rahim Pourkazem. They also mention Salari, with a dark two-part ground, and Mohammad Hossein Benam, whom dealers call a master weaver. Since we found no documented piece with an adequate description for Taghizadeh or Benam, we did not write separate entries and treat both here. What unites them all is a very soft line, colours very close to one another and a short pile. Their buyers also look at the back, where the fineness of the knots shows.
 
@@ -54,6 +55,10 @@ The figure is from one 60-raj rug: 600,000 knots per square metre.
 - **[Khatibi Tabriz](<tabriz-khatibi.md>)**: One of the named designs in this group
 - **[Isfahan](<isfahan.md>)**: Isfahan has the asymmetric knot and more classical arabesques
 
+### Villages, clans, workshops and designs within it
+
+[Oliya](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/93>), [Qolinami](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/93>), [Eskandari](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/93>), [Shirfar](<https://www.carpet-wiki.com/persian-master-knotters>), [Nezam](<https://www.carpet-wiki.com/persian-master-knotters>), [Idjadi](<https://www.carpet-wiki.com/persian-master-knotters>), [Nezamidoost](<https://seeiran.ir/%DA%A9%D8%A7%D8%B1%DA%AF%D8%A7%D9%87-%D9%82%D8%AF%DB%8C%D9%85%DB%8C-%D9%81%D8%B1%D8%B4-%D8%A8%D8%A7%D9%81%DB%8C-%D8%AC%D9%88%D8%A7%D9%86-%D8%AA%D8%A8%D8%B1%DB%8C%D8%B2/>), [Novinfar and Moj-e Mehr](<https://vernacarpets.com/familiarity-with-tabriz-carpet-designs/>), [Olia](<https://vernacarpets.com/familiarity-with-tabriz-carpet-designs/>)
+
 <div dir="rtl">
 
 ## تبریز ریزبافت امروزی
@@ -66,9 +71,10 @@ The figure is from one 60-raj rug: 600,000 knots per square metre.
 - بافندگان: کارگاه‌های خانگی تبریز از روی نقشه‌های طراحان نام‌دار
 - دوره: دهه‌های پایانی سدهٔ بیستم تا امروز
 - نقشه: لچک‌ترنج، ترنج‌دار، تصویری
-- نقش‌ها: گل شاه‌عباسی، گل سرخ، سرترنج، جانوران
+- نقش‌ها: گل شاه‌عباسی، گل سرخ، پیچک، سرترنج، جانوران
 - چه اندازه مطمئنیم: متوسط: اصل مطلب منبع دارد، ولی شاید جزئیات قطعی نباشد
 - بخشی از: [تبریز](<tabriz.md>)
+- گونه‌های درون آن: [نقشهٔ شیرفر تبریز](<tabriz-shirfar.md>)
 
 در تبریز ریزی بافت را با رج می‌گویند: شمار گره در هفت سانتی‌متر. از دهه‌های پایانی سدهٔ بیستم، قالی پنجاه، شصت و هفتاد رجی با پرز کرک و ابریشم و گاه چلهٔ ابریشم نشان بازار مرغوب شهر شد. این قالی‌ها را به نام نقشه یا طراحشان می‌خوانند، نه به نام روستا. در منابع از تقی‌زاده نام برده‌اند که نقشه‌اش نزدیک نیم سده پیشینه دارد و بر زمینهٔ کرم، مسی یا سیاه با حاشیهٔ روشن بافته می‌شود؛ شکور تقی‌زاده شاگرد استاد رحیم پورکاظم بوده است. از سالاری با زمینهٔ تیرهٔ دورنگ، و از محمدحسین بنام که فروشندگان او را استاد بافت می‌خوانند نیز یاد کرده‌اند. چون دربارهٔ تقی‌زاده و بنام قطعهٔ مستندی با شرح کافی نیافتیم، برایشان مدخل جدا ننوشتیم و هر دو را اینجا آوردیم. آنچه همه را به هم می‌پیوندد خط بسیار نرم، رنگ‌های بسیار نزدیک به هم و پرز کوتاه است. خواهانشان به پشت قالی هم نگاه می‌کند، جایی که ریزی گره‌ها آشکار می‌شود.
 
@@ -104,6 +110,10 @@ The figure is from one 60-raj rug: 600,000 knots per square metre.
 
 - **[نقشهٔ خطیبی تبریز](<tabriz-khatibi.md>)**: یکی از نقشه‌های نام‌دار همین گروه
 - **[اصفهان](<isfahan.md>)**: اصفهان گره نامتقارن و خط اسلیمی کلاسیک‌تر دارد
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[اولیاء](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/93>)، [قلی‌نامی](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/93>)، [اسکندری](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/93>)، [شیرفر](<https://www.carpet-wiki.com/persian-master-knotters>)، [نظام](<https://www.carpet-wiki.com/persian-master-knotters>)، [ایجادی](<https://www.carpet-wiki.com/persian-master-knotters>)، [نظامی‌دوست](<https://seeiran.ir/%DA%A9%D8%A7%D8%B1%DA%AF%D8%A7%D9%87-%D9%82%D8%AF%DB%8C%D9%85%DB%8C-%D9%81%D8%B1%D8%B4-%D8%A8%D8%A7%D9%81%DB%8C-%D8%AC%D9%88%D8%A7%D9%86-%D8%AA%D8%A8%D8%B1%DB%8C%D8%B2/>)، [نقشهٔ نوین‌فر، موج مهر](<https://vernacarpets.com/familiarity-with-tabriz-carpet-designs/>)، [نقشهٔ علیا (اولیا)](<https://vernacarpets.com/familiarity-with-tabriz-carpet-designs/>)
 
 
 </div>

@@ -53,6 +53,10 @@ Range worked out from a dealer's 25–50 knots per 7 cm.
 - **[Mazlaghan](<mazlaghan.md>)**: Mazlaqan of Hamadan has the same lightning edge around the field.
 - **[Tafresh](<tafresh.md>)**: Tafresh has a round sun-like medallion.
 
+### Villages, clans, workshops and designs within it
+
+[Gharqabad](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/104>), [Shahsevan of Kharaqan](<https://goljaam.icsa.ir/article-1-251-fa.pdf>), [Hojib](<https://ahmadcarpets.com/saveh/>), [Aveh](<https://ahmadcarpets.com/saveh/>), [Aqcheh Qaleh design](<https://pazirikco.com/mag/آشنایی-با-فرش-دستباف-اراک-و-انواع-آن/>), [Shahsevan Baghdadi](<https://www.cpersia.com/mag/fa/amp/آشنایی-با-انواع-گلیم-دستباف-و-تخت-بافت-های-ایران/>)
+
 <div dir="rtl">
 
 ## ساوه
@@ -102,6 +106,10 @@ Range worked out from a dealer's 25–50 knots per 7 cm.
 
 - **[مزلقان](<mazlaghan.md>)**: مزلقان همدان همان لبهٔ آذرخشی را دور زمینه می‌آورد.
 - **[تفرش](<tafresh.md>)**: تفرش ترنج گرد خورشیدی دارد.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[غرق‌آباد](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/104>)، [شاهسون خرقان](<https://goljaam.icsa.ir/article-1-251-fa.pdf>)، [حجیب](<https://ahmadcarpets.com/saveh/>)، [آوه](<https://ahmadcarpets.com/saveh/>)، [آقچه‌قلعه‌ای](<https://pazirikco.com/mag/آشنایی-با-فرش-دستباف-اراک-و-انواع-آن/>)، [شاهسون بغدادی](<https://www.cpersia.com/mag/fa/amp/آشنایی-با-انواع-گلیم-دستباف-و-تخت-بافت-های-ایران/>)
 
 
 </div>

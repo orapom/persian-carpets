@@ -50,6 +50,10 @@ The knot depends on the tribe; the three pieces below are asymmetric.
 
 - **[Baluch bags: khorjin, poshti and balisht](<baluch-bags.md>)**: Baluch bags are squarer and darker
 
+### Villages, clans, workshops and designs within it
+
+[Igsalik](<https://galerieturkmen.com/glossary.html>), [Ayna kalta](<https://galerieturkmen.com/glossary.html>), [Torkamani khorjini](<https://saghar-art.blogfa.com/post/16>), [Aineh-gol](<https://www.carpet-kashan.ir/طرح-فرش-ایران-مشهوربه-ایلات-عشایر-و-اقو/>), [Germesh / germech](<https://www.jozan.net/rug-lexicon/>)
+
 <div dir="rtl">
 
 ## چووال و توربا
@@ -62,7 +66,7 @@ The knot depends on the tribe; the three pieces below are asymmetric.
 - بافندگان: زنان همهٔ ایل‌های ترکمن
 - دوره: نمونه‌های موزه‌ای از حدود ۱۸۰۰
 - نقشه: واگیره‌ای، محرمات
-- نقش‌ها: گل ترکمن، میناخانی، دسته‌گل و بوته
+- نقش‌ها: گل ترکمن، لوزی ایکاتی، میناخانی، دسته‌گل و بوته
 - چه اندازه مطمئنیم: زیاد: منابع خوب با هم می‌خوانند
 
 در آلاچیق ترکمن دیوار شبکه‌ای چوبی بود و اسباب خانه در کیسه‌هایی از آن آویزان می‌شد. چووال بلند و پهن است و رخت و رختخواب در آن جا می‌گرفت؛ توربا هم‌پهنای آن ولی کم‌ارتفاع است و جای قاشق و نخ و خرده‌ریز بود؛ مفرش از آن هم کوچک‌تر است. جُلّار نامی است که کنار آمودریا به کیسه‌های بسیار پهن می‌دهند. رویه را با پرز و پشت را با گلیم ساده می‌بافتند و معمولاً جفت بود. نقش رو با قالی بزرگ فرق دارد: گل چووال کوچک‌تر و ستاره‌ای‌تر است و در پایین پنلی به نام اِلِم با گیاه یا زمینهٔ خالی می‌آید. چون عروس آن‌ها را برای جهیزیه می‌بافت، ابریشم و پنبهٔ سفید و ریزترین گره در همین‌ها به کار رفته است. نمونه‌های تکه، ساریق، چودور و عرباچی در مدخل ایل خود هم هست. برای گردآورنده، کیسه‌ها دری کوچک به هنر هر ایل‌اند؛ همه چیز در یک گستردگی دست جا گرفته است.
@@ -96,6 +100,10 @@ The knot depends on the tribe; the three pieces below are asymmetric.
 ### با چه اشتباه می‌شود
 
 - **[خورجین و پشتی و بالشت بلوچ](<baluch-bags.md>)**: کیسهٔ بلوچ چهارگوش‌تر و تیره‌تر است
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[ایگ‌سالیق](<https://galerieturkmen.com/glossary.html>)، [آینه‌خلته](<https://galerieturkmen.com/glossary.html>)، [ترکمنی خورجینی](<https://saghar-art.blogfa.com/post/16>)، [آینه‌گل](<https://www.carpet-kashan.ir/طرح-فرش-ایران-مشهوربه-ایلات-عشایر-و-اقو/>)، [گرمچ](<https://www.jozan.net/rug-lexicon/>)
 
 
 </div>

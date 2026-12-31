@@ -54,6 +54,10 @@ Range taken from bags of the V&A and the New England Rug Society.
 
 - **[Chanteh](<chanteh.md>)**: A chanteh is a single small bag, not a pair.
 
+### Villages, clans, workshops and designs within it
+
+[Qashqai mafrash](<https://goljaam.icsa.ir/mag-articles.php>)
+
 <div dir="rtl">
 
 ## خورجین فارس
@@ -67,7 +71,7 @@ Range taken from bags of the V&A and the New England Rug Society.
 - بافندگان: زنان قشقایی، خمسه و لر
 - دوره: نمونه‌های مانده از میانهٔ سدهٔ نوزدهم
 - نقشه: ترنج‌دار، سراسری، واگیره‌ای
-- نقش‌ها: قلاب، ستاره، مرغ و پرنده، بته‌جقه، درختی، شطرنجی
+- نقش‌ها: گردونهٔ خورشید، کله‌مرغی، قلاب، ستاره، مرغ و پرنده، بته‌جقه، درختی، شطرنجی
 - چه اندازه مطمئنیم: زیاد: منابع خوب با هم می‌خوانند
 - گونه‌های درون آن: [چنته](<chanteh.md>)
 
@@ -104,6 +108,10 @@ Range taken from bags of the V&A and the New England Rug Society.
 ### با چه اشتباه می‌شود
 
 - **[چنته](<chanteh.md>)**: چنته یک کیسهٔ کوچک است، نه جفت.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[مفرش قشقایی](<https://goljaam.icsa.ir/mag-articles.php>)
 
 
 </div>

@@ -68,7 +68,7 @@ The structural definition follows DeWitt Mallary.
 - بافندگان: طایفهٔ بهلولی
 - دوره: نمونه‌های کهنه از نیمهٔ دوم سدهٔ نوزدهم
 - نقشه: واگیره‌ای، سراسری
-- نقش‌ها: لوزی، گل ترکمن، سگ‌دوان
+- نقش‌ها: لوزی، گل ترکمن، چهار و یک، سگ‌دوان، نقش S
 - چه اندازه مطمئنیم: متوسط: اصل مطلب منبع دارد، ولی شاید جزئیات قطعی نباشد
 - بخشی از: [قالیچهٔ بلوچ](<baluch.md>)
 
@@ -114,6 +114,8 @@ The structural definition follows DeWitt Mallary.
 
 - Diagonal diamonds in green, blue and red · لوزی‌های مورب سبز و آبی و قرمز: [Antique Baluch rug, Bahluli sub-tribe (BM1691)](<https://www.brianmacdonaldantiquerugs.co.uk/823189/antique-baluch-rug-bahluli-subtribe-southeastern-persia/>), c. 1860–1870 according to the dealer, Brian MacDonald Antique Rugs, dealer
 - Hooked guls on rose red · گل‌های قلاب‌دار جدا روی سرخ گلی: [Antique Baluch rug, Bahluli sub-tribe, Sistan province (BM/PC)](<https://www.brianmacdonaldantiquerugs.co.uk/674784/antique-baluch-rug-bahluli-subtribe-sistan-province-southeast-persia/>), antique, not dated by the dealer, Brian MacDonald Antique Rugs, dealer
+- Eight-pointed stars on camel · ستاره‌های هشت‌پر بر زمینهٔ شتری: [Antique Baluch rug, Bahluli sub-tribe, BM1911](<https://brianmacdonaldantiquerugs.co.uk/911669/antique-baluch-rug-bahluli-sub-tribe-southeast-persia/>), about 1870-1880, Brian MacDonald Antique Rugs
+- Tree of life on camel · درخت زندگی بر زمینهٔ شتری: [Antique Bahluli Baluch rug, BM648](<https://www.brianmacdonaldantiquerugs.co.uk/205013/antique-bahluli-baluch-rug-south-east-persia/>), about 1870-1880, Brian MacDonald Antique Rugs
 
 ## Sources · منابع
 

@@ -6,7 +6,7 @@
 
 **The home of gol-patu: big European bouquets in stepped frames on red.**
 
-- Also called: Farah Dumbeh, Faradombeh, Faradumbeh, گل‌پتو, گل پتویی, Gol-patu
+- Also called: Farah Dumbeh, Faradombeh, Faradumbeh, گل‌پتو, گل پتویی, Gol-patu, Sharabeh design
 - Kind: Town
 - Region: Chaharmahal and Bakhtiari
 - Place: Faradonbeh, Borujen county
@@ -60,14 +60,14 @@ Row count 25 to 35; the knot type comes from the general report on Chahar Mahal.
 
 **خانهٔ گل‌پتو: دسته‌گل‌های درشت فرنگی در قاب‌های پله‌دار بر زمینهٔ سرخ.**
 
-- نام‌های دیگر: Farah Dumbeh، Faradombeh، Faradumbeh، گل‌پتو، گل پتویی، Gol-patu
+- نام‌های دیگر: Farah Dumbeh، Faradombeh، Faradumbeh، گل‌پتو، گل پتویی، Gol-patu، Sharabeh design
 - نوع: شهر کوچک
 - ناحیه: چهارمحال و بختیاری
 - جا: فرادنبه، شهرستان بروجن
 - بافندگان: زنان فرادنبه که از ذهن می‌بافند
 - دوره: نمونه‌های شناخته از آغاز سدهٔ بیستم به بعدند.
 - نقشه: چندترنجی، ترنج‌دار، کناره
-- نقش‌ها: گل‌فرنگ، گل سرخ، دسته‌گل و بوته، گلدانی
+- نقش‌ها: گل‌فرنگ، گل سرخ، دسته‌گل و بوته، گلدانی، منگوله
 - چه اندازه مطمئنیم: زیاد: منابع خوب با هم می‌خوانند
 - بخشی از: [بختیاری](<bakhtiari.md>)
 

@@ -56,6 +56,10 @@ The Khorasan example has silk wefts and 19 to 20 colours.
 - **[Safavid tree carpets](<tree-carpets.md>)**: The Safavid forerunners with rows of trees
 - **[Goldani (vase) design](<goldani.md>)**: In goldani the plant grows from a vase.
 
+### Villages, clans, workshops and designs within it
+
+[Talking-tree (waq-waq) carpets](<https://civilica.com/l/4089/>), [Derakhti toranjdar](<https://www.carpetmaster.ir/tarheh-farsh/>), [Derakhti goldani](<https://www.carpetmaster.ir/tarheh-farsh/>), [Sarvari tree design](<https://irancarpet.ir/%D8%A7%D8%B2-%D9%87%D8%B2%D8%A7%D8%B1-%DA%AF%D9%84-%D9%82%D8%A7%D9%84%DB%8C-%DA%A9%D8%B1%D9%85%D8%A7%D9%86-%D8%AA%D8%A7-%D8%B3%D8%B1%D9%88/>)
+
 <div dir="rtl">
 
 ## درختی
@@ -106,6 +110,10 @@ The Khorasan example has silk wefts and 19 to 20 colours.
 
 - **[قالی درختی صفوی](<tree-carpets.md>)**: نیاکان صفوی با ردیف درختان
 - **[گلدانی](<goldani.md>)**: در گلدانی گیاه از گلدان می‌روید.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[درخت سخنگو (واق‌واق)](<https://civilica.com/l/4089/>)، [درختی ترنج‌دار](<https://www.carpetmaster.ir/tarheh-farsh/>)، [درختی گلدانی](<https://www.carpetmaster.ir/tarheh-farsh/>)، [درختی سروری](<https://irancarpet.ir/%D8%A7%D8%B2-%D9%87%D8%B2%D8%A7%D8%B1-%DA%AF%D9%84-%D9%82%D8%A7%D9%84%DB%8C-%DA%A9%D8%B1%D9%85%D8%A7%D9%86-%D8%AA%D8%A7-%D8%B3%D8%B1%D9%88/>)
 
 
 </div>

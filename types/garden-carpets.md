@@ -58,6 +58,10 @@ Kerman: asymmetric knots on depressed warps; Kurdistan: symmetric knots and coar
 - **[Qabi and kheshti (panel) design](<qabi.md>)**: The Bakhtiari compartment design keeps the beds and loses the water.
 - **[Spring of Khosrow](<spring-of-khosrow.md>)**: The Spring of Khosrow exists only in texts.
 
+### Villages, clans, workshops and designs within it
+
+[Garden carpets of western Iran](<https://goljaam.icsa.ir/content/54/>), [Wagner garden carpet](<https://burrellcollection.com/visit/islamic-carpet-displays/>), [Figdor garden carpet](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/safavid-carpets/>), [Jaipur garden carpet](<https://rugrabbit.com/content/classical-safavid-carpets-metropolitan-museum-art-new-york>), [Kurdish garden carpets](<https://rugrabbit.com/content/classical-carpets-victoria-and-albert-museum-london>)
+
 <div dir="rtl">
 
 ## قالی باغی (چهارباغ)
@@ -110,6 +114,10 @@ Kerman: asymmetric knots on depressed warps; Kurdistan: symmetric knots and coar
 
 - **[قابی (خشتی)](<qabi.md>)**: خشتی بختیاری همان کرت‌هاست که جوی آب از میانش رفته.
 - **[بهار خسرو (فرش بهارستان)](<spring-of-khosrow.md>)**: فرش بهارستان تنها در متن مانده است.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[قالی‌های باغی غرب ایران (کردستان)](<https://goljaam.icsa.ir/content/54/>)، [قالی باغی واگنر](<https://burrellcollection.com/visit/islamic-carpet-displays/>)، [قالی باغی فیگدور](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/safavid-carpets/>)، [قالی باغی جیپور](<https://rugrabbit.com/content/classical-safavid-carpets-metropolitan-museum-art-new-york>)، [قالی باغی کردستان](<https://rugrabbit.com/content/classical-carpets-victoria-and-albert-museum-london>)
 
 
 </div>

@@ -7,15 +7,17 @@
           s                CSS pixels to one unit of the drawing
           d                device pixels to one CSS pixel
           o                where the design is set out from: cx, cy, W, L, R, seed, e
+          entire           1 for the whole carpet with its border, as phones show it; w to h is 3 to 2
           wall             1 for a frame of the gallery: s and o follow from its size
           stops            for the head of a page: where the carpet goes dark and out of focus, so that words can stand on it } */
-import { cnv, ctx, hex, weave, zoom } from '../src/loom.js';
+import { carpet, cnv, ctx, hex, weave, zoom } from '../src/loom.js';
+import { plan } from '../src/compose.js';
 
 const schools = {};
 const design = async (id, school) => (await (schools[school] ??= import(`../src/designs/${school}.js`))).default[id];
 
 /* under the words the carpet is soft and dark; towards the far side it comes out clear */
-function* veil(g, w, h, p, k, { stops, down, dim }) {
+function* veil(g, w, h, p, k, { stops, down, back, dim }) {
   const V = g.canvas;
   let b = V;
   for (const n of [2, 4, 8]) {
@@ -25,7 +27,7 @@ function* veil(g, w, h, p, k, { stops, down, dim }) {
     b = c;
   }
   const run = (x, dye) => {
-    const G = down ? x.createLinearGradient(0, 0, 0, h) : x.createLinearGradient(0, 0, w, 0);
+    const G = down ? x.createLinearGradient(0, 0, 0, h) : back ? x.createLinearGradient(w, 0, 0, 0) : x.createLinearGradient(0, 0, w, 0);
     for (const [t, a] of stops) G.addColorStop(t, dye(a));
     return G;
   };
@@ -44,12 +46,12 @@ function* veil(g, w, h, p, k, { stops, down, dim }) {
   yield;
 }
 
-function* piece(it, { w, h, s, d, v, o, stops, down, dim }) {
+function* piece(it, { w, h, s, d, v, o, stops, down, back, dim }) {
   const c = cnv(Math.max(1, Math.round(w * d)), Math.max(1, Math.round(h * d))), g = ctx(c), k = s * d, p = it.dyes[v];
   zoom(k);
   g.scale(k, k);
   for (const _ of it.draw(g, w / s, h / s, p, { ...o, v })) { yield; zoom(k); }
-  if (stops) yield* veil(g, w / s, h / s, p, k, { stops, down, dim });
+  if (stops) yield* veil(g, w / s, h / s, p, k, { stops, down, back, dim });
   yield* weave(c, { d, seed: Math.round(w + h) });
   return c;
 }
@@ -77,11 +79,14 @@ function* pile({ d }) {
 /* a generator that stops often; its last value is the finished canvas */
 export async function start(job) {
   if (job.pile) return pile(job);
-  return piece(await design(job.id, job.school), job.wall ? { ...job, ...whole(job.w, job.h) } : job);
+  if (job.entire) return carpet(await design(job.id, job.school), { ...plan(job.id, job.school, job.v), v: job.v, width: Math.round(job.w * job.d), height: Math.round(job.h * job.d) });
+  return piece(await design(job.id, job.school), job.wall ? { ...job, ...whole(job.w, job.h, plan(job.id, job.school, job.v).full) } : job);
 }
 
-/* the same carpet in a frame of any size: its short side is always 290 units, so small and large agree */
-function whole(w, h) {
-  const s = Math.min(w, h) / 290;
+/* the same carpet in a frame of any size: its short side is always 290 units, so small and large agree.
+   A design laid out for the whole sheet is shown whole */
+function whole(w, h, full) {
+  const s = Math.min(w, h) / (full ? 453 : 290);
+  if (full) return { w, h, s, o: { cx: w / s / 2, cy: h / s / 2, W: 350, L: 165, R: 264, seed: 5, e: -1, full } };
   return { w, h, s, o: { cx: w / s / 2, cy: h / s / 2, W: 250, L: 72, R: 120, seed: 5, e: -1 } };
 }

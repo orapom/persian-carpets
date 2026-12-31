@@ -53,6 +53,10 @@ Double interlock tapestry, one-sided
 - **[Shushtar kilim](<shushtar-kilim.md>)**: Shushtar is darker, with a floating medallion
 - **[Maimana kilim](<maimana-kilim.md>)**: Maimana may be double-interlocked too, but design and wool differ
 
+### Villages, clans, workshops and designs within it
+
+[Bakhtiari khorjin](<https://goljaam.icsa.ir/mag-articles.php>)
+
 <div dir="rtl">
 
 ## گلیم بختیاری
@@ -66,7 +70,7 @@ Double interlock tapestry, one-sided
 - بافندگان: زنان کوچ‌رو و یکجانشین بختیاری
 - دوره: سدهٔ نوزدهم تا امروز
 - نقشه: سراسری، ترنج‌دار، قابی و خشتی
-- نقش‌ها: لوزی، دسته‌گل و بوته
+- نقش‌ها: لوزی، شبکهٔ چهارخانه، پیکان، سر جانور، دسته‌گل و بوته
 - چه اندازه مطمئنیم: متوسط: اصل مطلب منبع دارد، ولی شاید جزئیات قطعی نباشد
 - گونه‌های درون آن: [گلیم شوشتر](<shushtar-kilim.md>)
 
@@ -102,6 +106,10 @@ Double interlock tapestry, one-sided
 
 - **[گلیم شوشتر](<shushtar-kilim.md>)**: شوشتر تیره‌تر است و ترنج شناور دارد
 - **[گلیم میمنه](<maimana-kilim.md>)**: میمنه هم گاه دوقفله است ولی نقش و پشم دیگری دارد
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[خورجین بختیاری](<https://goljaam.icsa.ir/mag-articles.php>)
 
 
 </div>

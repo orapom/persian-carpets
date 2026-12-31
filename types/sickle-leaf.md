@@ -125,6 +125,13 @@ New drawings after the type, made in code. They are not pictures of real carpets
 | <a href="../images/sickle-leaf/sickle-leaf-1.webp"><img src="../images/small/sickle-leaf-1.webp" width="180" loading="lazy" alt="Kerman sickle leaves, red"></a> | <a href="../images/sickle-leaf/sickle-leaf-2.webp"><img src="../images/small/sickle-leaf-2.webp" width="180" loading="lazy" alt="Kerman sickle leaves, dark blue"></a> | <a href="../images/sickle-leaf/sickle-leaf-3.webp"><img src="../images/small/sickle-leaf-3.webp" width="180" loading="lazy" alt="Kerman sickle leaves, blue"></a> | <a href="../images/sickle-leaf/sickle-leaf-4.webp"><img src="../images/small/sickle-leaf-4.webp" width="180" loading="lazy" alt="Kerman sickle leaves, turquoise"></a> |
 | [drawn after · کشیده از روی](<https://www.azerbaijanrugs.com/safavid/the_clark_safavid_sickle_leaf_carpet_corcoran.htm>) | [drawn after · کشیده از روی](<https://collections.vam.ac.uk/item/O115755/>) | [drawn after · کشیده از روی](<https://www.azerbaijanrugs.com/safavid/the_clark_safavid_sickle_leaf_carpet_corcoran.htm>) | Varies the type from its documented motifs and follows no single carpet · بر پایهٔ نقش‌های ثبت‌شدهٔ این گونه کشیده شده و از روی قالی معینی نیست |
 
+**Sickle-leaf carpet of Kerman · برگ‌داسی کرمان**
+
+| deep turquoise · فیروزه‌ای تیره |
+|:-:|
+| <a href="../images/sickle-mirrored/sickle-mirrored-1.webp"><img src="../images/small/sickle-mirrored-1.webp" width="180" loading="lazy" alt="Sickle-leaf carpet of Kerman, deep turquoise"></a> |
+| a real carpet near this one · قالی واقعیِ نزدیک به آن: [Carpet fragment with cypress and sickle leaves, Kirman, 1600-1700](<https://collections.vam.ac.uk/item/O115755/>), [The Clark sickle-leaf carpet, probably Kirman, 17th century](<https://iconotheca.com/artworks/unknown-kirman-vase-workshop/the-clark-sickle-leaf-carpet/>) |
+
 ## Sources · منابع
 
 - [AzerbaijanRugs, The Clark sickle-leaf carpet (Sotheby's catalogue text)](<https://www.azerbaijanrugs.com/safavid/the_clark_safavid_sickle_leaf_carpet_corcoran.htm>)

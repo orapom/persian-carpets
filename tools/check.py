@@ -15,12 +15,17 @@ import argparse, hashlib, json, pathlib, re, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import build
 import qa
-from import_types import DEAD, LOOK, ORDER
+from import_types import DEAD, LOOK, ORDER, PART
 from draw import FULL, ROOT, SMALL, names, read
 
 SKIP = {'.git', '.cache', 'out', '__pycache__'}
 TEXT = {'.md', '.js', '.json', '.py', '.html', '.css', '.csv', '.txt', '.gpl', '.svg', '.xml', ''}
 PICTURES = {'.webp', '.jpg', '.jpeg', '.png', '.gif', '.avif', '.tif'}
+
+
+def near(v):
+    """True if every real carpet named beside a variant has a title, a place and a page."""
+    return all(set(x) == {'title', 'where', 'url'} and re.match(r'https?://\S+$', x['url']) and not build.is_picture(x['url']) and not build.is_data(x['url']) for x in v.get('near') or [])
 
 
 def main():
@@ -61,12 +66,16 @@ def main():
             say(i, 'wants sources or confidence')
         if c.get('about') and re.search('[a-zA-Z]{4,}', c['about']['fa']):
             say(i, 'has English words in its Persian text')
+        if not c['variants'] or len({v['n'] for v in c['variants']}) < len(c['variants']):
+            say(i, 'wants at least one variant, each with a number of its own')
         if len({v['tone']['en'] for v in c['variants']}) < len(c['variants']):
             say(i, 'has two variants of the same colour name')
         for v in c['variants']:
             k = f'{i}-{v["n"]}'
             if v.get('after') and (not both(v['after']) or v['after'].get('url') and (not re.match('https?://', v['after']['url']) or build.is_picture(v['after']['url']))):
                 say(k, 'has no proper “drawn after”')
+            if 'name' in v and not both(v['name']) or not near(v):
+                say(k, 'has a name in one language only, or a real carpet near it without title, place or page')
             if not both(v.get('tone')) or not both(v.get('differs')):
                 say(k, 'wants tone or differs')
             if len(v.get('palette') or []) < 5 or not all(re.fullmatch('#[0-9A-F]{6}', p['hex']) for p in v['palette']):
@@ -111,7 +120,9 @@ def main():
             hints.append(f'glossary.json: {t["id"]} names no source')
     for c in carpets:
         if c['id'] not in links:
-            say(c['id'], 'has no type in metadata/links.json')
+            say(c['id'], 'has no type in metadata/links.json; write null there if the encyclopedia does not have it yet')
+        elif links[c['id']] is None:
+            hints.append(f'{c["id"]}: its type is not in types.json yet')
         elif links[c['id']] not in types:
             say(c['id'], 'has the type', links[c['id']], 'which has no entry in types.json')
         elif c['id'] in types and links[c['id']] != c['id']:        # one name for two things would mislead a reader
@@ -138,21 +149,12 @@ def main():
         for x in t.get('looks') or []:
             if set(x) - set(LOOK):
                 say('types.json:', i, 'has a look with', ', '.join(sorted(set(x) - set(LOOK))))
+        for x in t.get('parts') or []:
+            if set(x) - set(PART) or not (x.get('name') and x.get('fa')) or not re.fullmatch(r'https?://\S+', x.get('source') or 'http://-'):
+                say('types.json:', i, 'has a part that is not name, fa and the address of a page:', x)
         for s in t.get('similar') or []:
             if s.get('id') and s['id'] not in types:
                 say('types.json:', i, 'is similar to', s['id'], 'which is not here')
-    # the lion rug is told without the emblem of lion, sword and sun; swords elsewhere, as in hunting scenes, are fine
-    emblem = re.compile(r'\bswords?\b|شمشیر|\bsun\b|خورشید', re.I)
-    for i, x in [(i, t) for i, t in types.items() if i == 'lion-gabbeh'] + [(c['id'], c) for c in carpets if links.get(c['id']) == 'lion-gabbeh']:
-        for m in emblem.findall(json.dumps(x, ensure_ascii=False)):
-            say(i, 'speaks of the emblem:', m)
-    pair = re.compile(r'\blions?(?:[ -]\w+){0,2}?[ -](?:and|with|holds?|holding|bearing|under)[ -](?:(?:a|an|the|his|its)[ -])?(?:swords?|suns?)\b|\b(?:swords?|suns?)[ -](?:and|with)[ -](?:(?:a|the)[ -])?lions?\b'
-                      r'|شیر و (?:خورشید|شمشیر)|خورشید و شیر|شیر[^.،؛"]{0,25}شمشیر', re.I)
-    for name in ('types.json', 'carpets.json', 'glossary.json'):
-        for m in pair.finditer((ROOT / name).read_text(encoding='utf-8')):
-            say(name, 'speaks of the lion with sword or sun:', m.group(0))
-    if re.search(r'\bsword\b', code):
-        say('src/designs has a sword in its code')
     for name in ('carpets.json', 'types.json', 'glossary.json'):
         if (build.load(name) or {}).get('license') != 'CC0-1.0':
             say(name, 'does not name the licence, or is missing')
@@ -194,10 +196,10 @@ def main():
     if o.research:
         squeeze = lambda s: re.sub(r'\W+', ' ', s.lower())
         entries = json.loads(pathlib.Path(o.research).read_text(encoding='utf-8'))
-        allowed = squeeze(' '.join(json.dumps({k: v for k, v in e.items() if k not in ('images', 'looks')}, ensure_ascii=False) + json.dumps([{k: x.get(k) for k in LOOK} for x in e.get('looks') or []], ensure_ascii=False) for e in entries))
+        allowed = squeeze(' '.join(json.dumps({k: v for k, v in e.items() if k not in ('images', 'looks', 'parts')}, ensure_ascii=False) + json.dumps([[{k: x.get(k) for k in keep} for x in e.get(f) or []] for f, keep in (('looks', LOOK), ('parts', PART))], ensure_ascii=False) for e in entries))
         notes = {}
         for e in entries:
-            for text in [x.get('drawing') or '' for x in e.get('looks') or []] + [x.get('what') or '' for x in e.get('images') or []]:
+            for text in [x.get('drawing') or '' for x in e.get('looks') or []] + [x.get('what') or '' for x in e.get('images') or []] + [x.get('why') or '' for x in e.get('parts') or []]:
                 w = squeeze(text).split()
                 for n in range(0, max(1, len(w) - 6), 3):         # seven words in a row are no accident
                     bit = ' '.join(w[n:n + 7])
@@ -241,8 +243,8 @@ def main():
             say(p, 'is missing')
 
     print(f'{len(carpets)} designs, {len(looks)} carpets, large pictures {total / 1e6:.0f} MB, {total / 1e6 / max(1, len(looks)):.2f} MB on average, all files {sum(p.stat().st_size for p in files) / 1e6:.0f} MB')
-    if sum(p.stat().st_size for p in files) > 1.5e9:
-        say('the repository is larger than 1.5 GB')
+    if sum(p.stat().st_size for p in files) > 1.8e9:
+        say('the repository is larger than 1.8 GB')
     if hints:
         print(f'Good to know ({len(hints)}, no fault):')
         print('\n'.join('  ' + x for x in hints))

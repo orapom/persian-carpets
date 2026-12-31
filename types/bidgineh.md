@@ -53,6 +53,10 @@ Village plant dyes, undyed wool and yarn dyed in Tabriz
 - **[Qoltuq](<qoltuq.md>)**: Qoltuq is thinner with a more stepped medallion
 - **[Bijar](<bijar.md>)**: Bijar is finer and stiffer
 
+### Villages, clans, workshops and designs within it
+
+[Haj Owrangi](<https://goljaam.icsa.ir/article-1-391-fa.pdf>), [Chahar-gat](<https://goljaam.icsa.ir/article-1-391-fa.pdf>), [Bidgeneh designs: Hajj Orangi, chahar-gat](<https://rugtherock.com/blogs/magazine/zanjan-rugs-village-wool-silk>)
+
 <div dir="rtl">
 
 ## بیدگینه
@@ -66,7 +70,7 @@ Village plant dyes, undyed wool and yarn dyed in Tabriz
 - بافندگان: حدود دویست خانوادهٔ ترک‌زبان، بیشتر از تبار افشار
 - دوره: نمونه‌های شناخته از سدهٔ بیستم‌اند
 - نقشه: لچک‌ترنج
-- نقش‌ها: شش‌ضلعی، شاخ قوچ، حاشیهٔ سماوری (لاک‌پشتی)، مرغ و پرنده، شانه
+- نقش‌ها: شش‌ضلعی، شاخ قوچ، حاشیهٔ سماوری (لاک‌پشتی)، لاله، مرغ و پرنده، شانه
 - چه اندازه مطمئنیم: متوسط: اصل مطلب منبع دارد، ولی شاید جزئیات قطعی نباشد
 - بخشی از: [زنجان](<zanjan.md>)
 
@@ -103,12 +107,19 @@ Village plant dyes, undyed wool and yarn dyed in Tabriz
 - **[قلتوق](<qoltuq.md>)**: قلتوق نازک‌تر و پله‌پله‌تر است
 - **[بیجار](<bijar.md>)**: بیجار ریزتر و سخت‌تر است
 
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[حاج اورنگی](<https://goljaam.icsa.ir/article-1-391-fa.pdf>)، [چهارگات](<https://goljaam.icsa.ir/article-1-391-fa.pdf>)، [حاج اورنگی، چهارگات](<https://rugtherock.com/blogs/magazine/zanjan-rugs-village-wool-silk>)
+
 
 </div>
 
 ## Real examples · نمونه‌های واقعی
 
 - Ivory hexagon with ram's-head pendants · ترنج عاجی با سرترنج قوچی: [Bidgeneh rug](<https://www.shoppersianrugs.com/about-bidgeneh-rugs>), undated in the guide, Shop Persian Rugs, About Bidgeneh rugs
+- Haj Owrangi · حاج اورنگی: [Bidgineh rug with the Haj Owrangi design, figures 5 to 7](<https://goljaam.icsa.ir/article-1-391-fa.pdf>), old design, published 2008, Khamseh and Salavati, Goljaam 10 (1387), pp. 16–17
+- Chahar-gat (four parts) · چهارگات (چهارقطع): [Vagireh of Bidgineh with the Chahar-gat design, figures 8 and 9](<https://goljaam.icsa.ir/article-1-391-fa.pdf>), old design, published 2008, Khamseh and Salavati, Goljaam 10 (1387), p. 18
+- Herati with straight-edged medallion · ماهی‌درهم لچک‌ترنج: [Bidgineh carpet with herati medallion design, figure 20](<https://goljaam.icsa.ir/article-1-391-fa.pdf>), early 21st century, published 2008, Khamseh and Salavati, Goljaam 10 (1387), p. 24
 
 ## Sources · منابع
 

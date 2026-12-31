@@ -8,7 +8,7 @@
 
 **Small, dark rugs of the nomads of eastern Khorasan, with shining wool and carefully rationed white.**
 
-- Also called: Balouch, Beluch, Belouch, Baluchi, Khaf, Sarakhs, قالی بلوچی, بلوچ خراسان, خواف
+- Also called: Balouch, Beluch, Belouch, Baluchi, Khaf, Sarakhs, قالی بلوچی, بلوچ خراسان, خواف, Blue Bokhara, Bilooz
 - Kind: Tribal
 - Region: Baluch lands and Sistan
 - Place: Eastern Khorasan from Sarakhs and Torbat-e Jam to Khaf and Zabol, and the Herat side of the border
@@ -17,7 +17,7 @@
 - Layout: Repeat, All-over, Several medallions, Prayer niche, Tree, Compartments
 - Motifs: Octagon, Star, Göl, Turkmen gol, Mina khani, Latch hook, Lozenge, Tree, Bird, s motif, Running dog
 - How sure we are: high: good sources agree
-- Types within it: [Arab rugs of Ferdows](<ferdows-arab.md>), [Bahluli](<bahluli.md>), [Baluch bags: khorjin, poshti and balisht](<baluch-bags.md>), [Baluch bird rugs](<baluch-bird.md>), [Baluch prayer rug with tree](<baluch-prayer.md>), [Baluch sofreh and ru-korsi](<baluch-sofreh.md>), [Jan Begi](<jan-begi.md>), [Salar Khani](<salar-khani.md>), [Seh-mihrab prayer rug (Taimani)](<seh-mihrab.md>), [Timuri](<timuri.md>), [Torbat-e Heydariyeh Baluch](<torbat-heydariyeh.md>)
+- Types within it: [Arab rugs of Ferdows](<ferdows-arab.md>), [Ali Mirzai](<ali-mirzai.md>), [Bahluli](<bahluli.md>), [Baluch bags: khorjin, poshti and balisht](<baluch-bags.md>), [Baluch bird rugs](<baluch-bird.md>), [Baluch prayer rug with tree](<baluch-prayer.md>), [Baluch sofreh and ru-korsi](<baluch-sofreh.md>), [Jan Begi](<jan-begi.md>), [Salar Khani](<salar-khani.md>), [Sangchuli](<sangchuli.md>), [Seh-mihrab prayer rug (Taimani)](<seh-mihrab.md>), [Timuri](<timuri.md>), [Torbat-e Heydariyeh Baluch](<torbat-heydariyeh.md>)
 
 In carpets the name Baluch means a family of weavings more than one people. In eastern Khorasan and western Herat, Baluch, Timuri, Arabs, Kurds and Brahui have lived side by side, and the market has called all their dark rugs Baluch. In Baluchistan proper, to the south, few pile rugs were made; most of this work comes from Khorasan. A woman wove for her own household on a loom that lay on the ground and moved with the tent: prayer rug, saddlebag, pillow, bread cloth and brazier cover. The colours are few: red, dark blue, brown-black, camel, and a little white that sits like points of light in the dark. The brown-black dye eats the wool and with the years leaves hollows in the pile. The designs come from everywhere, from Turkmen guls and mina-khani to trees and birds, but all are turned into a language of straight, stepped lines. Exact clan names for most pieces are guesses. Iranian writers name Khaf as the home of the best prayer rugs. Lovers of these rugs look for the softness and shine of the wool and the secrecy of the colour.
 
@@ -59,22 +59,26 @@ The range is from analysed V&A rugs. About ten to twenty per cent of Baluch rugs
 - **[Quchan Kurd (Khorasan Kurdish)](<quchan-kurd.md>)**: Kurdish rugs are brighter, longer in pile and symmetrically knotted
 - **[Ersari of the Amu Darya](<ersari.md>)**: Ersari has larger guls on an even red ground and knots open to the right
 
+### Villages, clans, workshops and designs within it
+
+Barbari, [Baluchestan designs (Bazubandi, Golshaneh)](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/107>), [Brahui](<http://www.caroun.com/Rug/CountriesRug/IranRug/BaluchRug/2-BaluchRug-Weavers.html>), [Barawi](<https://balochilinguist.wordpress.com/2011/09/24/pile-rugs-of-the-baluch-and-their-neighbors/>), [Zirkuh gabbeh](<https://sk.mcth.ir/handicrafts/handicraft-fields/>), [Zuzani design](<https://khabarvahonar.ir/گبه‌-از-نخستین-دستاوردهای-انسان-که-با/>), [Cheng-e chehel-morgh border](<https://khabarvahonar.ir/گبه‌-از-نخستین-دستاوردهای-انسان-که-با/>), [Jan-Mirzai, Hasanzai, Ali-Ek, Beizadi, Rahim-Khani](<http://www.caroun.com/Rug/CountriesRug/IranRug/BaluchRug/2-BaluchRug-Weavers.html>), [Hasanzai](<https://irancarpet.ir/دست-بافته‌های-بلوچ/>), [Ali-Akbar-Khani](<https://irancarpet.ir/دست-بافته‌های-بلوچ/>), [Seh-kheshti (Baluch design)](<https://irancarpet.ir/دست-بافته‌های-بلوچ/>), [Gav-o-borj (Baluch design)](<https://irancarpet.ir/دست-بافته‌های-بلوچ/>), [Sang-chuli (Baluch design)](<https://irancarpet.ir/دست-بافته‌های-بلوچ/>), [Gavazni (Baluch design)](<https://irancarpet.ir/دست-بافته‌های-بلوچ/>), [Cheshmeh-gol (Baluch design)](<https://irancarpet.ir/دست-بافته‌های-بلوچ/>), [Gol-e abr](<https://hsi.kashanu.ac.ir/article_114222.html>), [Lachak gusheh-sefid](<https://hsi.kashanu.ac.ir/article_114222.html>), [Gol-e Keshmiri](<https://hsi.kashanu.ac.ir/article_114222.html>), [Do-gol](<https://hsi.kashanu.ac.ir/article_114222.html>), [Chapat-e ashtar](<https://hsi.kashanu.ac.ir/article_114222.html>), [Bazubandi (South Khorasan)](<https://hsi.kashanu.ac.ir/article_114222.html>), [Gol-e Kashan](<https://hsi.kashanu.ac.ir/article_114222.html>), [Jan-Mirzai](<http://www.caroun.com/Rug/CountriesRug/IranRug/BaluchRug/2-BaluchRug-Weavers.html>), [Baizidi (Beizadi)](<http://www.caroun.com/Rug/CountriesRug/IranRug/BaluchRug/2-BaluchRug-Weavers.html>), [Rahim-khani](<https://irancarpet.ir/دست-بافته‌های-بلوچ/>), [Gol-e shaftalu](<https://irancarpet.ir/دست-بافته‌های-بلوچ/>)
+
 <div dir="rtl">
 
 ## قالیچهٔ بلوچ
 
 **قالیچه‌های کوچک و تیرهٔ مردم کوچ‌نشین شرق خراسان، با پشمی درخشان و سفیدهای کم و حساب‌شده.**
 
-- نام‌های دیگر: Balouch، Beluch، Belouch، Baluchi، Khaf، Sarakhs، قالی بلوچی، بلوچ خراسان، خواف
+- نام‌های دیگر: Balouch، Beluch، Belouch، Baluchi، Khaf، Sarakhs، قالی بلوچی، بلوچ خراسان، خواف، Blue Bokhara, Bilooz
 - نوع: ایلی
 - ناحیه: بلوچ و سیستان
 - جا: شرق خراسان، از سرخس و تربت جام تا خواف و زابل، و هرات در آن سوی مرز
 - بافندگان: زنان طایفه‌های بلوچ و همسایگانی چون تیموری، عرب، کرد و براهویی که کارشان به همین نام خوانده می‌شود
 - دوره: نمونه‌های موزه‌ای از سدهٔ نوزدهم؛ بافت هنوز ادامه دارد
 - نقشه: واگیره‌ای، سراسری، چندترنجی، محرابی، درختی، قابی و خشتی
-- نقش‌ها: هشت‌ضلعی، ستاره، گل ترکمن، میناخانی، قلاب، لوزی، درختی، مرغ و پرنده، سگ‌دوان
+- نقش‌ها: هشت‌ضلعی، ستاره، گل ترکمن، میناخانی، قلاب، لوزی، درختی، مرغ و پرنده، نقش S، سگ‌دوان
 - چه اندازه مطمئنیم: زیاد: منابع خوب با هم می‌خوانند
-- گونه‌های درون آن: [قالیچهٔ عربی فردوس](<ferdows-arab.md>)، [قالیچهٔ بهلولی](<bahluli.md>)، [خورجین و پشتی و بالشت بلوچ](<baluch-bags.md>)، [قالیچهٔ مرغی بلوچ](<baluch-bird.md>)، [سجادهٔ بلوچ با درخت](<baluch-prayer.md>)، [سفره و روکرسی بلوچ](<baluch-sofreh.md>)، [قالیچهٔ جان‌بیگی](<jan-begi.md>)، [قالیچهٔ سالارخانی](<salar-khani.md>)، [سجادهٔ سه‌محراب تایمنی](<seh-mihrab.md>)، [قالیچهٔ تیموری](<timuri.md>)، [قالیچهٔ تربت حیدریه](<torbat-heydariyeh.md>)
+- گونه‌های درون آن: [قالیچهٔ عربی فردوس](<ferdows-arab.md>)، [علی‌میرزایی](<ali-mirzai.md>)، [قالیچهٔ بهلولی](<bahluli.md>)، [خورجین و پشتی و بالشت بلوچ](<baluch-bags.md>)، [قالیچهٔ مرغی بلوچ](<baluch-bird.md>)، [سجادهٔ بلوچ با درخت](<baluch-prayer.md>)، [سفره و روکرسی بلوچ](<baluch-sofreh.md>)، [قالیچهٔ جان‌بیگی](<jan-begi.md>)، [قالیچهٔ سالارخانی](<salar-khani.md>)، [سنگ‌چولی](<sangchuli.md>)، [سجادهٔ سه‌محراب تایمنی](<seh-mihrab.md>)، [قالیچهٔ تیموری](<timuri.md>)، [قالیچهٔ تربت حیدریه](<torbat-heydariyeh.md>)
 
 نام بلوچ در قالی بیش از آنکه نام یک قوم باشد نام یک خانواده از بافته‌هاست. در شرق خراسان و غرب هرات، بلوچ و تیموری و عرب و کرد و براهویی کنار هم زیسته‌اند و بازار همهٔ قالیچه‌های تیره‌رنگشان را بلوچ خوانده است. در خود بلوچستان، در جنوب، قالی پرزدار کمتر بافته شده و بیشتر این بافته‌ها از خراسان است. زن بافنده روی داری که بر زمین می‌خوابید و با چادر جابه‌جا می‌شد، برای خانوادهٔ خود می‌بافت: قالیچهٔ نماز، خورجین، بالشت، سفره و روکرسی. رنگ‌ها چند تا بیش نیست: قرمز، سرمه‌ای، قهوه‌ای سیاه، شتری، و اندکی سفید که مانند نقطهٔ نور در تاریکی می‌نشیند. رنگ قهوه‌ای سیاه پشم را می‌خورد و با گذر سال‌ها در پرز گودی می‌اندازد. نقش‌ها از همه جا آمده‌اند، از گل ترکمن و میناخانی تا درخت و مرغ، ولی همه به زبان خط شکسته برگشته‌اند. نام‌گذاری دقیق طایفه‌ای بیشترِ نمونه‌ها گمان است. خواف نزد نویسندگان ایرانی جای بهترین محرابی‌هاست. دوستداران، نرمی و درخشش پشم و رازآلودگی رنگ را در این قالیچه‌ها می‌جویند.
 
@@ -112,6 +116,10 @@ The range is from analysed V&A rugs. About ten to twenty per cent of Baluch rugs
 
 - **[قالیچهٔ کردی قوچان](<quchan-kurd.md>)**: کردی روشن‌تر، پرپرزتر و با گره متقارن است
 - **[قالی ارساری](<ersari.md>)**: ارساری گل‌های بزرگ‌تر و زمینهٔ قرمز یکدست دارد و گره آن رو به راست باز است
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+بربری، [نقش‌های بلوچستان (بازوبندی، گل‌شانه‌ای)](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/107>)، [براهویی](<http://www.caroun.com/Rug/CountriesRug/IranRug/BaluchRug/2-BaluchRug-Weavers.html>)، [براوی](<https://balochilinguist.wordpress.com/2011/09/24/pile-rugs-of-the-baluch-and-their-neighbors/>)، [گبهٔ زیرکوه](<https://sk.mcth.ir/handicrafts/handicraft-fields/>)، [زوزنی](<https://khabarvahonar.ir/گبه‌-از-نخستین-دستاوردهای-انسان-که-با/>)، [حاشیهٔ چنگ چهل‌مرغ](<https://khabarvahonar.ir/گبه‌-از-نخستین-دستاوردهای-انسان-که-با/>)، [جان‌میرزایی، حسن‌زایی، علی‌اک، بایزیدی، رحیم‌خانی](<http://www.caroun.com/Rug/CountriesRug/IranRug/BaluchRug/2-BaluchRug-Weavers.html>)، [حسن‌زایی](<https://irancarpet.ir/دست-بافته‌های-بلوچ/>)، [علی‌اکبرخانی](<https://irancarpet.ir/دست-بافته‌های-بلوچ/>)، [سه‌خشتی](<https://irancarpet.ir/دست-بافته‌های-بلوچ/>)، [گاو و برج](<https://irancarpet.ir/دست-بافته‌های-بلوچ/>)، [سنگ‌چولی](<https://irancarpet.ir/دست-بافته‌های-بلوچ/>)، [گوزنی](<https://irancarpet.ir/دست-بافته‌های-بلوچ/>)، [چشمه‌گل](<https://irancarpet.ir/دست-بافته‌های-بلوچ/>)، [گل ابر](<https://hsi.kashanu.ac.ir/article_114222.html>)، [لچک‌دار گوشه‌سفید](<https://hsi.kashanu.ac.ir/article_114222.html>)، [گل کشمیری](<https://hsi.kashanu.ac.ir/article_114222.html>)، [دو گل](<https://hsi.kashanu.ac.ir/article_114222.html>)، [چپات اشتر](<https://hsi.kashanu.ac.ir/article_114222.html>)، [بازوبندی](<https://hsi.kashanu.ac.ir/article_114222.html>)، [گل کاشان](<https://hsi.kashanu.ac.ir/article_114222.html>)، [جان‌میرزایی](<http://www.caroun.com/Rug/CountriesRug/IranRug/BaluchRug/2-BaluchRug-Weavers.html>)، [بایزیدی](<http://www.caroun.com/Rug/CountriesRug/IranRug/BaluchRug/2-BaluchRug-Weavers.html>)، [رحیم‌خانی](<https://irancarpet.ir/دست-بافته‌های-بلوچ/>)، [گل شفتالو](<https://irancarpet.ir/دست-بافته‌های-بلوچ/>)
 
 
 </div>

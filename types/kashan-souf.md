@@ -56,6 +56,10 @@ Density from the description of one auctioned rug (800,000 knots per square metr
 
 - **[Silk Kashan](<kashan-silk.md>)**: In the ordinary silk rug the whole surface has pile.
 
+### Villages, clans, workshops and designs within it
+
+[Esmail Aba Yahudi](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/kashan-rugs/kashan-souf/>)
+
 <div dir="rtl">
 
 ## صوف کاشان
@@ -106,6 +110,10 @@ Density from the description of one auctioned rug (800,000 knots per square metr
 ### با چه اشتباه می‌شود
 
 - **[کاشان ابریشمی](<kashan-silk.md>)**: در قالیچهٔ ابریشمی همهٔ سطح پرز دارد.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[ملا اسماعیل و آقا بابا یهودی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/kashan-rugs/kashan-souf/>)
 
 
 </div>

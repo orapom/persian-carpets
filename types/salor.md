@@ -69,7 +69,7 @@ The figure is from V&A 143-1884: knots open left; the museum calls it Ersari or 
 - بافندگان: زنان ایل سالور، که کهن‌ترین ایل ترکمن شمرده می‌شود
 - دوره: نمونه‌های موزه‌ای از پایان سدهٔ هجدهم تا نوزدهم
 - نقشه: واگیره‌ای، چندترنجی
-- نقش‌ها: گل ترکمن، گل چندپر، ستاره، لوزی
+- نقش‌ها: گل ترکمن، گل چندپر، دروازه، کجوه، ستاره، لوزی
 - چه اندازه مطمئنیم: زیاد: منابع خوب با هم می‌خوانند
 
 سالورها را کهن‌ترین ایل ترکمن می‌دانند و نامشان در داستان‌های اوغوز آمده است. در سدهٔ نوزدهم در مرو و سرخس نشسته بودند و در کشمکش با همسایگان نیرو و شمارشان کاست؛ پس قالی آنان کم است. گل سالور تقریباً گرد است، با لبه‌ای دندانه‌ای نرم، و درون هر چارک آن شبدرهای سه‌پر می‌نشیند. ساریق و ارساری و دیگران این گل را از آنان گرفتند، و به همین سبب هر گل گردی سالور نیست؛ باید به ریزی بافت، چلهٔ رو و زیر و گره نامتقارن باز به چپ نگاه کرد. نامورترین کار آنان کجاوه‌پوش عروس است: بافتهٔ درازی با دو یا سه ستارهٔ بزرگ هشت‌پر در میان طاق‌هایی به نام دَروازه. ابریشم سرخابی در دل ستاره می‌درخشد. نمونه‌ای در موزهٔ ویکتوریا و آلبرت بیش از سه هزار و سیصد گره در دسی‌متر مربع دارد. برای بسیاری از گردآورندگان، سالور معیار زیبایی قالی ترکمن است؛ آرام، گشاده و بی‌کم‌وکاست.
@@ -132,6 +132,13 @@ New drawings after the type, made in code. They are not pictures of real carpets
 |:-:|:-:|:-:|:-:|
 | <a href="../images/salor/salor-1.webp"><img src="../images/small/salor-1.webp" width="180" loading="lazy" alt="Salor, orange-red"></a> | <a href="../images/salor/salor-2.webp"><img src="../images/small/salor-2.webp" width="180" loading="lazy" alt="Salor, red and magenta"></a> | <a href="../images/salor/salor-3.webp"><img src="../images/small/salor-3.webp" width="180" loading="lazy" alt="Salor, deep red"></a> | <a href="../images/salor/salor-4.webp"><img src="../images/small/salor-4.webp" width="180" loading="lazy" alt="Salor, dark red"></a> |
 | [drawn after · کشیده از روی](<https://www.metmuseum.org/art/collection/search/452598>) | [drawn after · کشیده از روی](<https://commons.wikimedia.org/wiki/File:Detail_of_a_Salor_Turkmen_ceremonial_camel_trapping.jpg>) | [drawn after · کشیده از روی](<https://collections.vam.ac.uk/item/O67196/>) | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/turkmen-rugs/salor-rugs/>) |
+
+**Salor main carpet layout · گل سالور (ترکمن)**
+
+| red · سرخ |
+|:-:|
+| <a href="../images/salor-rows/salor-rows-1.webp"><img src="../images/small/salor-rows-1.webp" width="180" loading="lazy" alt="Salor main carpet layout, red"></a> |
+| a real carpet near this one · قالی واقعیِ نزدیک به آن: [Salor Main Carpet, late 18th to early 19th century](<https://www.metmuseum.org/art/collection/search/452598>), [A Khotan carpet, coffer-gul variant](<https://www.sothebys.com/en/auctions/ecatalogue/2015/carpets-textiles-n09323/lot.106.html>) |
 
 ## Sources · منابع
 

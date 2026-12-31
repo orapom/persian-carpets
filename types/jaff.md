@@ -57,6 +57,10 @@ Knots are offset row by row. The V&A calls its bag face only Kurdish, West Iran.
 - **[Sanjabi](<sanjabi.md>)**: Sanjabi pieces are mostly soumak and salt bags.
 - **Khorasan Kurd bags**: Kurds of Khorasan also use hooked diamonds; offset knotting and edge finish help to tell them apart.
 
+### Villages, clans, workshops and designs within it
+
+[Salas-e Babajani](<https://www.kojaro.com/shopping/192332-kermanshah-handicrafts-souvenir/>)
+
 <div dir="rtl">
 
 ## جاف
@@ -108,6 +112,10 @@ Knots are offset row by row. The V&A calls its bag face only Kurdish, West Iran.
 
 - **[سنجابی](<sanjabi.md>)**: سنجابی بیشتر سوماک و نمکدان است.
 - **Khorasan Kurd bags**: کردهای خراسان هم لوزی قلاب‌دار می‌بافند؛ گره‌ی جابه‌جا و لبه‌بافی یاری می‌کند.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[ثلاث باباجانی](<https://www.kojaro.com/shopping/192332-kermanshah-handicrafts-souvenir/>)
 
 
 </div>

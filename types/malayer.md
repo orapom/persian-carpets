@@ -58,6 +58,10 @@ The lower figure converts 100 knots per square inch (southern group); the upper 
 - **[Farahan](<farahan.md>)**: Farahan is finer and asymmetrically knotted.
 - **[Senneh](<senneh.md>)**: Senneh is thinner, with a still smaller pattern.
 
+### Villages, clans, workshops and designs within it
+
+[Azandarian](<https://fa.wikipedia.org/wiki/%D9%85%DB%8C%D8%B1%D8%A7%D8%AB_%D9%81%D8%B1%D9%87%D9%86%DA%AF%DB%8C_%D9%86%D8%A7%D9%85%D9%84%D9%85%D9%88%D8%B3_%D9%87%D9%85%D8%AF%D8%A7%D9%86>), [Hosseinabad Shamlu](<https://ircpe.com/%D8%AB%D8%A8%D8%AA-%DA%AF%D8%B1%D9%87%D9%87%D8%A7%DB%8C-%D9%85%D8%A7%D9%86%D8%AF%DA%AF%D8%A7%D8%B1-%D9%82%D8%A7%D9%84%DB%8C-%D8%AD%D8%B3%DB%8C%D9%86%D8%A2%D8%A8%D8%A7%D8%AF/>), [Ta'emeh](<https://ircpe.com/%D8%AB%D8%A8%D8%AA-%DA%AF%D8%B1%D9%87%D9%87%D8%A7%DB%8C-%D9%85%D8%A7%D9%86%D8%AF%DA%AF%D8%A7%D8%B1-%D9%82%D8%A7%D9%84%DB%8C-%D8%AD%D8%B3%DB%8C%D9%86%D8%A2%D8%A8%D8%A7%D8%AF/>), [Panjeh-nabati](<https://ircpe.com/%D8%AB%D8%A8%D8%AA-%DA%AF%D8%B1%D9%87%D9%87%D8%A7%DB%8C-%D9%85%D8%A7%D9%86%D8%AF%DA%AF%D8%A7%D8%B1-%D9%82%D8%A7%D9%84%DB%8C-%D8%AD%D8%B3%DB%8C%D9%86%D8%A2%D8%A8%D8%A7%D8%AF/>), [Chegini (Malayer)](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/120>), [Alamdar](<https://persianrugvillage.com/persian-rugs/>), [Jowkar](<https://rugtherock.com/blogs/magazine/herati-pattern-persian-rugs>), [Tayemeh or panjeh-mahi](<https://rugtherock.com/blogs/magazine/herati-pattern-persian-rugs>), [Musa-khan Bolaghi](<https://rugtherock.com/blogs/magazine/herati-pattern-persian-rugs>)
+
 <div dir="rtl">
 
 ## ملایر
@@ -110,6 +114,10 @@ The lower figure converts 100 knots per square inch (southern group); the upper 
 - **[جوزان](<jozan.md>)**: جوزان دوپود و گل‌دارتر است.
 - **[فراهان](<farahan.md>)**: فراهان ظریف‌تر است و گره نامتقارن دارد.
 - **[سنه](<senneh.md>)**: سنه نازک‌تر و نقشش ریزتر است.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[ازندریان](<https://fa.wikipedia.org/wiki/%D9%85%DB%8C%D8%B1%D8%A7%D8%AB_%D9%81%D8%B1%D9%87%D9%86%DA%AF%DB%8C_%D9%86%D8%A7%D9%85%D9%84%D9%85%D9%88%D8%B3_%D9%87%D9%85%D8%AF%D8%A7%D9%86>)، [حسین‌آباد شاملو](<https://ircpe.com/%D8%AB%D8%A8%D8%AA-%DA%AF%D8%B1%D9%87%D9%87%D8%A7%DB%8C-%D9%85%D8%A7%D9%86%D8%AF%DA%AF%D8%A7%D8%B1-%D9%82%D8%A7%D9%84%DB%8C-%D8%AD%D8%B3%DB%8C%D9%86%D8%A2%D8%A8%D8%A7%D8%AF/>)، [طائمه](<https://ircpe.com/%D8%AB%D8%A8%D8%AA-%DA%AF%D8%B1%D9%87%D9%87%D8%A7%DB%8C-%D9%85%D8%A7%D9%86%D8%AF%DA%AF%D8%A7%D8%B1-%D9%82%D8%A7%D9%84%DB%8C-%D8%AD%D8%B3%DB%8C%D9%86%D8%A2%D8%A8%D8%A7%D8%AF/>)، [پنجه‌نباتی](<https://ircpe.com/%D8%AB%D8%A8%D8%AA-%DA%AF%D8%B1%D9%87%D9%87%D8%A7%DB%8C-%D9%85%D8%A7%D9%86%D8%AF%DA%AF%D8%A7%D8%B1-%D9%82%D8%A7%D9%84%DB%8C-%D8%AD%D8%B3%DB%8C%D9%86%D8%A2%D8%A8%D8%A7%D8%AF/>)، [چگینی](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/120>)، [علمدار](<https://persianrugvillage.com/persian-rugs/>)، [جوکار](<https://rugtherock.com/blogs/magazine/herati-pattern-persian-rugs>)، [طایمه (پنجه‌ماهی)](<https://rugtherock.com/blogs/magazine/herati-pattern-persian-rugs>)، [موسی‌خان‌بلاغی](<https://rugtherock.com/blogs/magazine/herati-pattern-persian-rugs>)
 
 
 </div>

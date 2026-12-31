@@ -8,7 +8,7 @@
 
 **A trade name for the finest old carpets of the Farahan and Sarouk area, with a pointed medallion and corners.**
 
-- Also called: Ferahan Sarouk, Fereghan Sarouk, Sarouk Fereghan, ساروق فراهان, ساروق قدیم
+- Also called: Ferahan Sarouk, Fereghan Sarouk, Sarouk Fereghan, ساروق فراهان, ساروق قدیم, Teheran and Ispahan (old trade)
 - Kind: Village
 - Region: Arak, Farahan and Sarouk
 - Place: Sarouk and nearby villages of the Farahan plain
@@ -63,7 +63,7 @@ The range is converted from Hawley's knot counts for Sarouk.
 
 **نام بازاری برای ریزبافت‌ترین قالی‌های کهن فراهان و ساروق، با ترنج تیزگوشه و لچک.**
 
-- نام‌های دیگر: Ferahan Sarouk، Fereghan Sarouk، Sarouk Fereghan، ساروق فراهان، ساروق قدیم
+- نام‌های دیگر: Ferahan Sarouk، Fereghan Sarouk، Sarouk Fereghan، ساروق فراهان، ساروق قدیم، Teheran and Ispahan (old trade)
 - نوع: روستایی
 - ناحیه: اراک، فراهان و ساروق
 - جا: ساروق و روستاهای دشت فراهان

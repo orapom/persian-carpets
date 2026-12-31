@@ -57,6 +57,10 @@ The density range is taken from four V&A pieces.
 - **[Qashqai](<qashqai.md>)**: Qashqai rugs are finer and fuller.
 - **[Neyriz](<neyriz.md>)**: Neyriz has tree designs and sometimes cotton warps.
 
+### Villages, clans, workshops and designs within it
+
+[Darian (Dariun)](<https://ahmadcarpets.com/bakhtyari/>)
+
 <div dir="rtl">
 
 ## شیراز
@@ -108,6 +112,10 @@ The density range is taken from four V&A pieces.
 
 - **[قشقایی](<qashqai.md>)**: قشقایی ریزبافت‌تر و پرنقش‌تر است.
 - **[نی‌ریز](<neyriz.md>)**: نی‌ریز نقش درختی و چلهٔ گاه پنبه‌ای دارد.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[داریان](<https://ahmadcarpets.com/bakhtyari/>)
 
 
 </div>

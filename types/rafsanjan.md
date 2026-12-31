@@ -2,6 +2,8 @@
 
 [All types](README.md) · [Carpets](../GALLERY.md) · [Glossary](../GLOSSARY.md) · [This page in the guide](https://orapom.github.io/persian-carpets/#/type/rafsanjan)
 
+<img src="../images/small/raviz-1.webp" width="720" alt="Raviz cypress rug: a new drawing after this type">
+
 ## Rafsanjan
 
 **A productive, slightly coarser branch of Kerman weaving, from the town of pistachios.**
@@ -16,6 +18,7 @@
 - Motifs: Rose, Vase, Flower spray, Shah Abbasi palmettes
 - How sure we are: medium: the main points are sourced, details may be uncertain
 - Belongs to: [Kerman](<kerman.md>)
+- Types within it: [Raviz](<raviz.md>)
 
 Rafsanjan is better known for pistachios, but its cotton and wool were also valued for Kerman carpets, and the town itself is one of the urban weaving centres of the province. Iranian sources say that its designs and colours differ little from the other towns of Kerman; most of its carpets are therefore sold simply as Kerman. What one sometimes sees is a slightly coarser knot, a longer pile and patterns drawn for the export market of the 20th century: a cream field with flower sprays, a slim medallion, broken frames, or vases full of flowers in a dark garden. In villages north and north-east of the town Nain patterns are woven as well. Rafsanjan should be seen as a capable place that speaks the language of Kerman with a quiet accent. Whoever looks for a pattern special to Rafsanjan will not find one in the sources we saw.
 
@@ -52,6 +55,10 @@ Figures are dealers': 128,000 to about 450,000 per m².
 
 - **[Kerman](<kerman.md>)**: Cannot be separated without proof of origin.
 
+### Villages, clans, workshops and designs within it
+
+[Raviz (Rafsanjan), jangali-sarvi design](<https://goljaam.icsa.ir/article-1-534-fa.html>), [Davaran and Darreh-dar of Rafsanjan](<http://www.karayan.ir/kermancar/joghker/>)
+
 <div dir="rtl">
 
 ## رفسنجان
@@ -68,6 +75,7 @@ Figures are dealers': 128,000 to about 450,000 per m².
 - نقش‌ها: گل سرخ، گلدانی، دسته‌گل و بوته، گل شاه‌عباسی
 - چه اندازه مطمئنیم: متوسط: اصل مطلب منبع دارد، ولی شاید جزئیات قطعی نباشد
 - بخشی از: [کرمان](<kerman.md>)
+- گونه‌های درون آن: [راویز](<raviz.md>)
 
 رفسنجان بیشتر با پسته شناخته می‌شود، اما پنبه و پشم آن هم برای قالی کرمان سرشناس بوده و خود شهر از مراکز بافت شهری استان است. منابع ایرانی می‌گویند که نقشه و رنگ آن با دیگر شهرهای کرمان تفاوت چندانی ندارد؛ از همین رو بیشتر قالی‌هایش را تنها با نام کرمان می‌فروشند. آنچه گاه دیده می‌شود گرهٔ اندکی درشت‌تر، پرز بلندتر و نقشه‌هایی است که برای بازار صادراتی سدهٔ بیستم کشیده شده: زمینهٔ کرم با شاخه‌های گل، ترنج باریک، قاب‌های شکسته و گلدان‌هایی پر از گل در باغی تیره. در روستاهای شمال و شمال خاوری شهر، نقشه‌های نایین هم بافته می‌شود. پس رفسنجان را باید جای بافتی توانا دانست که زبان کرمان را با لهجه‌ای آرام سخن می‌گوید. کسی که در پی نقشی ویژهٔ رفسنجان باشد، در منابعی که دیدیم چیزی نمی‌یابد.
 
@@ -101,6 +109,10 @@ Figures are dealers': 128,000 to about 450,000 per m².
 
 - **[کرمان](<kerman.md>)**: بی سند جای بافت جدا کردنشان شدنی نیست.
 
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[راویز رفسنجان، طرح جنگلی سروی](<https://goljaam.icsa.ir/article-1-534-fa.html>)، [داوران، دره‌در](<http://www.karayan.ir/kermancar/joghker/>)
+
 
 </div>
 
@@ -108,6 +120,17 @@ Figures are dealers': 128,000 to about 450,000 per m².
 
 - Dark garden with three vases · باغ تیره با سه گلدان: [Kerman Rafsanjan, 258 × 179 cm, no. 109117](<https://en.naintrading.com/oriental-carpets/kerman-rafsanjan-258x179-p-109117>), later 20th century style; no date on the page, Nain Trading
 - Slim blue medallion in a Gobelin frame · ترنج باریک آبی در قاب گوبلن: [Kerman Rafsanjan, 389 × 304 cm](<https://www.uniqrugs.com/oriental-rugs/kerman-rafsanjan-389x304-p-165885>), mid to later 20th century style; no date on the page, Uniq Rugs, no. 165885
+
+## Our drawings of it · نقاشی‌های ما از آن
+
+New drawings after the type, made in code. They are not pictures of real carpets.
+
+**Raviz cypress rug · قالیچهٔ سروی راویز**
+
+| ivory · عاجی | ivory and green · عاجی و سبز | ivory with navy border · عاجی با حاشیهٔ سرمه‌ای | ivory and red · عاجی و سرخ |
+|:-:|:-:|:-:|:-:|
+| <a href="../images/raviz/raviz-1.webp"><img src="../images/small/raviz-1.webp" width="180" loading="lazy" alt="Raviz cypress rug, ivory"></a> | <a href="../images/raviz/raviz-2.webp"><img src="../images/small/raviz-2.webp" width="180" loading="lazy" alt="Raviz cypress rug, ivory and green"></a> | <a href="../images/raviz/raviz-3.webp"><img src="../images/small/raviz-3.webp" width="180" loading="lazy" alt="Raviz cypress rug, ivory with navy border"></a> | <a href="../images/raviz/raviz-4.webp"><img src="../images/small/raviz-4.webp" width="180" loading="lazy" alt="Raviz cypress rug, ivory and red"></a> |
+| [drawn after · کشیده از روی](<https://rugtherock.com/blogs/magazine/raviz-cypress-forest-rugs>) | [drawn after · کشیده از روی](<https://rugtherock.com/blogs/magazine/raviz-cypress-forest-rugs>) | [drawn after · کشیده از روی](<https://rugtherock.com/blogs/magazine/raviz-cypress-forest-rugs>) | [drawn after · کشیده از روی](<https://rugtherock.com/blogs/magazine/raviz-cypress-forest-rugs>) |
 
 ## Sources · منابع
 

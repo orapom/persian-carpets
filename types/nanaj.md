@@ -54,6 +54,10 @@ Based on two trade guides.
 
 - **[Malayer](<malayer.md>)**: Malayer is finer in pattern and usually smaller.
 
+### Villages, clans, workshops and designs within it
+
+[Chahar-chang](<https://ircpe.com/%D8%AB%D8%A8%D8%AA-%DA%AF%D8%B1%D9%87%D9%87%D8%A7%DB%8C-%D9%85%D8%A7%D9%86%D8%AF%DA%AF%D8%A7%D8%B1-%D9%82%D8%A7%D9%84%DB%8C-%D8%AD%D8%B3%DB%8C%D9%86%D8%A2%D8%A8%D8%A7%D8%AF/>), [Kasb](<https://www.mehrnews.com/news/6231250/%D8%A8%D8%B1%D9%BE%D8%A7%DB%8C%DB%8C-%D8%A7%D9%88%D9%84%DB%8C%D9%86-%D8%AC%D8%B4%D9%86%D9%88%D8%A7%D8%B1%D9%87-%D9%81%D8%B1%D8%B4-%D9%85%D9%84%DB%8C-%DA%86%D8%A7%D8%B1%DA%86%D9%86%DA%AF-%D8%B1%D9%88%D8%B3%D8%AA%D8%A7%DB%8C-%DA%A9%D8%B3%D8%A8-%D8%B4%D9%87%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D9%85%D9%84%D8%A7%DB%8C%D8%B1>)
+
 <div dir="rtl">
 
 ## ننج
@@ -104,6 +108,10 @@ Based on two trade guides.
 ### با چه اشتباه می‌شود
 
 - **[ملایر](<malayer.md>)**: ملایر ریزنقش‌تر و معمولاً کوچک‌تر است.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[چهارچنگ](<https://ircpe.com/%D8%AB%D8%A8%D8%AA-%DA%AF%D8%B1%D9%87%D9%87%D8%A7%DB%8C-%D9%85%D8%A7%D9%86%D8%AF%DA%AF%D8%A7%D8%B1-%D9%82%D8%A7%D9%84%DB%8C-%D8%AD%D8%B3%DB%8C%D9%86%D8%A2%D8%A8%D8%A7%D8%AF/>)، [کسب](<https://www.mehrnews.com/news/6231250/%D8%A8%D8%B1%D9%BE%D8%A7%DB%8C%DB%8C-%D8%A7%D9%88%D9%84%DB%8C%D9%86-%D8%AC%D8%B4%D9%86%D9%88%D8%A7%D8%B1%D9%87-%D9%81%D8%B1%D8%B4-%D9%85%D9%84%DB%8C-%DA%86%D8%A7%D8%B1%DA%86%D9%86%DA%AF-%D8%B1%D9%88%D8%B3%D8%AA%D8%A7%DB%8C-%DA%A9%D8%B3%D8%A8-%D8%B4%D9%87%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D9%85%D9%84%D8%A7%DB%8C%D8%B1>)
 
 
 </div>

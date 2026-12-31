@@ -57,6 +57,10 @@ About 400,000–550,000 knots per m² are reported for 9-la and 800,000 to a mil
 - **[Isfahan](<isfahan.md>)**: Isfahan is warmer and mostly on silk warps.
 - **Tabas**: Tabas weaves the same patterns more coarsely.
 
+### Villages, clans, workshops and designs within it
+
+[Khur and Biabanak](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/94>), [Ardestan](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/94>)
+
 <div dir="rtl">
 
 ## نایین
@@ -108,6 +112,10 @@ About 400,000–550,000 knots per m² are reported for 9-la and 800,000 to a mil
 
 - **[اصفهان](<isfahan.md>)**: اصفهان گرم‌تر و بیشتر بر چلهٔ ابریشم است.
 - **Tabas**: طبس همان نقشه را درشت‌تر می‌بافد.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[خور و بیابانک](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/94>)، [اردستان](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/94>)
 
 
 </div>

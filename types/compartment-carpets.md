@@ -111,6 +111,7 @@ The New York carpet has been shortened.
 ## Real examples · نمونه‌های واقعی
 
 - The Robinson and Baron carpets · قالی رابینسن و بارون: [Carpet with a Compartment Design](<https://www.sothebys.com/en/auctions/ecatalogue/2018/rugs-sale-l18873/lot.58.html>), first half 16th century, Metropolitan Museum of Art, New York, 10.61.3; pair in Lyon, Musee des Tissus, 25.423
+- Half rug with brocaded medallion and chi-lin ovals · نیمهٔ قالیچهٔ جانوری با ترنج زربفت و چی‌لین: [Carpet fragment with medallion and compartments](<https://collections.vam.ac.uk/item/O66833/carpet/>), 1525–1550 (gallery label 1550–1600), Victoria and Albert Museum, London, T.77-1919
 
 ## Our drawings of it · نقاشی‌های ما از آن
 

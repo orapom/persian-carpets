@@ -17,7 +17,7 @@
 - How sure we are: medium: the main points are sourced, details may be uncertain
 - Belongs to: [Luri of Fars](<luri-fars.md>)
 
-In the mountains of Kohgiluyeh and Boyer Ahmad the carpet was a necessity of life and part of a bride's goods. Two women sat side by side at the ground loom and wove without a pattern. The chief field motif is the 'pool': an angular medallion filled with claws and small flowers. In old pieces the pool was plain; later it became many-sided and was repeated, and in the last forty years pool-within-pool has spread. The brick design divides the field into squares of twenty centimetres, most of them holding a cypress. The samovar design makes rows of curved shapes and takes its name from the tea urn. There are also lion, partridge, deer and bear. The gabbeh of this land is full of claws and stars, and pine trees appear on the undyed gabbehs of Sarbisheh. The borders bear lively names: cypress and bell, bear's paw, scorpion and window. In the Western trade a Boyer Ahmad rug is known by its red or brick wefts and mostly named together with Mamasani. People love these weavings for their fleshy wool and for designs that seem to have been picked from the mountainside.
+In the mountains of Kohgiluyeh and Boyer Ahmad the carpet was a necessity of life and part of a bride's goods. Two women sat side by side at the ground loom and wove without a pattern. The chief field motif is the 'pool': an angular medallion filled with claws and small flowers. In old pieces the pool was plain; later it became many-sided and was repeated, and in the last forty years pool-within-pool has spread. The brick design divides the field into squares of twenty centimetres, most of them holding a cypress. The samovar design makes rows of curved shapes and takes its name from the tea urn. There are also lion, partridge, deer and bear, and the lion sometimes holds a sword. The gabbeh of this land is full of claws and stars, and pine trees appear on the undyed gabbehs of Sarbisheh. The borders bear lively names: cypress and bell, bear's paw, scorpion and window. In the Western trade a Boyer Ahmad rug is known by its red or brick wefts and mostly named together with Mamasani. People love these weavings for their fleshy wool and for designs that seem to have been picked from the mountainside.
 
 ### How to recognise it
 
@@ -53,6 +53,10 @@ The knot is that of one dealer's example.
 - **[Mamasani](<mamasani.md>)**: Both have red wefts and their designs are mixed.
 - **[Bushehr gabbeh (Shul)](<bushehr-gabbeh.md>)**: The Shul gabbeh shares samovar and claw but is mostly in two colours.
 
+### Villages, clans, workshops and designs within it
+
+[Bahmei, Moshteh Dishmuk](<https://fa.wikipedia.org/wiki/قالی_ایرانی>)
+
 <div dir="rtl">
 
 ## بویراحمد
@@ -66,11 +70,11 @@ The knot is that of one dealer's example.
 - بافندگان: زنان لر بویراحمد و ایل‌های کهگیلویه
 - دوره: از حدود ۱۸۷۰ تا امروز
 - نقشه: ترنج‌دار، چندترنجی، قابی و خشتی، سراسری، تصویری
-- نقش‌ها: آب، جوی و حوض، حاشیهٔ سماوری (لاک‌پشتی)، سرو، جانوران، ستاره، بته‌جقه
+- نقش‌ها: آب، جوی و حوض، چنگ، حاشیهٔ سماوری (لاک‌پشتی)، سرو، جانوران، کبک، ستاره، بته‌جقه
 - چه اندازه مطمئنیم: متوسط: اصل مطلب منبع دارد، ولی شاید جزئیات قطعی نباشد
 - بخشی از: [لری فارس](<luri-fars.md>)
 
-در کوه‌های کهگیلویه و بویراحمد، قالی از ابزار ضروری زندگی و بخشی از جهیز بود. دو زن کنار هم بر دار زمینی می‌نشستند و بی‌نقشه می‌بافتند. مهم‌ترین نقش زمینه «حوض» است: ترنجی با خط شکسته که درونش با چنگ و گل‌خرده پر می‌شود. در بافته‌های کهن، حوض ساده و بی‌گل بود؛ سپس چندضلعی و چندتایی شد و در چهل سال گذشته حوض در حوض رواج یافت. نقش خشت زمینه را به خانه‌های بیست سانتی بخش می‌کند که بیشترشان سرو دارند. نقش سماوری ردیف‌های خمیده‌ای می‌سازد که نامش از ابزار چای آمده است. شیر، کبک، آهو و خرس هم هست. گبهٔ این سرزمین پر از چنگ و ستاره است و درختان کاج در گبه‌های خودرنگ سربیشه دیده می‌شود. حاشیه‌ها نام‌های زنده‌ای دارند: سرو و زنگوله، پنجه‌خرسی، کژدمی و پنجره‌ای. در بازار غرب قالی بویراحمدی را از پود سرخ یا آجری می‌شناسند و بیشتر همراه با ممسنی نام می‌برند. این بافته‌ها را برای پشم گوشتی و نقشی دوست دارند که گویی از دامنهٔ کوه چیده شده است.
+در کوه‌های کهگیلویه و بویراحمد، قالی از ابزار ضروری زندگی و بخشی از جهیز بود. دو زن کنار هم بر دار زمینی می‌نشستند و بی‌نقشه می‌بافتند. مهم‌ترین نقش زمینه «حوض» است: ترنجی با خط شکسته که درونش با چنگ و گل‌خرده پر می‌شود. در بافته‌های کهن، حوض ساده و بی‌گل بود؛ سپس چندضلعی و چندتایی شد و در چهل سال گذشته حوض در حوض رواج یافت. نقش خشت زمینه را به خانه‌های بیست سانتی بخش می‌کند که بیشترشان سرو دارند. نقش سماوری ردیف‌های خمیده‌ای می‌سازد که نامش از ابزار چای آمده است. شیر، کبک، آهو و خرس هم هست و شیر گاه شمشیر به دست دارد. گبهٔ این سرزمین پر از چنگ و ستاره است و درختان کاج در گبه‌های خودرنگ سربیشه دیده می‌شود. حاشیه‌ها نام‌های زنده‌ای دارند: سرو و زنگوله، پنجه‌خرسی، کژدمی و پنجره‌ای. در بازار غرب قالی بویراحمدی را از پود سرخ یا آجری می‌شناسند و بیشتر همراه با ممسنی نام می‌برند. این بافته‌ها را برای پشم گوشتی و نقشی دوست دارند که گویی از دامنهٔ کوه چیده شده است.
 
 ### چگونه بشناسیمش
 
@@ -102,6 +106,10 @@ The knot is that of one dealer's example.
 
 - **[ممسنی](<mamasani.md>)**: هر دو پود سرخ دارند و نقششان به هم آمیخته است.
 - **[گبهٔ بوشهر و شول](<bushehr-gabbeh.md>)**: گبهٔ شول هم سماور و چنگ دارد ولی بیشتر دو رنگ است.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[بهمئی، مشته دیشموک](<https://fa.wikipedia.org/wiki/قالی_ایرانی>)
 
 
 </div>

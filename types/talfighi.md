@@ -48,6 +48,10 @@ No structure of its own.
 
 - **[Lachak-toranj (medallion and corners)](<lachak-toranj.md>)**: The medallion plan is the frame in which most mixtures happen.
 
+### Villages, clans, workshops and designs within it
+
+[Talfighi subgroups (thirteen)](<https://www.carpetmaster.ir/tarheh-farsh/>)
+
 <div dir="rtl">
 
 ## تلفیقی
@@ -92,6 +96,10 @@ No structure of its own.
 ### با چه اشتباه می‌شود
 
 - **[لچک‌ترنج](<lachak-toranj.md>)**: لچک‌ترنج چارچوبی است که بیشتر آمیزه‌ها در آن رخ می‌دهد.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[زیرگروه‌های تلفیقی: شاخه‌پیچ ترنج‌دار، سلسله‌ای ترنج‌دار، گلدانی بند اسلیمی، دورنما و دیگران](<https://www.carpetmaster.ir/tarheh-farsh/>)
 
 
 </div>

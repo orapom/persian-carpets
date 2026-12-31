@@ -51,6 +51,10 @@ Knot type not recorded.
 - **[Baluch rugs of Khorasan](<baluch.md>)**: Baluch rugs use more dark and camel tones; kuhi work may have cotton warps.
 - **[Musa-khani](<musakhani.md>)**: Musa-khani is the same rose in broken lines.
 
+### Villages, clans, workshops and designs within it
+
+[Bam](<https://www.jozan.net/afshar-rugs-textiles/>), [Soleimani of Kerman](<https://fa.wikipedia.org/wiki/طایفه_سلیمانی_کرمانی>), [Soleymani and Mahni](<https://zenodo.org/records/21163231>)
+
 <div dir="rtl">
 
 ## جیرفت و اسفندقه
@@ -99,6 +103,10 @@ Knot type not recorded.
 
 - **[قالیچهٔ بلوچ](<baluch.md>)**: بلوچ گرهٔ نامتقارن و پشم تیرهٔ شتری بیشتری دارد؛ کوهی چلهٔ پنبه‌ای هم دارد.
 - **[موسی‌خانی](<musakhani.md>)**: موسی‌خانی همان رز است با خط‌های شکسته.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[بم](<https://www.jozan.net/afshar-rugs-textiles/>)، [سلیمانی کرمان](<https://fa.wikipedia.org/wiki/طایفه_سلیمانی_کرمانی>)، [سلیمانی و مهنی](<https://zenodo.org/records/21163231>)
 
 
 </div>

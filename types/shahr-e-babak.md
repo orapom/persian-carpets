@@ -54,6 +54,10 @@ Knot count not published.
 - **[Dehaj](<dehaj.md>)**: Dehaj has a blue weft and symmetric knots.
 - **[Sirjan](<sirjan.md>)**: Sirjan is bolder and stronger in colour.
 
+### Villages, clans, workshops and designs within it
+
+[Goldani-ye sineh-riz](<https://jfava.ut.ac.ir/article_93896_b9680590ac9e34668f03800a499e9538.pdf>), [Borfeh](<https://jfava.ut.ac.ir/article_93896_b9680590ac9e34668f03800a499e9538.pdf>), [Shekari of Shahr-e Babak](<https://zenodo.org/records/21162175>)
+
 <div dir="rtl">
 
 ## شهربابک
@@ -104,6 +108,10 @@ Knot count not published.
 
 - **[دهج](<dehaj.md>)**: دهج پود آبی و گرهٔ متقارن دارد.
 - **[سیرجان](<sirjan.md>)**: سیرجان درشت‌تر و پررنگ‌تر است.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[گلدانی سینه‌ریز](<https://jfava.ut.ac.ir/article_93896_b9680590ac9e34668f03800a499e9538.pdf>)، [برفه](<https://jfava.ut.ac.ir/article_93896_b9680590ac9e34668f03800a499e9538.pdf>)، [شکاری شهربابک](<https://zenodo.org/records/21162175>)
 
 
 </div>

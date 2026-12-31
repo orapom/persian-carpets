@@ -53,6 +53,10 @@ Based on Hamadan weaving in general; no knot count is recorded.
 - **[Lilihan](<lilihan.md>)**: Lilihan also has detached sprays but comes from Kamareh.
 - **[Sarouk](<sarouk.md>)**: Sarouk is double-wefted with the asymmetric knot.
 
+### Villages, clans, workshops and designs within it
+
+[Razan](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/120>)
+
 <div dir="rtl">
 
 ## درگزین
@@ -102,6 +106,10 @@ Based on Hamadan weaving in general; no knot count is recorded.
 
 - **[لیلیان](<lilihan.md>)**: لیلیان هم شاخه‌ی جدا دارد ولی در کمره بافته می‌شود.
 - **[ساروق](<sarouk.md>)**: ساروق دوپود است و گره نامتقارن دارد.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[رزن](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/120>)
 
 
 </div>

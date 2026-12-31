@@ -51,6 +51,10 @@ Bakhtiari and Bijar symmetric; Qom asymmetric.
 - **[Garden carpets (chahar bagh)](<garden-carpets.md>)**: Garden carpets have water channels.
 - **[Safavid compartment carpets](<compartment-carpets.md>)**: Safavid curved compartments with dragon and phoenix
 
+### Villages, clans, workshops and designs within it
+
+[Bandi qaleb-kheshti or lozi](<https://www.carpetmaster.ir/tarheh-farsh/>), [Qabi islimi](<https://www.carpetmaster.ir/tarheh-farsh/>)
+
 <div dir="rtl">
 
 ## قابی (خشتی)
@@ -98,6 +102,10 @@ Bakhtiari and Bijar symmetric; Qom asymmetric.
 
 - **[قالی باغی (چهارباغ)](<garden-carpets.md>)**: قالی باغی جوی آب دارد.
 - **[قالی قاب‌قابی صفوی (اژدها و ققنوس)](<compartment-carpets.md>)**: قاب‌های خم‌دار صفوی با اژدها و ققنوس
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[بندی قالب‌خشتی (لوزی)](<https://www.carpetmaster.ir/tarheh-farsh/>)، [قابی اسلیمی](<https://www.carpetmaster.ir/tarheh-farsh/>)
 
 
 </div>

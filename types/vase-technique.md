@@ -60,6 +60,10 @@ Knots open mostly to the left, in a few pieces to the right.
 - **[Goldani (vase) design](<goldani.md>)**: Goldani is a design woven everywhere; here we mean one weave and one city.
 - **[Harshang (crab) design](<harshang.md>)**: Harshang has angular, ragged blossoms and a simpler net.
 
+### Villages, clans, workshops and designs within it
+
+[Single-plane lattice carpets](<https://www.sothebys.com/en/auctions/ecatalogue/2015/rugs-sale-l15872/lot.91.html>), [Kirman multiple-medallion carpets](<https://en.wikipedia.org/wiki/Persian_carpet>), [Directional Kirman carpets](<https://en.wikipedia.org/wiki/Persian_carpet>), [Bernheimer vase fragments](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/safavid-carpets/>), [Mahan shrine carpets (Sarajevo)](<https://www.hali.com/editorial/safavid-number-games-sarajevo>)
+
 <div dir="rtl">
 
 ## قالی‌های گلدانی کرمان (بافت گلدانی)
@@ -73,7 +77,7 @@ Knots open mostly to the left, in a few pieces to the right.
 - بافندگان: کارگاه‌های کرمان در دورهٔ صفوی
 - دوره: پایان سدهٔ دهم تا نیمهٔ سدهٔ دوازدهم هجری
 - نقشه: سراسری، گلدانی، یک‌سویه
-- نقش‌ها: واگیره‌ای، گل نیم‌رخ (پالمت)، گلدانی، برگ داسی، گل چندپر، دسته‌گل و بوته
+- نقش‌ها: واگیره‌ای، گل نیم‌رخ (پالمت)، گلدانی، برگ داسی، گل چندپر، زنبق، دسته‌گل و بوته
 - چه اندازه مطمئنیم: زیاد: منابع خوب با هم می‌خوانند
 - گونه‌های درون آن: [قالی اسلیمی و بندی کرمان](<kerman-arabesque.md>)، [قالی‌های سانگوشکو](<sanguszko.md>)، [قالی برگ‌داسی کرمان](<sickle-leaf.md>)، [قالی بوته‌ای صفوی (ردیف بوته و سرو)](<shrub-carpets.md>)
 
@@ -115,6 +119,10 @@ Knots open mostly to the left, in a few pieces to the right.
 - **[گلدانی](<goldani.md>)**: گلدانی نام طرحی است که در همه‌جا بافته می‌شود؛ این‌جا سخن از یک بافت و یک شهر است.
 - **[خرچنگی](<harshang.md>)**: خرچنگی گل‌های شکسته و دندانه‌دار دارد و شبکه‌اش ساده‌تر است.
 
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[قالی شبکه‌ای یک‌لایه](<https://www.sothebys.com/en/auctions/ecatalogue/2015/rugs-sale-l15872/lot.91.html>)، [قالی چندترنج کرمان](<https://en.wikipedia.org/wiki/Persian_carpet>)، [قالی یک‌سویهٔ کرمان](<https://en.wikipedia.org/wiki/Persian_carpet>)، [پاره‌قالی‌های برنهایمر](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/safavid-carpets/>)، [قالی‌های آرامگاه شاه نعمت‌الله ولی در ماهان](<https://www.hali.com/editorial/safavid-number-games-sarajevo>)
+
 
 </div>
 
@@ -150,6 +158,13 @@ New drawings after the type, made in code. They are not pictures of real carpets
 |:-:|:-:|:-:|:-:|
 | <a href="../images/sickle-leaf/sickle-leaf-1.webp"><img src="../images/small/sickle-leaf-1.webp" width="180" loading="lazy" alt="Kerman sickle leaves, red"></a> | <a href="../images/sickle-leaf/sickle-leaf-2.webp"><img src="../images/small/sickle-leaf-2.webp" width="180" loading="lazy" alt="Kerman sickle leaves, dark blue"></a> | <a href="../images/sickle-leaf/sickle-leaf-3.webp"><img src="../images/small/sickle-leaf-3.webp" width="180" loading="lazy" alt="Kerman sickle leaves, blue"></a> | <a href="../images/sickle-leaf/sickle-leaf-4.webp"><img src="../images/small/sickle-leaf-4.webp" width="180" loading="lazy" alt="Kerman sickle leaves, turquoise"></a> |
 | [drawn after · کشیده از روی](<https://www.azerbaijanrugs.com/safavid/the_clark_safavid_sickle_leaf_carpet_corcoran.htm>) | [drawn after · کشیده از روی](<https://collections.vam.ac.uk/item/O115755/>) | [drawn after · کشیده از روی](<https://www.azerbaijanrugs.com/safavid/the_clark_safavid_sickle_leaf_carpet_corcoran.htm>) | Varies the type from its documented motifs and follows no single carpet · بر پایهٔ نقش‌های ثبت‌شدهٔ این گونه کشیده شده و از روی قالی معینی نیست |
+
+**Sickle-leaf carpet of Kerman · برگ‌داسی کرمان**
+
+| deep turquoise · فیروزه‌ای تیره |
+|:-:|
+| <a href="../images/sickle-mirrored/sickle-mirrored-1.webp"><img src="../images/small/sickle-mirrored-1.webp" width="180" loading="lazy" alt="Sickle-leaf carpet of Kerman, deep turquoise"></a> |
+| a real carpet near this one · قالی واقعیِ نزدیک به آن: [Carpet fragment with cypress and sickle leaves, Kirman, 1600-1700](<https://collections.vam.ac.uk/item/O115755/>), [The Clark sickle-leaf carpet, probably Kirman, 17th century](<https://iconotheca.com/artworks/unknown-kirman-vase-workshop/the-clark-sickle-leaf-carpet/>) |
 
 ## Sources · منابع
 

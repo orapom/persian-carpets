@@ -54,6 +54,10 @@ The silk carpets are also brocaded with metal thread.
 - **[Animal and spiral-vine carpets (Emperor's Carpet group)](<safavid-animal-vine.md>)**: The animal and vine carpets have no riders and no medallion; beasts roam among spirals.
 - **[Shekargah (hunting) design](<shekargah.md>)**: Shekargah is the general name of the design up to our day.
 
+### Villages, clans, workshops and designs within it
+
+[Poldi Pezzoli hunting carpet](<https://ghomrug.com/en/safavid-hunting-carpets/>), [Boston hunting carpet](<https://ghomrug.com/en/safavid-hunting-carpets/>), [Shah Suleiman-Morosini hunting carpet](<https://qm.org.qa/en/stories/all-stories/collection-highlight-morosini-carpet/>), Branicki hunting carpet
+
 <div dir="rtl">
 
 ## قالی‌های شکارگاه صفوی
@@ -67,7 +71,7 @@ The silk carpets are also brocaded with metal thread.
 - بافندگان: کارگاه‌های دربار شاه تهماسب؛ در قالی میلان نام غیاث‌الدین جامی آمده است
 - دوره: سدهٔ دهم هجری
 - نقشه: لچک‌ترنج، تصویری
-- نقش‌ها: شکارگاه، اژدها و جانوران افسانه‌ای، پیکرهٔ آدمی، درختی، اسلیمی
+- نقش‌ها: شکارگاه، اژدها و جانوران افسانه‌ای، پیکرهٔ آدمی، نبرد جانوران، درختی، اسلیمی
 - چه اندازه مطمئنیم: متوسط: اصل مطلب منبع دارد، ولی شاید جزئیات قطعی نباشد
 
 شمار این قالی‌ها اندک و آوازه‌شان بزرگ است. سه نمونهٔ اصلی در وین، بوستون و میلان نگهداری می‌شوند. قالی وین و قالی بوستون سراسر ابریشم‌اند با نخ فلزی، و قالی میلان پرز پشمی دارد و تاریخی که ۹۲۹ یا ۹۴۹ هجری خوانده شده است؛ موزهٔ آن ۹۴۹ را درست‌تر می‌داند. موزهٔ وین بافت قالی خود را به کاشان و نقشهٔ آن را به نقاشان دربار شاه تهماسب نسبت می‌دهد؛ برای بوستون نام آقا میرک و سلطان محمد پیشنهاد شده است. این‌ها حدس‌هایی از روی سبک‌اند. در هر سه، ترنج مرکز آرام جهان است و دور آن شکار می‌تازد: سوار با تیر و شمشیر، گوزن، گورخر، پلنگ. شکار در آن روزگار هم تفریح شاهانه بود و هم نمایش توان، و این قالی‌ها همان نگاره‌های کتاب‌اند که به بزرگی یک تالار درآمده‌اند. ریزبافت بودنشان اجازه داده است چین لباس و چهرهٔ سواران دیده شود. طرح «شکارگاه» که امروز در قم، کاشان، تبریز و اصفهان بافته می‌شود از همین خانواده الهام گرفته است.
@@ -105,6 +109,10 @@ The silk carpets are also brocaded with metal thread.
 - **[قالی‌های جانور و پیچک (گروه قالی امپراتور)](<safavid-animal-vine.md>)**: در قالی‌های جانوردار پیچکی شکارچی نیست و ترنج هم نیست؛ جانوران میان ساقه‌ها می‌گردند.
 - **[شکارگاه](<shekargah.md>)**: شکارگاه نام عمومی این طرح تا امروز است.
 
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[قالی شکارگاه پولدی پتزولی](<https://ghomrug.com/en/safavid-hunting-carpets/>)، [قالی شکارگاه بوستون](<https://ghomrug.com/en/safavid-hunting-carpets/>)، [قالی شکارگاه موروزینی](<https://qm.org.qa/en/stories/all-stories/collection-highlight-morosini-carpet/>)، قالی شکارگاه برانیتسکی
+
 
 </div>
 
@@ -112,6 +120,7 @@ The silk carpets are also brocaded with metal thread.
 
 - The Vienna hunt · شکارگاه وین: [Hunting carpet](<https://sammlung.mak.at/en/collect/hunting-carpet_98330>), first half 16th century, MAK, Vienna, T 8336
 - The Mantes carpet: simurgh, dragon and leopards · قالی مانت: سیمرغ، اژدها و پلنگ: [Mantes carpet](<https://farshkadeh.com/en/news/16/>), 1530-1550, Musee du Louvre, Paris, OA 6610
+- Boston silk hunt with a feast in the border · شکارگاه ابریشمی بوستون با بزم در حاشیه: [Hunting carpet](<https://ghomrug.com/en/safavid-hunting-carpets/>), about 1530, Museum of Fine Arts, Boston, 66.293
 
 ## Sources · منابع
 

@@ -55,6 +55,10 @@ The density is that of one new rug; an Iranian source gives 25–28 raj, which i
 - **[Bijar](<bijar.md>)**: Bijar is heavier and more tightly packed, with fully depressed warps
 - **[Bidgineh](<bidgineh.md>)**: Bidgineh is thicker with a six-sided medallion
 
+### Villages, clans, workshops and designs within it
+
+[Qizlar Bulaghi](<https://goljaam.icsa.ir/article-1-487-fa.pdf>), [Zangin](<https://goljaam.icsa.ir/article-1-487-fa.pdf>), [Shahrak (Zanjan)](<https://goljaam.icsa.ir/article-1-487-fa.pdf>), [Shah-Bolaghi](<https://goljaam.icsa.ir/article-1-487-fa.pdf>), [Bughda-Kandi and Gowjeh-Qia](<https://goljaam.icsa.ir/article-1-487-fa.pdf>), [Shahrak, Qizlar-Bolaghi and Zangin](<https://goljaam.icsa.ir/article-1-487-fa.pdf>)
+
 <div dir="rtl">
 
 ## قلتوق
@@ -107,6 +111,10 @@ The density is that of one new rug; an Iranian source gives 25–28 raj, which i
 - **[بیجار](<bijar.md>)**: بیجار سنگین‌تر و کوبیده‌تر است و چلهٔ زیر و رو دارد
 - **[بیدگینه](<bidgineh.md>)**: بیدگینه ضخیم‌تر است و ترنج شش‌ضلعی دارد
 
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[قیزلاربولاغی](<https://goljaam.icsa.ir/article-1-487-fa.pdf>)، [زنگین](<https://goljaam.icsa.ir/article-1-487-fa.pdf>)، [شهرک](<https://goljaam.icsa.ir/article-1-487-fa.pdf>)، [شاه‌بولاغی](<https://goljaam.icsa.ir/article-1-487-fa.pdf>)، [بوغداکندی و گوجه‌قیا](<https://goljaam.icsa.ir/article-1-487-fa.pdf>)، [شهرک، قیزلار بولاغی و زنگین](<https://goljaam.icsa.ir/article-1-487-fa.pdf>)
+
 
 </div>
 
@@ -114,6 +122,10 @@ The density is that of one new rug; an Iranian source gives 25–28 raj, which i
 
 - Stepped medallion on rose · ترنج پله‌دار بر کف گلی: [Gholtogh 149 × 99 cm, no. 197987](<https://www.naintrading.co.uk/oriental-carpets/gholtogh-149x99-p-197987>), new, Nain Trading
 - Elongated medallion on clear red · ترنج کشیده بر کف قرمز: [Qultuq rug](<https://www.shoppersianrugs.com/about-qultuq-rugs>), undated in the guide, Shop Persian Rugs, About Qultuq rugs
+- Curving medallions with cloud-like branches · ترنج‌های گردان با شاخه‌های ابری: [Fine medallion rug of Qoltuq village, figure 1](<https://goljaam.icsa.ir/article-1-487-fa.pdf>), published 2013, Goljaam 23 (1392), p. 12
+- Plain camel field with medallion · کف‌ساده با نیم‌لچک ترنج: [Plain-field half-corner medallion rug of Qoltuq, figure 5](<https://goljaam.icsa.ir/article-1-487-fa.pdf>), published 2013, Goljaam 23 (1392), p. 13
+- Runner with three medallions · کنارهٔ سه‌ترنج: [Qoltuq runner with three medallions and herati motifs, figure 7](<https://goljaam.icsa.ir/article-1-487-fa.pdf>), published 2013, Goljaam 23 (1392), p. 13
+- Hexagon on a white field · ترنج شش‌گوش بر زمینهٔ سفید: [Medallion and corner rug of Qoltuq with herati in bright colours, figure 8](<https://goljaam.icsa.ir/article-1-487-fa.pdf>), published 2013, Goljaam 23 (1392), p. 14
 
 ## Sources · منابع
 

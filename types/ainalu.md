@@ -105,6 +105,7 @@ As in Baharlu work.
 ## Real examples · نمونه‌های واقعی
 
 - Moon-shawl medallion, long carpet · ترنج گرد شالی، قالی کشیده: [Long rug with moon-shawl medallion, Baharlu or Ainalu](<https://www.rugtracker.com/2020/05/rugs-from-fars-region.html>), 19th century; exact date not stated, Opie, Tribal Rugs of Southern Persia (1981), p. 93; no. 165 in Rugtracker's Fars survey
+- Mother-and-child botehs on ivory with peacocks · بتهٔ مادر و بچه بر زمینهٔ شیری با طاووس: [Antique Khamseh tribal rug, Baharlu or Ainalu, SA1088384](<https://www.sellingantiques.co.uk/1088384/antique-khamseh-tribal-rug-baharluainalu-arab-nomads-south-west-persia-274cm-x-184cm/>), last quarter of the 19th century, Selling Antiques
 
 ## Sources · منابع
 

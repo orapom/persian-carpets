@@ -22,6 +22,8 @@ ABOUT = 'Carpets of Iran and its neighbours, by region: what each type is, how t
 BEST = ['kashan-medallion-2', 'heris-leaves-1', 'khamseh-birds-3', 'isfahan-seirafian-1', 'gonbad-4', 'bakhtiari-khesht-1', 'tree-of-life-1', 'gabbeh-abrash-1']
 OWN = ['page/data', 'types', 'palettes']          # folders that hold nothing but what is written here
 
+MISSING = {'en': 'This type is not in the encyclopedia yet', 'fa': 'این نوع هنوز در دانشنامه نیست'}
+
 made, stale, dry = set(), [], False
 
 
@@ -94,6 +96,16 @@ def fa(x):
     return str(x).translate(str.maketrans('0123456789', '۰۱۲۳۴۵۶۷۸۹'))
 
 
+def called(c, v):
+    """The name of one carpet: its own, where a further dye of a design has one, else that of the design."""
+    return v.get('name') or c['name']
+
+
+def woven():
+    """True once a design holds woven writing."""
+    return any(re.search(r'\bWOVEN\[', p.read_text(encoding='utf-8')) for p in (ROOT / 'src/designs').glob('*.js'))
+
+
 class Book:
     """All the data, joined."""
 
@@ -117,7 +129,7 @@ class Book:
             stale.append('carpets.json')
             if not dry:
                 write(data)
-        self.data, self.carpets = data, data['carpets']
+        self.data, self.carpets, self.woven = data, data['carpets'], woven()
         self.of = {}
         for c in self.carpets:
             self.of.setdefault(c['type_id'], []).append(c)
@@ -210,24 +222,27 @@ def rtl(*lines):
 
 def strip(c, up='', width=200):
     """One row with the carpets of a design, and below it which real carpet each was drawn after."""
-    row = [f'<a href="{up}images/{c["id"]}/{c["id"]}-{v["n"]}.webp"><img src="{up}images/small/{c["id"]}-{v["n"]}.webp" width="{width}" loading="lazy" alt="{html.escape(c["name"]["en"])}, {v["tone"]["en"]}"></a>'
+    row = [f'<a href="{up}images/{c["id"]}/{c["id"]}-{v["n"]}.webp"><img src="{up}images/small/{c["id"]}-{v["n"]}.webp" width="{width}" loading="lazy" alt="{html.escape(called(c, v)["en"])}, {v["tone"]["en"]}"></a>'
            for v in c['variants']]
-    return ['| ' + ' | '.join(f'{v["tone"]["en"]} · {v["tone"]["fa"]}' for v in c['variants']) + ' |', '|' + ':-:|' * len(row), '| ' + ' | '.join(row) + ' |',
-            *(['| ' + ' | '.join(after_md(v) for v in c['variants']) + ' |'] if any(v.get('after') for v in c['variants']) else []), '']
+    own = lambda v: f'<br>{md(v["name"]["en"])} · {md(v["name"]["fa"])}' if v.get('name') else ''
+    return ['| ' + ' | '.join(f'{v["tone"]["en"]} · {v["tone"]["fa"]}{own(v)}' for v in c['variants']) + ' |', '|' + ':-:|' * len(row), '| ' + ' | '.join(row) + ' |',
+            *(['| ' + ' | '.join(after_md(v) for v in c['variants']) + ' |'] if any(v.get('after') or v.get('near') for v in c['variants']) else []), '']
 
 
 def after_md(v):
     a = v.get('after')
+    if v.get('near'):
+        return 'a real carpet near this one · قالی واقعیِ نزدیک به آن: ' + ', '.join(link(x['title'], x['url']) for x in v['near'])
     if not a:
         return ''
     return f'[drawn after · کشیده از روی](<{a["url"]}>)' if a.get('url') else f'{md(a["en"])} · {md(a["fa"])}'
 
 
 T = {'en': {'place': 'Place', 'weavers': 'Weavers', 'period': 'Period', 'recognise': 'How to recognise it', 'colours': 'Colours', 'structure': 'Structure', 'borders': 'Borders', 'dyes': 'Dyes',
-            'sizes': 'Sizes', 'similar': 'Easily taken for each other', 'real': 'Real examples', 'sources': 'Sources', 'ours': 'Our drawings of it', 'part': 'Belongs to', 'parts': 'Types within it',
+            'sizes': 'Sizes', 'similar': 'Easily taken for each other', 'real': 'Real examples', 'sources': 'Sources', 'ours': 'Our drawings of it', 'part': 'Belongs to', 'parts': 'Types within it', 'within': 'Villages, clans, workshops and designs within it',
             'layout': 'Layout', 'motifs': 'Motifs', 'knot': 'Knot', 'density': 'Knots per dm²', 'warp': 'Warp', 'weft': 'Weft', 'pile': 'Pile', 'also': 'Also called', 'sure': 'How sure we are', 'kind': 'Kind', 'region': 'Region'},
      'fa': {'place': 'جا', 'weavers': 'بافندگان', 'period': 'دوره', 'recognise': 'چگونه بشناسیمش', 'colours': 'رنگ‌ها', 'structure': 'ساختار', 'borders': 'حاشیه‌ها', 'dyes': 'رنگزاها',
-            'sizes': 'اندازه‌ها', 'similar': 'با چه اشتباه می‌شود', 'real': 'نمونه‌های واقعی', 'sources': 'منابع', 'ours': 'نقاشی‌های ما از آن', 'part': 'بخشی از', 'parts': 'گونه‌های درون آن',
+            'sizes': 'اندازه‌ها', 'similar': 'با چه اشتباه می‌شود', 'real': 'نمونه‌های واقعی', 'sources': 'منابع', 'ours': 'نقاشی‌های ما از آن', 'part': 'بخشی از', 'parts': 'گونه‌های درون آن', 'within': 'روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن',
             'layout': 'نقشه', 'motifs': 'نقش‌ها', 'knot': 'گره', 'density': 'گره در دسی‌متر مربع', 'warp': 'تار', 'weft': 'پود', 'pile': 'پرز', 'also': 'نام‌های دیگر', 'sure': 'چه اندازه مطمئنیم', 'kind': 'نوع', 'region': 'ناحیه'}}
 
 
@@ -243,7 +258,9 @@ def structure(b, t, l):
 
 
 def term_names(b, ids, l):
-    return [b.voc[plain(x)][l] if plain(x) in b.voc else x.replace('-', ' ') for x in ids if l == 'en' or plain(x) in b.voc]
+    """The words of the glossary; for one it does not hold, the name the page uses."""
+    own = b.page['motifs']
+    return [x for x in dict.fromkeys(b.voc[plain(x)][l] if plain(x) in b.voc else own.get(x, {}).get(l) or (x.replace('-', ' ') if l == 'en' else '') for x in ids) if x]
 
 
 def type_md(b, t):
@@ -287,6 +304,8 @@ def type_md(b, t):
                 i, n = b.name(s)
                 x.append(f'- **{link(n.get(l) or n["en"], i + ".md" if i else "")}**: {md((s.get("how") or {}).get(l))}')
             x.append('')
+        if t.get('parts'):
+            x += [f'### {L["within"]}', '', sep[l].join(link(p['name'] if l == 'en' else p['fa'], p.get('source')) for p in t['parts']), '']
         out += [f'## {md(en)}', '', *x] if l == 'en' else rtl(f'## {md(f)}', '', *x)
     shown = [x for x in t.get('looks') or [] if (x.get('example') or {}).get('url')]
     if shown:
@@ -341,9 +360,9 @@ def gallery_md(b):
                 out += [f'**{md(c["name"]["en"])}** · {md(c["name"]["fa"])} · `{c["id"]}`', '', *strip(c)]
     rest = [c for c in b.carpets if c['id'] not in done]
     if rest:
-        out += ['## Types still to be described · گونه‌هایی که هنوز شرح ندارند' if done else '## The carpets · قالی‌ها', '']
+        out += ['## Other carpets · فرش‌های دیگر' if done else '## The carpets · قالی‌ها', '']
         for c in rest:
-            out += [f'**{md(c["name"]["en"])}** · {md(c["name"]["fa"])} · {md(b.place(c)["en"])} · `{c["id"]}`', '', *strip(c)]
+            out += [f'**{md(c["name"]["en"])}** · {md(c["name"]["fa"])} · {md(b.place(c)["en"])} · `{c["id"]}`', '', *([f'*{MISSING["en"]}* · *{MISSING["fa"]}*', '', md((c['about'] or {}).get('en')), '', *rtl(md((c['about'] or {}).get('fa')))] if b.types else []), *strip(c)]
     emit('GALLERY.md', '\n'.join(out))
 
 
@@ -381,12 +400,14 @@ def readme(b):
         return
     s = p.read_text(encoding='utf-8')
     by = {f'{c["id"]}-{v["n"]}': (c, v) for c in b.carpets for v in c['variants']}
-    grid = [f'<a href="images/{by[k][0]["id"]}/{k}.webp"><img src="images/readme/{k}.webp" width="49%" alt="{html.escape(by[k][0]["name"]["en"])}, {by[k][1]["tone"]["en"]}"></a>' for k in BEST if k in by]
+    grid = [f'<a href="images/{by[k][0]["id"]}/{k}.webp"><img src="images/readme/{k}.webp" width="49%" alt="{html.escape(called(*by[k])["en"])}, {by[k][1]["tone"]["en"]}"></a>' for k in BEST if k in by]
     m, k = len(by), len(b.types)
     n0 = b.name_of_site
     parts = {'name': f'{n0["en"]} · {n0["fa"]}', 'grid': '\n<p align="center">\n' + '\n'.join(grid) + '\n</p>\n',
              'count': (f'{k} types of carpet, ' if k else '') + f'{m} drawn carpets, {len(b.terms)} words explained',
-             'count-fa': (f'{fa(k)} نوع فرش، ' if k else '') + f'{fa(m)} فرش کشیده‌شده و شرح {fa(len(b.terms))} واژه'}
+             'count-fa': (f'{fa(k)} نوع فرش، ' if k else '') + f'{fa(m)} فرش کشیده‌شده و شرح {fa(len(b.terms))} واژه',
+             'woven': ' The outlines of the woven writing in some designs come from the font Noto Nastaliq, which is under the same licence.' if woven() else '',
+             'woven-fa': ' نقش نوشته‌های بافته در برخی طرح‌ها از قلم نوتو نستعلیق گرفته شده که همین پروانه را دارد.' if woven() else ''}
     for mark, new in parts.items():
         s = re.sub(rf'(<!-- {mark} -->).*?(<!-- /{mark} -->)', lambda x: x.group(1) + new + x.group(2), s, flags=re.S)
     emit('README.md', s)
@@ -405,9 +426,9 @@ def tables(b):
     for c in b.carpets:
         for v in c['variants']:
             t = b.types.get(c['type_id']) or {}
-            rows.append([f'{c["id"]}-{v["n"]}', c['id'], c['type_id'], c['name']['en'], c['name']['fa'], *two(b.place(c)), t.get('region'), b.layout(c), ' '.join(b.motifs(m['en'] for m in c['motifs'])),
-                         *two(v['tone']), ' '.join(p['hex'] for p in v['palette']), v.get('image'), v.get('small'), v.get('width'), v.get('height'), v.get('bytes'), *((v['after'].get('url') or '', v['after']['en'], v['after']['fa']) if v.get('after') else ('', '', ''))])
-    emit('carpets.csv', table('carpet design type name_en name_fa place_en place_fa region layout motifs colour_en colour_fa dyes image small width height bytes after after_en after_fa'.split(), rows))
+            rows.append([f'{c["id"]}-{v["n"]}', c['id'], c['type_id'], called(c, v)['en'], called(c, v)['fa'], *two(b.place(c)), t.get('region'), b.layout(c), ' '.join(b.motifs(m['en'] for m in c['motifs'])),
+                         *two(v['tone']), ' '.join(p['hex'] for p in v['palette']), v.get('image'), v.get('small'), v.get('width'), v.get('height'), v.get('bytes'), *((v['after'].get('url') or '', v['after']['en'], v['after']['fa']) if v.get('after') else ('', '', '')), ' '.join(x['url'] for x in v.get('near') or [])])
+    emit('carpets.csv', table('carpet design type name_en name_fa place_en place_fa region layout motifs colour_en colour_fa dyes image small width height bytes after after_en after_fa near'.split(), rows))
     rows = []
     for t in b.sorted:
         p, d, st = t.get('place') or {}, t.get('period') or {}, t.get('structure') or {}
@@ -425,8 +446,8 @@ def palettes(b):
         for v in c['variants']:
             k = f'{c["id"]}-{v["n"]}'
             css.append(f'.carpet-{k} {{ ' + ' '.join(f'--{slug(p["role"])}: {p["hex"]};' for p in v['palette']) + ' }')
-            js['carpets'][k] = {'name': f'{c["name"]["en"]}, {v["tone"]["en"]}', 'name_fa': f'{c["name"]["fa"]}، {v["tone"]["fa"]}', 'dyes': {slug(p['role']): p['hex'] for p in v['palette']}}
-            emit(f'palettes/gimp/{k}.gpl', f'GIMP Palette\nName: {c["name"]["en"]}, {v["tone"]["en"]}\nColumns: {len(v["palette"])}\n# CC0, free for any use\n'
+            js['carpets'][k] = {'name': f'{called(c, v)["en"]}, {v["tone"]["en"]}', 'name_fa': f'{called(c, v)["fa"]}، {v["tone"]["fa"]}', 'dyes': {slug(p['role']): p['hex'] for p in v['palette']}}
+            emit(f'palettes/gimp/{k}.gpl', f'GIMP Palette\nName: {called(c, v)["en"]}, {v["tone"]["en"]}\nColumns: {len(v["palette"])}\n# CC0, free for any use\n'
                  + ''.join('%3d %3d %3d\t%s\n' % (*(int(p['hex'][i:i + 2], 16) for i in (1, 3, 5)), p['role']) for p in v['palette']))
     for t in b.types.values():
         if t.get('colours'):

@@ -55,6 +55,10 @@ Density from about 120 knots per square inch given by an Iranian source.
 - **[Mohajeran](<mohajeran.md>)**: Mohajeran is more open, softer and unpainted.
 - **[Lilihan](<lilihan.md>)**: Lilihan is single-wefted, often with pink weft.
 
+### Villages, clans, workshops and designs within it
+
+[Taushandjian (Tawshandchian)](<https://www.jozan.net/arak-carpets-by-ehsan-afzalzadeh-naini/>)
+
 <div dir="rtl">
 
 ## ساروق آمریکایی
@@ -106,6 +110,10 @@ Density from about 120 knots per square inch given by an Iranian source.
 
 - **[مهاجران](<mohajeran.md>)**: مهاجران باز‌تر، نرم‌تر و بی‌رنگ‌آمیزی است.
 - **[لیلیان](<lilihan.md>)**: لیلیان یک‌پوده است و پود صورتی دارد.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[طاوشانجیان](<https://www.jozan.net/arak-carpets-by-ehsan-afzalzadeh-naini/>)
 
 
 </div>

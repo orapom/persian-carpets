@@ -8266,6 +8266,2466 @@
     "highlights": "#E9DDC0"
    }
   },
+  "kelardasht-1": {
+   "name": "Kelardasht mountain rug, copper",
+   "name_fa": "قالی کوهستانی کلاردشت، مسی",
+   "dyes": {
+    "outline": "#160F18",
+    "field": "#7A2C0A",
+    "second-ground": "#11152F",
+    "first-motif-colour": "#E3D6B8",
+    "second-motif-colour": "#B98436",
+    "third-motif-colour": "#62709B",
+    "stems-and-leaves": "#3E6B4A",
+    "second-leaf": "#7C93B4",
+    "highlights": "#EAE3D3"
+   }
+  },
+  "kelardasht-2": {
+   "name": "Kelardasht mountain rug, red",
+   "name_fa": "قالی کوهستانی کلاردشت، سرخ",
+   "dyes": {
+    "outline": "#14121C",
+    "field": "#9A2C28",
+    "second-ground": "#1F2A4A",
+    "first-motif-colour": "#E6DCC4",
+    "second-motif-colour": "#6F8FA6",
+    "third-motif-colour": "#C99A3C",
+    "stems-and-leaves": "#2F6146",
+    "second-leaf": "#3A5A86",
+    "highlights": "#EFE6D2"
+   }
+  },
+  "kelardasht-3": {
+   "name": "Kelardasht mountain rug, red and navy",
+   "name_fa": "قالی کوهستانی کلاردشت، سرخ و سرمه‌ای",
+   "dyes": {
+    "outline": "#17121A",
+    "field": "#9A2C28",
+    "second-ground": "#1F2A4A",
+    "first-motif-colour": "#E6DCC4",
+    "second-motif-colour": "#C99A3C",
+    "third-motif-colour": "#5B7096",
+    "stems-and-leaves": "#2F6146",
+    "second-leaf": "#A98458",
+    "highlights": "#EFE6D2"
+   }
+  },
+  "kelardasht-4": {
+   "name": "Kelardasht mountain rug, red with camel border",
+   "name_fa": "قالی کوهستانی کلاردشت، سرخ با حاشیهٔ شتری",
+   "dyes": {
+    "outline": "#1B1413",
+    "field": "#9A2C28",
+    "second-ground": "#26201E",
+    "first-motif-colour": "#A98458",
+    "second-motif-colour": "#C99A3C",
+    "third-motif-colour": "#3A5A86",
+    "stems-and-leaves": "#7C876B",
+    "second-leaf": "#C8682E",
+    "highlights": "#E6DCC4"
+   }
+  },
+  "sangsar-1": {
+   "name": "Sangsar niches, red",
+   "name_fa": "محرابی سنگسر، سرخ",
+   "dyes": {
+    "outline": "#1E1420",
+    "field": "#A8382C",
+    "second-ground": "#2A2030",
+    "first-motif-colour": "#E9DCC2",
+    "second-motif-colour": "#D98C7E",
+    "third-motif-colour": "#4F6D8C",
+    "stems-and-leaves": "#7E8E76",
+    "second-leaf": "#A79A55",
+    "highlights": "#F0E6D0"
+   }
+  },
+  "sangsar-2": {
+   "name": "Sangsar niches, navy",
+   "name_fa": "محرابی سنگسر، سرمه‌ای",
+   "dyes": {
+    "outline": "#0E1020",
+    "field": "#1C2036",
+    "second-ground": "#5A2420",
+    "first-motif-colour": "#C8454E",
+    "second-motif-colour": "#E09AA0",
+    "third-motif-colour": "#E8DDC4",
+    "stems-and-leaves": "#6F8A5A",
+    "second-leaf": "#8A5F3C",
+    "highlights": "#EDE3CC"
+   }
+  },
+  "sangsar-3": {
+   "name": "Sangsar niches, beige",
+   "name_fa": "محرابی سنگسر، بژ",
+   "dyes": {
+    "outline": "#2B2522",
+    "field": "#C9AC90",
+    "second-ground": "#5B4A43",
+    "first-motif-colour": "#E9E1D0",
+    "second-motif-colour": "#A8835F",
+    "third-motif-colour": "#857A70",
+    "stems-and-leaves": "#8C7762",
+    "second-leaf": "#4A3226",
+    "highlights": "#EFE8DA"
+   }
+  },
+  "sangsar-4": {
+   "name": "Sangsar niches, brown and camel",
+   "name_fa": "محرابی سنگسر، قهوه‌ای و شتری",
+   "dyes": {
+    "outline": "#241A16",
+    "field": "#A17A63",
+    "second-ground": "#3B2A24",
+    "first-motif-colour": "#D9CDBB",
+    "second-motif-colour": "#857A70",
+    "third-motif-colour": "#5E4538",
+    "stems-and-leaves": "#4A372E",
+    "second-leaf": "#C3AB92",
+    "highlights": "#EAE1D2"
+   }
+  },
+  "borujerd-1": {
+   "name": "Borujerd village carpets, red",
+   "name_fa": "قالی روستاهای بروجرد، سرخ",
+   "dyes": {
+    "outline": "#1B1518",
+    "field": "#98382E",
+    "second-ground": "#1F2A44",
+    "first-motif-colour": "#E6DAC0",
+    "second-motif-colour": "#C79A44",
+    "third-motif-colour": "#4A6C8C",
+    "stems-and-leaves": "#56683F",
+    "second-leaf": "#BC6A33",
+    "highlights": "#EFE5CE"
+   }
+  },
+  "borujerd-2": {
+   "name": "Borujerd village carpets, red with ivory border",
+   "name_fa": "قالی روستاهای بروجرد، سرخ با حاشیهٔ عاجی",
+   "dyes": {
+    "outline": "#1A1417",
+    "field": "#8F2F27",
+    "second-ground": "#1F2A44",
+    "first-motif-colour": "#E6DAC0",
+    "second-motif-colour": "#4A6C8C",
+    "third-motif-colour": "#C79A44",
+    "stems-and-leaves": "#56683F",
+    "second-leaf": "#BC6A33",
+    "highlights": "#EFE5CE"
+   }
+  },
+  "borujerd-3": {
+   "name": "Borujerd village carpets, navy",
+   "name_fa": "قالی روستاهای بروجرد، سرمه‌ای",
+   "dyes": {
+    "outline": "#0F1424",
+    "field": "#1F2A44",
+    "second-ground": "#8F2F27",
+    "first-motif-colour": "#E6DAC0",
+    "second-motif-colour": "#4A6C8C",
+    "third-motif-colour": "#C79A44",
+    "stems-and-leaves": "#56683F",
+    "second-leaf": "#BC6A33",
+    "highlights": "#EFE5CE"
+   }
+  },
+  "borujerd-4": {
+   "name": "Borujerd village carpets, blue",
+   "name_fa": "قالی روستاهای بروجرد، آبی",
+   "dyes": {
+    "outline": "#0F1424",
+    "field": "#1F2A44",
+    "second-ground": "#8F2F27",
+    "first-motif-colour": "#E6DAC0",
+    "second-motif-colour": "#C79A44",
+    "third-motif-colour": "#4A6C8C",
+    "stems-and-leaves": "#56683F",
+    "second-leaf": "#BC6A33",
+    "highlights": "#EFE5CE"
+   }
+  },
+  "qazvin-1": {
+   "name": "Qazvin, the Etemad manner, ivory and red",
+   "name_fa": "قزوین به شیوهٔ اعتماد، عاجی و سرخ",
+   "dyes": {
+    "outline": "#2A1C1C",
+    "field": "#ECE8E4",
+    "second-ground": "#1C2036",
+    "first-motif-colour": "#A33324",
+    "second-motif-colour": "#3D5C96",
+    "third-motif-colour": "#D8707A",
+    "stems-and-leaves": "#7C6A55",
+    "second-leaf": "#4E6B4A",
+    "highlights": "#F7F0E2"
+   }
+  },
+  "qazvin-2": {
+   "name": "Qazvin, the Etemad manner, many colours",
+   "name_fa": "قزوین به شیوهٔ اعتماد، رنگارنگ",
+   "dyes": {
+    "outline": "#171A2E",
+    "field": "#E8DDC4",
+    "second-ground": "#1B1E30",
+    "first-motif-colour": "#A3231F",
+    "second-motif-colour": "#2F4F9A",
+    "third-motif-colour": "#D9B98A",
+    "stems-and-leaves": "#5C7A5A",
+    "second-leaf": "#9A6E2E",
+    "highlights": "#EDE8DE"
+   }
+  },
+  "qazvin-3": {
+   "name": "Qazvin, the Etemad manner, red and dark green",
+   "name_fa": "قزوین به شیوهٔ اعتماد، سرخ و سبز تیره",
+   "dyes": {
+    "outline": "#15151A",
+    "field": "#8E1C22",
+    "second-ground": "#1B2424",
+    "first-motif-colour": "#E9DEC8",
+    "second-motif-colour": "#D88A86",
+    "third-motif-colour": "#C8682E",
+    "stems-and-leaves": "#3E7A78",
+    "second-leaf": "#8A5E3C",
+    "highlights": "#EFE6D4"
+   }
+  },
+  "qazvin-4": {
+   "name": "Qazvin, the Etemad manner, cream and pink",
+   "name_fa": "قزوین به شیوهٔ اعتماد، کرم و صورتی",
+   "dyes": {
+    "outline": "#4A3230",
+    "field": "#E8DCC2",
+    "second-ground": "#E3B9B0",
+    "first-motif-colour": "#C97F7C",
+    "second-motif-colour": "#7F9FB6",
+    "third-motif-colour": "#A8483E",
+    "stems-and-leaves": "#8E8A62",
+    "second-leaf": "#6F8A6E",
+    "highlights": "#F6EFDF"
+   }
+  },
+  "ilam-1": {
+   "name": "Ilam, pools and jamak, crimson and black",
+   "name_fa": "حوض و جامک ایلام، لاکی و سیاه",
+   "dyes": {
+    "outline": "#160F14",
+    "field": "#A02A30",
+    "second-ground": "#221F24",
+    "first-motif-colour": "#E5D8BF",
+    "second-motif-colour": "#CC6B34",
+    "third-motif-colour": "#D06A80",
+    "stems-and-leaves": "#4F6A4A",
+    "second-leaf": "#26294A",
+    "highlights": "#EFE5D0"
+   }
+  },
+  "ilam-2": {
+   "name": "Ilam, pools and jamak, red",
+   "name_fa": "حوض و جامک ایلام، سرخ",
+   "dyes": {
+    "outline": "#160F14",
+    "field": "#B52B33",
+    "second-ground": "#221F24",
+    "first-motif-colour": "#E5D8BF",
+    "second-motif-colour": "#C99A3C",
+    "third-motif-colour": "#D06A80",
+    "stems-and-leaves": "#4A7350",
+    "second-leaf": "#23264A",
+    "highlights": "#F0E7D4"
+   }
+  },
+  "ilam-3": {
+   "name": "Ilam, pools and jamak, red and navy",
+   "name_fa": "حوض و جامک ایلام، سرخ و سرمه‌ای",
+   "dyes": {
+    "outline": "#161428",
+    "field": "#A02A30",
+    "second-ground": "#26294A",
+    "first-motif-colour": "#EFE5D0",
+    "second-motif-colour": "#4C6FA0",
+    "third-motif-colour": "#D98498",
+    "stems-and-leaves": "#5E8258",
+    "second-leaf": "#C99A3C",
+    "highlights": "#F3EAD8"
+   }
+  },
+  "ilam-4": {
+   "name": "Ilam, pools and jamak, camel",
+   "name_fa": "حوض و جامک ایلام، شتری",
+   "dyes": {
+    "outline": "#17162A",
+    "field": "#A98A63",
+    "second-ground": "#26294A",
+    "first-motif-colour": "#E5D8BF",
+    "second-motif-colour": "#8E2F2C",
+    "third-motif-colour": "#7E9CB4",
+    "stems-and-leaves": "#5C4630",
+    "second-leaf": "#A02A30",
+    "highlights": "#EFE5D0"
+   }
+  },
+  "baba-heydar-1": {
+   "name": "Baba Heydar pools, navy",
+   "name_fa": "حوض‌های باباحیدر، سرمه‌ای",
+   "dyes": {
+    "outline": "#12131F",
+    "field": "#23294A",
+    "second-ground": "#64202A",
+    "first-motif-colour": "#E8E0D2",
+    "second-motif-colour": "#A5242C",
+    "third-motif-colour": "#B98E4A",
+    "stems-and-leaves": "#6F7F9A",
+    "second-leaf": "#A5242C",
+    "highlights": "#EFE8DB"
+   }
+  },
+  "baba-heydar-2": {
+   "name": "Baba Heydar pools, red and navy",
+   "name_fa": "حوض‌های باباحیدر، سرخ و سرمه‌ای",
+   "dyes": {
+    "outline": "#14121C",
+    "field": "#A82A2E",
+    "second-ground": "#232C52",
+    "first-motif-colour": "#E9E1D1",
+    "second-motif-colour": "#64202A",
+    "third-motif-colour": "#B98E4A",
+    "stems-and-leaves": "#4A5C8C",
+    "second-leaf": "#C8723A",
+    "highlights": "#EFE8DB"
+   }
+  },
+  "baba-heydar-3": {
+   "name": "Baba Heydar pools, navy and red",
+   "name_fa": "حوض‌های باباحیدر، سرمه‌ای و سرخ",
+   "dyes": {
+    "outline": "#12131F",
+    "field": "#A5242C",
+    "second-ground": "#23294A",
+    "first-motif-colour": "#E8E0D2",
+    "second-motif-colour": "#B98E4A",
+    "third-motif-colour": "#4C6A98",
+    "stems-and-leaves": "#64202A",
+    "second-leaf": "#C8723A",
+    "highlights": "#EFE8DB"
+   }
+  },
+  "baba-heydar-4": {
+   "name": "Baba Heydar pools, blue",
+   "name_fa": "حوض‌های باباحیدر، آبی",
+   "dyes": {
+    "outline": "#12131F",
+    "field": "#232C52",
+    "second-ground": "#A82A2E",
+    "first-motif-colour": "#E9E1D1",
+    "second-motif-colour": "#C8723A",
+    "third-motif-colour": "#6B88B4",
+    "stems-and-leaves": "#64202A",
+    "second-leaf": "#B98E4A",
+    "highlights": "#EFE8DB"
+   }
+  },
+  "kharaqan-1": {
+   "name": "Kharaqan village rug, gold",
+   "name_fa": "قالیچهٔ خرقان، طلایی",
+   "dyes": {
+    "outline": "#14131E",
+    "field": "#B08650",
+    "second-ground": "#1D2743",
+    "first-motif-colour": "#DDCFC4",
+    "second-motif-colour": "#84292A",
+    "third-motif-colour": "#4E7698",
+    "stems-and-leaves": "#6B5230",
+    "second-leaf": "#CC8A34",
+    "highlights": "#E9DDCB"
+   }
+  },
+  "kharaqan-2": {
+   "name": "Kharaqan village rug, red and dark green",
+   "name_fa": "قالیچهٔ خرقان، سرخ و سبز تیره",
+   "dyes": {
+    "outline": "#141615",
+    "field": "#7E2A22",
+    "second-ground": "#1B2622",
+    "first-motif-colour": "#DDCFC4",
+    "second-motif-colour": "#CC8A34",
+    "third-motif-colour": "#3E7F9C",
+    "stems-and-leaves": "#A02A2E",
+    "second-leaf": "#C98078",
+    "highlights": "#E9DDCB"
+   }
+  },
+  "kharaqan-3": {
+   "name": "Kharaqan village rug, midnight",
+   "name_fa": "قالیچهٔ خرقان، سرمه‌ای تیره",
+   "dyes": {
+    "outline": "#0E1020",
+    "field": "#1A1E33",
+    "second-ground": "#A02A2E",
+    "first-motif-colour": "#DDCFC4",
+    "second-motif-colour": "#CC8A34",
+    "third-motif-colour": "#2B5A7E",
+    "stems-and-leaves": "#6E7F5A",
+    "second-leaf": "#8A5F3C",
+    "highlights": "#E9DDCB"
+   }
+  },
+  "kharaqan-4": {
+   "name": "Kharaqan village rug, ivory",
+   "name_fa": "قالیچهٔ خرقان، عاجی",
+   "dyes": {
+    "outline": "#171522",
+    "field": "#DDCFC4",
+    "second-ground": "#1A1E33",
+    "first-motif-colour": "#A02A2E",
+    "second-motif-colour": "#CC8A34",
+    "third-motif-colour": "#2B5A7E",
+    "stems-and-leaves": "#8A5F3C",
+    "second-leaf": "#C9713A",
+    "highlights": "#F0E6DA"
+   }
+  },
+  "taleqan-1": {
+   "name": "Taleqan mountain rug, copper",
+   "name_fa": "قالی کوهستانی طالقان، مسی",
+   "dyes": {
+    "outline": "#0F1022",
+    "field": "#12132A",
+    "second-ground": "#6E5236",
+    "first-motif-colour": "#D07A3C",
+    "second-motif-colour": "#E0CFA8",
+    "third-motif-colour": "#3A4F86",
+    "stems-and-leaves": "#8E9474",
+    "second-leaf": "#6B4A48",
+    "highlights": "#E6DAC2"
+   }
+  },
+  "taleqan-2": {
+   "name": "Taleqan mountain rug, navy",
+   "name_fa": "قالی کوهستانی طالقان، سرمه‌ای",
+   "dyes": {
+    "outline": "#0C0E1C",
+    "field": "#171A30",
+    "second-ground": "#7B5B3F",
+    "first-motif-colour": "#DED3BE",
+    "second-motif-colour": "#C4622F",
+    "third-motif-colour": "#6F8FA8",
+    "stems-and-leaves": "#7B5B3F",
+    "second-leaf": "#8E3A2A",
+    "highlights": "#E8DFCC"
+   }
+  },
+  "taleqan-3": {
+   "name": "Taleqan mountain rug, purple",
+   "name_fa": "قالی کوهستانی طالقان، بنفش",
+   "dyes": {
+    "outline": "#1C1524",
+    "field": "#6B4A6E",
+    "second-ground": "#2E3E66",
+    "first-motif-colour": "#D2702B",
+    "second-motif-colour": "#DED3BE",
+    "third-motif-colour": "#8FB0C6",
+    "stems-and-leaves": "#6F7F68",
+    "second-leaf": "#3F5F8C",
+    "highlights": "#EAE0CB"
+   }
+  },
+  "taleqan-4": {
+   "name": "Taleqan mountain rug, black and brown",
+   "name_fa": "قالی کوهستانی طالقان، سیاه و قهوه‌ای",
+   "dyes": {
+    "outline": "#0C0D1A",
+    "field": "#14162A",
+    "second-ground": "#7B5B3F",
+    "first-motif-colour": "#DED3BE",
+    "second-motif-colour": "#C4622F",
+    "third-motif-colour": "#6F8FA8",
+    "stems-and-leaves": "#7B5B3F",
+    "second-leaf": "#8E3A2A",
+    "highlights": "#E8DFCC"
+   }
+  },
+  "raviz-1": {
+   "name": "Raviz cypress rug, ivory",
+   "name_fa": "قالیچهٔ سروی راویز، عاجی",
+   "dyes": {
+    "outline": "#1B1A26",
+    "field": "#E6D8BC",
+    "second-ground": "#1F2A4A",
+    "first-motif-colour": "#9A2A2E",
+    "second-motif-colour": "#4C9AA0",
+    "third-motif-colour": "#C9713A",
+    "stems-and-leaves": "#4F6B52",
+    "second-leaf": "#C79A4E",
+    "highlights": "#F3EAD6"
+   }
+  },
+  "raviz-2": {
+   "name": "Raviz cypress rug, ivory and green",
+   "name_fa": "قالیچهٔ سروی راویز، عاجی و سبز",
+   "dyes": {
+    "outline": "#1B1A26",
+    "field": "#E6D8BC",
+    "second-ground": "#1F2A4A",
+    "first-motif-colour": "#9A2A2E",
+    "second-motif-colour": "#4C9AA0",
+    "third-motif-colour": "#C9713A",
+    "stems-and-leaves": "#2F5E58",
+    "second-leaf": "#C79A4E",
+    "highlights": "#F3EAD6"
+   }
+  },
+  "raviz-3": {
+   "name": "Raviz cypress rug, ivory with navy border",
+   "name_fa": "قالیچهٔ سروی راویز، عاجی با حاشیهٔ سرمه‌ای",
+   "dyes": {
+    "outline": "#16182A",
+    "field": "#E6D8BC",
+    "second-ground": "#1F2A4A",
+    "first-motif-colour": "#9A2A2E",
+    "second-motif-colour": "#4C9AA0",
+    "third-motif-colour": "#C9713A",
+    "stems-and-leaves": "#3E6A5C",
+    "second-leaf": "#C79A4E",
+    "highlights": "#F3EAD6"
+   }
+  },
+  "raviz-4": {
+   "name": "Raviz cypress rug, ivory and red",
+   "name_fa": "قالیچهٔ سروی راویز، عاجی و سرخ",
+   "dyes": {
+    "outline": "#1B1A26",
+    "field": "#E6D8BC",
+    "second-ground": "#1F2A4A",
+    "first-motif-colour": "#9A2A2E",
+    "second-motif-colour": "#4C9AA0",
+    "third-motif-colour": "#C9713A",
+    "stems-and-leaves": "#3E6A5C",
+    "second-leaf": "#C79A4E",
+    "highlights": "#F3EAD6"
+   }
+  },
+  "herki-1": {
+   "name": "Herki runner, red",
+   "name_fa": "کنارهٔ هرکی، سرخ",
+   "dyes": {
+    "outline": "#241E1C",
+    "field": "#7E2424",
+    "second-ground": "#22294A",
+    "first-motif-colour": "#C8682E",
+    "second-motif-colour": "#E6DCC4",
+    "third-motif-colour": "#CDA74A",
+    "stems-and-leaves": "#5B7347",
+    "second-leaf": "#8C877D",
+    "highlights": "#EFE6D2"
+   }
+  },
+  "herki-2": {
+   "name": "Herki runner, rose lilac",
+   "name_fa": "کنارهٔ هرکی، یاسی گلی",
+   "dyes": {
+    "outline": "#241E1C",
+    "field": "#C98A8A",
+    "second-ground": "#8E6F86",
+    "first-motif-colour": "#C8682E",
+    "second-motif-colour": "#CDA74A",
+    "third-motif-colour": "#E6DCC4",
+    "stems-and-leaves": "#7F8C6A",
+    "second-leaf": "#9A938A",
+    "highlights": "#EFE6D2"
+   }
+  },
+  "herki-3": {
+   "name": "Herki runner, many colours",
+   "name_fa": "کنارهٔ هرکی، رنگارنگ",
+   "dyes": {
+    "outline": "#1E1A1C",
+    "field": "#A62C2C",
+    "second-ground": "#26345E",
+    "first-motif-colour": "#D8742C",
+    "second-motif-colour": "#DDB03C",
+    "third-motif-colour": "#3F7A4C",
+    "stems-and-leaves": "#3F7A4C",
+    "second-leaf": "#C98A8A",
+    "highlights": "#EFE4CB"
+   }
+  },
+  "herki-4": {
+   "name": "Herki runner, ivory",
+   "name_fa": "کنارهٔ هرکی، عاجی",
+   "dyes": {
+    "outline": "#221D1E",
+    "field": "#E8DEC8",
+    "second-ground": "#2E2C2E",
+    "first-motif-colour": "#A62C2C",
+    "second-motif-colour": "#2B4478",
+    "third-motif-colour": "#C8682E",
+    "stems-and-leaves": "#5B7347",
+    "second-leaf": "#C98A8A",
+    "highlights": "#F1E8D6"
+   }
+  },
+  "kerman-arjmand-1": {
+   "name": "Kerman, the Arjmand manner, rose",
+   "name_fa": "کرمان به شیوهٔ ارجمند، گلی",
+   "dyes": {
+    "outline": "#1A0F1C",
+    "field": "#B5524A",
+    "second-ground": "#1D2545",
+    "first-motif-colour": "#EAD9B4",
+    "second-motif-colour": "#1F2B52",
+    "third-motif-colour": "#C9A04C",
+    "stems-and-leaves": "#5B6F4C",
+    "second-leaf": "#5E93A0",
+    "highlights": "#F1E6CC"
+   }
+  },
+  "kerman-arjmand-2": {
+   "name": "Kerman, the Arjmand manner, copper",
+   "name_fa": "کرمان به شیوهٔ ارجمند، مسی",
+   "dyes": {
+    "outline": "#170E14",
+    "field": "#9A4A2E",
+    "second-ground": "#1C2444",
+    "first-motif-colour": "#E2C27C",
+    "second-motif-colour": "#1C2444",
+    "third-motif-colour": "#E6D6B8",
+    "stems-and-leaves": "#C08F42",
+    "second-leaf": "#4F7F87",
+    "highlights": "#F0E2C0"
+   }
+  },
+  "kerman-arjmand-3": {
+   "name": "Kerman, the Arjmand manner, navy",
+   "name_fa": "کرمان به شیوهٔ ارجمند، سرمه‌ای",
+   "dyes": {
+    "outline": "#080A20",
+    "field": "#161A4A",
+    "second-ground": "#0D1032",
+    "first-motif-colour": "#E3D2A6",
+    "second-motif-colour": "#A9483F",
+    "third-motif-colour": "#B99652",
+    "stems-and-leaves": "#7C9A72",
+    "second-leaf": "#6D93AE",
+    "highlights": "#F1E7CB"
+   }
+  },
+  "kerman-arjmand-4": {
+   "name": "Kerman, the Arjmand manner, wine red",
+   "name_fa": "کرمان به شیوهٔ ارجمند، شرابی",
+   "dyes": {
+    "outline": "#160B16",
+    "field": "#7E2230",
+    "second-ground": "#2C2A44",
+    "first-motif-colour": "#E6D6B8",
+    "second-motif-colour": "#2F4470",
+    "third-motif-colour": "#C99643",
+    "stems-and-leaves": "#6E8557",
+    "second-leaf": "#5E93A0",
+    "highlights": "#F1E6CC"
+   }
+  },
+  "khorasan-classical-1": {
+   "name": "Classical Khorasan, raspberry",
+   "name_fa": "قالی کهن خراسان، تمشکی",
+   "dyes": {
+    "outline": "#1E0A12",
+    "field": "#8C2338",
+    "second-ground": "#23304C",
+    "first-motif-colour": "#E8DDC4",
+    "second-motif-colour": "#D27A38",
+    "third-motif-colour": "#3F7470",
+    "stems-and-leaves": "#7E9A74",
+    "second-leaf": "#4F8A86",
+    "highlights": "#F3EAD4"
+   }
+  },
+  "khorasan-classical-2": {
+   "name": "Classical Khorasan, brick red",
+   "name_fa": "قالی کهن خراسان، سرخ آجری",
+   "dyes": {
+    "outline": "#1E0B12",
+    "field": "#A8402F",
+    "second-ground": "#23304C",
+    "first-motif-colour": "#E3B56A",
+    "second-motif-colour": "#8C2338",
+    "third-motif-colour": "#3F7470",
+    "stems-and-leaves": "#4F7F6E",
+    "second-leaf": "#23304C",
+    "highlights": "#F1E7D0"
+   }
+  },
+  "khorasan-classical-3": {
+   "name": "Classical Khorasan, red with ivory border",
+   "name_fa": "قالی کهن خراسان، سرخ با حاشیهٔ عاجی",
+   "dyes": {
+    "outline": "#1D0C10",
+    "field": "#A22E33",
+    "second-ground": "#23304C",
+    "first-motif-colour": "#EADFC6",
+    "second-motif-colour": "#D27A38",
+    "third-motif-colour": "#8FB4BE",
+    "stems-and-leaves": "#A9BE94",
+    "second-leaf": "#3F7470",
+    "highlights": "#F4EBD6"
+   }
+  },
+  "khorasan-classical-4": {
+   "name": "Classical Khorasan, many colours",
+   "name_fa": "قالی کهن خراسان، رنگارنگ",
+   "dyes": {
+    "outline": "#190D16",
+    "field": "#23304C",
+    "second-ground": "#5F1726",
+    "first-motif-colour": "#E8DDC4",
+    "second-motif-colour": "#8C2338",
+    "third-motif-colour": "#D27A38",
+    "stems-and-leaves": "#3F7470",
+    "second-leaf": "#7E9A74",
+    "highlights": "#F3EAD4"
+   }
+  },
+  "small-silk-kashan-1": {
+   "name": "Small silk Kashan, red with navy border",
+   "name_fa": "قالیچهٔ ابریشمی کاشان، سرخ با حاشیهٔ سرمه‌ای",
+   "dyes": {
+    "outline": "#160C16",
+    "field": "#9A3A33",
+    "second-ground": "#1E2C44",
+    "first-motif-colour": "#E9D9B2",
+    "second-motif-colour": "#1F2F4E",
+    "third-motif-colour": "#CDA557",
+    "stems-and-leaves": "#66794F",
+    "second-leaf": "#7FA08C",
+    "highlights": "#F3E8CC"
+   }
+  },
+  "small-silk-kashan-2": {
+   "name": "Small silk Kashan, rose red",
+   "name_fa": "قالیچهٔ ابریشمی کاشان، سرخ گلی",
+   "dyes": {
+    "outline": "#120C1A",
+    "field": "#A83848",
+    "second-ground": "#1B2A5A",
+    "first-motif-colour": "#EBDCB4",
+    "second-motif-colour": "#22316A",
+    "third-motif-colour": "#D0A040",
+    "stems-and-leaves": "#4E6E4C",
+    "second-leaf": "#8FA98C",
+    "highlights": "#F5EAD0"
+   }
+  },
+  "small-silk-kashan-3": {
+   "name": "Small silk Kashan, navy",
+   "name_fa": "قالیچهٔ ابریشمی کاشان، سرمه‌ای",
+   "dyes": {
+    "outline": "#0B0D1A",
+    "field": "#22314F",
+    "second-ground": "#6E2326",
+    "first-motif-colour": "#E6D8BA",
+    "second-motif-colour": "#A8443A",
+    "third-motif-colour": "#CDA557",
+    "stems-and-leaves": "#7C9462",
+    "second-leaf": "#5F8E92",
+    "highlights": "#F3E8CC"
+   }
+  },
+  "small-silk-kashan-4": {
+   "name": "Small silk Kashan, salmon",
+   "name_fa": "قالیچهٔ ابریشمی کاشان، گلی‌نارنجی",
+   "dyes": {
+    "outline": "#180D10",
+    "field": "#B9564A",
+    "second-ground": "#2B4236",
+    "first-motif-colour": "#EFDFB8",
+    "second-motif-colour": "#24364E",
+    "third-motif-colour": "#D6AC58",
+    "stems-and-leaves": "#4F6A48",
+    "second-leaf": "#3F6E70",
+    "highlights": "#F6ECD2"
+   }
+  },
+  "caucasian-blossom-1": {
+   "name": "Caucasian blossom carpet, red",
+   "name_fa": "قالی گلدار کهن قفقاز، سرخ",
+   "dyes": {
+    "outline": "#1C1014",
+    "field": "#A23A30",
+    "second-ground": "#24344F",
+    "first-motif-colour": "#EBE2CF",
+    "second-motif-colour": "#24344F",
+    "third-motif-colour": "#D4A84B",
+    "stems-and-leaves": "#4F6F52",
+    "second-leaf": "#7A9CB0",
+    "highlights": "#F4ECDA"
+   }
+  },
+  "caucasian-blossom-2": {
+   "name": "Caucasian blossom carpet, navy",
+   "name_fa": "قالی گلدار کهن قفقاز، سرمه‌ای",
+   "dyes": {
+    "outline": "#0C1220",
+    "field": "#24344F",
+    "second-ground": "#7A2822",
+    "first-motif-colour": "#EBE2CF",
+    "second-motif-colour": "#A23A30",
+    "third-motif-colour": "#D4A84B",
+    "stems-and-leaves": "#C9A04A",
+    "second-leaf": "#7A9CB0",
+    "highlights": "#F4ECDA"
+   }
+  },
+  "caucasian-blossom-3": {
+   "name": "Caucasian blossom carpet, red with ivory border",
+   "name_fa": "قالی گلدار کهن قفقاز، سرخ با حاشیهٔ عاجی",
+   "dyes": {
+    "outline": "#1A1012",
+    "field": "#A6483A",
+    "second-ground": "#24344F",
+    "first-motif-colour": "#EBE2CF",
+    "second-motif-colour": "#2B3F5C",
+    "third-motif-colour": "#CFA650",
+    "stems-and-leaves": "#56704F",
+    "second-leaf": "#86A3AE",
+    "highlights": "#F4ECDA"
+   }
+  },
+  "caucasian-blossom-4": {
+   "name": "Caucasian blossom carpet, blue",
+   "name_fa": "قالی گلدار کهن قفقاز، آبی",
+   "dyes": {
+    "outline": "#0B0F1C",
+    "field": "#24344F",
+    "second-ground": "#5E3A24",
+    "first-motif-colour": "#EBE2CF",
+    "second-motif-colour": "#A23A30",
+    "third-motif-colour": "#D4A84B",
+    "stems-and-leaves": "#5F8258",
+    "second-leaf": "#7A9CB0",
+    "highlights": "#F4ECDA"
+   }
+  },
+  "safavid-saph-1": {
+   "name": "Safavid saph, orange red",
+   "name_fa": "سجادهٔ صف صفوی، سرخ نارنجی",
+   "dyes": {
+    "outline": "#160F14",
+    "field": "#B8482F",
+    "second-ground": "#1F2C49",
+    "first-motif-colour": "#E7DAC0",
+    "second-motif-colour": "#1F2C49",
+    "third-motif-colour": "#CC9A55",
+    "stems-and-leaves": "#3E5A43",
+    "second-leaf": "#7E9A8A",
+    "highlights": "#F3EAD6"
+   }
+  },
+  "safavid-saph-2": {
+   "name": "Safavid saph, gold",
+   "name_fa": "سجادهٔ صف صفوی، طلایی",
+   "dyes": {
+    "outline": "#1A1210",
+    "field": "#C9A86A",
+    "second-ground": "#1F2C49",
+    "first-motif-colour": "#EFE2C2",
+    "second-motif-colour": "#8E2F2C",
+    "third-motif-colour": "#C97A4A",
+    "stems-and-leaves": "#3E6A5E",
+    "second-leaf": "#6E93A4",
+    "highlights": "#F7EDD4"
+   }
+  },
+  "safavid-saph-3": {
+   "name": "Safavid saph, red and green",
+   "name_fa": "سجادهٔ صف صفوی، سرخ و سبز",
+   "dyes": {
+    "outline": "#170E12",
+    "field": "#A62B30",
+    "second-ground": "#1F2C49",
+    "first-motif-colour": "#E7DAC0",
+    "second-motif-colour": "#3E5A43",
+    "third-motif-colour": "#CC9A55",
+    "stems-and-leaves": "#5E8060",
+    "second-leaf": "#1F2C49",
+    "highlights": "#F3EAD6"
+   }
+  },
+  "safavid-saph-4": {
+   "name": "Safavid saph, ivory and navy",
+   "name_fa": "سجادهٔ صف صفوی، عاجی و سرمه‌ای",
+   "dyes": {
+    "outline": "#120E16",
+    "field": "#1F2C49",
+    "second-ground": "#7A2A1A",
+    "first-motif-colour": "#E7DAC0",
+    "second-motif-colour": "#B0442F",
+    "third-motif-colour": "#CC9A55",
+    "stems-and-leaves": "#6E9078",
+    "second-leaf": "#7E9AAA",
+    "highlights": "#F3EAD6"
+   }
+  },
+  "audience-carpet-1": {
+   "name": "Audience carpet, saffron",
+   "name_fa": "فرش تالاری، زعفرانی",
+   "dyes": {
+    "outline": "#1A1012",
+    "field": "#BF9144",
+    "second-ground": "#222D49",
+    "first-motif-colour": "#E7DCC2",
+    "second-motif-colour": "#97402F",
+    "third-motif-colour": "#CB8C73",
+    "stems-and-leaves": "#77734A",
+    "second-leaf": "#7A9CB0",
+    "highlights": "#F2E9D4"
+   }
+  },
+  "audience-carpet-2": {
+   "name": "Audience carpet, gold",
+   "name_fa": "فرش تالاری، طلایی",
+   "dyes": {
+    "outline": "#1C1010",
+    "field": "#C39A4C",
+    "second-ground": "#222D49",
+    "first-motif-colour": "#EFE5CC",
+    "second-motif-colour": "#97402F",
+    "third-motif-colour": "#222D49",
+    "stems-and-leaves": "#5E6238",
+    "second-leaf": "#8A8A54",
+    "highlights": "#F6EEDA"
+   }
+  },
+  "audience-carpet-3": {
+   "name": "Audience carpet, red",
+   "name_fa": "فرش تالاری، سرخ",
+   "dyes": {
+    "outline": "#1A1218",
+    "field": "#97402F",
+    "second-ground": "#222D49",
+    "first-motif-colour": "#D9A58C",
+    "second-motif-colour": "#222D49",
+    "third-motif-colour": "#8E7A9A",
+    "stems-and-leaves": "#8C8A58",
+    "second-leaf": "#A8998A",
+    "highlights": "#EFE3CC"
+   }
+  },
+  "audience-carpet-4": {
+   "name": "Audience carpet, navy and ivory",
+   "name_fa": "فرش تالاری، سرمه‌ای و عاجی",
+   "dyes": {
+    "outline": "#0E1020",
+    "field": "#222D49",
+    "second-ground": "#5E2419",
+    "first-motif-colour": "#E7DCC2",
+    "second-motif-colour": "#B0503A",
+    "third-motif-colour": "#CB8C73",
+    "stems-and-leaves": "#8C8A58",
+    "second-leaf": "#6E8FA0",
+    "highlights": "#F2E9D4"
+   }
+  },
+  "arabzadeh-1": {
+   "name": "Pictures in the manner of Arabzadeh, gold",
+   "name_fa": "تابلوفرش به شیوهٔ رسام عرب‌زاده، طلایی",
+   "dyes": {
+    "outline": "#160F16",
+    "field": "#E6DAC0",
+    "second-ground": "#202B45",
+    "first-motif-colour": "#F1E6CE",
+    "second-motif-colour": "#862B2B",
+    "third-motif-colour": "#B98A45",
+    "stems-and-leaves": "#566A4A",
+    "second-leaf": "#3F9AA0",
+    "highlights": "#F6EEDA"
+   }
+  },
+  "arabzadeh-2": {
+   "name": "Pictures in the manner of Arabzadeh, turquoise",
+   "name_fa": "تابلوفرش به شیوهٔ رسام عرب‌زاده، فیروزه‌ای",
+   "dyes": {
+    "outline": "#101426",
+    "field": "#C9A368",
+    "second-ground": "#1F3468",
+    "first-motif-colour": "#F0E4C6",
+    "second-motif-colour": "#27407C",
+    "third-motif-colour": "#3F9AA0",
+    "stems-and-leaves": "#E0C88E",
+    "second-leaf": "#6FB6B4",
+    "highlights": "#F8F0DC"
+   }
+  },
+  "arabzadeh-3": {
+   "name": "Pictures in the manner of Arabzadeh, blue and ivory",
+   "name_fa": "تابلوفرش به شیوهٔ رسام عرب‌زاده، آبی و عاجی",
+   "dyes": {
+    "outline": "#10182A",
+    "field": "#E6DAC0",
+    "second-ground": "#27407C",
+    "first-motif-colour": "#F2E8D0",
+    "second-motif-colour": "#27407C",
+    "third-motif-colour": "#D0A345",
+    "stems-and-leaves": "#3F7F62",
+    "second-leaf": "#3F9AA0",
+    "highlights": "#F8F0DC"
+   }
+  },
+  "arabzadeh-4": {
+   "name": "Pictures in the manner of Arabzadeh, brown",
+   "name_fa": "تابلوفرش به شیوهٔ رسام عرب‌زاده، قهوه‌ای",
+   "dyes": {
+    "outline": "#1A0C06",
+    "field": "#8A5228",
+    "second-ground": "#3A1C0C",
+    "first-motif-colour": "#D9A666",
+    "second-motif-colour": "#6A3A1A",
+    "third-motif-colour": "#B47A40",
+    "stems-and-leaves": "#C48E50",
+    "second-leaf": "#A46C36",
+    "highlights": "#EBC88E"
+   }
+  },
+  "safavid-multiple-medallion-1": {
+   "name": "Safavid many medallions, red",
+   "name_fa": "قالی چندترنج صفوی، سرخ",
+   "dyes": {
+    "outline": "#160B10",
+    "field": "#86262B",
+    "second-ground": "#22201F",
+    "first-motif-colour": "#EADFC4",
+    "second-motif-colour": "#22314F",
+    "third-motif-colour": "#D3AC57",
+    "stems-and-leaves": "#5E8A76",
+    "second-leaf": "#CF7A3B",
+    "highlights": "#F4EBD4"
+   }
+  },
+  "safavid-multiple-medallion-2": {
+   "name": "Safavid many medallions, wine red",
+   "name_fa": "قالی چندترنج صفوی، شرابی",
+   "dyes": {
+    "outline": "#180A10",
+    "field": "#78222C",
+    "second-ground": "#22201F",
+    "first-motif-colour": "#EADFC4",
+    "second-motif-colour": "#22314F",
+    "third-motif-colour": "#D3AC57",
+    "stems-and-leaves": "#44746F",
+    "second-leaf": "#CF7A3B",
+    "highlights": "#F4EBD4"
+   }
+  },
+  "safavid-multiple-medallion-3": {
+   "name": "Safavid many medallions, navy",
+   "name_fa": "قالی چندترنج صفوی، سرمه‌ای",
+   "dyes": {
+    "outline": "#0B0E1A",
+    "field": "#22314F",
+    "second-ground": "#86262B",
+    "first-motif-colour": "#EADFC4",
+    "second-motif-colour": "#A83A34",
+    "third-motif-colour": "#D3AC57",
+    "stems-and-leaves": "#5E8F88",
+    "second-leaf": "#CF7A3B",
+    "highlights": "#F4EBD4"
+   }
+  },
+  "safavid-multiple-medallion-4": {
+   "name": "Safavid many medallions, black",
+   "name_fa": "قالی چندترنج صفوی، سیاه",
+   "dyes": {
+    "outline": "#0C0A0C",
+    "field": "#2A2624",
+    "second-ground": "#86262B",
+    "first-motif-colour": "#EADFC4",
+    "second-motif-colour": "#A8332F",
+    "third-motif-colour": "#D3AC57",
+    "stems-and-leaves": "#5E8F88",
+    "second-leaf": "#CF7A3B",
+    "highlights": "#F4EBD4"
+   }
+  },
+  "aq-qoyunlu-tabriz-1": {
+   "name": "Star carpets of early Tabriz, red with navy border",
+   "name_fa": "قالی ستاره‌ای تبریز کهن، سرخ با حاشیهٔ سرمه‌ای",
+   "dyes": {
+    "outline": "#1A0C0E",
+    "field": "#98322F",
+    "second-ground": "#2F4A70",
+    "first-motif-colour": "#E8DEC6",
+    "second-motif-colour": "#2F4A70",
+    "third-motif-colour": "#D2AC58",
+    "stems-and-leaves": "#C97A44",
+    "second-leaf": "#6E93A8",
+    "highlights": "#F3EBD6"
+   }
+  },
+  "aq-qoyunlu-tabriz-2": {
+   "name": "Star carpets of early Tabriz, blue and gold",
+   "name_fa": "قالی ستاره‌ای تبریز کهن، آبی و طلایی",
+   "dyes": {
+    "outline": "#181014",
+    "field": "#A03A34",
+    "second-ground": "#2F4A70",
+    "first-motif-colour": "#EEE5D0",
+    "second-motif-colour": "#2F4A70",
+    "third-motif-colour": "#D2AC58",
+    "stems-and-leaves": "#CC7440",
+    "second-leaf": "#86A6B8",
+    "highlights": "#F5EEDC"
+   }
+  },
+  "aq-qoyunlu-tabriz-3": {
+   "name": "Star carpets of early Tabriz, red and ivory",
+   "name_fa": "قالی ستاره‌ای تبریز کهن، سرخ و عاجی",
+   "dyes": {
+    "outline": "#190B0E",
+    "field": "#8E2B2A",
+    "second-ground": "#22365A",
+    "first-motif-colour": "#E8DEC6",
+    "second-motif-colour": "#2F4A70",
+    "third-motif-colour": "#CC7440",
+    "stems-and-leaves": "#D2AC58",
+    "second-leaf": "#6E93A8",
+    "highlights": "#F3EBD6"
+   }
+  },
+  "aq-qoyunlu-tabriz-4": {
+   "name": "Star carpets of early Tabriz, red",
+   "name_fa": "قالی ستاره‌ای تبریز کهن، سرخ",
+   "dyes": {
+    "outline": "#1A0C10",
+    "field": "#A2383A",
+    "second-ground": "#2F4A70",
+    "first-motif-colour": "#EADFC6",
+    "second-motif-colour": "#2F4A70",
+    "third-motif-colour": "#CC7440",
+    "stems-and-leaves": "#5E7F78",
+    "second-leaf": "#D2AC58",
+    "highlights": "#F4ECD8"
+   }
+  },
+  "tabriz-javan-1": {
+   "name": "Javan Amirkhiz Tabriz, navy",
+   "name_fa": "جوان امیرخیزی تبریز، سرمه‌ای",
+   "dyes": {
+    "outline": "#0B0E1E",
+    "field": "#1F2A4D",
+    "second-ground": "#A2452F",
+    "first-motif-colour": "#E8DCC2",
+    "second-motif-colour": "#B04A36",
+    "third-motif-colour": "#D0A565",
+    "stems-and-leaves": "#7A8B62",
+    "second-leaf": "#7C9DB5",
+    "highlights": "#F4ECD8"
+   }
+  },
+  "tabriz-javan-2": {
+   "name": "Javan Amirkhiz Tabriz, raspberry",
+   "name_fa": "جوان امیرخیزی تبریز، تمشکی",
+   "dyes": {
+    "outline": "#1C0A10",
+    "field": "#8F2430",
+    "second-ground": "#1F2A4D",
+    "first-motif-colour": "#E8DCC2",
+    "second-motif-colour": "#1F2A4D",
+    "third-motif-colour": "#D0A565",
+    "stems-and-leaves": "#8E9A68",
+    "second-leaf": "#7C9DB5",
+    "highlights": "#F4ECD8"
+   }
+  },
+  "tabriz-javan-3": {
+   "name": "Javan Amirkhiz Tabriz, red with blue border",
+   "name_fa": "جوان امیرخیزی تبریز، سرخ با حاشیهٔ آبی",
+   "dyes": {
+    "outline": "#160910",
+    "field": "#7F1F2A",
+    "second-ground": "#24508A",
+    "first-motif-colour": "#EADEC4",
+    "second-motif-colour": "#24508A",
+    "third-motif-colour": "#CFA05E",
+    "stems-and-leaves": "#7A8B62",
+    "second-leaf": "#7C9DB5",
+    "highlights": "#F4ECD8"
+   }
+  },
+  "tabriz-javan-4": {
+   "name": "Javan Amirkhiz Tabriz, rose red",
+   "name_fa": "جوان امیرخیزی تبریز، سرخ گلی",
+   "dyes": {
+    "outline": "#260E14",
+    "field": "#96303A",
+    "second-ground": "#D6C3A0",
+    "first-motif-colour": "#EADCC0",
+    "second-motif-colour": "#3A5A84",
+    "third-motif-colour": "#D6B884",
+    "stems-and-leaves": "#6E8A64",
+    "second-leaf": "#8FA9B8",
+    "highlights": "#F4ECD8"
+   }
+  },
+  "kuhdasht-kilim-1": {
+   "name": "Kuhdasht pool kilim, ivory",
+   "name_fa": "گلیم حوض کوهدشت، عاجی",
+   "dyes": {
+    "outline": "#1B1A20",
+    "field": "#DCD3BE",
+    "second-ground": "#1F3555",
+    "first-motif-colour": "#B0413C",
+    "second-motif-colour": "#7D6F4F",
+    "third-motif-colour": "#D9682E",
+    "stems-and-leaves": "#5E7E93",
+    "second-leaf": "#6E4F38",
+    "highlights": "#F0E9D8"
+   }
+  },
+  "kuhdasht-kilim-2": {
+   "name": "Kuhdasht pool kilim, raspberry",
+   "name_fa": "گلیم حوض کوهدشت، تمشکی",
+   "dyes": {
+    "outline": "#241A20",
+    "field": "#8C1F3B",
+    "second-ground": "#4B4A50",
+    "first-motif-colour": "#E2552A",
+    "second-motif-colour": "#A87428",
+    "third-motif-colour": "#2E8FB0",
+    "stems-and-leaves": "#A9A59C",
+    "second-leaf": "#E08A2B",
+    "highlights": "#EDE4D2"
+   }
+  },
+  "kuhdasht-kilim-3": {
+   "name": "Kuhdasht pool kilim, red and ivory",
+   "name_fa": "گلیم حوض کوهدشت، سرخ و عاجی",
+   "dyes": {
+    "outline": "#1C1719",
+    "field": "#C0202E",
+    "second-ground": "#2C5FA8",
+    "first-motif-colour": "#E9DFC9",
+    "second-motif-colour": "#6E9E86",
+    "third-motif-colour": "#E0762E",
+    "stems-and-leaves": "#8FB4CC",
+    "second-leaf": "#D9838E",
+    "highlights": "#F4ECDA"
+   }
+  },
+  "kuhdasht-kilim-4": {
+   "name": "Kuhdasht pool kilim, crimson",
+   "name_fa": "گلیم حوض کوهدشت، قرمز",
+   "dyes": {
+    "outline": "#1D1719",
+    "field": "#B3243F",
+    "second-ground": "#2C3F7A",
+    "first-motif-colour": "#E9DFCB",
+    "second-motif-colour": "#D98C98",
+    "third-motif-colour": "#DDB23C",
+    "stems-and-leaves": "#4E8A62",
+    "second-leaf": "#6E4F38",
+    "highlights": "#F5EDDD"
+   }
+  },
+  "gilan-kilim-1": {
+   "name": "Gilan kilim, white",
+   "name_fa": "گلیم گیلان، سفید",
+   "dyes": {
+    "outline": "#26222A",
+    "field": "#EDE4D8",
+    "second-ground": "#2B3557",
+    "first-motif-colour": "#A8413B",
+    "second-motif-colour": "#8FB0C4",
+    "third-motif-colour": "#CFA03A",
+    "stems-and-leaves": "#D9A79C",
+    "second-leaf": "#5A3A30",
+    "highlights": "#F6F0E6"
+   }
+  },
+  "gilan-kilim-2": {
+   "name": "Gilan kilim, purple",
+   "name_fa": "گلیم گیلان، بنفش",
+   "dyes": {
+    "outline": "#1D1930",
+    "field": "#E2DACA",
+    "second-ground": "#2E2A4A",
+    "first-motif-colour": "#9C3A33",
+    "second-motif-colour": "#B9695A",
+    "third-motif-colour": "#CFA03A",
+    "stems-and-leaves": "#56745A",
+    "second-leaf": "#4A4578",
+    "highlights": "#EFE8DA"
+   }
+  },
+  "gilan-kilim-3": {
+   "name": "Gilan kilim, ivory and red",
+   "name_fa": "گلیم گیلان، عاجی و سرخ",
+   "dyes": {
+    "outline": "#3A2523",
+    "field": "#ECE6DA",
+    "second-ground": "#4A2E2B",
+    "first-motif-colour": "#A5262E",
+    "second-motif-colour": "#2F5C8C",
+    "third-motif-colour": "#CFA03A",
+    "stems-and-leaves": "#56745A",
+    "second-leaf": "#C8545A",
+    "highlights": "#F7F2E8"
+   }
+  },
+  "gilan-kilim-4": {
+   "name": "Gilan kilim, dark red",
+   "name_fa": "گلیم گیلان، سرخ تیره",
+   "dyes": {
+    "outline": "#231B26",
+    "field": "#8FA3B5",
+    "second-ground": "#2A2F4C",
+    "first-motif-colour": "#A8343A",
+    "second-motif-colour": "#8FA3B5",
+    "third-motif-colour": "#CFA03A",
+    "stems-and-leaves": "#56745A",
+    "second-leaf": "#C98A8A",
+    "highlights": "#E1D8C6"
+   }
+  },
+  "kalat-palas-1": {
+   "name": "Kalat palas, red and orange",
+   "name_fa": "پلاس کلات، سرخ و نارنجی",
+   "dyes": {
+    "outline": "#2A1F26",
+    "field": "#B62A33",
+    "second-ground": "#2A1F26",
+    "first-motif-colour": "#DE9A2B",
+    "second-motif-colour": "#5B4C94",
+    "third-motif-colour": "#CF6A2C",
+    "stems-and-leaves": "#8C2028",
+    "second-leaf": "#7E70B4",
+    "highlights": "#E8DEC9"
+   }
+  },
+  "kalat-palas-2": {
+   "name": "Kalat palas, orange",
+   "name_fa": "پلاس کلات، نارنجی",
+   "dyes": {
+    "outline": "#1D1E2A",
+    "field": "#C8512B",
+    "second-ground": "#2A2B3A",
+    "first-motif-colour": "#D9A62E",
+    "second-motif-colour": "#8E2A25",
+    "third-motif-colour": "#E08A3A",
+    "stems-and-leaves": "#4B5478",
+    "second-leaf": "#A53A24",
+    "highlights": "#DDD3C0"
+   }
+  },
+  "kalat-palas-3": {
+   "name": "Kalat palas, aubergine",
+   "name_fa": "پلاس کلات، بادمجانی",
+   "dyes": {
+    "outline": "#2B1520",
+    "field": "#4A2433",
+    "second-ground": "#381A28",
+    "first-motif-colour": "#A9782E",
+    "second-motif-colour": "#4B4A8C",
+    "third-motif-colour": "#7A2A2E",
+    "stems-and-leaves": "#6E6CB0",
+    "second-leaf": "#C89A4A",
+    "highlights": "#E8E0D0"
+   }
+  },
+  "kalat-palas-4": {
+   "name": "Kalat palas, copper",
+   "name_fa": "پلاس کلات، مسی",
+   "dyes": {
+    "outline": "#241D22",
+    "field": "#B9522F",
+    "second-ground": "#3A3D4C",
+    "first-motif-colour": "#C9963A",
+    "second-motif-colour": "#8A3A22",
+    "third-motif-colour": "#D98A4A",
+    "stems-and-leaves": "#5A3A2A",
+    "second-leaf": "#E3CF8E",
+    "highlights": "#E8E0D0"
+   }
+  },
+  "shisheh-dermeh-1": {
+   "name": "Shisheh-dermeh of the Qashqai, navy",
+   "name_fa": "شیشه‌درمهٔ قشقایی، سرمه‌ای",
+   "dyes": {
+    "outline": "#141B33",
+    "field": "#1B2541",
+    "second-ground": "#7A221E",
+    "first-motif-colour": "#F0E9D8",
+    "second-motif-colour": "#9C2F28",
+    "third-motif-colour": "#C0622D",
+    "stems-and-leaves": "#5E6E3E",
+    "second-leaf": "#5A4030",
+    "highlights": "#F0E9D8"
+   }
+  },
+  "shisheh-dermeh-2": {
+   "name": "Shisheh-dermeh of the Qashqai, ivory and navy",
+   "name_fa": "شیشه‌درمهٔ قشقایی، عاجی و سرمه‌ای",
+   "dyes": {
+    "outline": "#1B2541",
+    "field": "#F0E9D8",
+    "second-ground": "#1B2541",
+    "first-motif-colour": "#F0E9D8",
+    "second-motif-colour": "#A5352B",
+    "third-motif-colour": "#C9732F",
+    "stems-and-leaves": "#2F4A6D",
+    "second-leaf": "#5A4030",
+    "highlights": "#F0E9D8"
+   }
+  },
+  "shisheh-dermeh-3": {
+   "name": "Shisheh-dermeh of the Qashqai, blue and white",
+   "name_fa": "شیشه‌درمهٔ قشقایی، آبی و سفید",
+   "dyes": {
+    "outline": "#1B2541",
+    "field": "#1B2541",
+    "second-ground": "#2B2320",
+    "first-motif-colour": "#F0E9D8",
+    "second-motif-colour": "#9C2F28",
+    "third-motif-colour": "#C9732F",
+    "stems-and-leaves": "#5E6E3E",
+    "second-leaf": "#5A4030",
+    "highlights": "#F0E9D8"
+   }
+  },
+  "shisheh-dermeh-4": {
+   "name": "Shisheh-dermeh of the Qashqai, black and white",
+   "name_fa": "شیشه‌درمهٔ قشقایی، سیاه و سفید",
+   "dyes": {
+    "outline": "#1B2541",
+    "field": "#F0E9D8",
+    "second-ground": "#2B2320",
+    "first-motif-colour": "#F0E9D8",
+    "second-motif-colour": "#B8482B",
+    "third-motif-colour": "#C9732F",
+    "stems-and-leaves": "#8A8F45",
+    "second-leaf": "#5A4030",
+    "highlights": "#F0E9D8"
+   }
+  },
+  "qashqai-jajim-1": {
+   "name": "Qashqai jajim, moj, striped",
+   "name_fa": "موج قشقایی، راه‌راه",
+   "dyes": {
+    "outline": "#241E27",
+    "field": "#A32D25",
+    "second-ground": "#241E27",
+    "first-motif-colour": "#E8DFCD",
+    "second-motif-colour": "#A32D25",
+    "third-motif-colour": "#DDB260",
+    "stems-and-leaves": "#17333A",
+    "second-leaf": "#5A2A1C",
+    "highlights": "#E8DFCD"
+   }
+  },
+  "qashqai-jajim-2": {
+   "name": "Qashqai jajim, moj, many colours",
+   "name_fa": "موج قشقایی، رنگارنگ",
+   "dyes": {
+    "outline": "#1B1F3D",
+    "field": "#DE9A35",
+    "second-ground": "#1B1F3D",
+    "first-motif-colour": "#E9E4D6",
+    "second-motif-colour": "#A92C35",
+    "third-motif-colour": "#DE9A35",
+    "stems-and-leaves": "#1D5B4F",
+    "second-leaf": "#1D4F85",
+    "highlights": "#E9E4D6"
+   }
+  },
+  "qashqai-jajim-3": {
+   "name": "Qashqai jajim, moj, saffron and red",
+   "name_fa": "موج قشقایی، زعفرانی و سرخ",
+   "dyes": {
+    "outline": "#1F2028",
+    "field": "#8E2A22",
+    "second-ground": "#1F2028",
+    "first-motif-colour": "#E6DCC6",
+    "second-motif-colour": "#8E2A22",
+    "third-motif-colour": "#DE9F40",
+    "stems-and-leaves": "#8A857E",
+    "second-leaf": "#C98A80",
+    "highlights": "#E6DCC6"
+   }
+  },
+  "qashqai-jajim-4": {
+   "name": "Qashqai jajim, moj, raspberry",
+   "name_fa": "موج قشقایی، تمشکی",
+   "dyes": {
+    "outline": "#2B1A1E",
+    "field": "#B81F35",
+    "second-ground": "#2B1A1E",
+    "first-motif-colour": "#E3A02B",
+    "second-motif-colour": "#A8301F",
+    "third-motif-colour": "#E3A02B",
+    "stems-and-leaves": "#2F7F78",
+    "second-leaf": "#6E2416",
+    "highlights": "#EFD9A8"
+   }
+  },
+  "malband-1": {
+   "name": "Pack bands of the nomads, navy",
+   "name_fa": "مال‌بند عشایر، سرمه‌ای",
+   "dyes": {
+    "outline": "#141B33",
+    "field": "#1F2A4A",
+    "second-ground": "#18213C",
+    "first-motif-colour": "#C0622D",
+    "second-motif-colour": "#A03A2A",
+    "third-motif-colour": "#D07A3C",
+    "stems-and-leaves": "#4F6B4A",
+    "second-leaf": "#8E2A25",
+    "highlights": "#E9DEC4"
+   }
+  },
+  "malband-2": {
+   "name": "Pack bands of the nomads, red and navy",
+   "name_fa": "مال‌بند عشایر، سرخ و سرمه‌ای",
+   "dyes": {
+    "outline": "#161E38",
+    "field": "#8E2A25",
+    "second-ground": "#1F2A4A",
+    "first-motif-colour": "#E9DEC4",
+    "second-motif-colour": "#1F2A4A",
+    "third-motif-colour": "#C99A3C",
+    "stems-and-leaves": "#2F4A6D",
+    "second-leaf": "#C0622D",
+    "highlights": "#F3ECDA"
+   }
+  },
+  "malband-3": {
+   "name": "Pack bands of the nomads, blue and ivory",
+   "name_fa": "مال‌بند عشایر، آبی و عاجی",
+   "dyes": {
+    "outline": "#2B1E18",
+    "field": "#2F4A6D",
+    "second-ground": "#4A3428",
+    "first-motif-colour": "#E9DEC4",
+    "second-motif-colour": "#8E2A25",
+    "third-motif-colour": "#C99A3C",
+    "stems-and-leaves": "#4A3428",
+    "second-leaf": "#C0622D",
+    "highlights": "#F0E8D4"
+   }
+  },
+  "malband-4": {
+   "name": "Pack bands of the nomads, black and white",
+   "name_fa": "مال‌بند عشایر، سیاه و سفید",
+   "dyes": {
+    "outline": "#23201F",
+    "field": "#E9E1CE",
+    "second-ground": "#23201F",
+    "first-motif-colour": "#E9E1CE",
+    "second-motif-colour": "#23201F",
+    "third-motif-colour": "#4A443F",
+    "stems-and-leaves": "#3A3532",
+    "second-leaf": "#6A625A",
+    "highlights": "#F1EBDC"
+   }
+  },
+  "horse-cover-1": {
+   "name": "Horse covers and a saddle rug, red",
+   "name_fa": "جل اسب و روزینی، سرخ",
+   "dyes": {
+    "outline": "#2B211C",
+    "field": "#9C2F28",
+    "second-ground": "#1F2A4A",
+    "first-motif-colour": "#E9DEC4",
+    "second-motif-colour": "#C0622D",
+    "third-motif-colour": "#2F4A6D",
+    "stems-and-leaves": "#5E6E3E",
+    "second-leaf": "#8A5A3C",
+    "highlights": "#F1E8D3"
+   }
+  },
+  "horse-cover-2": {
+   "name": "Horse covers and a saddle rug, red and green",
+   "name_fa": "جل اسب و روزینی، سرخ و سبز",
+   "dyes": {
+    "outline": "#1E2233",
+    "field": "#9E3530",
+    "second-ground": "#25324D",
+    "first-motif-colour": "#E9E1D1",
+    "second-motif-colour": "#CFA445",
+    "third-motif-colour": "#56704C",
+    "stems-and-leaves": "#56704C",
+    "second-leaf": "#C46A3A",
+    "highlights": "#F2EBDD"
+   }
+  },
+  "horse-cover-3": {
+   "name": "Horse covers and a saddle rug, navy",
+   "name_fa": "جل اسب و روزینی، سرمه‌ای",
+   "dyes": {
+    "outline": "#141C36",
+    "field": "#1B2745",
+    "second-ground": "#A5332F",
+    "first-motif-colour": "#E9E1D1",
+    "second-motif-colour": "#D98F88",
+    "third-motif-colour": "#D9B45A",
+    "stems-and-leaves": "#5C7B4F",
+    "second-leaf": "#8E7A9E",
+    "highlights": "#F2EBDD"
+   }
+  },
+  "horse-cover-4": {
+   "name": "Horse covers and a saddle rug, brown",
+   "name_fa": "جل اسب و روزینی، قهوه‌ای",
+   "dyes": {
+    "outline": "#17203A",
+    "field": "#4A3428",
+    "second-ground": "#1F2A4A",
+    "first-motif-colour": "#E9DEC4",
+    "second-motif-colour": "#9C2F28",
+    "third-motif-colour": "#C99A3C",
+    "stems-and-leaves": "#5E6E3E",
+    "second-leaf": "#8A5A3C",
+    "highlights": "#F1E8D3"
+   }
+  },
+  "bakhtiari-bags-1": {
+   "name": "Bakhtiari and Lori bags, ivory",
+   "name_fa": "خورجین بختیاری و لری، عاجی",
+   "dyes": {
+    "outline": "#2A1E18",
+    "field": "#E9DEC4",
+    "second-ground": "#1F2A4A",
+    "first-motif-colour": "#8E2A25",
+    "second-motif-colour": "#2F4A6D",
+    "third-motif-colour": "#C99A3C",
+    "stems-and-leaves": "#B5534E",
+    "second-leaf": "#3A2A20",
+    "highlights": "#F0E9D8"
+   }
+  },
+  "bakhtiari-bags-2": {
+   "name": "Bakhtiari and Lori bags, white and brown",
+   "name_fa": "خورجین بختیاری و لری، سفید و قهوه‌ای",
+   "dyes": {
+    "outline": "#24201F",
+    "field": "#E9E2D2",
+    "second-ground": "#223A44",
+    "first-motif-colour": "#A3482F",
+    "second-motif-colour": "#223A44",
+    "third-motif-colour": "#C99A3C",
+    "stems-and-leaves": "#3F5A48",
+    "second-leaf": "#3A2A20",
+    "highlights": "#F3EDE0"
+   }
+  },
+  "bakhtiari-bags-3": {
+   "name": "Bakhtiari and Lori bags, blue",
+   "name_fa": "خورجین بختیاری و لری، آبی",
+   "dyes": {
+    "outline": "#1B2338",
+    "field": "#2A3F66",
+    "second-ground": "#3A2A20",
+    "first-motif-colour": "#8E2A25",
+    "second-motif-colour": "#E9DEC4",
+    "third-motif-colour": "#C99A3C",
+    "stems-and-leaves": "#B5534E",
+    "second-leaf": "#5A4030",
+    "highlights": "#F0E9D8"
+   }
+  },
+  "bakhtiari-bags-4": {
+   "name": "Bakhtiari and Lori bags, red and brown",
+   "name_fa": "خورجین بختیاری و لری، سرخ و قهوه‌ای",
+   "dyes": {
+    "outline": "#241A17",
+    "field": "#8E2A25",
+    "second-ground": "#1F2A4A",
+    "first-motif-colour": "#F0E9D8",
+    "second-motif-colour": "#1F2A4A",
+    "third-motif-colour": "#C99A3C",
+    "stems-and-leaves": "#2F4A6D",
+    "second-leaf": "#4A3428",
+    "highlights": "#F0E9D8"
+   }
+  },
+  "van-hakkari-kilim-1": {
+   "name": "Van and Hakkari kilim, navy and red",
+   "name_fa": "گلیم وان و هکاری، سرمه‌ای و سرخ",
+   "dyes": {
+    "outline": "#1A1718",
+    "field": "#1E2645",
+    "second-ground": "#8A2623",
+    "first-motif-colour": "#E6DCC4",
+    "second-motif-colour": "#C29A44",
+    "third-motif-colour": "#BF6230",
+    "stems-and-leaves": "#54694A",
+    "second-leaf": "#4B3426",
+    "highlights": "#EFE7D3"
+   }
+  },
+  "van-hakkari-kilim-2": {
+   "name": "Van and Hakkari kilim, wine red",
+   "name_fa": "گلیم وان و هکاری، شرابی",
+   "dyes": {
+    "outline": "#231D1B",
+    "field": "#74201F",
+    "second-ground": "#231D1B",
+    "first-motif-colour": "#E6DCC4",
+    "second-motif-colour": "#C29A44",
+    "third-motif-colour": "#8E2D29",
+    "stems-and-leaves": "#54694A",
+    "second-leaf": "#1E2645",
+    "highlights": "#EFE7D3"
+   }
+  },
+  "van-hakkari-kilim-3": {
+   "name": "Van and Hakkari kilim, red and blue",
+   "name_fa": "گلیم وان و هکاری، سرخ و آبی",
+   "dyes": {
+    "outline": "#1B1719",
+    "field": "#8A2623",
+    "second-ground": "#1E2645",
+    "first-motif-colour": "#E6DCC4",
+    "second-motif-colour": "#C29A44",
+    "third-motif-colour": "#BF6230",
+    "stems-and-leaves": "#54694A",
+    "second-leaf": "#4B3426",
+    "highlights": "#EFE7D3"
+   }
+  },
+  "van-hakkari-kilim-4": {
+   "name": "Van and Hakkari kilim, brown",
+   "name_fa": "گلیم وان و هکاری، قهوه‌ای",
+   "dyes": {
+    "outline": "#1F1713",
+    "field": "#4B3426",
+    "second-ground": "#1E2645",
+    "first-motif-colour": "#E6DCC4",
+    "second-motif-colour": "#C29A44",
+    "third-motif-colour": "#BF6230",
+    "stems-and-leaves": "#74201F",
+    "second-leaf": "#54694A",
+    "highlights": "#EFE7D3"
+   }
+  },
+  "chehel-mashuleh-1": {
+   "name": "Chehel-mashuleh kilim, red and navy",
+   "name_fa": "گلیم چهل‌ماشوله، سرخ و سرمه‌ای",
+   "dyes": {
+    "outline": "#1B1E36",
+    "field": "#A12C2B",
+    "second-ground": "#23294A",
+    "first-motif-colour": "#E9E0CC",
+    "second-motif-colour": "#6E9AB8",
+    "third-motif-colour": "#D6A137",
+    "stems-and-leaves": "#2F5A40",
+    "second-leaf": "#C9622F",
+    "highlights": "#F1EADA"
+   }
+  },
+  "chehel-mashuleh-2": {
+   "name": "Chehel-mashuleh kilim, ivory and red",
+   "name_fa": "گلیم چهل‌ماشوله، عاجی و سرخ",
+   "dyes": {
+    "outline": "#2B1814",
+    "field": "#E3D6B4",
+    "second-ground": "#26305A",
+    "first-motif-colour": "#A8242F",
+    "second-motif-colour": "#C9622F",
+    "third-motif-colour": "#5E86A8",
+    "stems-and-leaves": "#7A4E36",
+    "second-leaf": "#D6A137",
+    "highlights": "#EFE6CF"
+   }
+  },
+  "chehel-mashuleh-3": {
+   "name": "Chehel-mashuleh kilim, scarlet",
+   "name_fa": "گلیم چهل‌ماشوله، سرخ آتشین",
+   "dyes": {
+    "outline": "#2B2022",
+    "field": "#BE332C",
+    "second-ground": "#2B2022",
+    "first-motif-colour": "#E8DCC0",
+    "second-motif-colour": "#7E8E9E",
+    "third-motif-colour": "#D6A137",
+    "stems-and-leaves": "#3F6A4C",
+    "second-leaf": "#8A8784",
+    "highlights": "#F1E8D2"
+   }
+  },
+  "chehel-mashuleh-4": {
+   "name": "Chehel-mashuleh kilim, dark purple",
+   "name_fa": "گلیم چهل‌ماشوله، بنفش تیره",
+   "dyes": {
+    "outline": "#1E1016",
+    "field": "#43212F",
+    "second-ground": "#23294A",
+    "first-motif-colour": "#E4D8C2",
+    "second-motif-colour": "#8E2B33",
+    "third-motif-colour": "#C9622F",
+    "stems-and-leaves": "#3F5A44",
+    "second-leaf": "#B56A6A",
+    "highlights": "#EFE6D2"
+   }
+  },
+  "ij-estahban-1": {
+   "name": "Shariatmadar design of Ij, red and navy",
+   "name_fa": "هور شریعتمدار ایج، سرخ و سرمه‌ای",
+   "dyes": {
+    "outline": "#1B1614",
+    "field": "#A32A2A",
+    "second-ground": "#26294A",
+    "first-motif-colour": "#E9DFCB",
+    "second-motif-colour": "#C4553F",
+    "third-motif-colour": "#D08A3C",
+    "stems-and-leaves": "#4E6A52",
+    "second-leaf": "#3E5C86",
+    "highlights": "#F0E7D2"
+   }
+  },
+  "ij-estahban-2": {
+   "name": "Shariatmadar design of Ij, brown",
+   "name_fa": "هور شریعتمدار ایج، قهوه‌ای",
+   "dyes": {
+    "outline": "#17100E",
+    "field": "#4A2622",
+    "second-ground": "#232C4A",
+    "first-motif-colour": "#E6DCC6",
+    "second-motif-colour": "#A23A30",
+    "third-motif-colour": "#4C74A0",
+    "stems-and-leaves": "#5C7350",
+    "second-leaf": "#B56E5E",
+    "highlights": "#EFE6D0"
+   }
+  },
+  "ij-estahban-3": {
+   "name": "Shariatmadar design of Ij, brick and aubergine",
+   "name_fa": "هور شریعتمدار ایج، آجری و بادمجانی",
+   "dyes": {
+    "outline": "#241519",
+    "field": "#A9482F",
+    "second-ground": "#4A2A3A",
+    "first-motif-colour": "#E8D9B8",
+    "second-motif-colour": "#7E2A26",
+    "third-motif-colour": "#3F5A84",
+    "stems-and-leaves": "#4A2A3A",
+    "second-leaf": "#C98A4A",
+    "highlights": "#F2E6C8"
+   }
+  },
+  "ij-estahban-4": {
+   "name": "Shariatmadar design of Ij, ivory",
+   "name_fa": "هور شریعتمدار ایج، عاجی",
+   "dyes": {
+    "outline": "#33271F",
+    "field": "#E2D8C3",
+    "second-ground": "#DACDB4",
+    "first-motif-colour": "#4B3A2E",
+    "second-motif-colour": "#8A7560",
+    "third-motif-colour": "#6B5644",
+    "stems-and-leaves": "#75614E",
+    "second-leaf": "#A08B74",
+    "highlights": "#EFE7D6"
+   }
+  },
+  "afshar-bags-1": {
+   "name": "Afshar bags, red and green",
+   "name_fa": "خورجین و چنتهٔ افشار، سرخ و سبز",
+   "dyes": {
+    "outline": "#2A1D17",
+    "field": "#9A2B26",
+    "second-ground": "#2F4A6D",
+    "first-motif-colour": "#F0E9D8",
+    "second-motif-colour": "#8AA07A",
+    "third-motif-colour": "#B8482B",
+    "stems-and-leaves": "#4F6B4A",
+    "second-leaf": "#8AA07A",
+    "highlights": "#F0E9D8"
+   }
+  },
+  "afshar-bags-2": {
+   "name": "Afshar bags, navy",
+   "name_fa": "خورجین و چنتهٔ افشار، سرمه‌ای",
+   "dyes": {
+    "outline": "#10131F",
+    "field": "#1F2A4A",
+    "second-ground": "#7A2320",
+    "first-motif-colour": "#E9DEC4",
+    "second-motif-colour": "#A8322B",
+    "third-motif-colour": "#6F8FA6",
+    "stems-and-leaves": "#5E8A5A",
+    "second-leaf": "#7FA673",
+    "highlights": "#F1E8D2"
+   }
+  },
+  "afshar-bags-3": {
+   "name": "Afshar bags, dark blue and red",
+   "name_fa": "خورجین و چنتهٔ افشار، سرمه‌ای و سرخ",
+   "dyes": {
+    "outline": "#14131A",
+    "field": "#1F2A4A",
+    "second-ground": "#9A2B26",
+    "first-motif-colour": "#E9DEC4",
+    "second-motif-colour": "#9A2B26",
+    "third-motif-colour": "#C99A3C",
+    "stems-and-leaves": "#5E7A55",
+    "second-leaf": "#C0622D",
+    "highlights": "#F1E8D2"
+   }
+  },
+  "afshar-bags-4": {
+   "name": "Afshar bags, blue",
+   "name_fa": "خورجین و چنتهٔ افشار، آبی",
+   "dyes": {
+    "outline": "#1D1B1E",
+    "field": "#2F4A6D",
+    "second-ground": "#7E2723",
+    "first-motif-colour": "#E9DEC4",
+    "second-motif-colour": "#9A2B26",
+    "third-motif-colour": "#C99A3C",
+    "stems-and-leaves": "#5E7A55",
+    "second-leaf": "#6F8FA6",
+    "highlights": "#F1E8D2"
+   }
+  },
+  "varamin-bags-1": {
+   "name": "Bags of the Varamin plain, many colours",
+   "name_fa": "خورجین دشت ورامین، رنگارنگ",
+   "dyes": {
+    "outline": "#120F14",
+    "field": "#1B2541",
+    "second-ground": "#8E2A25",
+    "first-motif-colour": "#E9DEC4",
+    "second-motif-colour": "#8E2A25",
+    "third-motif-colour": "#C0622D",
+    "stems-and-leaves": "#3E5688",
+    "second-leaf": "#8C9460",
+    "highlights": "#F1E8D2"
+   }
+  },
+  "varamin-bags-2": {
+   "name": "Bags of the Varamin plain, navy",
+   "name_fa": "خورجین دشت ورامین، سرمه‌ای",
+   "dyes": {
+    "outline": "#120F14",
+    "field": "#1B2541",
+    "second-ground": "#6E211E",
+    "first-motif-colour": "#E9DEC4",
+    "second-motif-colour": "#A23029",
+    "third-motif-colour": "#C0622D",
+    "stems-and-leaves": "#3E5688",
+    "second-leaf": "#8C9460",
+    "highlights": "#F1E8D2"
+   }
+  },
+  "varamin-bags-3": {
+   "name": "Bags of the Varamin plain, pistachio",
+   "name_fa": "خورجین دشت ورامین، پسته‌ای",
+   "dyes": {
+    "outline": "#2B211C",
+    "field": "#8C9460",
+    "second-ground": "#1B2541",
+    "first-motif-colour": "#E9DEC4",
+    "second-motif-colour": "#8E2A25",
+    "third-motif-colour": "#C0622D",
+    "stems-and-leaves": "#1B2541",
+    "second-leaf": "#5F6B3E",
+    "highlights": "#F1E8D2"
+   }
+  },
+  "varamin-bags-4": {
+   "name": "Bags of the Varamin plain, red",
+   "name_fa": "خورجین دشت ورامین، سرخ",
+   "dyes": {
+    "outline": "#1A1214",
+    "field": "#8E2A25",
+    "second-ground": "#1B2541",
+    "first-motif-colour": "#E9DEC4",
+    "second-motif-colour": "#8C9460",
+    "third-motif-colour": "#C0622D",
+    "stems-and-leaves": "#8C9460",
+    "second-leaf": "#3E5688",
+    "highlights": "#F1E8D2"
+   }
+  },
+  "turkmen-tent-band-1": {
+   "name": "White tent band, ak yup, straw",
+   "name_fa": "نوار سفید آلاچیق، آق‌یوپ، کاهی",
+   "dyes": {
+    "outline": "#22304F",
+    "field": "#D9C59B",
+    "second-ground": "#22304F",
+    "first-motif-colour": "#96402B",
+    "second-motif-colour": "#22304F",
+    "third-motif-colour": "#6A86B8",
+    "stems-and-leaves": "#22304F",
+    "second-leaf": "#96402B",
+    "highlights": "#EFE6D0"
+   }
+  },
+  "turkmen-tent-band-2": {
+   "name": "White tent band, ak yup, ivory",
+   "name_fa": "نوار سفید آلاچیق، آق‌یوپ، عاجی",
+   "dyes": {
+    "outline": "#38271E",
+    "field": "#E8DDC3",
+    "second-ground": "#38271E",
+    "first-motif-colour": "#8A2D27",
+    "second-motif-colour": "#22304F",
+    "third-motif-colour": "#9B3058",
+    "stems-and-leaves": "#38271E",
+    "second-leaf": "#4C7064",
+    "highlights": "#F2EAD6"
+   }
+  },
+  "turkmen-tent-band-3": {
+   "name": "White tent band, ak yup, ivory and magenta",
+   "name_fa": "نوار سفید آلاچیق، آق‌یوپ، عاجی و سرخابی",
+   "dyes": {
+    "outline": "#2B1B22",
+    "field": "#E8DDC3",
+    "second-ground": "#22304F",
+    "first-motif-colour": "#9B3058",
+    "second-motif-colour": "#8A2D27",
+    "third-motif-colour": "#6E93AC",
+    "stems-and-leaves": "#4C7064",
+    "second-leaf": "#22304F",
+    "highlights": "#F2EAD6"
+   }
+  },
+  "turkmen-tent-band-4": {
+   "name": "White tent band, ak yup, red-brown",
+   "name_fa": "نوار سفید آلاچیق، آق‌یوپ، سرخ‌قهوه‌ای",
+   "dyes": {
+    "outline": "#38271E",
+    "field": "#E8DDC3",
+    "second-ground": "#22304F",
+    "first-motif-colour": "#8A2D27",
+    "second-motif-colour": "#38271E",
+    "third-motif-colour": "#22304F",
+    "stems-and-leaves": "#7A5A40",
+    "second-leaf": "#7A5A40",
+    "highlights": "#F6F0E0"
+   }
+  },
+  "julkhyr-1": {
+   "name": "Julkhyr, the bear-skin rug, brown and blue",
+   "name_fa": "جل‌خرس، قهوه‌ای و آبی",
+   "dyes": {
+    "outline": "#231C18",
+    "field": "#4A3527",
+    "second-ground": "#22305A",
+    "first-motif-colour": "#E6DCC4",
+    "second-motif-colour": "#C8682E",
+    "third-motif-colour": "#2F4F7F",
+    "stems-and-leaves": "#231C18",
+    "second-leaf": "#8A6A4A",
+    "highlights": "#EFE6D0"
+   }
+  },
+  "julkhyr-2": {
+   "name": "Julkhyr, the bear-skin rug, orange",
+   "name_fa": "جل‌خرس، نارنجی",
+   "dyes": {
+    "outline": "#2A1D16",
+    "field": "#4A3527",
+    "second-ground": "#22305A",
+    "first-motif-colour": "#E6DCC4",
+    "second-motif-colour": "#A5352B",
+    "third-motif-colour": "#C8682E",
+    "stems-and-leaves": "#C99A3C",
+    "second-leaf": "#C99A3C",
+    "highlights": "#EFE6D0"
+   }
+  },
+  "julkhyr-3": {
+   "name": "Julkhyr, the bear-skin rug, blue and red",
+   "name_fa": "جل‌خرس، آبی و سرخ",
+   "dyes": {
+    "outline": "#1D1A24",
+    "field": "#2A3F75",
+    "second-ground": "#22305A",
+    "first-motif-colour": "#E6DCC4",
+    "second-motif-colour": "#A5352B",
+    "third-motif-colour": "#C8682E",
+    "stems-and-leaves": "#4F7A78",
+    "second-leaf": "#4F7A78",
+    "highlights": "#EFE6D0"
+   }
+  },
+  "julkhyr-4": {
+   "name": "Julkhyr, the bear-skin rug, brown",
+   "name_fa": "جل‌خرس، قهوه‌ای",
+   "dyes": {
+    "outline": "#231714",
+    "field": "#4A3527",
+    "second-ground": "#22305A",
+    "first-motif-colour": "#E6DCC4",
+    "second-motif-colour": "#96312A",
+    "third-motif-colour": "#C99A3C",
+    "stems-and-leaves": "#22305A",
+    "second-leaf": "#C8682E",
+    "highlights": "#EFE6D0"
+   }
+  },
+  "kermanshah-namad-1": {
+   "name": "Kermanshah felt with wild goats, ivory",
+   "name_fa": "نمد بز کوهی کرمانشاه، عاجی",
+   "dyes": {
+    "outline": "#25201D",
+    "field": "#DDD0B3",
+    "second-ground": "#5B402C",
+    "first-motif-colour": "#9C332B",
+    "second-motif-colour": "#5B402C",
+    "third-motif-colour": "#25201D",
+    "stems-and-leaves": "#56693F",
+    "second-leaf": "#56693F",
+    "highlights": "#EAE3D3"
+   }
+  },
+  "kermanshah-namad-2": {
+   "name": "Kermanshah felt with wild goats, brown",
+   "name_fa": "نمد بز کوهی کرمانشاه، قهوه‌ای",
+   "dyes": {
+    "outline": "#25201D",
+    "field": "#5B402C",
+    "second-ground": "#25201D",
+    "first-motif-colour": "#9C332B",
+    "second-motif-colour": "#DDD0B3",
+    "third-motif-colour": "#25201D",
+    "stems-and-leaves": "#7B8C5A",
+    "second-leaf": "#56693F",
+    "highlights": "#EAE3D3"
+   }
+  },
+  "kermanshah-namad-3": {
+   "name": "Kermanshah felt with wild goats, cream and black",
+   "name_fa": "نمد بز کوهی کرمانشاه، کرم و سیاه",
+   "dyes": {
+    "outline": "#25201D",
+    "field": "#DDD0B3",
+    "second-ground": "#25201D",
+    "first-motif-colour": "#9C332B",
+    "second-motif-colour": "#5B402C",
+    "third-motif-colour": "#25201D",
+    "stems-and-leaves": "#56693F",
+    "second-leaf": "#56693F",
+    "highlights": "#EAE3D3"
+   }
+  },
+  "kermanshah-namad-4": {
+   "name": "Kermanshah felt with wild goats, ivory and green",
+   "name_fa": "نمد بز کوهی کرمانشاه، عاجی و سبز",
+   "dyes": {
+    "outline": "#25201D",
+    "field": "#DDD0B3",
+    "second-ground": "#56693F",
+    "first-motif-colour": "#9C332B",
+    "second-motif-colour": "#5B402C",
+    "third-motif-colour": "#25201D",
+    "stems-and-leaves": "#56693F",
+    "second-leaf": "#56693F",
+    "highlights": "#EAE3D3"
+   }
+  },
+  "turkmen-namad-1": {
+   "name": "Turkmen felt, keche, orange and green",
+   "name_fa": "نمد ترکمن، کچه، نارنجی و سبز",
+   "dyes": {
+    "outline": "#24201E",
+    "field": "#E5DDCB",
+    "second-ground": "#24201E",
+    "first-motif-colour": "#8C2B2A",
+    "second-motif-colour": "#C4692F",
+    "third-motif-colour": "#3C5674",
+    "stems-and-leaves": "#4F6540",
+    "second-leaf": "#4F6540",
+    "highlights": "#E5DDCB"
+   }
+  },
+  "turkmen-namad-2": {
+   "name": "Turkmen felt, keche, brown",
+   "name_fa": "نمد ترکمن، کچه، قهوه‌ای",
+   "dyes": {
+    "outline": "#2A1D15",
+    "field": "#4A3527",
+    "second-ground": "#2A1D15",
+    "first-motif-colour": "#A6362F",
+    "second-motif-colour": "#E5DDCB",
+    "third-motif-colour": "#C4692F",
+    "stems-and-leaves": "#7E9468",
+    "second-leaf": "#4F6540",
+    "highlights": "#E5DDCB"
+   }
+  },
+  "turkmen-namad-3": {
+   "name": "Turkmen felt, keche, red",
+   "name_fa": "نمد ترکمن، کچه، سرخ",
+   "dyes": {
+    "outline": "#24201E",
+    "field": "#8C2B2A",
+    "second-ground": "#4A3527",
+    "first-motif-colour": "#E5DDCB",
+    "second-motif-colour": "#C4692F",
+    "third-motif-colour": "#3C5674",
+    "stems-and-leaves": "#4F6540",
+    "second-leaf": "#4F6540",
+    "highlights": "#E5DDCB"
+   }
+  },
+  "turkmen-namad-4": {
+   "name": "Turkmen felt, keche, ivory",
+   "name_fa": "نمد ترکمن، کچه، عاجی",
+   "dyes": {
+    "outline": "#24201E",
+    "field": "#E5DDCB",
+    "second-ground": "#4A3527",
+    "first-motif-colour": "#8C2B2A",
+    "second-motif-colour": "#4F6540",
+    "third-motif-colour": "#3C5674",
+    "stems-and-leaves": "#4F6540",
+    "second-leaf": "#C4692F",
+    "highlights": "#E5DDCB"
+   }
+  },
+  "gol-barjasteh-1": {
+   "name": "Raised-flower kilim, cream and navy",
+   "name_fa": "گلیم گل‌برجسته، کرم و سرمه‌ای",
+   "dyes": {
+    "outline": "#1B1A24",
+    "field": "#E4D8BC",
+    "second-ground": "#242433",
+    "first-motif-colour": "#9C2F28",
+    "second-motif-colour": "#242433",
+    "third-motif-colour": "#C0622D",
+    "stems-and-leaves": "#242433",
+    "second-leaf": "#C0622D",
+    "highlights": "#EFE6CF"
+   }
+  },
+  "gol-barjasteh-2": {
+   "name": "Raised-flower kilim, many colours",
+   "name_fa": "گلیم گل‌برجسته، رنگارنگ",
+   "dyes": {
+    "outline": "#24222E",
+    "field": "#E8DDC2",
+    "second-ground": "#24222E",
+    "first-motif-colour": "#B23340",
+    "second-motif-colour": "#D98C96",
+    "third-motif-colour": "#E0C060",
+    "stems-and-leaves": "#5F7A4C",
+    "second-leaf": "#4C6A9A",
+    "highlights": "#F4ECD8"
+   }
+  },
+  "gol-barjasteh-3": {
+   "name": "Raised-flower kilim, ivory",
+   "name_fa": "گلیم گل‌برجسته، عاجی",
+   "dyes": {
+    "outline": "#24222E",
+    "field": "#EADFC8",
+    "second-ground": "#2C3552",
+    "first-motif-colour": "#A8342E",
+    "second-motif-colour": "#4C6A9A",
+    "third-motif-colour": "#C0622D",
+    "stems-and-leaves": "#6B4A35",
+    "second-leaf": "#6B4A35",
+    "highlights": "#F4ECD8"
+   }
+  },
+  "gol-barjasteh-4": {
+   "name": "Raised-flower kilim, ivory and blue",
+   "name_fa": "گلیم گل‌برجسته، عاجی و آبی",
+   "dyes": {
+    "outline": "#24222E",
+    "field": "#E8DDC2",
+    "second-ground": "#24222E",
+    "first-motif-colour": "#B23340",
+    "second-motif-colour": "#4C6A9A",
+    "third-motif-colour": "#E0C060",
+    "stems-and-leaves": "#4C6A9A",
+    "second-leaf": "#D98C96",
+    "highlights": "#F4ECD8"
+   }
+  },
+  "ehrami-1": {
+   "name": "Ehrami cloth, ivory",
+   "name_fa": "احرامی، عاجی",
+   "dyes": {
+    "outline": "#2A2A2C",
+    "field": "#EAE4D6",
+    "second-ground": "#35557A",
+    "first-motif-colour": "#A0342C",
+    "second-motif-colour": "#35557A",
+    "third-motif-colour": "#CDA24A",
+    "stems-and-leaves": "#4E6B45",
+    "second-leaf": "#4E6B45",
+    "highlights": "#F3EEE2"
+   }
+  },
+  "ehrami-2": {
+   "name": "Ehrami cloth, purple",
+   "name_fa": "احرامی، بنفش",
+   "dyes": {
+    "outline": "#2B1440",
+    "field": "#5B2A8C",
+    "second-ground": "#4A1D3A",
+    "first-motif-colour": "#F0EADC",
+    "second-motif-colour": "#7A4CB0",
+    "third-motif-colour": "#168A96",
+    "stems-and-leaves": "#8E8798",
+    "second-leaf": "#168A96",
+    "highlights": "#F0EADC"
+   }
+  },
+  "ehrami-3": {
+   "name": "Ehrami cloth, blue",
+   "name_fa": "احرامی، آبی",
+   "dyes": {
+    "outline": "#22304A",
+    "field": "#2F4F80",
+    "second-ground": "#2F4F80",
+    "first-motif-colour": "#EEE8DA",
+    "second-motif-colour": "#2F4F80",
+    "third-motif-colour": "#2F4F80",
+    "stems-and-leaves": "#2F4F80",
+    "second-leaf": "#2F4F80",
+    "highlights": "#EEE8DA"
+   }
+  },
+  "ehrami-4": {
+   "name": "Ehrami cloth, black and white",
+   "name_fa": "احرامی، سیاه و سفید",
+   "dyes": {
+    "outline": "#23211F",
+    "field": "#23211F",
+    "second-ground": "#23211F",
+    "first-motif-colour": "#EAE4D6",
+    "second-motif-colour": "#23211F",
+    "third-motif-colour": "#EAE4D6",
+    "stems-and-leaves": "#23211F",
+    "second-leaf": "#23211F",
+    "highlights": "#EAE4D6"
+   }
+  },
+  "sofreh-ardi-qaen-1": {
+   "name": "Flour sofreh of Qaenat, ivory",
+   "name_fa": "سفرهٔ آردی قاینات، عاجی",
+   "dyes": {
+    "outline": "#2B2224",
+    "field": "#E5DCC5",
+    "second-ground": "#2B2224",
+    "first-motif-colour": "#7A2430",
+    "second-motif-colour": "#B98A4A",
+    "third-motif-colour": "#7A2430",
+    "stems-and-leaves": "#B98A4A",
+    "second-leaf": "#3A4E78",
+    "highlights": "#E9E0CA"
+   }
+  },
+  "sofreh-ardi-qaen-2": {
+   "name": "Flour sofreh of Qaenat, natural white",
+   "name_fa": "سفرهٔ آردی قاینات، سفید خودرنگ",
+   "dyes": {
+    "outline": "#25211F",
+    "field": "#E2DACA",
+    "second-ground": "#25211F",
+    "first-motif-colour": "#7C2A30",
+    "second-motif-colour": "#5F6E80",
+    "third-motif-colour": "#5F6E80",
+    "stems-and-leaves": "#25211F",
+    "second-leaf": "#5F6E80",
+    "highlights": "#EDE6D8"
+   }
+  },
+  "sofreh-ardi-qaen-3": {
+   "name": "Flour sofreh of Qaenat, red",
+   "name_fa": "سفرهٔ آردی قاینات، سرخ",
+   "dyes": {
+    "outline": "#2B2224",
+    "field": "#B3303A",
+    "second-ground": "#2B2224",
+    "first-motif-colour": "#7A2430",
+    "second-motif-colour": "#E5DCC5",
+    "third-motif-colour": "#C9463F",
+    "stems-and-leaves": "#C89A63",
+    "second-leaf": "#3A4E78",
+    "highlights": "#E9E0CA"
+   }
+  },
+  "sofreh-ardi-qaen-4": {
+   "name": "Flour sofreh of Qaenat, terracotta",
+   "name_fa": "سفرهٔ آردی قاینات، سفالی",
+   "dyes": {
+    "outline": "#25273A",
+    "field": "#C25B45",
+    "second-ground": "#25273A",
+    "first-motif-colour": "#A83238",
+    "second-motif-colour": "#EDE4D0",
+    "third-motif-colour": "#3A4E78",
+    "stems-and-leaves": "#7A2430",
+    "second-leaf": "#3A4E78",
+    "highlights": "#EDE4D0"
+   }
+  },
+  "khotan-1": {
+   "name": "Khotan, navy",
+   "name_fa": "ختن، سرمه‌ای",
+   "dyes": {
+    "outline": "#17131C",
+    "field": "#26345E",
+    "second-ground": "#17131C",
+    "first-motif-colour": "#E9DEC4",
+    "second-motif-colour": "#A8442F",
+    "third-motif-colour": "#CFA254",
+    "stems-and-leaves": "#5C7F70",
+    "second-leaf": "#7FA6B8",
+    "highlights": "#E9DEC4"
+   }
+  },
+  "khotan-2": {
+   "name": "Khotan, blue",
+   "name_fa": "ختن، آبی",
+   "dyes": {
+    "outline": "#17131C",
+    "field": "#2A3F6B",
+    "second-ground": "#17131C",
+    "first-motif-colour": "#E9DEC4",
+    "second-motif-colour": "#B0563A",
+    "third-motif-colour": "#CFA254",
+    "stems-and-leaves": "#5C7F70",
+    "second-leaf": "#7FA6B8",
+    "highlights": "#E9DEC4"
+   }
+  },
+  "khotan-3": {
+   "name": "Khotan, black",
+   "name_fa": "ختن، سیاه",
+   "dyes": {
+    "outline": "#0D0E1A",
+    "field": "#171A2E",
+    "second-ground": "#17131C",
+    "first-motif-colour": "#E9DEC4",
+    "second-motif-colour": "#A23A34",
+    "third-motif-colour": "#CFA254",
+    "stems-and-leaves": "#5C7F70",
+    "second-leaf": "#7FA6B8",
+    "highlights": "#E9DEC4"
+   }
+  },
+  "khotan-4": {
+   "name": "Khotan, red",
+   "name_fa": "ختن، سرخ",
+   "dyes": {
+    "outline": "#17131C",
+    "field": "#A2302B",
+    "second-ground": "#17131C",
+    "first-motif-colour": "#E9DEC4",
+    "second-motif-colour": "#A2302B",
+    "third-motif-colour": "#CFA254",
+    "stems-and-leaves": "#5C7F70",
+    "second-leaf": "#7FA6B8",
+    "highlights": "#E9DEC4"
+   }
+  },
   "khesti-garden-1": {
    "name": "Bakhtiari garden panels, red",
    "name_fa": "باغچه‌های خشتی بختیاری، سرخ",
@@ -8320,6 +10780,20 @@
     "third-motif-colour": "#4E787E",
     "stems-and-leaves": "#A3824F",
     "second-leaf": "#7C4D2F"
+   }
+  },
+  "khesti-garden-5": {
+   "name": "Lozenge garden panels, Bakhtiari, crimson",
+   "name_fa": "خشتی لوزی (قابی) بختیاری، لاکی",
+   "dyes": {
+    "outline": "#1C0A0E",
+    "field": "#7E0B19",
+    "second-ground": "#3E060E",
+    "first-motif-colour": "#C79A5B",
+    "second-motif-colour": "#B8142A",
+    "third-motif-colour": "#1E3A52",
+    "stems-and-leaves": "#A87A44",
+    "second-leaf": "#7C4A2C"
    }
   },
   "heris-star-1": {
@@ -8378,6 +10852,20 @@
     "second-leaf": "#31588C"
    }
   },
+  "heris-star-5": {
+   "name": "Stepped medallion in the manner of Heriz, black",
+   "name_fa": "ترنج پله‌ای هریس، سیاه",
+   "dyes": {
+    "outline": "#0A0406",
+    "field": "#8E0E18",
+    "second-ground": "#16080B",
+    "first-motif-colour": "#B4181E",
+    "second-motif-colour": "#6A0B14",
+    "third-motif-colour": "#2A0B10",
+    "stems-and-leaves": "#7E1118",
+    "second-leaf": "#54101A"
+   }
+  },
   "old-city-1": {
    "name": "Old city medallion, navy",
    "name_fa": "ترنج شهری کهن، سرمه‌ای",
@@ -8419,6 +10907,76 @@
     "stems-and-leaves": "#A58E55",
     "second-leaf": "#2C7450"
    }
+  },
+  "old-city-4": {
+   "name": "Kashan medallion with a millefleur field, violet",
+   "name_fa": "ترنج‌دار ریزگل کاشان، بنفش",
+   "dyes": {
+    "outline": "#0F0616",
+    "field": "#3B1250",
+    "second-ground": "#1D0829",
+    "first-motif-colour": "#A87FB4",
+    "second-motif-colour": "#8C1D5C",
+    "third-motif-colour": "#5B4BA8",
+    "stems-and-leaves": "#7D4F96",
+    "second-leaf": "#63308A"
+   }
+  },
+  "khotan-fret-1": {
+   "name": "Fret and cloud-head lattice of Khotan, ash grey",
+   "name_fa": "شبکهٔ کلیددار ختن (ترکستان شرقی)، خاکستری",
+   "dyes": {
+    "outline": "#17141B",
+    "field": "#3A3540",
+    "second-ground": "#25212A",
+    "first-motif-colour": "#8E8494",
+    "second-motif-colour": "#5A4E60",
+    "third-motif-colour": "#564F78",
+    "stems-and-leaves": "#756C7C",
+    "second-leaf": "#5F5768"
+   }
+  },
+  "salor-rows-1": {
+   "name": "Salor main carpet layout, red",
+   "name_fa": "گل سالور (ترکمن)، سرخ",
+   "dyes": {
+    "outline": "#1C0A0E",
+    "field": "#7E0B19",
+    "second-ground": "#3E060E",
+    "first-motif-colour": "#C79A5B",
+    "second-motif-colour": "#B8142A",
+    "third-motif-colour": "#1E3A52",
+    "stems-and-leaves": "#A87A44",
+    "second-leaf": "#7C4A2C"
+   }
+  },
+  "sickle-mirrored-1": {
+   "name": "Sickle-leaf carpet of Kerman, deep turquoise",
+   "name_fa": "برگ‌داسی کرمان، فیروزه‌ای تیره",
+   "dyes": {
+    "outline": "#06202E",
+    "field": "#04738A",
+    "second-ground": "#0A3A5C",
+    "first-motif-colour": "#C99B45",
+    "second-motif-colour": "#8D2138",
+    "third-motif-colour": "#3FC3C4",
+    "stems-and-leaves": "#8CCFC6",
+    "second-leaf": "#0FA3AE"
+   }
+  },
+  "joshaqani-shrubs-1": {
+   "name": "Joshaqani, angular flowering shrubs, petrol blue",
+   "name_fa": "جوشقانی (بوته‌های شکسته)، آبی نفتی",
+   "dyes": {
+    "outline": "#100809",
+    "field": "#14090B",
+    "second-ground": "#0F5F78",
+    "first-motif-colour": "#C08A3C",
+    "second-motif-colour": "#B3162E",
+    "third-motif-colour": "#1A7C95",
+    "stems-and-leaves": "#B98A45",
+    "second-leaf": "#6E1322"
+   }
   }
  },
  "types": {
@@ -8456,6 +11014,19 @@
     {"en": "ivory", "fa": "کرم", "hex": "#EADFC4"},
     {"en": "peach", "fa": "هلویی", "hex": "#D98A5C"},
     {"en": "green", "fa": "سبز", "hex": "#3E6A4C"}
+   ]
+  },
+  "afshar-bags": {
+   "name": "Afshar bags",
+   "name_fa": "خورجین، چنته و نمکدان افشار",
+   "colours": [
+    {"en": "dark blue", "fa": "سورمه‌ای", "hex": "#1F2A4A"},
+    {"en": "red", "fa": "سرخ", "hex": "#9A2B26"},
+    {"en": "ivory", "fa": "شیری", "hex": "#E9DEC4"},
+    {"en": "yellow", "fa": "زرد", "hex": "#C99A3C"},
+    {"en": "green", "fa": "سبز", "hex": "#5E7A55"},
+    {"en": "orange", "fa": "نارنجی", "hex": "#C0622D"},
+    {"en": "light blue", "fa": "آبی روشن", "hex": "#6F8FA6"}
    ]
   },
   "afshar-boteh": {
@@ -8538,6 +11109,16 @@
     {"en": "yellow", "fa": "زرد", "hex": "#D8B050"}
    ]
   },
+  "ali-mirzai": {
+   "name": "Ali Mirzai",
+   "name_fa": "علی‌میرزایی",
+   "colours": [
+    {"en": "madder red", "fa": "روناسی", "hex": "#97352A"},
+    {"en": "dark blue", "fa": "سرمه‌ای", "hex": "#202A40"},
+    {"en": "black", "fa": "سیاه", "hex": "#231F1D"},
+    {"en": "white", "fa": "سفید", "hex": "#E6DDC9"}
+   ]
+  },
   "alti-bolaq": {
    "name": "Alti Bolaq",
    "name_fa": "آلتی‌بلاق",
@@ -8616,6 +11197,17 @@
     {"en": "ivory", "fa": "عاجی", "hex": "#E6DAC2"}
    ]
   },
+  "aq-qoyunlu-tabriz": {
+   "name": "Turkmen-period carpets of Tabriz (Aq Qoyunlu)",
+   "name_fa": "قالی‌های تبریز در دورهٔ آق‌قویونلو",
+   "colours": [
+    {"en": "crimson red", "fa": "سرخ", "hex": "#98322F"},
+    {"en": "blue", "fa": "آبی", "hex": "#2F4A70"},
+    {"en": "orange", "fa": "نارنجی", "hex": "#CC7440"},
+    {"en": "yellow", "fa": "زرد", "hex": "#D2AC58"},
+    {"en": "cream", "fa": "کرم", "hex": "#E8DEC6"}
+   ]
+  },
   "aqcha": {
    "name": "Aqcha",
    "name_fa": "آقچه",
@@ -8661,6 +11253,16 @@
     {"en": "salmon", "fa": "گل‌بهی", "hex": "#C05A44"},
     {"en": "ivory", "fa": "عاجی", "hex": "#E6D3AE"},
     {"en": "dark blue-green", "fa": "سبزآبی تیره", "hex": "#1C3A42"}
+   ]
+  },
+  "arabzadeh": {
+   "name": "Rassam Arabzadeh",
+   "name_fa": "رسام عرب‌زاده",
+   "colours": [
+    {"en": "gold of illumination", "fa": "طلایی تذهیب", "hex": "#B8923F"},
+    {"en": "tile turquoise", "fa": "فیروزه‌ای کاشی", "hex": "#3F9AA0"},
+    {"en": "lapis blue", "fa": "لاجوردی", "hex": "#27407C"},
+    {"en": "cream", "fa": "کرم", "hex": "#E6DAC0"}
    ]
   },
   "arak": {
@@ -8733,6 +11335,41 @@
     {"en": "yellow", "fa": "زرد", "hex": "#D6A84A"}
    ]
   },
+  "audience-carpet": {
+   "name": "Audience carpet (triclinium)",
+   "name_fa": "فرش تالاری (میان‌فرش، کلگی و دو کناره)",
+   "colours": [
+    {"en": "rusty red", "fa": "قرمز سنه", "hex": "#97402F"},
+    {"en": "navy", "fa": "سرمه‌ای", "hex": "#222D49"},
+    {"en": "ochre", "fa": "زرد اخرایی", "hex": "#BF9144"},
+    {"en": "ivory", "fa": "سفید", "hex": "#E7DCC2"},
+    {"en": "olive", "fa": "زیتونی", "hex": "#77734A"},
+    {"en": "salmon", "fa": "گلبهی", "hex": "#CB8C73"}
+   ]
+  },
+  "azarshahr": {
+   "name": "Azarshahr",
+   "name_fa": "آذرشهر",
+   "colours": [
+    {"en": "cream", "fa": "کرم", "hex": "#EFE6D2"},
+    {"en": "copper red", "fa": "مسی", "hex": "#9C3520"},
+    {"en": "maroon", "fa": "عنابی", "hex": "#6E1830"},
+    {"en": "olive green", "fa": "سبز زیتونی", "hex": "#6F7A35"},
+    {"en": "very dark blue", "fa": "سرمه‌ای تیره", "hex": "#231F2C"},
+    {"en": "pink", "fa": "صورتی", "hex": "#C9707A"}
+   ]
+  },
+  "baba-heydar": {
+   "name": "Baba Heydar",
+   "name_fa": "باباحیدر",
+   "colours": [
+    {"en": "red", "fa": "قرمز", "hex": "#A5242C"},
+    {"en": "dark indigo", "fa": "نیلی تیره", "hex": "#23294A"},
+    {"en": "white", "fa": "سفید", "hex": "#E8E0D2"},
+    {"en": "dark wine red", "fa": "زرشکی", "hex": "#64202A"},
+    {"en": "dull yellow", "fa": "زرد نخودی", "hex": "#B98E4A"}
+   ]
+  },
   "baft": {
    "name": "Baft",
    "name_fa": "بافت",
@@ -8792,6 +11429,18 @@
     {"en": "golden yellow", "fa": "زرد طلایی", "hex": "#C99A3E"},
     {"en": "dark green", "fa": "سبز تیره", "hex": "#2F5448"},
     {"en": "brown", "fa": "قهوه‌ای", "hex": "#4A3024"}
+   ]
+  },
+  "bakhtiari-bags": {
+   "name": "Bakhtiari and Lori bags",
+   "name_fa": "خورجین و کیسه‌های بختیاری و لری",
+   "colours": [
+    {"en": "oxblood red", "fa": "سرخ تیره", "hex": "#6E1F1E"},
+    {"en": "dark blue", "fa": "سورمه‌ای", "hex": "#1F2A4A"},
+    {"en": "cotton white", "fa": "سفید پنبه‌ای", "hex": "#F0E9D8"},
+    {"en": "rose", "fa": "گلی", "hex": "#B5534E"},
+    {"en": "dark brown", "fa": "قهوه‌ای تیره", "hex": "#3A2A20"},
+    {"en": "yellow", "fa": "زرد", "hex": "#C99A3C"}
    ]
   },
   "bakhtiari-gabbeh": {
@@ -9122,6 +11771,19 @@
     {"en": "yellow", "fa": "زرد", "hex": "#D4A13F"}
    ]
   },
+  "borujerd": {
+   "name": "Borujerd",
+   "name_fa": "بروجرد",
+   "colours": [
+    {"en": "navy", "fa": "سرمه‌ای", "hex": "#1F2A44"},
+    {"en": "madder red", "fa": "روناسی", "hex": "#8F2F27"},
+    {"en": "ivory", "fa": "سفید", "hex": "#E6DAC0"},
+    {"en": "blue", "fa": "آبی", "hex": "#4A6C8C"},
+    {"en": "green", "fa": "سبز", "hex": "#56683F"},
+    {"en": "yellow", "fa": "زرد", "hex": "#C79A44"},
+    {"en": "orange", "fa": "نارنجی", "hex": "#BC6A33"}
+   ]
+  },
   "boteh": {
    "name": "Boteh design",
    "name_fa": "بته (بته‌جقه)",
@@ -9164,6 +11826,18 @@
     {"en": "yellow", "fa": "زرد", "hex": "#CDA550"},
     {"en": "green", "fa": "سبز", "hex": "#53724F"},
     {"en": "ivory", "fa": "شیری", "hex": "#E8DDC6"}
+   ]
+  },
+  "caucasian-blossom": {
+   "name": "Caucasian blossom carpets",
+   "name_fa": "قالی‌های گلدار کهن قفقاز",
+   "colours": [
+    {"en": "red", "fa": "سرخ", "hex": "#A23A30"},
+    {"en": "dark blue", "fa": "سرمه‌ای", "hex": "#24344F"},
+    {"en": "white", "fa": "سفید", "hex": "#EBE2CF"},
+    {"en": "yellow", "fa": "زرد", "hex": "#D4A84B"},
+    {"en": "green", "fa": "سبز", "hex": "#4F6F52"},
+    {"en": "light blue", "fa": "آبی روشن", "hex": "#7A9CB0"}
    ]
   },
   "caucasian-dragon-carpet": {
@@ -9246,6 +11920,19 @@
     {"en": "yellow", "fa": "زرد", "hex": "#D6A743"},
     {"en": "aubergine", "fa": "بادمجانی", "hex": "#4E2A3C"},
     {"en": "ivory", "fa": "سفید", "hex": "#EAE1CC"}
+   ]
+  },
+  "chehel-mashuleh": {
+   "name": "Chehel-mashuleh kilim (Baft)",
+   "name_fa": "گلیم چهل‌ماشوله",
+   "colours": [
+    {"en": "madder red", "fa": "لاکی", "hex": "#A12C2B"},
+    {"en": "navy", "fa": "سرمه‌ای", "hex": "#23294A"},
+    {"en": "wool white", "fa": "سفید پشمی", "hex": "#E9E0CC"},
+    {"en": "aubergine", "fa": "بادمجانی", "hex": "#4A2636"},
+    {"en": "green", "fa": "سبز", "hex": "#3F6A4C"},
+    {"en": "golden yellow", "fa": "زرد طلایی", "hex": "#D6A137"},
+    {"en": "orange", "fa": "نارنجی", "hex": "#C9622F"}
    ]
   },
   "chelaberd": {
@@ -9440,6 +12127,16 @@
     {"en": "green", "fa": "سبز", "hex": "#3E5E3E"}
    ]
   },
+  "early-pile-rugs": {
+   "name": "Pile rugs of Sasanian times (Samangan and Qumis)",
+   "name_fa": "قالی‌های پرزدار دورهٔ ساسانی (سمنگان و قومس)",
+   "colours": [
+    {"en": "dark brown", "fa": "قهوه‌ای تیره", "hex": "#4A3426"},
+    {"en": "aged madder red", "fa": "سرخ روناسی کهنه", "hex": "#8F4632"},
+    {"en": "camel", "fa": "شتری", "hex": "#BF9A68"},
+    {"en": "wool ivory", "fa": "عاجی پشم", "hex": "#DCCDAE"}
+   ]
+  },
   "eghtebasi": {
    "name": "Eghtebasi (adapted) designs",
    "name_fa": "اقتباسی",
@@ -9450,6 +12147,18 @@
     {"en": "pink", "fa": "گلی", "hex": "#CD9084"},
     {"en": "yellow", "fa": "زرد", "hex": "#CDA44C"},
     {"en": "green", "fa": "سبز", "hex": "#5A7B5C"}
+   ]
+  },
+  "ehrami": {
+   "name": "Ehrami of Yazd and Khuzestan",
+   "name_fa": "احرامی",
+   "colours": [
+    {"en": "white", "fa": "سفید", "hex": "#EEE8DA"},
+    {"en": "black", "fa": "سیاه", "hex": "#26262A"},
+    {"en": "blue", "fa": "آبی", "hex": "#2F4F80"},
+    {"en": "green", "fa": "سبز", "hex": "#3A6B4A"},
+    {"en": "mustard", "fa": "خردلی", "hex": "#C08A35"},
+    {"en": "brown", "fa": "قهوه‌ای", "hex": "#5B463E"}
    ]
   },
   "engsi": {
@@ -9631,6 +12340,18 @@
     {"en": "dull green", "fa": "سبز خاموش", "hex": "#7F8A5A"}
    ]
   },
+  "gelim-farsh": {
+   "name": "Gelim-farsh of Sirjan (relief kilim-carpet)",
+   "name_fa": "گلیم‌فرش سیرجان",
+   "colours": [
+    {"en": "navy", "fa": "سرمه‌ای", "hex": "#202C47"},
+    {"en": "coffee brown", "fa": "قهوه‌ای", "hex": "#8A6F55"},
+    {"en": "lac red", "fa": "لاکی", "hex": "#8A2D2A"},
+    {"en": "ivory", "fa": "شیری", "hex": "#E4D9C0"},
+    {"en": "orange", "fa": "نارنجی", "hex": "#B9693A"},
+    {"en": "dark green", "fa": "سبز تیره", "hex": "#45573C"}
+   ]
+  },
   "gelimcheh": {
    "name": "Gelimcheh",
    "name_fa": "گلیمچه",
@@ -9654,6 +12375,28 @@
     {"en": "pale blue", "fa": "آبی روشن", "hex": "#85A8BE"}
    ]
   },
+  "ghudjeri": {
+   "name": "Gajari (ghudjeri)",
+   "name_fa": "قوجری (غجری)",
+   "colours": [
+    {"en": "red", "fa": "سرخ", "hex": "#A5322B"},
+    {"en": "white", "fa": "سفید", "hex": "#E8DFCC"},
+    {"en": "blue", "fa": "آبی", "hex": "#2C4372"},
+    {"en": "yellow", "fa": "زرد", "hex": "#D6A33A"}
+   ]
+  },
+  "gilan-kilim": {
+   "name": "Gilan kilim (Talesh and Astara)",
+   "name_fa": "گلیم گیلان (تالش و آستارا)",
+   "colours": [
+    {"en": "cream white", "fa": "شیری", "hex": "#E4DCCB"},
+    {"en": "black", "fa": "مشکی", "hex": "#26222A"},
+    {"en": "red", "fa": "قرمز", "hex": "#A4302B"},
+    {"en": "dark blue", "fa": "سرمه‌ای", "hex": "#2B3557"},
+    {"en": "green", "fa": "سبز", "hex": "#56745A"},
+    {"en": "yellow", "fa": "زرد", "hex": "#CFA03A"}
+   ]
+  },
   "goklan": {
    "name": "Goklan and the eagle-gul group",
    "name_fa": "قالی گوکلان و گروه عقاب",
@@ -9664,6 +12407,18 @@
     {"en": "dark blue", "fa": "سرمه‌ای", "hex": "#20284A"},
     {"en": "ivory", "fa": "عاجی", "hex": "#EADFB8"},
     {"en": "straw yellow", "fa": "زرد کاهی", "hex": "#D8B870"}
+   ]
+  },
+  "gol-barjasteh": {
+   "name": "Gol-barjasteh, raised-flower kilim of Fars (gachmeh)",
+   "name_fa": "گلیم گل‌برجسته (گچمه)",
+   "colours": [
+    {"en": "cream", "fa": "کرم", "hex": "#E8DDC2"},
+    {"en": "red", "fa": "سرخ", "hex": "#B23340"},
+    {"en": "black navy", "fa": "سرمه‌ای سیاه", "hex": "#24222E"},
+    {"en": "blue", "fa": "آبی", "hex": "#4C6A9A"},
+    {"en": "yellow", "fa": "زرد", "hex": "#E0C060"},
+    {"en": "pink", "fa": "صورتی", "hex": "#D98C96"}
    ]
   },
   "gol-farang": {
@@ -9854,6 +12609,16 @@
     {"en": "green", "fa": "سبز", "hex": "#4C7450"}
    ]
   },
+  "hasir": {
+   "name": "Persian reed and palm mats (hasir, boriya)",
+   "name_fa": "حصیر و بوریا",
+   "colours": [
+    {"en": "straw", "fa": "کاهی", "hex": "#D2B978"},
+    {"en": "pale yellow", "fa": "زرد کم‌رنگ", "hex": "#E0CE9C"},
+    {"en": "grey green", "fa": "سبز خاکی", "hex": "#9A9A68"},
+    {"en": "light brown", "fa": "قهوه‌ای روشن", "hex": "#A98650"}
+   ]
+  },
   "hazara-kilim": {
    "name": "Hazara kilim",
    "name_fa": "گلیم هزاره",
@@ -9912,6 +12677,19 @@
     {"en": "old gold", "fa": "خردلی", "hex": "#B58A45"}
    ]
   },
+  "herki": {
+   "name": "Herki",
+   "name_fa": "هرکی",
+   "colours": [
+    {"en": "dark red", "fa": "سرخ تیره", "hex": "#7E2424"},
+    {"en": "orange", "fa": "نارنجی", "hex": "#C8682E"},
+    {"en": "dark blue", "fa": "سورمه‌ای", "hex": "#22294A"},
+    {"en": "green", "fa": "سبز", "hex": "#5B7347"},
+    {"en": "goat-hair black", "fa": "سیاه مویین", "hex": "#241E1C"},
+    {"en": "white", "fa": "سفید", "hex": "#E6DCC4"},
+    {"en": "pink", "fa": "صورتی", "hex": "#C98A8A"}
+   ]
+  },
   "heshmat": {
    "name": "Heshmat",
    "name_fa": "حشمت",
@@ -9946,6 +12724,18 @@
     {"en": "yellow", "fa": "زرد", "hex": "#CDA54D"}
    ]
   },
+  "horse-cover": {
+   "name": "Horse cover and saddle rug (jol, zin-push)",
+   "name_fa": "جل اسب و روزینی",
+   "colours": [
+    {"en": "natural white", "fa": "سفید پشم", "hex": "#E9E1D1"},
+    {"en": "dark blue", "fa": "سرمه‌ای", "hex": "#1F2A48"},
+    {"en": "red", "fa": "قرمز", "hex": "#9E2F2D"},
+    {"en": "green", "fa": "سبز", "hex": "#4A6B4C"},
+    {"en": "yellow", "fa": "زرد", "hex": "#CFA445"},
+    {"en": "brown", "fa": "قهوه‌ای", "hex": "#5A4030"}
+   ]
+  },
   "hosseinabad": {
    "name": "Hosseinabad",
    "name_fa": "حسین‌آباد",
@@ -9954,6 +12744,31 @@
     {"en": "dark blue", "fa": "سرمه‌ای", "hex": "#232443"},
     {"en": "cream", "fa": "کرم", "hex": "#E2D3B2"},
     {"en": "grey-green", "fa": "سبز خاکستری", "hex": "#73806E"}
+   ]
+  },
+  "ij-estahban": {
+   "name": "Hur-e Shariatmadar (Ij, Estahban)",
+   "name_fa": "هور شریعتمدار (ایج)",
+   "colours": [
+    {"en": "madder red", "fa": "لاکی", "hex": "#8A2A26"},
+    {"en": "navy", "fa": "سرمه‌ای", "hex": "#232C4A"},
+    {"en": "wool white", "fa": "سفید پشمی", "hex": "#E6DCC6"},
+    {"en": "black", "fa": "مشکی", "hex": "#25211F"},
+    {"en": "dull rose", "fa": "دوغی", "hex": "#B56E5E"},
+    {"en": "dark blue", "fa": "آبی تیره", "hex": "#345478"},
+    {"en": "red brown", "fa": "قهوه‌ای سرخ", "hex": "#5E3427"}
+   ]
+  },
+  "ilam": {
+   "name": "Ilam (howz-o-jamak)",
+   "name_fa": "ایلام",
+   "colours": [
+    {"en": "crimson", "fa": "لاکی", "hex": "#A02A30"},
+    {"en": "black", "fa": "سیاه", "hex": "#221F24"},
+    {"en": "navy", "fa": "سورمه‌ای", "hex": "#26294A"},
+    {"en": "pink", "fa": "صورتی", "hex": "#D06A80"},
+    {"en": "orange", "fa": "نارنجی", "hex": "#CC6B34"},
+    {"en": "cream", "fa": "کرم", "hex": "#E5D8BF"}
    ]
   },
   "ilam-relief-kilim": {
@@ -9979,6 +12794,28 @@
     {"en": "orange", "fa": "نارنجی", "hex": "#C5743A"}
    ]
   },
+  "inscribed": {
+   "name": "Inscribed and calligraphic carpets",
+   "name_fa": "قالی کتیبه‌دار (خوشنویسی)",
+   "colours": [
+    {"en": "navy", "fa": "سرمه‌ای", "hex": "#1F2B48"},
+    {"en": "lac red", "fa": "لاکی", "hex": "#8B2A2C"},
+    {"en": "ivory", "fa": "کرم", "hex": "#E9DFC8"},
+    {"en": "golden yellow", "fa": "زرد طلایی", "hex": "#C39B4A"},
+    {"en": "green", "fa": "سبز", "hex": "#55694A"},
+    {"en": "light blue", "fa": "آبی روشن", "hex": "#7E9DB0"}
+   ]
+  },
+  "iran-carpet-company": {
+   "name": "Iran Carpet Company",
+   "name_fa": "شرکت سهامی فرش ایران",
+   "colours": [
+    {"en": "emerald green (Abu Dhabi carpet)", "fa": "سبز زمردی (فرش ابوظبی)", "hex": "#3C7A5A"},
+    {"en": "beige", "fa": "بژ", "hex": "#D9C8A6"},
+    {"en": "madder and lac red", "fa": "لاکی", "hex": "#8C2B2F"},
+    {"en": "navy", "fa": "سرمه‌ای", "hex": "#1F2947"}
+   ]
+  },
   "isfahan": {
    "name": "Isfahan",
    "name_fa": "اصفهان",
@@ -10002,6 +12839,18 @@
     {"en": "terracotta", "fa": "نارنجی سفالی", "hex": "#C8653A"}
    ]
   },
+  "isfahan-bahadori": {
+   "name": "Isa Bahadori designs",
+   "name_fa": "نقشه‌های عیسی بهادری",
+   "colours": [
+    {"en": "pale yellow cream", "fa": "نباتی، زرد روشن", "hex": "#E8DDBE"},
+    {"en": "deep navy", "fa": "سرمه‌ای سیر", "hex": "#141833"},
+    {"en": "soft brick red", "fa": "قرمز آجری ملایم", "hex": "#9A5148"},
+    {"en": "grey blue", "fa": "آبی خاکستری", "hex": "#8091A3"},
+    {"en": "grey green", "fa": "سبز سدری", "hex": "#5F6B52"},
+    {"en": "golden camel", "fa": "شتری طلایی", "hex": "#B98D55"}
+   ]
+  },
   "isfahan-davari": {
    "name": "Davari (Isfahan)",
    "name_fa": "داوری",
@@ -10012,6 +12861,16 @@
     {"en": "sky blue", "fa": "آبی آسمانی", "hex": "#7FA9CB"},
     {"en": "pink", "fa": "صورتی", "hex": "#D07A80"},
     {"en": "light brown", "fa": "قهوه‌ای روشن", "hex": "#A87B5D"}
+   ]
+  },
+  "isfahan-emami": {
+   "name": "Mirza Aqa Emami and the Shureshi workshop",
+   "name_fa": "میرزا آقا امامی و کارگاه شورشی",
+   "colours": [
+    {"en": "ivory", "fa": "عاجی", "hex": "#EADFC8"},
+    {"en": "ice and sky blue", "fa": "آبی یخی و آسمانی", "hex": "#A9C0CC"},
+    {"en": "carnelian red", "fa": "قرمز عقیقی", "hex": "#A5402F"},
+    {"en": "cobalt blue", "fa": "آبی کبالتی", "hex": "#27406F"}
    ]
   },
   "isfahan-enteshari": {
@@ -10057,6 +12916,16 @@
     {"en": "pinkish ivory", "fa": "کرم صورتی", "hex": "#E6D8CC"},
     {"en": "straw yellow", "fa": "زرد کاهی", "hex": "#DDBE74"},
     {"en": "grey green", "fa": "سبز خاکستری", "hex": "#7D9A86"}
+   ]
+  },
+  "isfahan-mosavvar": {
+   "name": "Mosavver al-Molki hunting rugs",
+   "name_fa": "شکارگاه‌های مصورالملکی",
+   "colours": [
+    {"en": "light ground", "fa": "زمینهٔ روشن", "hex": "#EFE6D2"},
+    {"en": "very dark blue in the narrow borders", "fa": "سرمه‌ای تیره در حاشیه‌های باریک", "hex": "#1D2136"},
+    {"en": "mid-tone of the wide border", "fa": "رنگ میانهٔ حاشیهٔ پهن", "hex": "#A48C78"},
+    {"en": "dark brown of the horses", "fa": "قهوه‌ای تیرهٔ اسب‌ها", "hex": "#4A352C"}
    ]
   },
   "isfahan-red-ground": {
@@ -10142,6 +13011,30 @@
     {"en": "peach", "fa": "هلویی", "hex": "#D88A5A"}
    ]
   },
+  "jiroft-kilim": {
+   "name": "Jiroft kilim",
+   "name_fa": "گلیم جیرفت",
+   "colours": [
+    {"en": "red", "fa": "قرمز", "hex": "#B21F2D"},
+    {"en": "blue black", "fa": "سرمه‌ای سیاه", "hex": "#1C2230"},
+    {"en": "wine red", "fa": "زرشکی", "hex": "#5B1E33"},
+    {"en": "white", "fa": "سفید", "hex": "#ECE6D8"},
+    {"en": "green", "fa": "سبز", "hex": "#3C7358"},
+    {"en": "magenta pink", "fa": "سرخابی", "hex": "#C52E6B"},
+    {"en": "orange", "fa": "نارنجی", "hex": "#D2622E"}
+   ]
+  },
+  "jirya": {
+   "name": "Jirya",
+   "name_fa": "جیریا",
+   "colours": [
+    {"en": "cream", "fa": "کرم", "hex": "#E6DDCB"},
+    {"en": "madder red", "fa": "لاکی", "hex": "#7E2A24"},
+    {"en": "dark blue", "fa": "سرمه‌ای", "hex": "#23263C"},
+    {"en": "grey-blue", "fa": "آبی خاکستری", "hex": "#6C7F9C"},
+    {"en": "green", "fa": "سبز", "hex": "#6A7D4F"}
+   ]
+  },
   "joshaqan": {
    "name": "Joshaqan",
    "name_fa": "جوشقان",
@@ -10178,6 +13071,18 @@
     {"en": "cream", "fa": "کرم", "hex": "#E0CFAE"}
    ]
   },
+  "julkhyr": {
+   "name": "Julkhyr (bear-skin rug)",
+   "name_fa": "جل‌خرس",
+   "colours": [
+    {"en": "natural dark brown", "fa": "قهوه‌ای تیرهٔ خودرنگ", "hex": "#4A3527"},
+    {"en": "madder red", "fa": "سرخ روناسی", "hex": "#96312A"},
+    {"en": "dark blue", "fa": "سورمه‌ای", "hex": "#22305A"},
+    {"en": "white", "fa": "سفید", "hex": "#E6DCC4"},
+    {"en": "orange", "fa": "نارنجی", "hex": "#C8682E"},
+    {"en": "yellow", "fa": "زرد", "hex": "#C99A3C"}
+   ]
+  },
   "kaf-sadeh": {
    "name": "Kaf sadeh (plain field)",
    "name_fa": "کف‌ساده",
@@ -10199,6 +13104,18 @@
     {"en": "salmon", "fa": "گلی", "hex": "#CC9270"},
     {"en": "gold", "fa": "طلایی", "hex": "#C98F3E"},
     {"en": "cream", "fa": "کرم", "hex": "#DDD0A0"}
+   ]
+  },
+  "kalat-palas": {
+   "name": "Kalat palas (Aqdash)",
+   "name_fa": "پلاس کلات (آقداش)",
+   "colours": [
+    {"en": "red", "fa": "قرمز", "hex": "#B5322B"},
+    {"en": "orange", "fa": "نارنجی", "hex": "#CF6A2C"},
+    {"en": "dark navy", "fa": "سرمه‌ای تیره", "hex": "#20233A"},
+    {"en": "golden yellow", "fa": "زرد طلایی", "hex": "#D9A62E"},
+    {"en": "white", "fa": "سفید", "hex": "#E8E0D0"},
+    {"en": "violet blue", "fa": "بنفش آبی", "hex": "#5A5596"}
    ]
   },
   "kapunuk": {
@@ -10377,6 +13294,19 @@
     {"en": "dark brown", "fa": "قهوه‌ای تیره", "hex": "#3A2A22"}
    ]
   },
+  "kelardasht": {
+   "name": "Kelardasht",
+   "name_fa": "کلاردشت",
+   "colours": [
+    {"en": "lac red", "fa": "لاکی", "hex": "#A32A35"},
+    {"en": "navy", "fa": "سرمه‌ای", "hex": "#1D2340"},
+    {"en": "natural white", "fa": "سفید پشم", "hex": "#EAE3D3"},
+    {"en": "green", "fa": "سبز", "hex": "#2F6146"},
+    {"en": "orange", "fa": "نارنجی", "hex": "#D3762B"},
+    {"en": "camel", "fa": "شتری", "hex": "#B8925F"},
+    {"en": "blue", "fa": "آبی", "hex": "#5B7096"}
+   ]
+  },
   "kerman": {
    "name": "Kerman",
    "name_fa": "کرمان",
@@ -10388,6 +13318,17 @@
     {"en": "rose pink", "fa": "صورتی", "hex": "#D98A93"},
     {"en": "pistachio green", "fa": "سبز پسته‌ای", "hex": "#A9B388"},
     {"en": "peach", "fa": "هلویی", "hex": "#DDA57C"}
+   ]
+  },
+  "kerman-ali-kermani": {
+   "name": "Ustad Ali Kermani",
+   "name_fa": "استاد علی کرمانی",
+   "colours": [
+    {"en": "navy", "fa": "سرمه‌ای", "hex": "#222A48"},
+    {"en": "lac red", "fa": "لاکی", "hex": "#8A2A36"},
+    {"en": "ivory", "fa": "عاجی", "hex": "#E5D7BC"},
+    {"en": "sky blue", "fa": "آبی آسمانی", "hex": "#8FAEBB"},
+    {"en": "olive green", "fa": "سبز زیتونی", "hex": "#77794C"}
    ]
   },
   "kerman-american": {
@@ -10412,6 +13353,18 @@
     {"en": "green", "fa": "سبز", "hex": "#55764F"}
    ]
   },
+  "kerman-arjmand": {
+   "name": "Arjmand Kermani",
+   "name_fa": "ارجمند کرمانی",
+   "colours": [
+    {"en": "lac red", "fa": "لاکی", "hex": "#8C2632"},
+    {"en": "navy", "fa": "سرمه‌ای", "hex": "#1C2444"},
+    {"en": "cream", "fa": "کرم", "hex": "#E6D6B8"},
+    {"en": "rose", "fa": "صورتی گلی", "hex": "#C4707A"},
+    {"en": "dull turquoise blue", "fa": "آبی فیروزه‌ای تیره", "hex": "#4F8A97"},
+    {"en": "golden buff", "fa": "خردلی طلایی", "hex": "#BE9148"}
+   ]
+  },
   "kerman-dilmaghani": {
    "name": "Dilmaghani (Kerman)",
    "name_fa": "دیلمقانی",
@@ -10423,6 +13376,18 @@
     {"en": "rose beige", "fa": "گل‌بهی", "hex": "#B58272"}
    ]
   },
+  "kerman-farrokhi": {
+   "name": "Rashid Farrokhi Kerman",
+   "name_fa": "رشید فرخی کرمان",
+   "colours": [
+    {"en": "dark indigo", "fa": "سرمه‌ای نیلی", "hex": "#1C2745"},
+    {"en": "clear red", "fa": "قرمز روشن", "hex": "#A12C33"},
+    {"en": "soft blue", "fa": "آبی ملایم", "hex": "#7E9FB2"},
+    {"en": "green", "fa": "سبز", "hex": "#66784F"},
+    {"en": "terracotta", "fa": "آجری", "hex": "#AC6444"},
+    {"en": "ecru", "fa": "نخودی", "hex": "#DECDAA"}
+   ]
+  },
   "kerman-milani": {
    "name": "Milani (Kerman)",
    "name_fa": "میلانی کرمان",
@@ -10432,6 +13397,16 @@
     {"en": "rose pink", "fa": "صورتی گلی", "hex": "#C2596B"},
     {"en": "dark wine", "fa": "زرشکی تیره", "hex": "#5A1530"},
     {"en": "dark green", "fa": "سبز تیره", "hex": "#274A44"}
+   ]
+  },
+  "kerman-ocm": {
+   "name": "OCM Kerman",
+   "name_fa": "کرمان او‌سی‌ام (قالی شرق)",
+   "colours": [
+    {"en": "soft raspberry red", "fa": "تمشکی ملایم", "hex": "#A2445A"},
+    {"en": "navy", "fa": "سرمه‌ای", "hex": "#1D2747"},
+    {"en": "pink", "fa": "صورتی", "hex": "#CC8F95"},
+    {"en": "rust red", "fa": "آجری", "hex": "#A3523B"}
    ]
   },
   "kerman-pictorial": {
@@ -10479,6 +13454,18 @@
     {"en": "greenish khaki", "fa": "خاکی سبز", "hex": "#7F7A5C"},
     {"en": "cream", "fa": "کرم", "hex": "#DCD6C0"},
     {"en": "pink", "fa": "گلی", "hex": "#C98E80"}
+   ]
+  },
+  "kermanshah-namad": {
+   "name": "Kermanshah felt",
+   "name_fa": "نمد کرمانشاه",
+   "colours": [
+    {"en": "cream", "fa": "کرم", "hex": "#DDD0B3"},
+    {"en": "brown", "fa": "قهوه‌ای", "hex": "#5B402C"},
+    {"en": "black", "fa": "سیاه", "hex": "#25201D"},
+    {"en": "red", "fa": "قرمز", "hex": "#9C332B"},
+    {"en": "green", "fa": "سبز", "hex": "#56693F"},
+    {"en": "white", "fa": "سفید", "hex": "#EAE3D3"}
    ]
   },
   "khal-mohammadi": {
@@ -10552,6 +13539,18 @@
     {"en": "ivory", "fa": "عاجی", "hex": "#E8DEC9"}
    ]
   },
+  "kharaqan": {
+   "name": "Kharaqan",
+   "name_fa": "خرقان",
+   "colours": [
+    {"en": "deep navy", "fa": "سرمه‌ای سیر", "hex": "#1A1E33"},
+    {"en": "madder red", "fa": "روناسی", "hex": "#A02A2E"},
+    {"en": "white", "fa": "سفید", "hex": "#DDCFC4"},
+    {"en": "blue", "fa": "آبی", "hex": "#2B5A7E"},
+    {"en": "orange yellow", "fa": "زرد نارنجی", "hex": "#CC8A34"},
+    {"en": "camel", "fa": "شتری", "hex": "#A98458"}
+   ]
+  },
   "khatai": {
    "name": "Khatai design",
    "name_fa": "ختایی",
@@ -10573,6 +13572,18 @@
     {"en": "ivory", "fa": "کرم", "hex": "#E8DCC0"},
     {"en": "yellow", "fa": "زرد", "hex": "#CB9D45"},
     {"en": "green", "fa": "سبز", "hex": "#34594A"}
+   ]
+  },
+  "khorasan-classical": {
+   "name": "Classical Khorasan carpets",
+   "name_fa": "قالی‌های کهن خراسان",
+   "colours": [
+    {"en": "bluish lac red", "fa": "سرخ لاکی مایل به آبی", "hex": "#8C2338"},
+    {"en": "madder red", "fa": "سرخ روناسی", "hex": "#A8402F"},
+    {"en": "blue-green", "fa": "سبزآبی", "hex": "#3F7470"},
+    {"en": "orange", "fa": "نارنجی", "hex": "#D27A38"},
+    {"en": "dark blue", "fa": "سرمه‌ای", "hex": "#23304C"},
+    {"en": "ivory", "fa": "عاجی", "hex": "#E8DDC4"}
    ]
   },
   "khorjin-fars": {
@@ -10680,6 +13691,19 @@
     {"en": "red", "fa": "لاکی", "hex": "#A2382E"},
     {"en": "light blue", "fa": "آبی روشن", "hex": "#7BA3BE"},
     {"en": "brown", "fa": "قهوه‌ای", "hex": "#4A3528"}
+   ]
+  },
+  "kuhdasht-kilim": {
+   "name": "Kuhdasht kilim",
+   "name_fa": "گلیم کوهدشت",
+   "colours": [
+    {"en": "red", "fa": "قرمز", "hex": "#B02A35"},
+    {"en": "cream", "fa": "کرم", "hex": "#E3D6BC"},
+    {"en": "navy", "fa": "سرمه‌ای", "hex": "#1E2B45"},
+    {"en": "orange", "fa": "نارنجی", "hex": "#D9682E"},
+    {"en": "yellow", "fa": "زرد", "hex": "#DDB23C"},
+    {"en": "turquoise green", "fa": "سبزآبی", "hex": "#3E9A84"},
+    {"en": "natural brown", "fa": "قهوه‌ای پشم", "hex": "#6E4F38"}
    ]
   },
   "kunduz": {
@@ -10855,6 +13879,18 @@
     {"en": "green", "fa": "سبز", "hex": "#56714E"}
    ]
   },
+  "malband": {
+   "name": "Malband (nomads' pack band)",
+   "name_fa": "مال‌بند (وریس)",
+   "colours": [
+    {"en": "dark blue", "fa": "سورمه‌ای", "hex": "#1F2A4A"},
+    {"en": "white", "fa": "سفید", "hex": "#E9DEC4"},
+    {"en": "madder red", "fa": "قرمز روناسی", "hex": "#8E2A25"},
+    {"en": "orange", "fa": "نارنجی", "hex": "#C0622D"},
+    {"en": "black", "fa": "مشکی", "hex": "#2B211C"},
+    {"en": "yellow", "fa": "زرد", "hex": "#C99A3C"}
+   ]
+  },
   "mamasani": {
    "name": "Mamasani",
    "name_fa": "ممسنی",
@@ -10888,6 +13924,39 @@
     {"en": "grey-blue", "fa": "آبی خاکستری", "hex": "#7E93AD"},
     {"en": "copper", "fa": "مسی", "hex": "#C08A5E"},
     {"en": "dark green", "fa": "سبز تیره", "hex": "#4A5A48"}
+   ]
+  },
+  "mashhad-astan-quds": {
+   "name": "Astan-e Qods carpets",
+   "name_fa": "قالی آستان قدس",
+   "colours": [
+    {"en": "deep red", "fa": "قرمز سیر", "hex": "#80232C"},
+    {"en": "dark blue", "fa": "سرمه‌ای", "hex": "#1F2B4B"},
+    {"en": "ivory", "fa": "عاجی", "hex": "#E8DCC4"},
+    {"en": "beige", "fa": "بژ", "hex": "#D2BE9B"},
+    {"en": "dark brown", "fa": "قهوه‌ای تیره", "hex": "#4B352B"}
+   ]
+  },
+  "mashhad-makhmalbaf": {
+   "name": "Makhmalbaf Mashhad",
+   "name_fa": "مخملباف مشهد",
+   "colours": [
+    {"en": "brick red", "fa": "قرمز آجری", "hex": "#94392F"},
+    {"en": "navy", "fa": "سرمه‌ای", "hex": "#1B2340"},
+    {"en": "cream", "fa": "کرم", "hex": "#E6D9BE"},
+    {"en": "turquoise", "fa": "فیروزه‌ای", "hex": "#5DA1A3"},
+    {"en": "rose pink", "fa": "صورتی", "hex": "#C98083"}
+   ]
+  },
+  "mashteh-mowj": {
+   "name": "Mashteh and mowj (twill bedding cover)",
+   "name_fa": "ماشته و موج",
+   "colours": [
+    {"en": "white and cream", "fa": "سفید و شیری", "hex": "#E6DCC4"},
+    {"en": "natural brown", "fa": "قهوه‌ای خودرنگ", "hex": "#5F4634"},
+    {"en": "grey", "fa": "خاکستری", "hex": "#8C857A"},
+    {"en": "red", "fa": "سرخ", "hex": "#96302A"},
+    {"en": "dark blue", "fa": "سورمه‌ای", "hex": "#222C49"}
    ]
   },
   "masnad": {
@@ -11052,6 +14121,16 @@
     {"en": "green", "fa": "سبز", "hex": "#5F7C59"}
    ]
   },
+  "moshteh-kilim": {
+   "name": "Moshteh kilim (Darghak)",
+   "name_fa": "گلیم مشته",
+   "colours": [
+    {"en": "red", "fa": "سرخ", "hex": "#B02A35"},
+    {"en": "dark green", "fa": "سبز تیره", "hex": "#1F4A3E"},
+    {"en": "white", "fa": "سفید", "hex": "#E6E2DA"},
+    {"en": "black", "fa": "سیاه", "hex": "#25232A"}
+   ]
+  },
   "mostofi": {
    "name": "Mostofi design",
    "name_fa": "مستوفی",
@@ -11174,6 +14253,19 @@
     {"en": "cream", "fa": "کرم", "hex": "#E9DDC0"},
     {"en": "blue", "fa": "آبی", "hex": "#4C7CA8"},
     {"en": "camel", "fa": "شتری", "hex": "#C39A68"}
+   ]
+  },
+  "namad": {
+   "name": "Persian felt (namad)",
+   "name_fa": "نمد",
+   "colours": [
+    {"en": "cream wool", "fa": "شیری", "hex": "#DCCFB4"},
+    {"en": "fawn brown", "fa": "شتری", "hex": "#A98A63"},
+    {"en": "brown", "fa": "قهوه‌ای", "hex": "#5C4330"},
+    {"en": "black", "fa": "سیاه", "hex": "#26211E"},
+    {"en": "red", "fa": "قرمز", "hex": "#9A342B"},
+    {"en": "green", "fa": "سبز", "hex": "#5B6B45"},
+    {"en": "blue", "fa": "آبی", "hex": "#3E5878"}
    ]
   },
   "namakdan": {
@@ -11382,6 +14474,18 @@
     {"en": "brown", "fa": "قهوه‌ای", "hex": "#6B4A35"}
    ]
   },
+  "qaenat-palas": {
+   "name": "Qainat palas",
+   "name_fa": "پلاس قاینات",
+   "colours": [
+    {"en": "dark red", "fa": "قرمز لاکی", "hex": "#8E2B2B"},
+    {"en": "navy", "fa": "سرمه‌ای", "hex": "#2A2F55"},
+    {"en": "black", "fa": "سیاه", "hex": "#24211F"},
+    {"en": "white", "fa": "سفید", "hex": "#E6DFD0"},
+    {"en": "camel", "fa": "شتری", "hex": "#B78E64"},
+    {"en": "green", "fa": "سبز", "hex": "#3C6B52"}
+   ]
+  },
   "qain": {
    "name": "Qain and Qainat",
    "name_fa": "قالی قاین و قاینات",
@@ -11452,6 +14556,30 @@
     {"en": "green", "fa": "سبز", "hex": "#55704D"}
    ]
   },
+  "qashqai-jajim": {
+   "name": "Qashqai jajim (moj)",
+   "name_fa": "جاجیم قشقایی",
+   "colours": [
+    {"en": "madder red", "fa": "روناسی", "hex": "#A32D25"},
+    {"en": "indigo", "fa": "نیلی", "hex": "#1E2C4C"},
+    {"en": "wool white", "fa": "سفید پشم", "hex": "#E8DFCD"},
+    {"en": "warm yellow", "fa": "زرد گرم", "hex": "#DDA23F"},
+    {"en": "blue green", "fa": "سبز آبی", "hex": "#1F5A50"},
+    {"en": "brown black", "fa": "قهوه‌ای سیاه", "hex": "#2A2023"}
+   ]
+  },
+  "qashqai-jol": {
+   "name": "Qashqai horse cover (jol)",
+   "name_fa": "جل اسب قشقایی",
+   "colours": [
+    {"en": "wool white", "fa": "سفید پشم", "hex": "#E6DCC6"},
+    {"en": "red", "fa": "لاکی", "hex": "#A82A2C"},
+    {"en": "navy", "fa": "سرمه‌ای", "hex": "#23294A"},
+    {"en": "orange", "fa": "نارنجی", "hex": "#CC6A24"},
+    {"en": "olive", "fa": "سبز زیتونی", "hex": "#6C6A35"},
+    {"en": "yellow", "fa": "زرد", "hex": "#D8A73C"}
+   ]
+  },
   "qashqai-kilim": {
    "name": "Qashqai kilim",
    "name_fa": "گلیم قشقایی",
@@ -11462,6 +14590,31 @@
     {"en": "dark blue", "fa": "سرمه‌ای", "hex": "#23365E"},
     {"en": "green", "fa": "سبز", "hex": "#4F7F57"},
     {"en": "white", "fa": "سفید", "hex": "#F0E9DA"}
+   ]
+  },
+  "qashqai-mafrash": {
+   "name": "Qashqai mafrash (charkh weave)",
+   "name_fa": "مفرش و چرخ‌بافی قشقایی",
+   "colours": [
+    {"en": "red", "fa": "سرخ", "hex": "#A83232"},
+    {"en": "white", "fa": "سفید", "hex": "#E8DEC9"},
+    {"en": "yellow", "fa": "زرد", "hex": "#D9A441"},
+    {"en": "purple navy", "fa": "بنفش سرمه‌ای", "hex": "#33294A"},
+    {"en": "orange", "fa": "نارنجی", "hex": "#C9632F"},
+    {"en": "blue", "fa": "آبی", "hex": "#3F6A8C"}
+   ]
+  },
+  "qazvin": {
+   "name": "Qazvin (Etemad company)",
+   "name_fa": "قزوین",
+   "colours": [
+    {"en": "lac red", "fa": "لاکی", "hex": "#A3231F"},
+    {"en": "navy", "fa": "سرمه‌ای", "hex": "#17214A"},
+    {"en": "creamy white", "fa": "کرم سفید", "hex": "#EDE8DE"},
+    {"en": "strong blue", "fa": "آبی سیر", "hex": "#2450A0"},
+    {"en": "buff", "fa": "نخودی", "hex": "#D9B98A"},
+    {"en": "mustard brown", "fa": "خردلی قهوه‌ای", "hex": "#9A6E2E"},
+    {"en": "coral pink", "fa": "صورتی مرجانی", "hex": "#D8606A"}
    ]
   },
   "qazvin-kilim": {
@@ -11592,6 +14745,17 @@
     {"en": "wine red", "fa": "لاکی", "hex": "#8A2440"}
    ]
   },
+  "raviz": {
+   "name": "Raviz",
+   "name_fa": "راویز",
+   "colours": [
+    {"en": "cream", "fa": "کرم", "hex": "#E6D8BC"},
+    {"en": "lacquer red", "fa": "قرمز لاکی", "hex": "#9A2A2E"},
+    {"en": "navy", "fa": "سرمه‌ای", "hex": "#1F2A4A"},
+    {"en": "turquoise", "fa": "فیروزه‌ای", "hex": "#4C9AA0"},
+    {"en": "orange", "fa": "نارنجی", "hex": "#C9713A"}
+   ]
+  },
   "reihan": {
    "name": "Reihan",
    "name_fa": "ریحان",
@@ -11603,6 +14767,17 @@
     {"en": "camel", "fa": "شتری", "hex": "#C2A06B"},
     {"en": "green", "fa": "سبز", "hex": "#6F7E4E"},
     {"en": "black", "fa": "سیاه", "hex": "#2A2623"}
+   ]
+  },
+  "rend": {
+   "name": "Rend (weft-wrapped weave of Fars)",
+   "name_fa": "رند (سوزنی فارس)",
+   "colours": [
+    {"en": "dark navy", "fa": "سرمه‌ای تیره", "hex": "#232632"},
+    {"en": "brick red", "fa": "سرخ آجری", "hex": "#A44A3C"},
+    {"en": "white", "fa": "سفید", "hex": "#E7DDCB"},
+    {"en": "blue", "fa": "آبی", "hex": "#2F5575"},
+    {"en": "grey green", "fa": "سبز خاکستری", "hex": "#6E8478"}
    ]
   },
   "ru-korsi": {
@@ -11639,6 +14814,18 @@
     {"en": "dark brown", "fa": "قهوه‌ای تیره", "hex": "#4A2E1F"}
    ]
   },
+  "saddle-cover": {
+   "name": "Persian saddle cover",
+   "name_fa": "رویهٔ زین (روزینی)",
+   "colours": [
+    {"en": "dark blue", "fa": "سرمه‌ای", "hex": "#1E2B47"},
+    {"en": "red", "fa": "قرمز", "hex": "#94302B"},
+    {"en": "white", "fa": "سفید", "hex": "#E8DFC9"},
+    {"en": "pink", "fa": "صورتی", "hex": "#C98A80"},
+    {"en": "green", "fa": "سبز", "hex": "#59704F"},
+    {"en": "yellow", "fa": "زرد", "hex": "#C9A04E"}
+   ]
+  },
   "safavid-animal-vine": {
    "name": "Animal and spiral-vine carpets (Emperor's Carpet group)",
    "name_fa": "قالی‌های جانور و پیچک (گروه قالی امپراتور)",
@@ -11673,6 +14860,29 @@
     {"en": "green", "fa": "سبز", "hex": "#58724F"},
     {"en": "ivory", "fa": "شیری", "hex": "#E6DAC0"},
     {"en": "light blue", "fa": "آبی روشن", "hex": "#8AA7B8"}
+   ]
+  },
+  "safavid-multiple-medallion": {
+   "name": "Safavid multiple-medallion carpets",
+   "name_fa": "قالی چندترنج صفوی",
+   "colours": [
+    {"en": "dark red", "fa": "سرخ تیره", "hex": "#86262B"},
+    {"en": "black", "fa": "سیاه", "hex": "#22201F"},
+    {"en": "indigo", "fa": "سرمه‌ای", "hex": "#22314F"},
+    {"en": "yellow", "fa": "زرد", "hex": "#D3AC57"},
+    {"en": "orange", "fa": "نارنجی", "hex": "#CF7A3B"},
+    {"en": "blue-green", "fa": "سبزآبی", "hex": "#44746F"}
+   ]
+  },
+  "safavid-saph": {
+   "name": "Safavid saph (carpet with rows of niches)",
+   "name_fa": "سجادهٔ صف صفوی",
+   "colours": [
+    {"en": "orange red", "fa": "سرخ نارنجی", "hex": "#B8482F"},
+    {"en": "dark blue", "fa": "سرمه‌ای", "hex": "#1F2C49"},
+    {"en": "deep green", "fa": "سبز تیره", "hex": "#3E5A43"},
+    {"en": "camel yellow", "fa": "زرد شتری", "hex": "#CC9A55"},
+    {"en": "ivory", "fa": "عاجی", "hex": "#E7DAC0"}
    ]
   },
   "safavid-silk-kilim": {
@@ -11729,6 +14939,29 @@
     {"en": "ivory", "fa": "کرم", "hex": "#E9DFC9"},
     {"en": "golden yellow", "fa": "زرد طلایی", "hex": "#C99C48"},
     {"en": "green", "fa": "سبز", "hex": "#4B6A56"}
+   ]
+  },
+  "sangchuli": {
+   "name": "Sangchuli",
+   "name_fa": "سنگ‌چولی",
+   "colours": [
+    {"en": "dark red", "fa": "سرخ تیره", "hex": "#6F2723"},
+    {"en": "dark blue", "fa": "سرمه‌ای", "hex": "#1E2537"},
+    {"en": "brown", "fa": "قهوه‌ای", "hex": "#4B3527"},
+    {"en": "ivory", "fa": "سفید", "hex": "#DDD1BA"}
+   ]
+  },
+  "sangsar": {
+   "name": "Sangsar (undyed khodrang carpet)",
+   "name_fa": "سنگسر (قالی خودرنگ)",
+   "colours": [
+    {"en": "camel brown", "fa": "قهوه‌ای شتری", "hex": "#A8835F"},
+    {"en": "dark brown", "fa": "قهوه‌ای تیره", "hex": "#4A3226"},
+    {"en": "bone white", "fa": "سفید استخوانی", "hex": "#E9E1D0"},
+    {"en": "natural black", "fa": "مشکی پشم", "hex": "#2B2522"},
+    {"en": "mouse grey", "fa": "خاکستری موشی", "hex": "#857A70"},
+    {"en": "madder red", "fa": "قرمز روناسی", "hex": "#A8352E"},
+    {"en": "blue green", "fa": "سبزآبی", "hex": "#2F6B70"}
    ]
   },
   "sanguszko": {
@@ -12127,6 +15360,17 @@
     {"en": "green", "fa": "سبز", "hex": "#547A5C"}
    ]
   },
+  "shisheh-dermeh": {
+   "name": "Shisheh-dermeh",
+   "name_fa": "شیشه‌درمه",
+   "colours": [
+    {"en": "navy", "fa": "سرمه‌ای", "hex": "#1F2742"},
+    {"en": "creamy white", "fa": "سفید کرم", "hex": "#E6DECC"},
+    {"en": "brown black", "fa": "مشکی قهوه‌ای", "hex": "#2B2320"},
+    {"en": "red", "fa": "قرمز", "hex": "#A5352B"},
+    {"en": "orange", "fa": "نارنجی", "hex": "#C9732F"}
+   ]
+  },
   "shrub-carpets": {
    "name": "Shrub carpets",
    "name_fa": "قالی بوته‌ای صفوی (ردیف بوته و سرو)",
@@ -12221,6 +15465,17 @@
     {"en": "orange", "fa": "نارنجی", "hex": "#CF7A35"}
    ]
   },
+  "small-silk-kashan": {
+   "name": "Small silk Kashan rugs (Safavid)",
+   "name_fa": "قالیچه‌های ابریشمی کوچک کاشان (صفوی)",
+   "colours": [
+    {"en": "red", "fa": "سرخ", "hex": "#9A3A33"},
+    {"en": "dark blue", "fa": "سرمه‌ای", "hex": "#22314F"},
+    {"en": "golden yellow", "fa": "زرد طلایی", "hex": "#CDA557"},
+    {"en": "green", "fa": "سبز", "hex": "#66794F"},
+    {"en": "ivory", "fa": "عاجی", "hex": "#E6D8BA"}
+   ]
+  },
   "sofreh": {
    "name": "Sofreh (tribal bread and flour cloth)",
    "name_fa": "سفرهٔ عشایری (سفرهٔ آردی و نان)",
@@ -12231,6 +15486,18 @@
     {"en": "black-brown", "fa": "قهوه‌ای سیاه", "hex": "#2E2222"},
     {"en": "dark blue", "fa": "سرمه‌ای", "hex": "#1F2C4B"},
     {"en": "white", "fa": "سفید", "hex": "#F1ECE0"}
+   ]
+  },
+  "sofreh-ardi-qaen": {
+   "name": "Flour sofreh of Qaenat",
+   "name_fa": "سفره آردی قاینات",
+   "colours": [
+    {"en": "vermilion red", "fa": "سرخ شنگرف", "hex": "#B3303A"},
+    {"en": "cream white", "fa": "سفید کرم", "hex": "#E5DCC5"},
+    {"en": "camel", "fa": "شتری", "hex": "#C89A63"},
+    {"en": "brown black", "fa": "قهوه‌ای سیاه", "hex": "#2B2224"},
+    {"en": "dark madder", "fa": "لاکی تیره", "hex": "#7A2430"},
+    {"en": "blue", "fa": "آبی", "hex": "#3A4E78"}
    ]
   },
   "spring-of-khosrow": {
@@ -12327,6 +15594,18 @@
     {"en": "wine", "fa": "زرشکی", "hex": "#7A1D34"}
    ]
   },
+  "tabriz-javan": {
+   "name": "Javan Amirkhiz Tabriz",
+   "name_fa": "جوان امیرخیزی تبریز",
+   "colours": [
+    {"en": "ruby red", "fa": "قرمز یاقوتی", "hex": "#8F2430"},
+    {"en": "indigo navy", "fa": "سرمه‌ای نیلی", "hex": "#1F2A4D"},
+    {"en": "butterscotch", "fa": "کره‌ای", "hex": "#D0A565"},
+    {"en": "ivory", "fa": "عاجی", "hex": "#E8DCC2"},
+    {"en": "light blue", "fa": "آبی روشن", "hex": "#7C9DB5"},
+    {"en": "soft green", "fa": "سبز ملایم", "hex": "#7A8B62"}
+   ]
+  },
   "tabriz-khatibi": {
    "name": "Khatibi Tabriz",
    "name_fa": "نقشهٔ خطیبی تبریز",
@@ -12398,6 +15677,38 @@
     {"en": "rose red", "fa": "گل سرخ", "hex": "#A8413F"}
    ]
   },
+  "tabriz-shirfar": {
+   "name": "Shirfar Tabriz",
+   "name_fa": "نقشهٔ شیرفر تبریز",
+   "colours": [
+    {"en": "pale ivory", "fa": "عاجی رنگ‌پریده", "hex": "#EEE7DA"},
+    {"en": "pale pink", "fa": "صورتی کم‌رنگ", "hex": "#DDB4AE"},
+    {"en": "mauve", "fa": "یاسی", "hex": "#A996AC"},
+    {"en": "soft blue", "fa": "آبی", "hex": "#8FA6BD"},
+    {"en": "pale blue-green", "fa": "آبی‌سبز روشن", "hex": "#B4C9C3"}
+   ]
+  },
+  "tabriz-tabatabai": {
+   "name": "Tabatabai Tabriz",
+   "name_fa": "طباطبایی تبریز",
+   "colours": [
+    {"en": "deep navy", "fa": "سرمه‌ای سیر", "hex": "#1A2342"},
+    {"en": "light blue", "fa": "آبی روشن", "hex": "#8FB0C2"},
+    {"en": "red", "fa": "قرمز", "hex": "#A2343A"},
+    {"en": "cream", "fa": "کرم", "hex": "#E7DBC2"}
+   ]
+  },
+  "tacheh": {
+   "name": "Tacheh",
+   "name_fa": "تاچه",
+   "colours": [
+    {"en": "natural brown", "fa": "قهوه‌ای پشم", "hex": "#6F5238"},
+    {"en": "beige", "fa": "بژ", "hex": "#C2A985"},
+    {"en": "red", "fa": "قرمز", "hex": "#A4312C"},
+    {"en": "green", "fa": "سبز", "hex": "#4C6B44"},
+    {"en": "navy", "fa": "سرمه‌ای", "hex": "#24304F"}
+   ]
+  },
   "tafresh": {
    "name": "Tafresh",
    "name_fa": "تفرش",
@@ -12443,6 +15754,17 @@
     {"en": "copper brown", "fa": "قهوه‌ای مسی", "hex": "#8A5546"},
     {"en": "dark green", "fa": "سبز تیره", "hex": "#33462F"},
     {"en": "grey blue", "fa": "آبی خاکستری", "hex": "#7D8794"}
+   ]
+  },
+  "taleqan": {
+   "name": "Taleqan",
+   "name_fa": "طالقان",
+   "colours": [
+    {"en": "dark blue", "fa": "سرمه‌ای", "hex": "#171A30"},
+    {"en": "rust orange", "fa": "نارنجی مایل به زنگاری", "hex": "#C4622F"},
+    {"en": "undyed brown", "fa": "قهوه‌ای خودرنگ", "hex": "#7B5B3F"},
+    {"en": "undyed white", "fa": "سفید خودرنگ", "hex": "#DED3BE"},
+    {"en": "light blue", "fa": "آبی روشن", "hex": "#6F8FA8"}
    ]
   },
   "talfighi": {
@@ -12560,6 +15882,32 @@
     {"en": "orange", "fa": "نارنجی", "hex": "#C4622F"}
    ]
   },
+  "turkmen-namad": {
+   "name": "Turkmen felt (keche)",
+   "name_fa": "نمد ترکمن (کچه)",
+   "colours": [
+    {"en": "lac red", "fa": "سرخ لاکی", "hex": "#8C2B2A"},
+    {"en": "white", "fa": "سفید", "hex": "#E5DDCB"},
+    {"en": "black", "fa": "سیاه", "hex": "#24201E"},
+    {"en": "dark brown", "fa": "قهوه‌ای تیره", "hex": "#4A3527"},
+    {"en": "green", "fa": "سبز", "hex": "#4F6540"},
+    {"en": "orange", "fa": "نارنجی", "hex": "#C4692F"},
+    {"en": "blue", "fa": "آبی", "hex": "#3C5674"}
+   ]
+  },
+  "turkmen-tent-band": {
+   "name": "Turkmen tent band (ak yup)",
+   "name_fa": "نوار آلاچیق ترکمن (آق‌یوپ)",
+   "colours": [
+    {"en": "ivory", "fa": "شیری", "hex": "#E8DDC3"},
+    {"en": "madder red", "fa": "سرخ روناسی", "hex": "#8A2D27"},
+    {"en": "dark brown", "fa": "قهوه‌ای تیره", "hex": "#38271E"},
+    {"en": "dark blue", "fa": "سورمه‌ای", "hex": "#22304F"},
+    {"en": "green", "fa": "سبزآبی", "hex": "#4C7064"},
+    {"en": "magenta silk", "fa": "ارغوانی ابریشمی", "hex": "#9B3058"},
+    {"en": "light blue", "fa": "آبی روشن", "hex": "#6E93AC"}
+   ]
+  },
   "tuyserkan": {
    "name": "Tuyserkan",
    "name_fa": "تویسرکان",
@@ -12583,6 +15931,19 @@
     {"en": "green", "fa": "سبز", "hex": "#5C7955"}
    ]
   },
+  "van-hakkari-kilim": {
+   "name": "Van and Hakkari kilim (Hartushi)",
+   "name_fa": "گلیم وان و هکاری (هرتوشی)",
+   "colours": [
+    {"en": "dark red", "fa": "سرخ تیره", "hex": "#74201F"},
+    {"en": "dark blue", "fa": "سورمه‌ای", "hex": "#1E2645"},
+    {"en": "brown", "fa": "قهوه‌ای", "hex": "#4B3426"},
+    {"en": "white", "fa": "سفید", "hex": "#E6DCC4"},
+    {"en": "black", "fa": "سیاه", "hex": "#231D1B"},
+    {"en": "green", "fa": "سبز", "hex": "#54694A"},
+    {"en": "orange", "fa": "نارنجی", "hex": "#BF6230"}
+   ]
+  },
   "varamin": {
    "name": "Varamin",
    "name_fa": "ورامین",
@@ -12593,6 +15954,18 @@
     {"en": "golden yellow", "fa": "زرد طلایی", "hex": "#C08A35"},
     {"en": "blue", "fa": "آبی", "hex": "#57808F"},
     {"en": "olive green", "fa": "سبز زیتونی", "hex": "#5F6340"}
+   ]
+  },
+  "varamin-bags": {
+   "name": "Bags of the Varamin plain",
+   "name_fa": "خورجین و کیسه‌های دشت ورامین",
+   "colours": [
+    {"en": "navy", "fa": "سورمه‌ای", "hex": "#1B2541"},
+    {"en": "white", "fa": "سفید", "hex": "#E9DEC4"},
+    {"en": "red", "fa": "سرخ", "hex": "#8E2A25"},
+    {"en": "pea green", "fa": "سبز نخودی", "hex": "#8C9460"},
+    {"en": "orange", "fa": "نارنجی", "hex": "#C0622D"},
+    {"en": "natural black", "fa": "سیاه خودرنگ", "hex": "#2B211C"}
    ]
   },
   "varamin-kilim": {

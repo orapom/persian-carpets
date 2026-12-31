@@ -103,6 +103,7 @@ Knot count not published.
 ## Real examples · نمونه‌های واقعی
 
 - Tree with sparrows in an arch · درخت با گنجشک در محراب: [Laver Kirman Milani Tree of Life, 140 × 208 cm](<https://www.claremontrug.com/antique-oriental-rugs-carpets/persian/neutral/laver-kirman-milani-tree-of-life-antique-persian-rug-6139>), late 19th century, Claremont Rug Company, no. 6139
+- Tree of life with fourteen birds · درخت زندگی با چهارده پرنده: [Laver Kirman Milani Tree of Life, no. 6139](<https://www.claremontrug.com/antique-oriental-rugs-carpets/persian/neutral/laver-kirman-milani-tree-of-life-persian-antique-rug-6139>), late 19th century, Claremont Rug Company (sold)
 
 ## Sources · منابع
 

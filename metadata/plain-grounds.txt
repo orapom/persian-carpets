@@ -1,4 +1,5 @@
 # Carpets with empty places that belong to them; tools/qa.py does not flag these. Each was looked at whole.
+# Where the reason begins with “dark:”, the darkness of the whole carpet belongs to it too.
 quchan-stars-3    # plain dark band inside the star
 vist-3            # the plain red outer band of the runner it follows
 vist-4            # plain red ground, a mark of the type
@@ -11,3 +12,14 @@ mazlaghan-1       # plain red ground round the medallion
 kurdistan-old-2   # plain dark blue in the border
 sauj-bulagh-4     # plain red ground round the wheel
 heriz-2           # plain black ring of the medallion, round its ivory tendrils
+kelardasht-1      # plain dark blue inside the great hexagon
+sangsar-2         # plain dark blue behind the trees
+ilam-1            # calm crimson ground, a mark of the type
+ilam-2            # plain black panel in the middle
+kharaqan-3        # plain dark blue between the small trees
+kerman-arjmand-3  # plain dark blue ground round the mantle, as in the rug it follows
+shisheh-dermeh-1  # plain stripes at both ends
+qashqai-jajim-1   # plain stripes
+horse-cover-3     # open dark blue field, where the saddle lies
+van-hakkari-kilim-1  # one small plain place inside a red cell
+heris-star-5      # dark: dusky mauve on near-black, the dyes as chosen

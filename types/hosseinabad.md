@@ -52,6 +52,10 @@ Some dealers also report double-wefted pieces.
 - **[Enjelas](<enjelas.md>)**: Enjelas is held to be the finer weave.
 - **[Tajabad](<tajabad.md>)**: Tajabad has several angular medallions.
 
+### Villages, clans, workshops and designs within it
+
+[Jokar (Jowkar)](<https://persianrugvillage.com/persian-rugs/>)
+
 <div dir="rtl">
 
 ## حسین‌آباد
@@ -101,6 +105,10 @@ Some dealers also report double-wefted pieces.
 - **[انجلاس](<enjelas.md>)**: انجلاس ریزبافت‌تر دانسته می‌شود.
 - **[تاج‌آباد](<tajabad.md>)**: تاج‌آباد چند ترنج شکسته دارد.
 
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[جوکار](<https://persianrugvillage.com/persian-rugs/>)
+
 
 </div>
 
@@ -108,6 +116,7 @@ Some dealers also report double-wefted pieces.
 
 - Long red rug with small flower medallion · کلگی سرخ با ترنج کوچک گل‌سان: [Hosseinabad rug](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/hosseinabad-rugs/>), not stated, Oriental Rugs of Bath, shown in the Jozan Hosseinabad gallery
 - Room carpet with cream border · فرش اتاقی با حاشیه‌ی کرم: [Hosseinabad 199 × 311 cm](<https://en.naintrading.com/oriental-carpets/hosseinabad-carpets-c-147>), modern, Nain Trading, no. 148681
+- Straight-lined herati with star flowers · ماهی راست‌خط با گل‌های ستاره‌ای: [Hosseinabad version of the herati](<https://rugtherock.com/blogs/magazine/herati-pattern-persian-rugs>), Rug the Rock, regional study of the herati pattern
 
 ## Sources · منابع
 

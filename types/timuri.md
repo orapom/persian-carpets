@@ -58,6 +58,10 @@ The figures come from two dark prayer rugs in the V&A, catalogued there as Baluc
 - **[Dokhtar-e Qazi](<dokhtar-qazi.md>)**: Dokhtar-e Qazi is always a prayer rug with rows of uniform little shrubs
 - **[Baluch rugs of Khorasan](<baluch.md>)**: Baluch rugs usually show more white and a brighter red
 
+### Villages, clans, workshops and designs within it
+
+[Salehabad](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/119>)
+
 <div dir="rtl">
 
 ## قالیچهٔ تیموری
@@ -71,7 +75,7 @@ The figures come from two dark prayer rugs in the V&A, catalogued there as Baluc
 - بافندگان: تیموری‌ها، از گروه‌های ایماق خراسان و هرات؛ یعقوب‌خانی نام شاخه یا طرحی از آنان است
 - دوره: نمونه‌های شناخته‌شده از سدهٔ نوزدهم
 - نقشه: قابی و خشتی، محرابی، سراسری
-- نقش‌ها: قلاب، واگیره‌ای، درختی، هشت‌ضلعی
+- نقش‌ها: گل لوزی، قلاب، واگیره‌ای، درختی، هشت‌ضلعی
 - چه اندازه مطمئنیم: متوسط: اصل مطلب منبع دارد، ولی شاید جزئیات قطعی نباشد
 - بخشی از: [قالیچهٔ بلوچ](<baluch.md>)
 - گونه‌های درون آن: [سجادهٔ دختر قاضی](<dokhtar-qazi.md>)
@@ -111,6 +115,10 @@ The figures come from two dark prayer rugs in the V&A, catalogued there as Baluc
 - **[سجادهٔ دختر قاضی](<dokhtar-qazi.md>)**: دختر قاضی همیشه محرابی است و درختچه‌های ریز یک‌شکل دارد
 - **[قالیچهٔ بلوچ](<baluch.md>)**: بلوچ معمولاً سفید و قرمز روشن‌تری دارد
 
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[صالح‌آباد](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/119>)
+
 
 </div>
 
@@ -118,6 +126,7 @@ The figures come from two dark prayer rugs in the V&A, catalogued there as Baluc
 
 - Yaqub-Khani lattice · شبکهٔ یعقوب‌خانی: [Rug, Timuri people, 1996.71](<https://collections.discovernewfields.org/art/artwork/29065>), late 19th century, Indianapolis Museum of Art at Newfields, 1996.71
 - Dark prayer rug with a hidden arch · سجادهٔ تاریک با هشت‌ضلعی و محراب پنهان: [Prayer carpet, IS.1690-1883](<https://collections.vam.ac.uk/item/O76666/>), 1850–1880, Victoria and Albert Museum, London, IS.1690-1883
+- Soft red compartment design, Timuri or Yaqub-Khani · خانه‌بندی سرخ ملایم، تیموری یا یعقوب‌خانی: [Antique Baluch rug with traditional Timuri or Yaqub Khani tribal design, R-1211](<https://www.sellingantiques.co.uk/431881/antique-baluch-rug-with-traditional-timuri-or-yaqub-khani-tribal-design-circa-1900/>), about 1900, Cotswold Oriental Rugs
 
 ## Our drawings of it · نقاشی‌های ما از آن
 

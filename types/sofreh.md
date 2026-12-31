@@ -2,6 +2,8 @@
 
 [All types](README.md) · [Carpets](../GALLERY.md) · [Glossary](../GLOSSARY.md) · [This page in the guide](https://orapom.github.io/persian-carpets/#/type/sofreh)
 
+<img src="../images/small/sofreh-ardi-qaen-1.webp" width="720" alt="Flour sofreh of Qaenat: a new drawing after this type">
+
 ## Sofreh (tribal bread and flour cloth)
 
 **Small square flatweave for dough and bread, with an open field and a toothed border.**
@@ -14,6 +16,7 @@
 - Layout: Open field, Medallion, Stripes
 - Motifs: finger, teeth, sun cross, Zigzag, saw teeth, Tree, eyes, chain
 - How sure we are: high: good sources agree
+- Types within it: [Flour sofreh of Qaenat](<sofreh-ardi-qaen.md>)
 
 Bread is respected in Iran, and so is the cloth on which it lies. The flour sofreh was laid under the kneading trough, its corners were folded over the dough to keep it warm while it rose, the balls of dough were set out on it, and the baked bread was wrapped in it. That is why its centre is plain, camel or white wool without pattern: as Parviz Tanavoli explains, out of respect no design should interfere with the bread. The pattern is at the sides, in teeth and fingers that reach from the border into the field. In Qaenat the bride's sofreh has a cream ground and the groom's a red one, and both go to the new home. At Kamu near Kashan sofrehs with very plain, striking designs were woven, and Tanavoli published a small catalogue of them in 1998. The Baluch sofreh is square and dark, and long ones were made for guests. Today plastic has taken the place of the sofreh, and the old ones hang on walls. The Kurdish sofreh of Khorasan has an entry of its own.
 
@@ -52,6 +55,10 @@ In Qaenat kilim, palas and knotted areas are combined in one piece
 - **[Sofreh-kordi, Kurdish kilim of Quchan](<kordi-sofreh.md>)**: The Kurdish sofreh is long, with several patterned panels
 - **[Ru-korsi](<ru-korsi.md>)**: Ru-korsi is larger and spreads from the centre to four sides
 
+### Villages, clans, workshops and designs within it
+
+[Sofreh-ardi of South Khorasan](<https://sk.mcth.ir/news/handicrafts/20518/>), [Khaledabad and Kabirabad sofreh](<https://lisbon-express.wipo.int/pdf/CRTINF_6273_Current%20information%20-%20AO-1035.pdf>)
+
 <div dir="rtl">
 
 ## سفرهٔ عشایری (سفرهٔ آردی و نان)
@@ -64,8 +71,9 @@ In Qaenat kilim, palas and knotted areas are combined in one piece
 - بافندگان: زنان بلوچ، افشار، کرد، بختیاری؛ روستاهای کمو و قاینات
 - دوره: سدهٔ نوزدهم تا امروز
 - نقشه: کف‌ساده، ترنج‌دار، محرمات
-- نقش‌ها: جناغی و دندانه، درختی
+- نقش‌ها: انگشتی، دندانه، چلیپای خورشیدی، جناغی و دندانه، درختی، چشم‌ها، زنجیره
 - چه اندازه مطمئنیم: زیاد: منابع خوب با هم می‌خوانند
+- گونه‌های درون آن: [سفره آردی قاینات](<sofreh-ardi-qaen.md>)
 
 نان در ایران حرمت دارد و پارچه‌ای که نان بر آن می‌نهند نیز. سفرهٔ آردی را زیر تشت خمیر می‌انداختند، گوشه‌هایش را روی خمیر می‌کشیدند تا گرم بماند و ور بیاید، چانه‌ها را روی آن می‌چیدند و نان پخته را در آن می‌پیچیدند. برای همین متنش ساده است: پشم شتری یا سفید بی‌نقش، تا به گفتهٔ پرویز تناولی، از سر احترام، نقش با نان درنیامیزد. نقش در کناره‌هاست؛ دندانه‌ها و انگشت‌هایی که از حاشیه رو به متن می‌آیند. در قاینات سفرهٔ دختر زمینهٔ کرم و سفرهٔ پسر زمینهٔ سرخ دارد و هر دو را به خانهٔ نو می‌برند. در کمو، نزدیک کاشان، سفره‌هایی با طرح‌های بسیار ساده و چشم‌گیر می‌بافتند که تناولی در سال ۱۹۹۸ دفتر کوچکی دربارهٔ آن‌ها منتشر کرد. سفرهٔ بلوچ مربع و تیره است و سفرهٔ بلند برای مهمانی. امروز نایلون جای سفره را گرفته و آن‌ها بر دیوار آویخته می‌شوند.
 
@@ -101,6 +109,10 @@ In Qaenat kilim, palas and knotted areas are combined in one piece
 - **[سفره‌کردی (گلیم کردهای خراسان)](<kordi-sofreh.md>)**: سفره‌کردی دراز است و چند متن پرنقش دارد
 - **[روکرسی](<ru-korsi.md>)**: روکرسی بزرگ‌تر است و نقش از میان به چهار سو می‌رود
 
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[سفرهٔ آردی خراسان جنوبی](<https://sk.mcth.ir/news/handicrafts/20518/>)، [سفرهٔ خالدآباد و کبیرآباد](<https://lisbon-express.wipo.int/pdf/CRTINF_6273_Current%20information%20-%20AO-1035.pdf>)
+
 
 </div>
 
@@ -111,6 +123,17 @@ In Qaenat kilim, palas and knotted areas are combined in one piece
 - Kamu: eyes on camel hair · کمو: چشم‌ها بر پشم شتر: [Antique bread sofreh, Kamo, north-central Persia](<https://brianmacdonaldantiquerugs.co.uk/1187154/antique-bread-sofreh-kamo-northcentral-persia/>), late 19th century, Brian MacDonald Antique Rugs
 - Afshar: upright zigzags · افشار: زیگزاگ‌های ایستاده: [Semi-antique kilim from Afshar sofreh in Iran, 97 x 100 cm](<https://www.nomada.biz/en/producto/semi-antique-afshar-sofreh-kilim-from-iran-97x100-cms/>), 1960s, Nómada, Barcelona
 - Baluch: trees on camel ground · بلوچ: درختان بر شتری: [Baluch flatwoven sofreh with abstracted trees](<https://www.rugrabbit.com/node/174937>), not given, rugrabbit.com, node 174937 (Ben Banayan)
+
+## Our drawings of it · نقاشی‌های ما از آن
+
+New drawings after the type, made in code. They are not pictures of real carpets.
+
+**Flour sofreh of Qaenat · سفرهٔ آردی قاینات**
+
+| ivory · عاجی | natural white · سفید خودرنگ | red · سرخ | terracotta · سفالی |
+|:-:|:-:|:-:|:-:|
+| <a href="../images/sofreh-ardi-qaen/sofreh-ardi-qaen-1.webp"><img src="../images/small/sofreh-ardi-qaen-1.webp" width="180" loading="lazy" alt="Flour sofreh of Qaenat, ivory"></a> | <a href="../images/sofreh-ardi-qaen/sofreh-ardi-qaen-2.webp"><img src="../images/small/sofreh-ardi-qaen-2.webp" width="180" loading="lazy" alt="Flour sofreh of Qaenat, natural white"></a> | <a href="../images/sofreh-ardi-qaen/sofreh-ardi-qaen-3.webp"><img src="../images/small/sofreh-ardi-qaen-3.webp" width="180" loading="lazy" alt="Flour sofreh of Qaenat, red"></a> | <a href="../images/sofreh-ardi-qaen/sofreh-ardi-qaen-4.webp"><img src="../images/small/sofreh-ardi-qaen-4.webp" width="180" loading="lazy" alt="Flour sofreh of Qaenat, terracotta"></a> |
+| [drawn after · کشیده از روی](<https://rajshomar.birjand.ac.ir/article_1394_8fd759b88cccf6f1a5bb3e1d2ce74284.pdf>) | [drawn after · کشیده از روی](<https://rajshomar.birjand.ac.ir/article_1394_8fd759b88cccf6f1a5bb3e1d2ce74284.pdf>) | [drawn after · کشیده از روی](<https://rajshomar.birjand.ac.ir/article_1394_8fd759b88cccf6f1a5bb3e1d2ce74284.pdf>) | [drawn after · کشیده از روی](<https://rajshomar.birjand.ac.ir/article_1394_8fd759b88cccf6f1a5bb3e1d2ce74284.pdf>) |
 
 ## Sources · منابع
 

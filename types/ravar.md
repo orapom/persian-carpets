@@ -55,6 +55,10 @@ The density comes from an Iranian source.
 
 - **[Kerman](<kerman.md>)**: 20th-century Kerman is coarser and longer in pile.
 
+### Villages, clans, workshops and designs within it
+
+[Leyli's camel (composite animal) rug of Ravar](<https://goljaam.icsa.ir/article-1-743-fa.html>), [Yavar (Abbas Khan Nakhaei)](<http://www.karayan.ir/kermancar/joghker/>), [Panj-Ali Khan Nakhaei](<http://www.karayan.ir/kermancar/joghker/>), [Yasaei](<http://www.karayan.ir/kermancar/joghker/>), [Niazmand](<http://www.karayan.ir/kermancar/joghker/>), [Feyzabad and Tarz of Ravar](<http://www.karayan.ir/kermancar/joghker/>)
+
 <div dir="rtl">
 
 ## راور
@@ -104,6 +108,10 @@ The density comes from an Iranian source.
 ### با چه اشتباه می‌شود
 
 - **[کرمان](<kerman.md>)**: کرمان سدهٔ بیستم درشت‌تر و پرزبلندتر است.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[قالیچهٔ درون‌ترکیبی «شتر لیلی» راور](<https://goljaam.icsa.ir/article-1-743-fa.html>)، [یاور، عباس‌خان نخعی](<http://www.karayan.ir/kermancar/joghker/>)، [پنجعلی‌خان نخعی](<http://www.karayan.ir/kermancar/joghker/>)، [یاسایی](<http://www.karayan.ir/kermancar/joghker/>)، [نیازمند](<http://www.karayan.ir/kermancar/joghker/>)، [فیض‌آباد، طرز](<http://www.karayan.ir/kermancar/joghker/>)
 
 
 </div>

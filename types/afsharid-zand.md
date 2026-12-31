@@ -54,6 +54,10 @@ Asymmetric in Khorasan and Kerman, symmetric in Kurdistan.
 - **[Isfahan red-ground carpets (Herat, Indo-Persian)](<isfahan-red-ground.md>)**: Their Safavid ancestors: large plans and smooth lines.
 - **[Qajar carpet revival](<qajar-revival.md>)**: The Qajar period wove the same designs in large sizes for export.
 
+### Villages, clans, workshops and designs within it
+
+[Mohammad Sharif Kermani](<https://irancarpet.ir/%D8%A7%D8%B2-%D9%87%D8%B2%D8%A7%D8%B1-%DA%AF%D9%84-%D9%82%D8%A7%D9%84%DB%8C-%DA%A9%D8%B1%D9%85%D8%A7%D9%86-%D8%AA%D8%A7-%D8%B3%D8%B1%D9%88/>)
+
 <div dir="rtl">
 
 ## قالی‌های دورهٔ افشار و زند
@@ -104,6 +108,10 @@ Asymmetric in Khorasan and Kerman, symmetric in Kurdistan.
 
 - **[قالی زمینه‌قرمز اصفهان (هرات، هندوایرانی)](<isfahan-red-ground.md>)**: نیاکان صفوی این قالی‌ها: نقشهٔ بزرگ، خط نرم.
 - **[رونق دوبارهٔ قالی در دورهٔ قاجار](<qajar-revival.md>)**: قاجاری‌ها همین طرح‌ها را برای صادرات در اندازه‌های بزرگ بافتند.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[محمد شریف کرمانی](<https://irancarpet.ir/%D8%A7%D8%B2-%D9%87%D8%B2%D8%A7%D8%B1-%DA%AF%D9%84-%D9%82%D8%A7%D9%84%DB%8C-%DA%A9%D8%B1%D9%85%D8%A7%D9%86-%D8%AA%D8%A7-%D8%B3%D8%B1%D9%88/>)
 
 
 </div>

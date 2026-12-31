@@ -2,7 +2,7 @@
 
 # <!-- name -->Persian Carpets · فرش‌های ایرانی<!-- /name -->
 
-Which carpets are there, where do they come from, and how do you tell one from another? A gallery to walk through, in Persian and English: <!-- count -->376 types of carpet, 562 drawn carpets, 122 words explained<!-- /count -->.
+Which carpets are there, where do they come from, and how do you tell one from another? A gallery to walk through, in Persian and English: <!-- count -->446 types of carpet, 733 drawn carpets, 122 words explained<!-- /count -->.
 
 ## [Open the gallery →](https://orapom.github.io/persian-carpets/?lang=en)
 
@@ -19,7 +19,7 @@ Which carpets are there, where do they come from, and how do you tell one from a
 </p>
 <!-- /grid -->
 
-**Free for any use.** Texts, pictures, data and code are [CC0 1.0](LICENSE): use them, change them, print them, sell them, without asking and without naming anyone. The one exception is the two fonts of the page, [Vazirmatn and Inter](page/fonts/), which are under the [Open Font Licence](page/fonts/OFL.txt).
+**Free for any use.** Texts, pictures, data and code are [CC0 1.0](LICENSE): use them, change them, print them, sell them, without asking and without naming anyone. The one exception is the two fonts of the page, [Vazirmatn and Inter](page/fonts/), which are under the [Open Font Licence](page/fonts/OFL.txt).<!-- woven --><!-- /woven -->
 
 **What the pictures are.** New drawings after traditional types, made in code with the help of AI. They are not photographs or copies of real carpets. The texts were gathered with the help of AI from the sources they name and have not been reviewed by a specialist; [corrections are welcome](https://github.com/orapom/persian-carpets/issues). Every type says how sure its text is.
 
@@ -43,7 +43,7 @@ Nothing to install.
   import { plan } from 'https://orapom.github.io/persian-carpets/src/compose.js';
   import designs from 'https://orapom.github.io/persian-carpets/src/designs/city.js';
 
-  const id = 'kashan-medallion', v = 1;               // v: 0 to 3
+  const id = 'kashan-medallion', v = 1;               // v: its variant, counted from 0
   document.body.append(now(designs[id], { ...plan(id, 'city', v), v, width: 1920, height: 1280 }));
 </script>
 ```
@@ -66,11 +66,11 @@ To correct a fact or add a type or a carpet, see [CONTRIBUTING.md](CONTRIBUTING.
 
 ## فارسی
 
-چه فرش‌هایی هست، از کجا می‌آیند و چطور یکی را از دیگری بشناسیم؟ نگارخانه‌ای برای گشتن و یاد گرفتن، به فارسی و انگلیسی: <!-- count-fa -->۳۷۶ نوع فرش، ۵۶۲ فرش کشیده‌شده و شرح ۱۲۲ واژه<!-- /count-fa -->.
+چه فرش‌هایی هست، از کجا می‌آیند و چطور یکی را از دیگری بشناسیم؟ نگارخانه‌ای برای گشتن و یاد گرفتن، به فارسی و انگلیسی: <!-- count-fa -->۴۴۶ نوع فرش، ۷۳۳ فرش کشیده‌شده و شرح ۱۲۲ واژه<!-- /count-fa -->.
 
 ### [باز کردن نگارخانه ←](https://orapom.github.io/persian-carpets/?lang=fa)
 
-**آزاد برای هر کاری.** متن، تصویر، داده و کد با [CC0 1.0](LICENSE) منتشر شده است: به کار ببرید، تغییر دهید، چاپ کنید و بفروشید، بی‌آنکه اجازه بگیرید یا نامی ببرید. تنها استثنا دو قلم صفحه، [وزیرمتن و Inter](page/fonts/)، است که با [پروانهٔ آزاد قلم (OFL)](page/fonts/OFL.txt) منتشر شده‌اند.
+**آزاد برای هر کاری.** متن، تصویر، داده و کد با [CC0 1.0](LICENSE) منتشر شده است: به کار ببرید، تغییر دهید، چاپ کنید و بفروشید، بی‌آنکه اجازه بگیرید یا نامی ببرید. تنها استثنا دو قلم صفحه، [وزیرمتن و Inter](page/fonts/)، است که با [پروانهٔ آزاد قلم (OFL)](page/fonts/OFL.txt) منتشر شده‌اند.<!-- woven-fa --><!-- /woven-fa -->
 
 **تصویرها چه هستند.** نقاشی‌هایی تازه از روی نوع‌های سنتی‌اند که با کد و به کمک هوش مصنوعی ساخته شده‌اند، نه عکس یا رونوشت فرش‌های واقعی. متن‌ها با کمک هوش مصنوعی از منابع نام‌برده گرد آمده و کارشناسی آن‌ها را بازبینی نکرده است؛ [از هر اصلاحی استقبال می‌کنیم](https://github.com/orapom/persian-carpets/issues).
 

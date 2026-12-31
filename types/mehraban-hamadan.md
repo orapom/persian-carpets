@@ -57,6 +57,10 @@ The range is worked out from 20–45 raj per 7 cm.
 - **[Bijar](<bijar.md>)**: In Bijar the rose bunches are joined by stems.
 - **[Mehraban](<mehraban.md>)**: The Mehraban of Azerbaijan belongs to the Heriz group.
 
+### Villages, clans, workshops and designs within it
+
+[Ramishan](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/120>), [Taherlu](<https://ahmadcarpets.com/bakhtyari/>)
+
 <div dir="rtl">
 
 ## مهربان
@@ -108,6 +112,10 @@ The range is worked out from 20–45 raj per 7 cm.
 
 - **[بیجار](<bijar.md>)**: سه‌گل بیجار با ساقه به هم پیوسته است.
 - **[مهربان](<mehraban.md>)**: مهربان آذربایجان به گروه هریس تعلق دارد.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[رامیشان](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/120>)، [طاهرلو](<https://ahmadcarpets.com/bakhtyari/>)
 
 
 </div>

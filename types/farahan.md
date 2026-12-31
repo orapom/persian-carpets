@@ -57,6 +57,10 @@ Density is converted from the knot counts in Hawley (1913). He also met the symm
 - **[Farahan Sarouk](<farahan-sarouk.md>)**: Farahan Sarouk is finer and has a curving medallion with corners; Farahan is more often a herati repeat.
 - **[Mushkabad](<mushkabad.md>)**: Mushkabad weaves the same herati larger, coarser and with longer pile.
 
+### Villages, clans, workshops and designs within it
+
+[Farmahin](<https://persianrugvillage.com/persian-rugs/>), [Morgh-o-mahi](<https://rugtherock.com/blogs/magazine/herati-pattern-persian-rugs>)
+
 <div dir="rtl">
 
 ## فراهان
@@ -70,7 +74,7 @@ Density is converted from the knot counts in Hawley (1913). He also met the symm
 - بافندگان: بافندگان روستایی دشت فراهان
 - دوره: بیشتر نمونه‌های مشهور از سدهٔ سیزدهم هجری‌اند؛ امروز بافت این ناحیه بیشتر به نام ساروق فروخته می‌شود
 - نقشه: سراسری، ترنج‌دار، کف‌ساده، محرابی
-- نقش‌ها: ماهی‌درهم (هراتی)، گل‌حنایی، گل نیم‌رخ (پالمت)، حاشیهٔ سماوری (لاک‌پشتی)، برگ داسی
+- نقش‌ها: ماهی‌درهم (هراتی)، گل‌حنایی، مستوفی، گل نیم‌رخ (پالمت)، حاشیهٔ سماوری (لاک‌پشتی)، برگ داسی
 - چه اندازه مطمئنیم: زیاد: منابع خوب با هم می‌خوانند
 - گونه‌های درون آن: [فراهان ساروق](<farahan-sarouk.md>)
 
@@ -108,6 +112,10 @@ Density is converted from the knot counts in Hawley (1913). He also met the symm
 
 - **[فراهان ساروق](<farahan-sarouk.md>)**: فراهان ساروق ریزبافت‌تر است و ترنج گردان با لچک دارد؛ فراهان بیشتر تکرار ماهی‌درهم است.
 - **[مشک‌آباد](<mushkabad.md>)**: مشک‌آباد همان نقشهٔ ماهی را درشت‌تر و با پرز بلندتر می‌بافد.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[فرمهین](<https://persianrugvillage.com/persian-rugs/>)، [مرغ و ماهی](<https://rugtherock.com/blogs/magazine/herati-pattern-persian-rugs>)
 
 
 </div>

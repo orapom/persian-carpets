@@ -54,6 +54,10 @@ Based on trade guides; we found no documented knot count.
 - **[Hosseinabad](<hosseinabad.md>)**: Hosseinabad uses the same herati mostly in rugs and runners.
 - **[Mehraban](<mehraban.md>)**: Mehraban is seldom large and often has a camel or cream ground.
 
+### Villages, clans, workshops and designs within it
+
+[Ainabad](<https://www.scribd.com/document/809674878/Carpet-1>)
+
 <div dir="rtl">
 
 ## بی‌بیک‌آباد
@@ -104,6 +108,10 @@ Based on trade guides; we found no documented knot count.
 
 - **[حسین‌آباد](<hosseinabad.md>)**: حسین‌آباد همان ماهی را بیشتر در قالیچه و کناره دارد.
 - **[مهربان](<mehraban.md>)**: مهربان به‌ندرت بزرگ است و زمینه‌ی شتری یا کرم دارد.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[عین‌آباد](<https://www.scribd.com/document/809674878/Carpet-1>)
 
 
 </div>

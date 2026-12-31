@@ -1246,8 +1246,8 @@ export function* carpet(design, o = {}) {
   const v = o.v || 0, width = o.width || 3840, height = o.height || 2560;
   const units = o.units || o.exact || 1100, k = max(width, height) / units, z = o.exact ? 1 : units / 1100, hem = o.inset ? HEM * z : 0;
   const c = cnv(width, height), g = ctx(c), W = width / k, H = height / k, w = W - 2 * hem, h = H - 2 * hem, p = { ...design.dyes[v] };
-  // the centre, and the measures a design is set out from: L the heart of the carpet, W half of its medallion
-  const at = { cx: w / 2 + (o.shift || 0), cy: h / 2, L: o.L || 165, W: o.W || 350, R: 264, seed: 4 + v, v, e: 1 };
+  // the centre, and the measures a design is set out from: L the heart of the carpet, W half of its medallion; full says that the whole carpet is shown, not a piece
+  const at = { cx: w / 2 + (o.shift || 0), cy: h / 2, L: o.L || 165, W: o.W || 350, R: 264, seed: 4 + v, v, e: 1, full: o.full };
   K = k;
   g.scale(k, k);
   g.fillStyle = p.g;

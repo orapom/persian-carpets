@@ -52,6 +52,10 @@ Structure cannot be read from a painting.
 - **Large pattern Holbein carpets**: Anatolian Holbein carpets share the octagons and kufic-like border, but they survive as objects and are Turkish work.
 - **[Safavid medallion carpets (Ardabil and Tabriz)](<safavid-medallion.md>)**: In Safavid carpets one large medallion rules the field; in Timurid painting small cells mostly repeat.
 
+### Villages, clans, workshops and designs within it
+
+Ilkhanid carpets in painting, [Benaki Timurid fragment](<https://www.azerbaijanrugs.com/historic/historic_carpets_index.htm>)
+
 <div dir="rtl">
 
 ## قالی‌های تیموری در نگارگری
@@ -65,7 +69,7 @@ Structure cannot be read from a painting.
 - بافندگان: ناشناخته؛ هیچ قالی‌ای با اطمینان به این دوره نسبت داده نشده است
 - دوره: دورهٔ تیموری، سدهٔ هشتم تا آغاز سدهٔ دهم هجری
 - نقشه: واگیره‌ای، ترنج‌دار
-- نقش‌ها: هشت‌ضلعی، ستاره، چلیپا، حاشیهٔ کوفی، اسلیمی
+- نقش‌ها: هشت‌ضلعی، ستاره، چلیپا، گره‌سازی، حاشیهٔ کوفی، اسلیمی
 - چه اندازه مطمئنیم: کم: منابع اندک‌اند یا با هم نمی‌خوانند
 
 از قالی‌های تیموری نمونهٔ مسلمی در دست نیست، اما نگارگران آن‌ها را زیر پای شاهان و مهمانان با دقت کشیده‌اند. ایمی بریگز در دو مقاله (۱۹۴۰ و ۱۹۴۶) ۱۲۲ قالی را از ۵۷ نسخه گرد آورد و به دو دسته بخش کرد: هندسی، و اسلیمی و گل‌دار. در دستهٔ نخست متن مانند کاشی‌کاری از هشت‌پر، ستاره و چلیپا ساخته می‌شود و حاشیه پیچ‌هایی شبیه خط کوفی دارد. در دستهٔ دوم که به‌ویژه در پایان سدهٔ نهم رواج گرفت، ساقه‌های گردان، اسلیمی و ترنج پیدا می‌شود. کورت اردمان این چرخش را «انقلاب طرح قالی» نامید. سفرنامه‌ها هم گواهی می‌دهند: کلاویخو از کف‌های پوشیده از فرش در سمرقند نوشته و باربارو از قالی‌های اوزون‌حسن در تبریز. باید با احتیاط به این نگاره‌ها نگاه کرد، چون نقاش ناچار نبوده قالی واقعی را مو به مو بکشد؛ منتقدان بریگز هم همین را یادآور شده‌اند. زیبایی این گروه در نظم آرام آن است: خانه‌های کوچک، رنگ‌های یک در میان و حاشیه‌ای که مانند نوشته است و خوانده نمی‌شود.
@@ -100,6 +104,10 @@ Structure cannot be read from a painting.
 
 - **Large pattern Holbein carpets**: قالی‌های هولباین آناتولی همان هشت‌پر و حاشیهٔ کوفی‌نما را دارند، ولی خودشان مانده‌اند و گره متقارن دارند.
 - **[قالی ترنج‌دار صفوی (اردبیل و تبریز)](<safavid-medallion.md>)**: در قالی صفوی ترنج بزرگ همهٔ متن را رهبری می‌کند؛ در نگاره‌های تیموری بیشتر تکرار خانه‌هاست.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+قالی‌های ایلخانی در نگارگری، [پاره‌قالی تیموری موزهٔ بناکی](<https://www.azerbaijanrugs.com/historic/historic_carpets_index.htm>)
 
 
 </div>

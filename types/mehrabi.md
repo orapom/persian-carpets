@@ -53,6 +53,10 @@ Depends on the place of weaving
 - **[Salting and Topkapi group](<salting-topkapi.md>)**: Safavid court niche rugs with writing and metal thread
 - **[Hezar gol (thousand flowers)](<hezar-gol.md>)**: An arch filled with tiny flowers from one vase
 
+### Villages, clans, workshops and designs within it
+
+[Turkmen namazlyk](<https://goljaam.icsa.ir/article-1-367-fa.html>), [Goldani mehrabi](<https://www.carpetmaster.ir/tarheh-farsh/>), [Mehrabi derakhti](<https://www.carpetmaster.ir/tarheh-farsh/>), [Mehrabi durnama](<https://saghar-art.blogfa.com/post/16>), [Barmal of Mahabad and Paveh](<https://www.cgie.org.ir/fa/article/257587/سجاده>)
+
 <div dir="rtl">
 
 ## محرابی
@@ -100,6 +104,10 @@ Depends on the place of weaving
 
 - **[گروه سالتینگ و جانمازی‌های توپکاپی](<salting-topkapi.md>)**: جانمازی‌های درباری صفوی با نوشته و نخ فلزی
 - **[هزارگل](<hezar-gol.md>)**: طاق پر از گل‌های ریز از یک گلدان
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[نمازلیق ترکمن](<https://goljaam.icsa.ir/article-1-367-fa.html>)، [گلدانی محرابی](<https://www.carpetmaster.ir/tarheh-farsh/>)، [محرابی درختی](<https://www.carpetmaster.ir/tarheh-farsh/>)، [محرابی دورنما](<https://saghar-art.blogfa.com/post/16>)، [برمال](<https://www.cgie.org.ir/fa/article/257587/سجاده>)
 
 
 </div>

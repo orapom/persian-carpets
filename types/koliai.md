@@ -56,6 +56,10 @@ One Iranian source calls the Sonqor knot asymmetric, but most give symmetric. La
 - **[Bijar](<bijar.md>)**: Bijar is double-wefted, stiffer and finer.
 - **[Kakaberu](<kakaberu.md>)**: Kakaberu has dark, muted colours.
 
+### Villages, clans, workshops and designs within it
+
+[Akbarabad (one and two flowers)](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/117>), [Shah-Veys flower](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/117>), [Abdollahi](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/117>), [Sikh-kababi](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/117>)
+
 <div dir="rtl">
 
 ## کلیایی
@@ -69,7 +73,7 @@ One Iranian source calls the Sonqor knot asymmetric, but most give symmetric. La
 - بافندگان: زنان ایل یکجانشین کرد کلیایی و دیگر بافندگان سنقر
 - دوره: رابینو در ۱۹۰۷ از بافندگی زنان کلیایی نوشته است؛ هنوز بافته می‌شود
 - نقشه: لچک‌ترنج، واگیره‌ای، چندترنجی، تصویری، کناره
-- نقش‌ها: میناخانی، ماهی‌درهم (هراتی)، بته‌جقه، گل چندپر، حاشیهٔ سماوری (لاک‌پشتی)
+- نقش‌ها: شبکهٔ لانه‌زنبوری، میناخانی، ماهی‌درهم (هراتی)، بته‌جقه، گل چندپر، حاشیهٔ سماوری (لاک‌پشتی)
 - چه اندازه مطمئنیم: متوسط: اصل مطلب منبع دارد، ولی شاید جزئیات قطعی نباشد
 
 کلیایی‌ها ایلی کرد در شهرستان سنقرند که دیرزمانی است یکجا نشسته‌اند. رابینو در ۱۹۰۷ نوشت که زنانشان بیشتر قالی می‌بافند و از قول ادواردز آورده‌اند که روزگاری تولید این ناحیه با همه‌ی کردستان برابری می‌کرد. از همین رو نام کلیایی گاه برای هر قالیچه‌ی کردی به کار رفته است. سنقر مرکز بازار آن است و همه‌ی بافندگانش کلیایی نیستند؛ ما سنقر و کلیایی را یک گونه گرفته‌ایم. بافت بیشتر تک‌پود، درشت و بسیار محکم است، با چله‌ی پنبه‌ای در کارهای تازه و پشمی در کارهای کهنه. فهرست محلی نقش‌ها خود شعری است: بازوبندی، سماوری، تلفنی، سم گاوی، شب‌پره، قایقی. در کرمانشاه به هر نقش «گل» می‌گویند. طرحی که در بازار تخت جمشید نام دارد ترنجی سرخ و آتشین با دو سر تیره است و ربط روشنی به کاخ ندارد. آشناترین چهره شبکه‌ی قهوه‌ای لانه‌زنبوری است که ترنجی روی آن می‌نشیند. نیروی این فرش‌ها در آزادی خیال بافنده است.
@@ -106,6 +110,10 @@ One Iranian source calls the Sonqor knot asymmetric, but most give symmetric. La
 
 - **[بیجار](<bijar.md>)**: بیجار دوپود، سفت‌تر و ریزبافت‌تر است.
 - **[کاکابرو](<kakaberu.md>)**: کاکابرو رنگ‌های تیره و خاموش دارد.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[یک‌گل و دوگل اکبرآباد](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/117>)، [تک‌گل شاه‌ویس](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/117>)، [عبدالهی](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/117>)، [سیخ‌کبابی](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/117>)
 
 
 </div>

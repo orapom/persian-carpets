@@ -54,6 +54,10 @@ Slit weave and dovetailing
 
 - **[Varamin kilim](<varamin-kilim.md>)**: Varamin eye-dazzlers are broader and more colourful
 
+### Villages, clans, workshops and designs within it
+
+Shahsavan of Saveh (Baghdadi), [Khalaj kilim](<https://dyadartisans.com/guide>)
+
 <div dir="rtl">
 
 ## گلیم ساوه
@@ -67,7 +71,7 @@ Slit weave and dovetailing
 - بافندگان: شاهسون‌های بغدادی و روستاییان ساوه
 - دوره: سدهٔ نوزدهم و بیستم
 - نقشه: سراسری، محرمات
-- نقش‌ها: لوزی
+- نقش‌ها: لوزی، لوزی‌های چشم‌نواز، نوار
 - چه اندازه مطمئنیم: کم: منابع اندک‌اند یا با هم نمی‌خوانند
 - بخشی از: [گلیم شاهسون](<shahsevan-kilim.md>)
 - گونه‌های درون آن: [گلیم زرند](<zarand-kilim.md>)
@@ -104,6 +108,10 @@ Slit weave and dovetailing
 ### با چه اشتباه می‌شود
 
 - **[گلیم ورامین](<varamin-kilim.md>)**: ورامین چشم‌فریب رنگین‌تر و پهن‌تر است
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+شاهسون بغدادی ساوه، [گلیم خلج](<https://dyadartisans.com/guide>)
 
 
 </div>

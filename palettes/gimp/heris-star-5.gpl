@@ -1,0 +1,12 @@
+GIMP Palette
+Name: Stepped medallion in the manner of Heriz, black
+Columns: 8
+# CC0, free for any use
+ 10   4   6	outline
+142  14  24	field
+ 22   8  11	second ground
+180  24  30	first motif colour
+106  11  20	second motif colour
+ 42  11  16	third motif colour
+126  17  24	stems and leaves
+ 84  16  26	second leaf

@@ -4,7 +4,7 @@
 
 ## Arab Jinni
 
-**A very rare group of pictorial rugs with four-armed deities, people, lions and imaginary beasts.**
+**A very rare group of pictorial rugs with four-armed deities, people, lions with suns and imaginary beasts.**
 
 - Also called: Jinni rug, Arab-e Jenni, قالیچهٔ عرب جنی, جنّی
 - Kind: Tribal
@@ -13,7 +13,7 @@
 - Weavers: A group of Fars Arabs who are not named in any old document
 - Period: About 1870 to 1930; one piece is dated 1919
 - Layout: Pictorial, Several medallions
-- Motifs: Human figure, four armed figure, Animals, Bird
+- Motifs: Human figure, four armed figure, lion and sun, Bird, Animals
 - How sure we are: high: good sources agree
 - Belongs to: [Arab Khamseh](<arab-khamseh.md>)
 
@@ -23,7 +23,7 @@ Perhaps no Persian rugs raise as many questions as this group. Cyrus Parham brou
 
 - Frontal people in striped dress
 - Four-armed figure with a conical hat
-- A lion in each of the four corners
+- Lion and sun in the four corners
 - Peacocks with triangular plumage and two-headed birds
 - White or blue ground without medallion
 
@@ -56,7 +56,7 @@ The sources read do not give the structure.
 
 ## عرب جنی
 
-**گروهی بسیار کمیاب از قالیچه‌های تصویری با ایزدان چهاردست، آدم‌ها، شیر و جانوران خیالی.**
+**گروهی بسیار کمیاب از قالیچه‌های تصویری با ایزدان چهاردست، آدم‌ها، شیر و خورشید و جانوران خیالی.**
 
 - نام‌های دیگر: Jinni rug، Arab-e Jenni، قالیچهٔ عرب جنی، جنّی
 - نوع: ایلی
@@ -65,7 +65,7 @@ The sources read do not give the structure.
 - بافندگان: گروهی از عرب‌های فارس که در هیچ سند کهنی نامی از آنان نیست
 - دوره: حدود ۱۸۷۰ تا ۱۹۳۰؛ یک نمونه تاریخ ۱۹۱۹ دارد
 - نقشه: تصویری، چندترنجی
-- نقش‌ها: پیکرهٔ آدمی، جانوران، مرغ و پرنده
+- نقش‌ها: پیکرهٔ آدمی، پیکرهٔ چهاردست، شیر و خورشید، مرغ و پرنده، جانوران
 - چه اندازه مطمئنیم: زیاد: منابع خوب با هم می‌خوانند
 - بخشی از: [عرب خمسه](<arab-khamseh.md>)
 
@@ -75,7 +75,7 @@ The sources read do not give the structure.
 
 - آدم‌های روبه‌رو با جامهٔ راه‌راه
 - پیکرهٔ چهاردست با کلاه مخروطی
-- شیر در چهار گوشه
+- شیر و خورشید در چهار گوشه
 - طاووس با پر سه‌گوش و مرغ دوسر
 - زمینهٔ سفید یا آبی بدون ترنج
 

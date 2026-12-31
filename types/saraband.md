@@ -8,7 +8,7 @@
 
 **Village rugs and runners covered with rows of small botehs whose tips turn left and right in alternate rows.**
 
-- Also called: Serabend, Sarabend, Mir, Mir-Sarabend, Boteh Mir, میر, بته‌میر, بته‌میری
+- Also called: Serabend, Sarabend, Mir, Mir-Sarabend, Boteh Mir, میر, بته‌میر, بته‌میری, Selvile, Sarawan
 - Kind: Village
 - Region: Arak, Farahan and Sarouk
 - Place: Saraband district, Shazand county
@@ -55,13 +55,17 @@ Hawley gives the asymmetric knot; Turkic-speaking villages are reported to weave
 - **[Farahan](<farahan.md>)**: Farahan has the herati, Saraband the boteh.
 - **[Qashqai](<qashqai.md>)**: Qashqai botehs are larger and more colourful, on wool warps.
 
+### Villages, clans, workshops and designs within it
+
+[Malmir](<https://fa.wikipedia.org/wiki/%D9%82%D8%A7%D9%84%DB%8C_%D8%A8%D8%B1%D9%88%D8%AC%D8%B1%D8%AF>), [Shazand](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/104>), [Malmir (Borujerd)](<https://fa.wikipedia.org/wiki/قالی_بروجرد>)
+
 <div dir="rtl">
 
 ## سرابند
 
 **قالی و کنارهٔ روستایی با ردیف‌های بتهٔ کوچک که سرشان یک‌درمیان برمی‌گردد.**
 
-- نام‌های دیگر: Serabend، Sarabend، Mir، Mir-Sarabend، Boteh Mir، میر، بته‌میر، بته‌میری
+- نام‌های دیگر: Serabend، Sarabend، Mir، Mir-Sarabend، Boteh Mir، میر، بته‌میر، بته‌میری، Selvile، Sarawan
 - نوع: روستایی
 - ناحیه: اراک، فراهان و ساروق
 - جا: سرابند، شهرستان شازند
@@ -104,6 +108,10 @@ Hawley gives the asymmetric knot; Turkic-speaking villages are reported to weave
 
 - **[فراهان](<farahan.md>)**: فراهان ماهی‌درهم دارد، سرابند بته.
 - **[قشقایی](<qashqai.md>)**: بتهٔ قشقایی درشت‌تر و رنگین‌تر است و چلهٔ پشمی دارد.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[مالمیر](<https://fa.wikipedia.org/wiki/%D9%82%D8%A7%D9%84%DB%8C_%D8%A8%D8%B1%D9%88%D8%AC%D8%B1%D8%AF>)، [شازند](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/104>)، [مال‌میر](<https://fa.wikipedia.org/wiki/قالی_بروجرد>)
 
 
 </div>

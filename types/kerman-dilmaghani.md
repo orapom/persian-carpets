@@ -6,7 +6,7 @@
 
 **A famous signature on Kerman carpets, of merchants who both ordered and exported them.**
 
-- Also called: Dilmaghani Kerman, Deilmaghani, دیلمقانی کرمان, احمد یزدان‌پناه
+- Also called: Dilmaghani Kerman, Deilmaghani, دیلمقانی کرمان, احمد یزدان‌پناه, Cyrus Crown Kerman
 - Kind: City
 - Region: Yazd and Kerman
 - Place: Kerman
@@ -56,14 +56,14 @@ The usual Kerman structure
 
 **امضایی پرآوازه بر قالی‌های کرمان، از بازرگانانی که هم سفارش می‌دادند و هم صادر می‌کردند.**
 
-- نام‌های دیگر: Dilmaghani Kerman، Deilmaghani، دیلمقانی کرمان، احمد یزدان‌پناه
+- نام‌های دیگر: Dilmaghani Kerman، Deilmaghani، دیلمقانی کرمان، احمد یزدان‌پناه، Cyrus Crown Kerman
 - نوع: شهری
 - ناحیه: یزد و کرمان
 - جا: کرمان
 - بافندگان: خاندان بازرگان دیلمقانی؛ در منابع ایرانی احمد یزدان‌پناه دیلمقانی
 - دوره: پایان سدهٔ نوزدهم تا میانهٔ سدهٔ بیستم، به تقریب
 - نقشه: واگیره‌ای، ترنج‌دار
-- نقش‌ها: بید مجنون، گل نیم‌رخ (پالمت)، گل سرخ
+- نقش‌ها: بید مجنون، گردی، گل نیم‌رخ (پالمت)، گل سرخ
 - چه اندازه مطمئنیم: متوسط: اصل مطلب منبع دارد، ولی شاید جزئیات قطعی نباشد
 - بخشی از: [کرمان](<kerman.md>)
 
@@ -103,6 +103,7 @@ The usual Kerman structure
 ## Real examples · نمونه‌های واقعی
 
 - Willow grove with flower roundels · بیدستان با دایره‌های گل: [Kerman signed Dilmaghani, no. 4228, 340 × 285 cm](<https://www.farmandgallery.com/product/all-flowers/large-all-flowers/kerman-dilmaghani/>), 19th century, by the dealer, Farmand Gallery, Rome
+- Round medallion on ivory · ترنج گرد روی عاجی: [Laver Kirman signed 'Dilmaghani', no. 4354](<https://www.claremontrug.com/antique-oriental-rugs-carpets/persian/neutral/laver-kirman-signed-dilmaghani-southeast-persian-4354>), about 1880, Claremont Rug Company (sold)
 
 ## Sources · منابع
 

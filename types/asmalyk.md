@@ -52,6 +52,10 @@ From the Powerhouse asmalyk.
 
 - **[Chuval and torba](<turkmen-bags.md>)**: The chuval is rectangular and has a flatwoven back
 
+### Villages, clans, workshops and designs within it
+
+[Dizlik](<https://galerieturkmen.com/glossary.html>)
+
 <div dir="rtl">
 
 ## آسمالیق
@@ -64,7 +68,7 @@ From the Powerhouse asmalyk.
 - بافندگان: بیشتر زنان یموت؛ نمونه‌های تکه و قره‌داشلی هم هست
 - دوره: از سدهٔ هجدهم یا نوزدهم تا آغاز بیستم
 - نقشه: واگیره‌ای، درختی، یک‌سویه
-- نقش‌ها: لوزی، درختی، سگ‌دوان
+- نقش‌ها: آشیق، لوزی، درختی، سگ‌دوان
 - چه اندازه مطمئنیم: زیاد: منابع خوب با هم می‌خوانند
 - بخشی از: [قالی یموت](<yomut.md>)
 
@@ -100,6 +104,10 @@ From the Powerhouse asmalyk.
 ### با چه اشتباه می‌شود
 
 - **[چووال و توربا](<turkmen-bags.md>)**: چووال چهارگوش است و پشت گلیمی دارد
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[دیزلیق](<https://galerieturkmen.com/glossary.html>)
 
 
 </div>

@@ -6,7 +6,7 @@
 
 **An all-wool rug with hooked diamonds, called pools, by settled Qashqai south of Isfahan.**
 
-- Also called: Yallameh, Yelameh, یلمهٔ بروجن, یلمهٔ علی‌آباد جمبزه, یلمهٔ طالخونچه, شکرلو
+- Also called: Yallameh, Yelameh, یلمهٔ بروجن, یلمهٔ علی‌آباد جمبزه, یلمهٔ طالخونچه, شکرلو, Yalameh of Aliabad, Dehaqan
 - Kind: Tribal
 - Region: Isfahan and Nain
 - Place: Talkhuncheh, Aliabad Jambazeh (Dehaghan) and Borujen
@@ -52,13 +52,17 @@ Some dealers give the asymmetric knot. Row count in Borujen 25 to 35.
 - **[Qashqai](<qashqai.md>)**: Qashqai work of Fars is finer and fuller, without such large hooks.
 - **[Sirjan](<sirjan.md>)**: Sirjan three-medallion rugs have plain diamonds and cotton warps.
 
+### Villages, clans, workshops and designs within it
+
+[Bandi Alvan](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/112>), [Yek-howz (Toranji Yalameh)](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/112>), [Yek-howz and do-howz](<https://carpetour.net/news/909/>), [Boroujen](<https://rugtherock.com/blogs/magazine/types-of-persian-rugs>)
+
 <div dir="rtl">
 
 ## یلمه
 
 **قالی تمام‌پشم با لوزی‌های قلاب‌دار، که «حوض» نامیده می‌شود، از قشقایی‌های یک‌جانشین جنوب اصفهان.**
 
-- نام‌های دیگر: Yallameh، Yelameh، یلمهٔ بروجن، یلمهٔ علی‌آباد جمبزه، یلمهٔ طالخونچه، شکرلو
+- نام‌های دیگر: Yallameh، Yelameh، یلمهٔ بروجن، یلمهٔ علی‌آباد جمبزه، یلمهٔ طالخونچه، شکرلو، Yalameh of Aliabad, Dehaqan
 - نوع: ایلی
 - ناحیه: اصفهان و نائین
 - جا: طالخونچه، علی‌آباد جمبزه (دهاقان) و بروجن
@@ -100,6 +104,10 @@ Some dealers give the asymmetric knot. Row count in Borujen 25 to 35.
 
 - **[قشقایی](<qashqai.md>)**: قشقایی فارس ریزتر و پرنقش‌تر است و لوزی‌هایش قلاب درشت ندارد.
 - **[سیرجان](<sirjan.md>)**: سه‌کلهٔ سیرجان لوزی‌های بی‌قلاب و تار پنبه‌ای دارد.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[بندی الوان](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/112>)، [یک‌حوض (ترنجی یلمه)](<https://www.incc.ir/about/provinces/agentType/View/PropertyID/112>)، [یک‌حوض و دوحوض](<https://carpetour.net/news/909/>)، [بروجن](<https://rugtherock.com/blogs/magazine/types-of-persian-rugs>)
 
 
 </div>

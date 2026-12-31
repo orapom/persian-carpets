@@ -10,6 +10,7 @@
   "yazd-kerman": {"en": "Yazd and Kerman", "fa": "یزد و کرمان"},
   "fars": {"en": "Fars", "fa": "فارس"},
   "lorestan-khuzestan": {"en": "Lorestan and Khuzestan", "fa": "لرستان و خوزستان"},
+  "caspian": {"en": "Gilan and Mazandaran", "fa": "گیلان و مازندران"},
   "khorasan": {"en": "Khorasan", "fa": "خراسان"},
   "turkmen": {"en": "Turkmen lands", "fa": "سرزمین‌های ترکمن"},
   "baluch": {"en": "Baluch lands and Sistan", "fa": "بلوچ و سیستان"},
@@ -48,21 +49,41 @@
   "ivory": {"hex": "#ece2cc", "en": "Ivory and white", "fa": "عاجی و سفید", "tones": ["ivory", "beige", "white", "silver"]},
   "black": {"hex": "#2a2625", "en": "Black and grey", "fa": "سیاه و خاکستری", "tones": ["black", "grey"]}
  },
- "tones": {
-  "crimson": "قرمز", "wine red": "شرابی", "salmon": "گلی‌نارنجی"
- },
+ "tones": {"crimson": "قرمز", "wine red": "شرابی", "salmon": "گلی‌نارنجی"},
  "structures": {
-  "medallion": "medallion", "medallion and corners": "medallion-corners", "all-over": "allover", "lattice": "repeat", "repeat in rows": "repeat",
-  "compartments": "compartment", "medallions in a row": "multi-medallion", "garden plan": "garden", "prayer niches": "prayer", "stripes": "stripes",
-  "directional": "directional", "scene": "pictorial", "radiating from the centre": "medallion"
+  "medallion": "medallion",
+  "medallion and corners": "medallion-corners",
+  "all-over": "allover",
+  "lattice": "repeat",
+  "repeat in rows": "repeat",
+  "compartments": "compartment",
+  "medallions in a row": "multi-medallion",
+  "garden plan": "garden",
+  "prayer niches": "prayer",
+  "stripes": "stripes",
+  "directional": "directional",
+  "scene": "pictorial",
+  "radiating from the centre": "medallion"
  },
  "confidence": {
-  "high": {"en": "high: good sources agree", "fa": "زیاد: منابع خوب با هم می‌خوانند",
-   "long": {"en": "Good sources agree on this type.", "fa": "منابع خوب دربارهٔ این گونه با هم می‌خوانند."}},
-  "medium": {"en": "medium: the main points are sourced, details may be uncertain", "fa": "متوسط: اصل مطلب منبع دارد، ولی شاید جزئیات قطعی نباشد",
-   "long": {"en": "The main points are well sourced; some details are uncertain.", "fa": "اصل مطلب منبع خوبی دارد، ولی برخی جزئیات قطعی نیست."}},
-  "low": {"en": "low: few sources, or they disagree", "fa": "کم: منابع اندک‌اند یا با هم نمی‌خوانند",
-   "long": {"en": "The sources on this type are few or disagree, so take the details as a first guide.", "fa": "منابع این گونه اندک‌اند یا با هم نمی‌خوانند؛ جزئیات را راهنمایی نخستین بدانید."}}
+  "high": {
+   "en": "high: good sources agree",
+   "fa": "زیاد: منابع خوب با هم می‌خوانند",
+   "long": {"en": "Good sources agree on this type.", "fa": "منابع خوب دربارهٔ این گونه با هم می‌خوانند."}
+  },
+  "medium": {
+   "en": "medium: the main points are sourced, details may be uncertain",
+   "fa": "متوسط: اصل مطلب منبع دارد، ولی شاید جزئیات قطعی نباشد",
+   "long": {"en": "The main points are well sourced; some details are uncertain.", "fa": "اصل مطلب منبع خوبی دارد، ولی برخی جزئیات قطعی نیست."}
+  },
+  "low": {
+   "en": "low: few sources, or they disagree",
+   "fa": "کم: منابع اندک‌اند یا با هم نمی‌خوانند",
+   "long": {
+    "en": "The sources on this type are few or disagree, so take the details as a first guide.",
+    "fa": "منابع این گونه اندک‌اند یا با هم نمی‌خوانند؛ جزئیات را راهنمایی نخستین بدانید."
+   }
+  }
  },
  "checked": {
   "en": "The texts were gathered from the listed sources and have not been reviewed by a specialist; corrections are welcome.",

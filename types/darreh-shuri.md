@@ -6,7 +6,7 @@
 
 **A Qashqai tribe known for gabbehs, kilims and two-colour flat-woven bags more than for carpets.**
 
-- Also called: Darrehshuri, Darreshuri, Dareshuri, Darashuri, شیشه‌درمه, shisha derma
+- Also called: Darrehshuri, Darreshuri, Dareshuri, Darashuri
 - Kind: Tribal
 - Region: Fars
 - Place: Summer lands near Semirom, winter lands at Mahur Milati
@@ -58,14 +58,14 @@ Warp-faced alternating float weave, 24 to 34 warps per inch.
 
 **طایفه‌ای قشقایی که بیشتر به گبه، گلیم و خورجین‌های تخت دو رنگ شناخته می‌شود تا به قالی.**
 
-- نام‌های دیگر: Darrehshuri، Darreshuri، Dareshuri، Darashuri، شیشه‌درمه، shisha derma
+- نام‌های دیگر: Darrehshuri، Darreshuri، Dareshuri، Darashuri
 - نوع: ایلی
 - ناحیه: فارس
 - جا: سردسیر سمیرم؛ گرمسیر ماهور میلاتی
 - بافندگان: زنان طایفهٔ دره‌شوری
 - دوره: از پایان سدهٔ نوزدهم
 - نقشه: واگیره‌ای، محرمات
-- نقش‌ها: لوزی، جناغی و دندانه
+- نقش‌ها: لوزی، جناغی و دندانه، نقش‌های ریز هندسی
 - چه اندازه مطمئنیم: کم: منابع اندک‌اند یا با هم نمی‌خوانند
 - بخشی از: [قشقایی](<qashqai.md>)
 

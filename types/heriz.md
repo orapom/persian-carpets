@@ -59,6 +59,10 @@ Wool carpets are mostly 20 to 30 raj. An older piece in the V&A, possibly Heriz,
 - **[Gorevan](<gorevan.md>)**: Gorevan is mostly the trade name for a coarser, later grade of the same design
 - **[Karaja](<karaja.md>)**: Karaja has several small medallions in a row and is often single-wefted
 
+### Villages, clans, workshops and designs within it
+
+[Khajeh](<https://www.incc.ir/%D9%BE%DA%98%D9%88%D9%87%D8%B4/%D9%85%D8%A7%D9%84%DA%A9%DB%8C%D8%AA-%D9%85%D8%B9%D9%86%D9%88%DB%8C>), [Zarnaq](<https://fa.wikipedia.org/wiki/%D9%82%D8%A7%D9%84%DB%8C_%D9%87%D8%B1%DB%8C%D8%B3>), [Khavanmerud](<https://fa.wikipedia.org/wiki/%D9%82%D8%A7%D9%84%DB%8C_%D9%87%D8%B1%DB%8C%D8%B3>), [Hiq](<https://fa.wikipedia.org/wiki/%D9%82%D8%A7%D9%84%DB%8C_%D9%87%D8%B1%DB%8C%D8%B3>), [Mehram](<https://fa.wikipedia.org/wiki/%D9%82%D8%A7%D9%84%DB%8C_%D9%87%D8%B1%DB%8C%D8%B3>)
+
 <div dir="rtl">
 
 ## هریس
@@ -113,6 +117,10 @@ Wool carpets are mostly 20 to 30 raj. An older piece in the V&A, possibly Heriz,
 - **[گوراوان](<gorevan.md>)**: گوراوان در بازار بیشتر نام درجهٔ درشت‌تر و تازه‌تر همین طرح است
 - **[قراجه](<karaja.md>)**: قراجه چند ترنج کوچک پشت سر هم دارد و بیشتر تک‌پود است
 
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[خواجه](<https://www.incc.ir/%D9%BE%DA%98%D9%88%D9%87%D8%B4/%D9%85%D8%A7%D9%84%DA%A9%DB%8C%D8%AA-%D9%85%D8%B9%D9%86%D9%88%DB%8C>)، [زرنق](<https://fa.wikipedia.org/wiki/%D9%82%D8%A7%D9%84%DB%8C_%D9%87%D8%B1%DB%8C%D8%B3>)، [خوانمرود](<https://fa.wikipedia.org/wiki/%D9%82%D8%A7%D9%84%DB%8C_%D9%87%D8%B1%DB%8C%D8%B3>)، [هیق](<https://fa.wikipedia.org/wiki/%D9%82%D8%A7%D9%84%DB%8C_%D9%87%D8%B1%DB%8C%D8%B3>)، [مهرام](<https://fa.wikipedia.org/wiki/%D9%82%D8%A7%D9%84%DB%8C_%D9%87%D8%B1%DB%8C%D8%B3>)
+
 
 </div>
 
@@ -146,9 +154,10 @@ New drawings after the type, made in code. They are not pictures of real carpets
 
 **Heris stepped medallion · ترنج پله‌ای هریس**
 
-| red · سرخ | turquoise · فیروزه‌ای | brown · قهوه‌ای | navy · سرمه‌ای |
-|:-:|:-:|:-:|:-:|
-| <a href="../images/heris-star/heris-star-1.webp"><img src="../images/small/heris-star-1.webp" width="180" loading="lazy" alt="Heris stepped medallion, red"></a> | <a href="../images/heris-star/heris-star-2.webp"><img src="../images/small/heris-star-2.webp" width="180" loading="lazy" alt="Heris stepped medallion, turquoise"></a> | <a href="../images/heris-star/heris-star-3.webp"><img src="../images/small/heris-star-3.webp" width="180" loading="lazy" alt="Heris stepped medallion, brown"></a> | <a href="../images/heris-star/heris-star-4.webp"><img src="../images/small/heris-star-4.webp" width="180" loading="lazy" alt="Heris stepped medallion, navy"></a> |
+| red · سرخ | turquoise · فیروزه‌ای | brown · قهوه‌ای | navy · سرمه‌ای | black · سیاه<br>Stepped medallion in the manner of Heriz · ترنج پله‌ای هریس |
+|:-:|:-:|:-:|:-:|:-:|
+| <a href="../images/heris-star/heris-star-1.webp"><img src="../images/small/heris-star-1.webp" width="180" loading="lazy" alt="Heris stepped medallion, red"></a> | <a href="../images/heris-star/heris-star-2.webp"><img src="../images/small/heris-star-2.webp" width="180" loading="lazy" alt="Heris stepped medallion, turquoise"></a> | <a href="../images/heris-star/heris-star-3.webp"><img src="../images/small/heris-star-3.webp" width="180" loading="lazy" alt="Heris stepped medallion, brown"></a> | <a href="../images/heris-star/heris-star-4.webp"><img src="../images/small/heris-star-4.webp" width="180" loading="lazy" alt="Heris stepped medallion, navy"></a> | <a href="../images/heris-star/heris-star-5.webp"><img src="../images/small/heris-star-5.webp" width="180" loading="lazy" alt="Stepped medallion in the manner of Heriz, black"></a> |
+|  |  |  |  | a real carpet near this one · قالی واقعیِ نزدیک به آن: [Carpet, probably Heriz, 1850-1875](<https://collections.vam.ac.uk/item/O67190/>) |
 
 **Bakhshayesh giant herati · بخشایش ماهی‌درهم**
 

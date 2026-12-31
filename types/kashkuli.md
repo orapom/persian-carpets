@@ -57,6 +57,10 @@ Dealers read silk wefts as a sign of a khan's order. V&A 1013-1884 has only abou
 - **[Qashqai](<qashqai.md>)**: Other Qashqai rugs are more angular, fuller of animals and less symmetrical.
 - **[Nazem (Qashqai millefleur)](<nazem.md>)**: Nazem is a design and Kashkuli a tribe; not every nazem is Kashkuli work.
 
+### Villages, clans, workshops and designs within it
+
+[Boteh jujeh-i](<https://fa.wikipedia.org/wiki/بته_و_فرش>)
+
 <div dir="rtl">
 
 ## کشکولی
@@ -70,7 +74,7 @@ Dealers read silk wefts as a sign of a khan's order. V&A 1013-1884 has only abou
 - بافندگان: زنان دو طایفهٔ کشکولی بزرگ و کوچک و تیرهٔ بولی (چغال)؛ بخشی از کارها سفارش خان‌ها بود
 - دوره: قالی‌های شناخته‌شده از میانهٔ سدهٔ نوزدهم؛ بافت ادامه دارد
 - نقشه: سراسری، ترنج‌دار، چندترنجی، محرابی، لچک‌ترنج
-- نقش‌ها: ماهی‌درهم (هراتی)، بته‌جقه، مرغ و پرنده، گل چندپر، گلدانی، سرو، گل نیم‌رخ (پالمت)، گل شاه‌عباسی
+- نقش‌ها: ماهی‌درهم (هراتی)، بته‌جقه، نشان قشقایی، مرغ و پرنده، گل چندپر، گلدانی، سرو، گل نیم‌رخ (پالمت)، گل شاه‌عباسی
 - چه اندازه مطمئنیم: زیاد: منابع خوب با هم می‌خوانند
 - بخشی از: [قشقایی](<qashqai.md>)
 - گونه‌های درون آن: [تخت‌جمشیدی](<persepolis-pictorial.md>)
@@ -108,6 +112,10 @@ Dealers read silk wefts as a sign of a khan's order. V&A 1013-1884 has only abou
 
 - **[قشقایی](<qashqai.md>)**: دیگر قشقایی‌ها شکسته‌تر، پرجانورتر و کمتر قرینه‌اند.
 - **[ناظم](<nazem.md>)**: ناظم یک نقش است و کشکولی یک طایفه؛ همهٔ ناظم‌ها کار کشکولی نیست.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[بته جوجه‌ای](<https://fa.wikipedia.org/wiki/بته_و_فرش>)
 
 
 </div>

@@ -8,7 +8,7 @@
 
 **Wrapped flatweave of the Khorasan Kurds: panels stacked like a ladder, edged with fingers and full of animals.**
 
-- Also called: Quchan kilim, Ghoochan kilim, Kurdish sofreh of Khorasan, Kormanj kilim, گلیم قوچان, گلیم کرمانجی, گلیم انگشتی
+- Also called: Quchan kilim, Ghoochan kilim, Kurdish sofreh of Khorasan, Kormanj kilim, گلیم قوچان, گلیم کرمانجی, گلیم انگشتی, Rend or randi
 - Kind: Flat weave
 - Region: Khorasan
 - Place: Quchan, Shirvan, Bojnurd and Esfarayen
@@ -56,20 +56,24 @@ Weft-wrapped, called needle kilim in Persian
 - **[Sofreh (tribal bread and flour cloth)](<sofreh.md>)**: Flour sofrehs elsewhere are square and mostly plain
 - **[Varni of Ardabil](<verneh.md>)**: Varni has equal compartments and no fingers
 
+### Villages, clans, workshops and designs within it
+
+[Bojnurd kilim](<https://www.enjoytrip.ir/news29434/%DB%B5%DB%B2-%D8%B4%D9%87%D8%B1-%D9%88-%D8%B1%D9%88%D8%B3%D8%AA%D8%A7%DB%8C-%D9%85%D9%84%DB%8C-%D8%B5%D9%86%D8%A7%DB%8C%D8%B9-%D8%AF%D8%B3%D8%AA%DB%8C>), [Maneh](<https://nkchto.ir/%D8%B5%D9%86%D8%A7%DB%8C%D8%B9-%D8%AF%D8%B3%D8%AA%DB%8C-%D9%88-%D8%B3%D9%88%D8%BA%D8%A7%D8%AA-%D9%85%D8%A7%D9%86%D9%87-2/>), [Khorasan Kurdish soumak bag](<https://www.hajjibaba.org/rugs/complete-saddle-bag/>), [Garivan kilim](<https://www.chtn.ir/news/1405062301948/>)
+
 <div dir="rtl">
 
 ## سفره‌کردی (گلیم کردهای خراسان)
 
 **گلیم سوزنی کردهای خراسان؛ خانه‌هایی روی هم مانند نردبان، با لبه‌ای انگشتی و پر از جانور.**
 
-- نام‌های دیگر: Quchan kilim، Ghoochan kilim، Kurdish sofreh of Khorasan، Kormanj kilim، گلیم قوچان، گلیم کرمانجی، گلیم انگشتی
+- نام‌های دیگر: Quchan kilim، Ghoochan kilim، Kurdish sofreh of Khorasan، Kormanj kilim، گلیم قوچان، گلیم کرمانجی، گلیم انگشتی، Rend or randi
 - نوع: تخت‌بافت
 - ناحیه: خراسان
 - جا: قوچان، شیروان، بجنورد و اسفراین
 - بافندگان: زنان کرد کرمانج شمال خراسان
 - دوره: سدهٔ نوزدهم تا امروز
 - نقشه: قابی و خشتی، یک‌سویه، محرمات، تصویری
-- نقش‌ها: جانوران، مرغ و پرنده، ستاره، درختی
+- نقش‌ها: انگشتی، جانوران، دختر، مرغ و پرنده، شاخ، ستاره، درختی، نقش ریز S
 - چه اندازه مطمئنیم: زیاد: منابع خوب با هم می‌خوانند
 
 کردهای کرمانج در روزگار صفوی به شمال خراسان کوچانده شدند و نقش‌های خود را با خود آوردند. نام‌آورترین بافته‌شان «سفره‌کردی» است. در آغاز به‌راستی سفره بود و هر زن دو تا داشت: یکی ساده برای خمیر و آرد و یکی پرنقش برای نان و خوراک، که پیش پای عروس نیز می‌گستردند. امروز زیرانداز است. زمینه بافت سادهٔ گلیم است و نقش با پودی رنگین گرد تارها می‌پیچد. متن از یک تا هفت خانهٔ چهارگوش ساخته می‌شود که مانند پله‌های نردبان روی هم می‌نشیند. در دو پهلوی هر خانه ردیفی از انگشت‌ها به نام «بیجک» رو به درون می‌آید؛ بعضی آن را دست‌هایی گرد سفره می‌دانند. در میان، شتر و ساربان، دختر، گوزن، مرغ، طاووس، سگ گله، شاخ، ستاره و درخت ایستاده‌اند. بافنده نقشه ندارد و زندگی کوچ را می‌نویسد. زمینه در قدیم شتری بود و امروز سفید، سرخ یا آبی هم هست. این هنر در فهرست میراث ملی ایران ثبت شده است.
@@ -106,6 +110,10 @@ Weft-wrapped, called needle kilim in Persian
 
 - **[سفرهٔ عشایری (سفرهٔ آردی و نان)](<sofreh.md>)**: سفره‌های آردی دیگر جاها مربع و بیشتر ساده‌اند
 - **[ورنی اردبیل](<verneh.md>)**: ورنی خانه‌های یکسان دارد و انگشت ندارد
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[گلیم بجنورد](<https://www.enjoytrip.ir/news29434/%DB%B5%DB%B2-%D8%B4%D9%87%D8%B1-%D9%88-%D8%B1%D9%88%D8%B3%D8%AA%D8%A7%DB%8C-%D9%85%D9%84%DB%8C-%D8%B5%D9%86%D8%A7%DB%8C%D8%B9-%D8%AF%D8%B3%D8%AA%DB%8C>)، [مانه](<https://nkchto.ir/%D8%B5%D9%86%D8%A7%DB%8C%D8%B9-%D8%AF%D8%B3%D8%AA%DB%8C-%D9%88-%D8%B3%D9%88%D8%BA%D8%A7%D8%AA-%D9%85%D8%A7%D9%86%D9%87-2/>)، [خورجین سوماک کردهای خراسان](<https://www.hajjibaba.org/rugs/complete-saddle-bag/>)، [گلیم گریوان](<https://www.chtn.ir/news/1405062301948/>)
 
 
 </div>

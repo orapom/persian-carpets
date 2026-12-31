@@ -53,6 +53,10 @@ Coarser than 19th-century Kerman; no reliable knot count found.
 - **[Kerman](<kerman.md>)**: Old Kerman fills the field with tiny flowers and keeps a straight border.
 - **Savonnerie**: French Savonnerie uses the symmetric knot and more sculptural drawing.
 
+### Villages, clans, workshops and designs within it
+
+[Mirza Alireza Mayel](<https://irancarpet.ir/%D8%A7%D8%B2-%D9%87%D8%B2%D8%A7%D8%B1-%DA%AF%D9%84-%D9%82%D8%A7%D9%84%DB%8C-%DA%A9%D8%B1%D9%85%D8%A7%D9%86-%D8%AA%D8%A7-%D8%B3%D8%B1%D9%88/>), [Atiyeh Brothers (Kerman deLuxe)](<https://atiyehbros.com/about-atiyeh/>)
+
 <div dir="rtl">
 
 ## کرمان آمریکایی (گوبلن و کف‌ساده)
@@ -66,7 +70,7 @@ Coarser than 19th-century Kerman; no reliable knot count found.
 - بافندگان: کارگاه‌های کرمان، بیشتر به سفارش شرکت‌های صادراتی؛ نقشه‌هایی از علیرضا مایل
 - دوره: از دههٔ ۱۹۲۰؛ اوج پس از جنگ جهانی دوم. منابع دربارهٔ آغاز کف‌ساده یک‌سخن نیستند.
 - نقشه: کف‌ساده، ترنج‌دار، سراسری
-- نقش‌ها: گل سرخ، دسته‌گل و بوته، گل‌فرنگ
+- نقش‌ها: گل سرخ، دسته‌گل و بوته، گل‌فرنگ، پیچک کنگری
 - چه اندازه مطمئنیم: متوسط: اصل مطلب منبع دارد، ولی شاید جزئیات قطعی نباشد
 - بخشی از: [کرمان](<kerman.md>)
 
@@ -102,6 +106,10 @@ Coarser than 19th-century Kerman; no reliable knot count found.
 
 - **[کرمان](<kerman.md>)**: کرمان کهن زمینه را پر از گل ریز می‌کند و حاشیه‌اش راست است.
 - **Savonnerie**: ساوونری فرانسه گرهٔ متقارن و نقش برجسته‌نما دارد.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[میرزا علیرضا مایل](<https://irancarpet.ir/%D8%A7%D8%B2-%D9%87%D8%B2%D8%A7%D8%B1-%DA%AF%D9%84-%D9%82%D8%A7%D9%84%DB%8C-%DA%A9%D8%B1%D9%85%D8%A7%D9%86-%D8%AA%D8%A7-%D8%B3%D8%B1%D9%88/>)، [برادران عطیه](<https://atiyehbros.com/about-atiyeh/>)
 
 
 </div>

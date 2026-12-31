@@ -6,7 +6,7 @@
 
 **Weft-wrapped kilim of Kerman, with flowers, vases and botehs, that looks like a carpet from afar.**
 
-- Also called: Shiraki pich, Sirjan kilim, Darestan kilim, Afshar soumak, Suzani (Kerman), شیرکی‌پیچ, گلیم سیرجان, گلیم سوزنی کرمان
+- Also called: Shiraki pich, Sirjan kilim, Darestan kilim, Afshar soumak, Suzani (Kerman), شیرکی‌پیچ, گلیم سیرجان, گلیم سوزنی کرمان, Rah Rah kilim
 - Kind: Flat weave
 - Region: Yazd and Kerman
 - Place: Sirjan and Darestan, Kerman
@@ -15,6 +15,7 @@
 - Layout: All-over, Vase, Stripes, Medallion
 - Motifs: Boteh, paisley, Vase, kashmiri flower, Samovar or turtle border, Palmette, brick
 - How sure we are: high: good sources agree
+- Types within it: [Gelim-farsh of Sirjan (relief kilim-carpet)](<gelim-farsh.md>)
 
 Shiriki-pich is the Kerman relative of soumak. Coloured yarn is wound round the warps, and a thick weft stays hidden after each row. As the yarn moves more freely, flowers and half-round lines are possible that slit weave does not allow, and so from afar it looks like a carpet. Its home is Sirjan and the village of Darestan, and its first weavers were Afshar and Buchaqchi nomads. The designs have homely names: goldani, the vase; Musa-khani; samavari, the samovar; heshmati; kashmiri; kheshti, the bricks; three heads; and moharramat, stripes. Living animals are seldom seen. The name is also written shiraki or shirki, or suzani, needlework, and pich refers to the winding of the yarn round the warps. By the middle of the twentieth century the craft was nearly forgotten; it was brought back through women teachers such as Jeyran Shul and Mahnesa Shahsavaripur. In 2017 the World Crafts Council named Sirjan world city of kilim. Some texts give this to UNESCO, which is a mistake.
 
@@ -53,21 +54,26 @@ Compound weft wrapping; cartoons are seldom used
 - **[Varni of Ardabil](<verneh.md>)**: Varni has animals and compartments
 - **[Masnad of Anbaran](<masnad.md>)**: Anbaran masnad weaves the same patterns in stepped kilim technique
 
+### Villages, clans, workshops and designs within it
+
+[Hossein Abbasi / Bolvardi motif](<https://zenodo.org/records/21267814>), [Tas kilim of Rafsanjan](<https://www.mehrnews.com/news/6968721/>), [Jiroft kilim](<https://goljaam.icsa.ir/article-1-87-fa.html>), [Hajiabad (Hormozgan)](<https://www.tebyan.net/news/354280/>), [Bababeygi](<https://zenodo.org/records/21267814>), [Barak-Allah](<https://zenodo.org/records/21267814>), [Sini](<https://zenodo.org/records/21267814>), [Abrobad](<https://zenodo.org/records/21267814>)
+
 <div dir="rtl">
 
 ## گلیم شیریکی‌پیچ
 
 **گلیم پودپیچ کرمان با گل و گلدان و بته، که از دور قالی می‌نماید.**
 
-- نام‌های دیگر: Shiraki pich، Sirjan kilim، Darestan kilim، Afshar soumak، Suzani (Kerman)، شیرکی‌پیچ، گلیم سیرجان، گلیم سوزنی کرمان
+- نام‌های دیگر: Shiraki pich، Sirjan kilim، Darestan kilim، Afshar soumak، Suzani (Kerman)، شیرکی‌پیچ، گلیم سیرجان، گلیم سوزنی کرمان، Rah Rah kilim
 - نوع: تخت‌بافت
 - ناحیه: یزد و کرمان
 - جا: سیرجان و دارستان، کرمان
 - بافندگان: افشارها، بوچاقچی‌ها و روستاییان سیرجان و بافت
 - دوره: نمونهٔ موزه‌ای از ۱۸۷۵–۱۹۰۰؛ بافت امروز رونق دارد
 - نقشه: سراسری، گلدانی، محرمات، ترنج‌دار
-- نقش‌ها: بته‌جقه، گلدانی، حاشیهٔ سماوری (لاک‌پشتی)، گل نیم‌رخ (پالمت)
+- نقش‌ها: بته‌جقه، گلدانی، گل کشمیری، حاشیهٔ سماوری (لاک‌پشتی)، گل نیم‌رخ (پالمت)، خشت
 - چه اندازه مطمئنیم: زیاد: منابع خوب با هم می‌خوانند
+- گونه‌های درون آن: [گلیم‌فرش سیرجان](<gelim-farsh.md>)
 
 شیریکی‌پیچ خویشاوند کرمانی سوماک است: نخ رنگی دور تارها می‌پیچد و پودی کلفت پس از هر رج پنهان می‌ماند. چون نخ آزادتر می‌گردد، گل و خط نیم‌گرد در آن می‌نشیند که در گلیم چاک‌دار ممکن نیست؛ برای همین از دور به قالی می‌ماند. زادگاهش سیرجان و روستای دارستان است و بافندگان نخستینش عشایر افشار و بوچاقچی. نقش‌ها نام‌های خانگی دارند: گلدانی، موسی‌خانی، سماوری، حشمتی، کشمیری، خشتی، سه‌کله و محرمات. جانور زنده کم دیده می‌شود. نام آن را شیرکی، شیریکی و سوزنی هم می‌نویسند و «پیچ» به پیچیدن نخ گرد تارها برمی‌گردد. این هنر در میانهٔ سدهٔ بیستم رو به فراموشی بود و با آموزش زنانی چون جیران شول و ماه‌نسا شهسواری‌پور زنده شد. در سال ۱۳۹۶ شورای جهانی صنایع دستی سیرجان را شهر جهانی گلیم خواند؛ بعضی نوشته‌ها این را کار یونسکو دانسته‌اند که درست نیست.
 
@@ -102,6 +108,10 @@ Compound weft wrapping; cartoons are seldom used
 
 - **[ورنی اردبیل](<verneh.md>)**: ورنی نقش جانور و خشتی دارد
 - **[مسند عنبران](<masnad.md>)**: مسند عنبران همین نقش‌ها را پله‌ای و گلیم‌باف می‌بافد
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[حسین‌عباسی / بلوردی](<https://zenodo.org/records/21267814>)، [گلیم تاس رفسنجان](<https://www.mehrnews.com/news/6968721/>)، [گلیم جیرفت](<https://goljaam.icsa.ir/article-1-87-fa.html>)، [حاجی‌آباد هرمزگان](<https://www.tebyan.net/news/354280/>)، [بابابیگی](<https://zenodo.org/records/21267814>)، [بارک‌الله](<https://zenodo.org/records/21267814>)، [سینی](<https://zenodo.org/records/21267814>)، [ابر و باد](<https://zenodo.org/records/21267814>)
 
 
 </div>

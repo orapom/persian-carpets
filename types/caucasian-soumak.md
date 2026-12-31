@@ -6,7 +6,7 @@
 
 **Wrapped-weft carpet without pile, with large medallions on red and a running-dog edge.**
 
-- Also called: Sumakh, Sumak, Soumakh, Kuba soumak, سوماخ, سوماق
+- Also called: Sumakh, Sumak, Soumakh, Kuba soumak, سوماخ, سوماق, Kashmir, Cashmere (soumak)
 - Kind: Flat weave
 - Region: The Caucasus
 - Place: Qusar and Quba to Derbent
@@ -53,20 +53,24 @@ Madder, indigo and yellow plants
 - **[Shahsavan soumak (khorjin and mafrash)](<shahsevan-sumak.md>)**: Shahsavan soumak is mostly bags, and finer
 - **[Sileh and Verneh (Caucasus)](<sileh-verneh.md>)**: Sileh has large S figures in rows
 
+### Villages, clans, workshops and designs within it
+
+[Dragon soumak](<https://www.jozan.net/rug-lexicon/>)
+
 <div dir="rtl">
 
 ## سوماک قفقاز
 
 **فرش بی‌پرز پیچ‌باف با ترنج‌های بزرگ بر زمینهٔ سرخ و حاشیهٔ سگ دونده.**
 
-- نام‌های دیگر: Sumakh، Sumak، Soumakh، Kuba soumak، سوماخ، سوماق
+- نام‌های دیگر: Sumakh، Sumak، Soumakh، Kuba soumak، سوماخ، سوماق، Kashmir, Cashmere (soumak)
 - نوع: تخت‌بافت
 - ناحیه: قفقاز
 - جا: کوسار و قبه تا دربند
 - بافندگان: بافندگان کوبا، شیروان و داغستان
 - دوره: از سدهٔ هجدهم؛ اوج در سدهٔ نوزدهم
 - نقشه: چندترنجی، واگیره‌ای، قابی و خشتی
-- نقش‌ها: پله‌ای، هشت‌ضلعی، سگ‌دوان، گل چندپر، گل نیم‌رخ (پالمت)، جانوران
+- نقش‌ها: پله‌ای، هشت‌ضلعی، سگ‌دوان، گل چندپر، گل نیم‌رخ (پالمت)، گردونهٔ مهر، جانوران
 - چه اندازه مطمئنیم: زیاد: منابع خوب با هم می‌خوانند
 
 سوماک هم نام یک فن است و هم نام یک فرش. در این فن، نخ رنگین بر چهار تار می‌گذرد و از زیر دو تار برمی‌گردد و همین‌طور پیچ‌پیچان پیش می‌رود؛ پودی نازک هم پارچه را نگه می‌دارد. اگر سوی پیچ در هر رج عوض شود، روی کار مانند جناغ دیده می‌شود. چاک گلیم در آن نیست و پشتش پر از سرنخ‌های آزاد است. در شرق قفقاز با این فن فرش‌های بزرگ می‌بافتند: سه یا چهار ترنج لوزی یا هشت‌ضلعی بر زمینهٔ سرخ، با هشت‌ضلعی‌های زرد در میانشان و گل‌های ریز بی‌شمار. موزهٔ ویکتوریا و آلبرت می‌گوید طرح کلی را گویا از روی نقشه می‌کشیدند، ولی نقش‌های ریز را بافنده خود می‌افزود. در سدهٔ هجدهم و نوزدهم این فرش‌ها از راه ازمیر و استانبول به اروپا می‌رفت. سوماک از قالی ارزان‌تر و از گلیم گرم‌تر و محکم‌تر بود.
@@ -102,6 +106,10 @@ Madder, indigo and yellow plants
 
 - **[سوماک شاهسون (خورجین و مفرش)](<shahsevan-sumak.md>)**: سوماک شاهسون بیشتر کیسه و خورجین است و ریزتر
 - **[سیله و ورنهٔ قفقاز](<sileh-verneh.md>)**: سیله نقش S بزرگ در خانه‌ها دارد
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[سوماک اژدهایی](<https://www.jozan.net/rug-lexicon/>)
 
 
 </div>

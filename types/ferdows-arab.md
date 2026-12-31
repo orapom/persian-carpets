@@ -55,6 +55,10 @@ Mostly asymmetric knots open to the right, in a loose, floppy weave (D. Mallary)
 
 - **[Baluch prayer rug with tree](<baluch-prayer.md>)**: The Baluch tree has a plain stem and uniform leaves; the Ferdows tree has large varied flowers and many tiny animals
 
+### Villages, clans, workshops and designs within it
+
+[Toon](<https://www.gutenberg.org/ebooks/39740.html.images>)
+
 <div dir="rtl">
 
 ## قالیچهٔ عربی فردوس
@@ -104,6 +108,10 @@ Mostly asymmetric knots open to the right, in a loose, floppy weave (D. Mallary)
 ### با چه اشتباه می‌شود
 
 - **[سجادهٔ بلوچ با درخت](<baluch-prayer.md>)**: درخت بلوچ تنه‌ای ساده و برگ‌های یکسان دارد؛ درخت فردوس گل‌های درشت گوناگون و جانوران ریز فراوان دارد
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[تون](<https://www.gutenberg.org/ebooks/39740.html.images>)
 
 
 </div>

@@ -18,7 +18,7 @@
 - Motifs: Bird, Tree, Flower spray, Rosette, Comb, Animals, Boteh, paisley
 - How sure we are: high: good sources agree
 - Belongs to: [Khamseh](<khamseh.md>)
-- Types within it: [Arab Jinni](<arab-jinni.md>)
+- Types within it: [Arab Jinni](<arab-jinni.md>), [Hur-e Shariatmadar (Ij, Estahban)](<ij-estahban.md>)
 
 The Arabs of Fars came to the province centuries before the Turkic tribes, but, according to Parham, learned carpet weaving there, from the Persians. Old designs forgotten elsewhere have therefore survived in their work. In the mid twentieth century Cecil Edwards put nearly forty per cent of Fars carpets down to the Khamseh, and most of that was by the Arabs. The chief sign of these rugs is the 'dark on dark' colouring: dark blue, deep brown, aubergine and dark crimson were set side by side without any light line between them. Almost square rugs were favoured by the Ghani and Abu al-Mohammadi. Over the past three decades the Ghani have settled in the villages of Sarchehan. A university study of twenty-eight of their carpets shows that they call the medallion a 'bowl', that the three-bowl plan is the most common, that the ground is now red, and that chemical dyes have replaced plant dyes. The main border is called hur-e Lavardani, and the endless tree, a chain of leaves running through the whole field, is one of the lasting motifs. Most weavers today are middle-aged women who weave for the house. These rugs are loved for their depth of colour and the old language of their motifs.
 
@@ -59,6 +59,10 @@ Formerly plant dyes and natural wool; today almost all chemical, with madder sti
 - **[Baharlu](<baharlu.md>)**: Baharlu rugs are brighter, and the upper bird has an open beak.
 - **[Baseri](<baseri.md>)**: Baseri rugs have asymmetric knots and orange.
 
+### Villages, clans, workshops and designs within it
+
+Sheibani, Abolmohammadi (Labu Mohammadi), [Arab Jabbareh pile khorjin](<https://goljaam.icsa.ir/content/54/>)
+
 <div dir="rtl">
 
 ## عرب خمسه
@@ -75,7 +79,7 @@ Formerly plant dyes and natural wool; today almost all chemical, with madder sti
 - نقش‌ها: مرغ و پرنده، درخت، دسته‌گل و بوته، گل چندپر، شانه، جانوران، بته‌جقه
 - چه اندازه مطمئنیم: زیاد: منابع خوب با هم می‌خوانند
 - بخشی از: [خمسه](<khamseh.md>)
-- گونه‌های درون آن: [عرب جنی](<arab-jinni.md>)
+- گونه‌های درون آن: [عرب جنی](<arab-jinni.md>)، [هور شریعتمدار (ایج)](<ij-estahban.md>)
 
 عرب‌های فارس سده‌ها پیش از ایل‌های ترک به این سرزمین آمدند، ولی به گفتهٔ پرهام قالی‌بافی را همین‌جا و از فارسیان آموختند. از این رو نقش‌هایی کهن در کارشان مانده که در جای دیگر فراموش شده است. سیسیل ادواردز در میانهٔ سدهٔ بیستم نزدیک چهل درصد قالی فارس را از خمسه می‌دانست و بخش بزرگ آن کار عرب‌ها بود. مهم‌ترین نشانهٔ این قالی رنگ‌آمیزی «تیره‌اندرتیره» است: سرمه‌ای، قهوه‌ای سیر، بادمجانی و زرشکی را کنار هم می‌گذاشتند، بی آن‌که خط روشنی میانشان بیندازند. قالی نزدیک به مربع هم در میان غنی‌ها و ابوالمحمدی‌ها رواج داشت. غنی‌ها در سه دههٔ گذشته در روستاهای سرچهان خانه گرفته‌اند. پژوهشی دانشگاهی بر بیست‌وهشت قالی آنان نشان می‌دهد که ترنج را «کاسه» می‌نامند، سه‌کاسه‌ای رایج‌ترین نقشه است، زمینه دیگر سرخ شده و رنگ شیمیایی جای گیاهی را گرفته است. حاشیهٔ اصلی «حور لوردانی» نام دارد و درخت بی‌پایان، زنجیری از برگ که سراسر زمینه را می‌پیماید، از نقش‌های ماندگار است. بافندگان امروز بیشتر زنان میان‌سال‌اند و برای خانه می‌بافند. این قالی را برای ژرفای رنگ و زبان کهن نقش‌هایش دوست دارند.
 
@@ -113,6 +117,10 @@ Formerly plant dyes and natural wool; today almost all chemical, with madder sti
 - **[بهارلو](<baharlu.md>)**: بهارلو روشن‌تر است و پرندهٔ بالایی منقار باز دارد.
 - **[باصری](<baseri.md>)**: باصری گره نامتقارن و رنگ نارنجی دارد.
 
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+شیبانی، ابوالمحمدی، [قالی‌خورجین عرب جباره](<https://goljaam.icsa.ir/content/54/>)
+
 
 </div>
 
@@ -135,6 +143,13 @@ New drawings after the type, made in code. They are not pictures of real carpets
 |:-:|:-:|:-:|:-:|
 | <a href="../images/arab-khamseh/arab-khamseh-1.webp"><img src="../images/small/arab-khamseh-1.webp" width="180" loading="lazy" alt="Arab Khamseh, dark on dark, navy"></a> | <a href="../images/arab-khamseh/arab-khamseh-2.webp"><img src="../images/small/arab-khamseh-2.webp" width="180" loading="lazy" alt="Arab Khamseh, dark on dark, brown"></a> | <a href="../images/arab-khamseh/arab-khamseh-3.webp"><img src="../images/small/arab-khamseh-3.webp" width="180" loading="lazy" alt="Arab Khamseh, dark on dark, red"></a> | <a href="../images/arab-khamseh/arab-khamseh-4.webp"><img src="../images/small/arab-khamseh-4.webp" width="180" loading="lazy" alt="Arab Khamseh, dark on dark, blue"></a> |
 | [drawn after · کشیده از روی](<https://paykareh.scu.ac.ir/article_17278_3fc766eeb8f90bc3d4e5b0ed68639eee.pdf>) | [drawn after · کشیده از روی](<https://claremontrug.com/antique-oriental-rugs-carpets/persian/blue/khamseh-antique-persian-rug-7721>) | [drawn after · کشیده از روی](<https://paykareh.scu.ac.ir/article_17278_3fc766eeb8f90bc3d4e5b0ed68639eee.pdf>) | [drawn after · کشیده از روی](<https://paykareh.scu.ac.ir/article_17278_3fc766eeb8f90bc3d4e5b0ed68639eee.pdf>) |
+
+**Shariatmadar design of Ij · هور شریعتمدار ایج**
+
+| red and navy · سرخ و سرمه‌ای | brown · قهوه‌ای | brick and aubergine · آجری و بادمجانی | ivory · عاجی |
+|:-:|:-:|:-:|:-:|
+| <a href="../images/ij-estahban/ij-estahban-1.webp"><img src="../images/small/ij-estahban-1.webp" width="180" loading="lazy" alt="Shariatmadar design of Ij, red and navy"></a> | <a href="../images/ij-estahban/ij-estahban-2.webp"><img src="../images/small/ij-estahban-2.webp" width="180" loading="lazy" alt="Shariatmadar design of Ij, brown"></a> | <a href="../images/ij-estahban/ij-estahban-3.webp"><img src="../images/small/ij-estahban-3.webp" width="180" loading="lazy" alt="Shariatmadar design of Ij, brick and aubergine"></a> | <a href="../images/ij-estahban/ij-estahban-4.webp"><img src="../images/small/ij-estahban-4.webp" width="180" loading="lazy" alt="Shariatmadar design of Ij, ivory"></a> |
+| [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-405-fa.pdf>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-405-fa.pdf>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-405-fa.pdf>) | [drawn after · کشیده از روی](<https://goljaam.icsa.ir/article-1-405-fa.pdf>) |
 
 ## Sources · منابع
 

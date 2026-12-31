@@ -6,7 +6,7 @@
 
 **Rugs of the southern Caucasus with long pile, pinkish reds and a mix of tribal, Persian and European floral design.**
 
-- Also called: Karabakh, Qarabağ, Artsakh, Shusha, قراباغ, شوشا
+- Also called: Karabakh, Qarabağ, Artsakh, Shusha, قراباغ, شوشا, Shemakinski
 - Kind: Tribal
 - Region: The Caucasus
 - Place: Shusha, Karabagh
@@ -55,13 +55,17 @@ Range from two V&A rugs; the Powerhouse Museum gives an average near 1,000 for t
 - **[Kazak](<kazak.md>)**: Kazaks are shorter and plainer, with less cochineal pink
 - **[Shirvan](<shirvan.md>)**: Shirvans have short pile and fine weave
 
+### Villages, clans, workshops and designs within it
+
+[Bahmanli](<https://www.jozan.net/rug-lexicon/>), [Lampa Karabagh](<https://cah.fresnostate.edu/armenianstudies/resources/artsofarmenia/textiles.html>), [Jagged red band design](<https://cah.fresnostate.edu/armenianstudies/resources/artsofarmenia/textiles.html>), [Nush design](<https://cah.fresnostate.edu/armenianstudies/resources/artsofarmenia/textiles.html>), [Serpent carpet](<https://cah.fresnostate.edu/armenianstudies/resources/artsofarmenia/textiles.html>)
+
 <div dir="rtl">
 
 ## قره‌باغ
 
 **قالی‌های جنوب قفقاز با پرز بلند، سرخ‌های صورتی‌مایه و ترکیبی از نقش‌های ایلی، ایرانی و گل‌های فرنگی.**
 
-- نام‌های دیگر: Karabakh، Qarabağ، Artsakh، Shusha، قراباغ، شوشا
+- نام‌های دیگر: Karabakh، Qarabağ، Artsakh، Shusha، قراباغ، شوشا، Shemakinski
 - نوع: ایلی
 - ناحیه: قفقاز
 - جا: شوشا، قره‌باغ
@@ -106,6 +110,10 @@ Range from two V&A rugs; the Powerhouse Museum gives an average near 1,000 for t
 
 - **[قزاق (قفقاز)](<kazak.md>)**: قزاق کوتاه‌تر و ساده‌تر است و صورتی قرمزدانه کمتر دارد
 - **[شیروان](<shirvan.md>)**: شیروان پرز کوتاه و بافت ریز دارد
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[بهمنلی](<https://www.jozan.net/rug-lexicon/>)، [لمپای قره‌باغ](<https://cah.fresnostate.edu/armenianstudies/resources/artsofarmenia/textiles.html>)، [نوار سرخ دندانه‌دار قره‌باغ](<https://cah.fresnostate.edu/armenianstudies/resources/artsofarmenia/textiles.html>)، [نقش نوش قره‌باغ](<https://cah.fresnostate.edu/armenianstudies/resources/artsofarmenia/textiles.html>)، [قالی مار (اوتساگورگ)](<https://cah.fresnostate.edu/armenianstudies/resources/artsofarmenia/textiles.html>)
 
 
 </div>

@@ -65,7 +65,7 @@ Given for Motkazin; Kurdish gelimcheh are ordinary slit weave. One source report
 - بافندگان: زنان روستایی کردستان و هزارجریب
 - دوره: آگاهی روشن از سدهٔ بیستم تا امروز
 - نقشه: واگیره‌ای، محرمات، ترنج‌دار
-- نقش‌ها: لوزی، شطرنجی، گل سرخ
+- نقش‌ها: لوزی، شطرنجی، سه‌گوش، پای مرغ، پرتو خورشید، گل سرخ
 - چه اندازه مطمئنیم: کم: منابع اندک‌اند یا با هم نمی‌خوانند
 
 گلیمچه در اصل فقط یعنی گلیم کوچک، نه نقشی ویژه. در بیجار و روستاهای پیرامون سنندج گلیمچه‌هایی می‌بافند که رنگ و نقششان از گلیم‌های بزرگ گوناگون‌تر است: گل‌سرخ، ترنج و لچک. اما نام گلیمچه بیش از همه با روستای متکازین در شرق مازندران گره خورده است. کارشناسان یادآور می‌شوند که متکازین از نظر فن گلیم نیست و به جاجیم نزدیک‌تر است: روی دستگاه پارچه‌بافی، تار پنبه و زمینهٔ پشمی سرخ یا سرمه‌ای دارد و نقش با پود اضافهٔ سفید یا رنگین بر آن می‌نشیند. نقش‌ها نام‌هایی شیرین دارند: زلف عروس، پنجوک یا پای پرنده، چنگلی، لانهٔ زنبور، پرتو خورشید و چهار برج. همه هندسی‌اند و از بر بافته می‌شوند. زنان آن را در ماه‌های سرد، پس از کار باغ و شالیزار می‌بافند. به کار زیرانداز، روی کرسی، پشتی و کیسهٔ چوپان می‌آید. چند سال پیش گزارش شد که تنها دو زن کهنسال آن را ادامه می‌دهند.
@@ -107,6 +107,10 @@ Given for Motkazin; Kurdish gelimcheh are ordinary slit weave. One source report
 ## Real examples · نمونه‌های واقعی
 
 - Motkazin: white on red · متکازین: نقش سفید بر سرخ: [گلیمچه‌های سنتی متکازین (type description)](<https://www.visitiran.ir/fa/handicraft/%DA%AF%D9%84%DB%8C%D9%85%DA%86%D9%87-%D9%87%D8%A7%DB%8C-%D8%B3%D9%86%D8%AA%DB%8C-%D9%85%D8%AA%DA%A9%D8%A7%D8%B2%DB%8C%D9%86-%D9%85%D8%A7%D8%B2%D9%86%D8%AF%D8%B1%D8%A7%D9%86>), 20th century to today, Visit Iran, Mazandaran handicrafts
+- Metkazin: honeycomb with a stream border · متکازین: لانه‌زنبوری با حاشیهٔ جویبار: [Metkazin gelimcheh with zigzag border, figure 3](<https://goljaam.icsa.ir/article-1-622-fa.pdf>), photographed for a study published in 2020, Sheikhzadeh and Azamzadeh, Goljaam 37 (1399), p. 113
+- Metkazin: rows of cups · متکازین: پیاله: [Metkazin gelimcheh with the cup motif, figure 6](<https://goljaam.icsa.ir/article-1-622-fa.pdf>), photographed for a study published in 2020, Sheikhzadeh and Azamzadeh, Goljaam 37 (1399), p. 116
+- Metkazin: dastmali with sun border · متکازین: دستمالی با حاشیهٔ آفتاب‌تیره: [Metkazin gelimcheh with the dastmali design, figures 7 and 8](<https://goljaam.icsa.ir/article-1-622-fa.pdf>), photographed for a study published in 2020, Sheikhzadeh and Azamzadeh, Goljaam 37 (1399), p. 117
+- Metkazin: manqali (sun flower) border · متکازین: منقلی: [Metkazin gelimcheh with the sun flower motif, figure 5](<https://goljaam.icsa.ir/article-1-622-fa.pdf>), photographed for a study published in 2020, Sheikhzadeh and Azamzadeh, Goljaam 37 (1399), p. 114
 
 ## Sources · منابع
 

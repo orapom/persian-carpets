@@ -1,12 +1,13 @@
 /* How each design is laid out as one finished carpet: how much of it is shown, and what border runs round it.
    A design that is not named here gets the plan of its school, and a school that is not named the plan `other`.
-   Every value may be a list of four, one for each variant.
+   Every value may be a list with one entry for each variant; a variant beyond its end gets the plan of the school.
 
      units  length of the longer side in units. The border grows with it, so 1100 is the common measure
      exact  the same, but the border keeps its own size: for designs whose field ends at a set distance
      frame  the border: 'city' (70 wide), 'village' (42), 'flat' (31), 'slim' (26) or 0, only the overcast edge
      L      size of the heart of the carpet        W  half the width of its medallion
      inset  1 for a design that brings its own border on all four sides
+     full   1 for a design that is laid out for the whole sheet, about 680 by 453 units, and shown whole in the gallery too
      heart  radius of a flower set in an empty centre
      shift  moves the point a drawing is set out from, so that its great figure comes to stand in the middle
      fold   1 turns the drawing over at the middle, so that a border drawn on one side stands on both
@@ -33,9 +34,14 @@ const school = {
 /* some great compositions stand beside their point of departure, by 1.33 of L */
 const BESIDE = -219.45;
 const own = {
-  'khesti-garden': { units: [1100, 900, 1300, 760] },
-  'heris-star': { units: [1180, 1120, 1300, 1220], frame: 'village' },
-  'old-city': { units: [1100, 1060, 1160, 1020] },
+  'khesti-garden': { units: [1100, 900, 1300, 760], set: [0, 0, 0, 0, { frame: 'city', z: .7, e: 282, f: 168 }] },
+  'heris-star': { units: [1180, 1120, 1300, 1220, 690], frame: 'village' },
+  'old-city': { units: [1100, 1060, 1160, 690] },
+  /* seen from nearer: a smaller part of an endless field, which ends evenly at the border */
+  'khotan-fret': { set: { frame: 'city', z: .93, e: 248, f: 140 } },
+  'salor-rows': { set: { frame: 'city', z: .786, e: 240, f: 138, dy: 46 } },
+  'sickle-mirrored': { set: { frame: 'city', z: .786, e: 264, f: 154, dy: 8 } },
+  'joshaqani-shrubs': { set: { frame: 'city', z: 1.04, e: 222, f: 120, dy: 40 } },
 
   'isfahan-spirals': { L: 190 },
   'kashan-medallion': { exact: [940, 980, 904, 958], L: 165 },
@@ -126,6 +132,7 @@ const own = {
   'mashhad-amoghli': { inset: [0, 0, 1, 0], frame: 0, set: [{ R: 410, out: 410, b: 134, z: .7, f: 246 }, { R: 474, out: 474, b: 122, z: .75, f: 295 }, 0, { R: 357, out: 357, b: 126, z: .7, f: 210 }] },
   'kashan-goldan': { inset: [0, 0, 1, 0], frame: 0, set: [{ frame: 'city', h: 830, f: 270, dy: 135, e: 480 }, { frame: 'city', h: 830, f: 270, dy: 135, e: 440 }, 0, { frame: 'city', h: 830, f: 270, dy: 135, e: 520 }] },
   'kheshti': { inset: 1, frame: 0 },
+  'khotan': { inset: 1, frame: 0 },
   'salor': { inset: 1, frame: 0 },
   'heriz': { inset: 1, frame: 0 },
   'kashan': { inset: 1, frame: 0 },
@@ -135,10 +142,51 @@ const own = {
   'gonbadi': { inset: 1, frame: 0 },
   'boteh': { inset: 1, frame: 0 },
   'qom-silk-book': { inset: 1, frame: 0 },
+  /* whole pieces, drawn stitch by stitch or knot by knot; where the real ones have no border, or not on all sides, these have none either */
+  'kelardasht': { inset: 1, frame: 0, units: 694, full: 1 },
+  'sangsar': { inset: 1, frame: 0, units: 694, full: 1 },
+  'borujerd': { inset: 1, frame: 0, units: 694, full: 1 },
+  'qazvin': { inset: 1, frame: 0, units: 694, full: 1 },
+  'ilam': { inset: 1, frame: 0, units: 694, full: 1 },
+  'baba-heydar': { inset: 1, frame: 0, units: 694, full: 1 },
+  'kharaqan': { inset: 1, frame: 0, units: 694, full: 1 },
+  'taleqan': { inset: 1, frame: 0, units: 694, full: 1 },
+  'raviz': { inset: 1, frame: 0, units: 694, full: 1 },
+  'herki': { inset: 1, frame: 0, units: 694, full: 1 },
+  'kerman-arjmand': { inset: 1, frame: 0, units: 694, full: 1 },
+  'khorasan-classical': { inset: 1, frame: 0, units: 694, full: 1 },
+  'small-silk-kashan': { inset: 1, frame: 0, units: 694, full: 1 },
+  'caucasian-blossom': { inset: 1, frame: 0, units: 694, full: 1 },
+  'safavid-saph': { inset: 1, frame: 0, units: 694, full: 1 },
+  'audience-carpet': { inset: 1, frame: 0, units: 694, full: 1 },
+  'arabzadeh': { inset: 1, frame: 0, units: 694, full: 1 },
+  'safavid-multiple-medallion': { inset: 1, frame: 0, units: 694, full: 1 },
+  'aq-qoyunlu-tabriz': { inset: 1, frame: 0, units: 694, full: 1 },
+  'tabriz-javan': { inset: 1, frame: 0, units: 694, full: 1 },
+  'kuhdasht-kilim': { inset: 1, frame: 0, units: 694, full: 1 },
+  'gilan-kilim': { inset: 1, frame: 0, units: 694, full: 1 },
+  'kalat-palas': { inset: 1, frame: 0, units: 694, full: 1 },
+  'shisheh-dermeh': { inset: 1, frame: 0, units: 694, full: 1 },
+  'qashqai-jajim': { inset: 1, frame: 0, units: 694, full: 1 },
+  'malband': { inset: 1, frame: 0, units: 694, full: 1 },
+  'horse-cover': { inset: 1, frame: 0, units: 694, full: 1 },
+  'bakhtiari-bags': { inset: 1, frame: 0, units: 694, full: 1 },
+  'van-hakkari-kilim': { inset: 1, frame: 0, units: 694, full: 1 },
+  'chehel-mashuleh': { inset: 1, frame: 0, units: 694, full: 1 },
+  'ij-estahban': { inset: 1, frame: 0, units: 694, full: 1 },
+  'afshar-bags': { inset: 1, frame: 0, units: 694, full: 1 },
+  'varamin-bags': { inset: 1, frame: 0, units: 694, full: 1 },
+  'turkmen-tent-band': { inset: 1, frame: 0, units: 694, full: 1 },
+  'julkhyr': { inset: 1, frame: 0, units: 694, full: 1 },
+  'kermanshah-namad': { inset: 1, frame: 0, units: 694, full: 1 },
+  'turkmen-namad': { inset: 1, frame: 0, units: 694, full: 1 },
+  'gol-barjasteh': { inset: 1, frame: 0, units: 694, full: 1 },
+  'ehrami': { inset: 1, frame: 0, units: 694, full: 1 },
+  'sofreh-ardi-qaen': { inset: 1, frame: 0, units: 694, full: 1 },
 };
 export function plan(id, sch, v) {
-  const p = { ...(school[(sch || '').replace(/-?\d+$/, '')] || school.other), ...own[id] };
-  for (const k in p) if (Array.isArray(p[k])) p[k] = p[k][v];
+  const s = school[(sch || '').replace(/-?\d+$/, '')] || school.other, p = { ...s, ...own[id] };
+  for (const k in p) if (Array.isArray(p[k])) p[k] = v < p[k].length ? p[k][v] : s[k];
   if (p.exact) delete p.units;
   return p;
 }

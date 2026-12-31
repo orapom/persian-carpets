@@ -55,6 +55,10 @@ Trade figures are about 800–1,800 knots per dm², but we found no museum measu
 - **Hamadan camel runner**: Hamadan has a single weft
 - **[Serapi](<serapi.md>)**: Serapi is a trade name for Heriz carpets, not the product of Sarab
 
+### Villages, clans, workshops and designs within it
+
+[Qalami](<https://dyadartisans.com/guide>), [Mashayekhi](<https://rugtherock.com/blogs/magazine/herati-pattern-persian-rugs>)
+
 <div dir="rtl">
 
 ## سراب
@@ -104,6 +108,10 @@ Trade figures are about 800–1,800 knots per dm², but we found no museum measu
 
 - **Hamadan camel runner**: همدان تک‌پود است
 - **[سراپی](<serapi.md>)**: سراپی نام بازاری قالی هریس است و با شهر سراب یکی نیست
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[قلمی](<https://dyadartisans.com/guide>)، [مشایخی](<https://rugtherock.com/blogs/magazine/herati-pattern-persian-rugs>)
 
 
 </div>

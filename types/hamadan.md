@@ -57,6 +57,10 @@ The range comes from three V&A pieces. City weaving and part of Mehraban are dou
 - **[Malayer](<malayer.md>)**: Malayer is finer and closer to Farahan and Sarouk.
 - **[Sarab](<sarab.md>)**: Sarab also has camel grounds but is double-wefted.
 
+### Villages, clans, workshops and designs within it
+
+[Lalejin](<https://ahmadcarpets.com/bakhtyari/>)
+
 <div dir="rtl">
 
 ## همدان
@@ -108,6 +112,10 @@ The range comes from three V&A pieces. City weaving and part of Mehraban are dou
 
 - **[ملایر](<malayer.md>)**: ملایر ظریف‌تر و به فراهان و ساروق نزدیک‌تر است.
 - **[سراب](<sarab.md>)**: سراب هم زمینه‌ی شتری دارد ولی دوپود است.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[لالجین](<https://ahmadcarpets.com/bakhtyari/>)
 
 
 </div>

@@ -8,10 +8,12 @@
     python3 tools/import.py SOURCE --held JSON                 take designs in again, with the texts that were put aside in JSON
 
 SOURCE holds one folder for each school, each with a `carpets.js` that fills `MORE['id'] = {fa, en, from, tone, dyes, draw}`;
-it may also be one such folder. A file may enter or change its designs through helpers of its own, called with the id first, as in
+it may also be one such folder. A design holds as many variants as it has colours in `tone`, one or more. A file may enter or change its designs through helpers of its own, called with the id first, as in
 `hang('id', …)`: the file is run, and what stands in MORE at its end counts, not its text. A design that is here already is replaced by the new drawing.
 A design may also carry `type:'<id of a type>'`; it is then linked to that type in metadata/links.json. And it may carry
 `like:[…]`, for each variant the page about the real carpet it is drawn after, or null where it follows none.
+A file may begin with a table of woven writing, `WOVEN['name'] = {d, w, h}`: d the outline as an SVG path, w and h its size.
+The table goes into the module; a row that no design uses any more is dropped with its design.
 For every folder this script
   - writes src/designs/<school>.js as a module that takes what it needs from src/loom.js,
   - rewrites comments with the word list, if one is given, and turns the data addresses of museums into their pages,
@@ -46,6 +48,7 @@ PLACE = {'Isfahan': 'اصفهان', 'Kashan': 'کاشان', 'Nain': 'نائین'
          'Fars': 'فارس', 'Heris': 'هریس'}
 # a statement that enters a design or changes it: designs['id']… or helper('id', …)
 ENTRY = re.compile(r"(?:designs\[|[A-Za-z_]\w*\()'([a-z0-9-]+)'[\],]")
+WRITING = re.compile(r'''WOVEN(?:\[(['"`])(.+?)\1\]|\.(\w+))\s*=(?!=)''')      # one row of the table of woven writing
 SPLIT = re.compile(r'''('(?:\\.|[^'\\])*'|"(?:\\.|[^"\\])*"|`(?:\\.|[^`\\])*`)|(/\*.*?\*/|//[^\n]*)''', re.S)
 
 
@@ -131,7 +134,7 @@ def pieces(body):
             i = step(i)
         return i + 1
 
-    begins = re.compile(r'\n\s*(?:const |let |function|designs\[|/\*|//|[{}]|$)')
+    begins = re.compile(r'\n\s*(?:const |let |function|designs\[|WOVEN\[|/\*|//|[{}]|$)')
     while i < n:
         j = i
         if body[i].isspace():
@@ -205,6 +208,12 @@ def without(body, ids):
         if not more:
             break
         dead |= more
+    for k, (kind, t) in enumerate(ps):          # woven writing that only these designs held
+        m = kind == 'code' and WRITING.match(t)
+        if m and k not in dead:
+            n = re.escape(m.group(2) or m.group(3))
+            if not any(re.search(rf'''(['"`]){n}\1|\bWOVEN\.{n}\b''', u) for j, (what, u) in enumerate(ps) if j != k and j not in dead and what == 'code'):
+                dead.add(k)
     for k, (kind, _) in enumerate(ps):
         if kind != 'comment':
             continue
@@ -270,7 +279,31 @@ def renamed(body, new):
                   lambda m: m.group(1) + new.get(m.group(2), m.group(2)) + m.group(3) if m.group(1) else m.group(4) + new.get(m.group(5), m.group(5)) + m.group(6), body) if new else body
 
 
+# Older drawings snapped flowers to a coarse grid, or prepared motifs small and enlarged them. Drawn fine, they keep stems, petals and clean edges.
+SHARP_CELL = 'const kc=(w,h,u,fn)=>cell(w,h,fn);'
+SHARP_KNOT = 'const knot=(w,h,u,pal,fn)=>{const r=cell(w,h,fn);r.w=w;r.h=h;return r};'
+SHARP_NEAR = ("// what is drawn S times larger is also prepared S times larger, so that no motif is blurred by enlarging\n"
+              "const near=function*(S,it){for(;;){const k=K;zoom(k*S);let r;try{r=it.next()}finally{zoom(k)}if(r.done)return;yield}};\n")
+
+
+def sharp(body):
+    """The coarse helpers of a file of designs, made fine; a file without them, or one mended before, stays as it is."""
+    body = body.replace('u=D.u||0;', 'u=0;')
+    for head, end, new in (('const kc=(w,h,u,fn)=>{', '\n', SHARP_CELL), ('const knot=(w,h,u,pal,fn)=>{', 'return r};', SHARP_KNOT)):
+        i = body.find(head)
+        if i >= 0 and not body.startswith(new, i):
+            j = body.index(end, i) + (len(end) if end != '\n' else 0)
+            body = body[:i] + new + body[j:]
+    i = body.find('const lay=function*(g,w,h,o,up,fn){')
+    if i >= 0 and 'const near=function*' not in body:
+        j = body.index('g.restore();yield};', i)
+        b = body[i:j].replace('yield*fn(', 'yield*near(S,fn(').replace('(h-(v?o.cy:h/2))/S)}', '(h-(v?o.cy:h/2))/S))}').replace('-135,135)}', '-135,135))}')
+        body = body[:i] + SHARP_NEAR + b + body[j:]
+    return body
+
+
 def module(body, title, known):
+    body = sharp(body)
     body = re.sub(r'(?<=[;{}])K=(?!=)([^;]+);', r'zoom(\1);', body)       # a module may not set what it imports
     bare = SPLIT.sub(' ', body)
     used = sorted(n for n in known if re.search(rf'(?:(?<![.\w])|(?<=\.\.\.)){n}\b', bare))
@@ -282,6 +315,8 @@ def module(body, title, known):
         row += n + ', '
     lines.append(row)
     take = '\n'.join('  ' + r.rstrip() for r in lines)
+    if re.search(r'\bWOVEN\b', bare) and not re.search(r'\b(?:const|let|var)\s+WOVEN\b', bare):
+        body = 'const WOVEN = {};                 // woven writing: outlines from Noto Nastaliq, under the Open Font Licence\n' + body
     body = '\n'.join(l.rstrip() for l in body.splitlines())
     return f'''/* {title}
    Each entry: fa, en names; from the place; tone the colour of each variant; dyes one pot for each; draw a generator that
@@ -372,8 +407,9 @@ def settle(out, new, single=()):
         write(data)
     for i in out:
         shutil.rmtree(ROOT / 'images' / i, ignore_errors=True)
-        for f in [*(ROOT / 'images/small').glob(f'{i}-[0-9].webp'), *(ROOT / 'images/wall').glob(f'{i}-[0-9].webp')]:
-            f.unlink()
+        for f in [*(ROOT / 'images/small').glob(f'{i}-*.webp'), *(ROOT / 'images/wall').glob(f'{i}-*.webp')]:
+            if re.fullmatch(r'\d+', f.stem[len(i) + 1:]):
+                f.unlink()
     for i, n in single:
         for f in (*names(i, n), on_wall(i, n)):
             (ROOT / f).unlink(missing_ok=True)
@@ -429,7 +465,7 @@ def main():
     at = {school_name(f.parent.name, given): f for f in coming}
     found = {i: [at[s].parent.name for s in ss] for i, ss in Loom(pages=1, modules={s: module(coming[f], s, known) for s, f in at.items()}).run().found.items()} if coming else {}
     held = ids_in(pathlib.Path(o.hold)) if o.hold else set()
-    single = {(m.group(1), int(m.group(2))) for x in held - here - set(found) if (m := re.fullmatch(r'(.+)-(\d)', x))}
+    single = {(m.group(1), int(m.group(2))) for x in held - here - set(found) if (m := re.fullmatch(r'(.+)-(\d+)', x))}
     held -= {f'{i}-{n}' for i, n in single}
     twice = {i: fs for i, fs in found.items() if len(fs) > 1 and i not in out | held}
     if twice:

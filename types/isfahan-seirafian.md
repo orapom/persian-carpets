@@ -55,6 +55,10 @@ Natural and good synthetic dyes, by period
 
 - **[Haghighi (Isfahan)](<isfahan-haghighi.md>)**: Haghighi leans to tile grounds, frames, birds and flowers.
 
+### Villages, clans, workshops and designs within it
+
+[Karim Seirafian](<http://goljaam.icsa.ir/article-1-472-en.pdf>), [Sadeq Seirafian](<http://goljaam.icsa.ir/article-1-472-en.pdf>), [Ahmad Archang](<https://percarin.com/bignames/ahmad-archeng>)
+
 <div dir="rtl">
 
 ## صیرفیان
@@ -104,6 +108,10 @@ Natural and good synthetic dyes, by period
 ### با چه اشتباه می‌شود
 
 - **[حقیقی](<isfahan-haghighi.md>)**: حقیقی به زمینهٔ کاشی و قاب و گل و مرغ گرایش دارد.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[کریم صیرفیان](<http://goljaam.icsa.ir/article-1-472-en.pdf>)، [صادق صیرفیان](<http://goljaam.icsa.ir/article-1-472-en.pdf>)، [احمد ارچنگ](<https://percarin.com/bignames/ahmad-archeng>)
 
 
 </div>

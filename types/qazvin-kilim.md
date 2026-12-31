@@ -52,6 +52,10 @@ Fine slit weave, sometimes dovetailed, with curved wefts
 - **[Zarand kilim](<zarand-kilim.md>)**: Zarand is lighter, with ivory and gold bands
 - **[Senneh kilim](<senneh-kilim.md>)**: Senneh is much finer and shorter
 
+### Villages, clans, workshops and designs within it
+
+[Ardaq kilim](<https://yaldamedtour.com/fa/handicraft/552/%DA%AF%D9%84%DB%8C%D9%85-%D8%A7%D8%B1%D8%AF%D8%A7%D9%82>), [Dashtabi](<https://www.sanaat.ir/%D8%B5%D9%86%D8%A7%DB%8C%D8%B9%E2%80%8C%D8%AF%D8%B3%D8%AA%DB%8C-%D8%A8%D9%88%DB%8C%DB%8C%D9%86%E2%80%8C%D8%B2%D9%87%D8%B1%D8%A7-%D9%86%DA%AF%D8%A7%D9%872/>), [Alamut kilim](<https://yaldamedtour.com/fa/handicraft/553>)
+
 <div dir="rtl">
 
 ## گلیم قزوین
@@ -65,7 +69,7 @@ Fine slit weave, sometimes dovetailed, with curved wefts
 - بافندگان: شاهسون‌ها و روستاییان قزوین
 - دوره: سدهٔ نوزدهم و آغاز سدهٔ بیستم
 - نقشه: سراسری، محرمات، کناره
-- نقش‌ها: بته‌جقه
+- نقش‌ها: بته‌جقه، نوار، سه‌گوش‌های ریز
 - چه اندازه مطمئنیم: کم: منابع اندک‌اند یا با هم نمی‌خوانند
 
 گلیم قزوین در فهرست نخست نبود، ولی چون در نوشته‌های گلیم همراه زرند و ساوه می‌آید افزوده شد. قزوین بر سر راه‌ها نشسته است: از شمال‌غرب ایل‌های شاهسون به دشت‌های آن آمدند، از غرب کردستان نزدیک است و از شرق راه تهران. گلیم آن نیز همین چهارراه را نشان می‌دهد. قطع آن بلند و باریک است و تارش گاه پشمی و گاه پنبه‌ای. در گونه‌ای نقش‌ها از سنه وام گرفته شده و بته یا گل‌های کوچک سراسر متن را می‌پوشاند. در گونه‌ای دیگر نوارهای مغان با رنگ‌های تیره بازمی‌آید و تنها زردی تیره در میانشان روشن می‌شود. پودهای خمیده به کار می‌رود تا نقش‌های ریز نرم‌تر شوند. جدا کردن گلیم قزوین از ساوه و زرند تنها با چشم دشوار است و منابع هم اغلب این سه را با هم توصیف می‌کنند؛ پس این مدخل کوتاه مانده است.
@@ -101,12 +105,19 @@ Fine slit weave, sometimes dovetailed, with curved wefts
 - **[گلیم زرند](<zarand-kilim.md>)**: زرند رنگ روشن‌تر و نوار عاجی و طلایی دارد
 - **[گلیم سنه](<senneh-kilim.md>)**: سنه بسیار ریزتر و کوتاه‌تر است
 
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[گلیم ارداق](<https://yaldamedtour.com/fa/handicraft/552/%DA%AF%D9%84%DB%8C%D9%85-%D8%A7%D8%B1%D8%AF%D8%A7%D9%82>)، [دشتابی](<https://www.sanaat.ir/%D8%B5%D9%86%D8%A7%DB%8C%D8%B9%E2%80%8C%D8%AF%D8%B3%D8%AA%DB%8C-%D8%A8%D9%88%DB%8C%DB%8C%D9%86%E2%80%8C%D8%B2%D9%87%D8%B1%D8%A7-%D9%86%DA%AF%D8%A7%D9%872/>)، [گلیم الموت](<https://yaldamedtour.com/fa/handicraft/553>)
+
 
 </div>
 
 ## Real examples · نمونه‌های واقعی
 
 - Runner with allover botehs · کنارهٔ سراسر بته: [Antique Qasvin kilim, 316 x 117 cm](<https://sharafiandco.com/product/magnificent-qasvin-kilim-persian-kilim-north-iran/>), c. 1890-1900, Sharafi & Co, London
+- Ardaq: pool with goats and birds · ارداق: حوض با بز و پرنده: [Kilim of Ardaq, photo report by Hana Khalaj](<https://fararu.com/fa/news/553921/%D8%AA%D8%B5%D8%A7%D9%88%DB%8C%D8%B1-%D8%A7%D8%B1%D8%AF%D8%A7%D9%82-%DA%AF%D9%88%D9%84%DB%8C-%D9%87%D9%86%D8%B1-%D8%B2%D9%86%D8%A7%D9%86-%D8%A8%D9%88%D8%A6%DB%8C%D9%86-%D8%B2%D9%87%D8%B1%D8%A7>), photographed 2022, Fararu / IRNA, 19 Khordad 1401
+- Ardaq flower in colour diamonds · ارداق‌گلی، لوزی‌های رنگی: [Kilim of Ardaq with the Ardaq flower, photo report by Hana Khalaj](<https://fararu.com/fa/news/553921/%D8%AA%D8%B5%D8%A7%D9%88%DB%8C%D8%B1-%D8%A7%D8%B1%D8%AF%D8%A7%D9%82-%DA%AF%D9%88%D9%84%DB%8C-%D9%87%D9%86%D8%B1-%D8%B2%D9%86%D8%A7%D9%86-%D8%A8%D9%88%D8%A6%DB%8C%D9%86-%D8%B2%D9%87%D8%B1%D8%A7>), photographed 2022, Fararu / IRNA, 19 Khordad 1401
+- Ardaq: cross-shaped flowers on black · ارداق: گل‌های چهارپر بر سیاه: [Kilims of Ardaq with yarn balls, photo report by Hana Khalaj](<https://fararu.com/fa/news/553921/%D8%AA%D8%B5%D8%A7%D9%88%DB%8C%D8%B1-%D8%A7%D8%B1%D8%AF%D8%A7%D9%82-%DA%AF%D9%88%D9%84%DB%8C-%D9%87%D9%86%D8%B1-%D8%B2%D9%86%D8%A7%D9%86-%D8%A8%D9%88%D8%A6%DB%8C%D9%86-%D8%B2%D9%87%D8%B1%D8%A7>), photographed 2022, Fararu / IRNA, 19 Khordad 1401
 
 ## Sources · منابع
 

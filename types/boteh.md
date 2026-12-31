@@ -8,7 +8,7 @@
 
 **Rows of a tear-shaped motif with a bent tip, repeated over the field.**
 
-- Also called: Paisley, Botah, Buta, Boteh-jegheh, بته‌جقه, بته میری, بته سرابندی, بته ترمه, مادر و بچه
+- Also called: Paisley, Botah, Buta, Boteh-jegheh, بته‌جقه, بته میری, بته سرابندی, بته ترمه, مادر و بچه, Boteh badami
 - Kind: Design family
 - Region: Found in many places
 - Weavers: Saraband, Qom, Kashan, Kerman, Khorasan, Sanandaj, Hamadan, Fars and the Afshar
@@ -54,13 +54,17 @@ Kilims of Sanandaj also carry botehs.
 - **[Moharramat (striped) design](<moharramat.md>)**: In moharramat the botehs sit within coloured stripes.
 - **[Sarv (cypress) design](<sarv.md>)**: The cypress is upright and rooted; the boteh bends and floats.
 
+### Villages, clans, workshops and designs within it
+
+[Qobadkhani](<https://dyadartisans.com/guide>), [Boteh-ye qalamkar, hasht-par, boteh-ye Khorasan](<https://fa.wikipedia.org/wiki/قالی_ایرانی>), [Boteh shakh-e gavazn](<https://www.carpetmaster.ir/tarheh-farsh/>), [Boteh kherqeh-i](<https://fa.wikipedia.org/wiki/بته_و_فرش>), [Boteh qalamkar-e Isfahan](<https://fa.wikipedia.org/wiki/بته_و_فرش>), [Hasht gol](<https://www.carpetmaster.ir/tarheh-farsh/>), [Hasht boteh](<https://fa.wikipedia.org/wiki/بته_و_فرش>), [Boteh mir-shekasteh](<https://www.carpetmaster.ir/tarheh-farsh/>), [Boteh lachak-toranj](<https://fa.wikipedia.org/wiki/بته_و_فرش>), [Boteh bazubandi](<https://www.carpetmaster.ir/tarheh-farsh/>), [Boteh of Ardabil](<https://fa.wikipedia.org/wiki/بته_و_فرش>), [Boteh qomsheh-i](<https://fa.wikipedia.org/wiki/بته_و_فرش>), [Boteh of Khorasan](<https://fa.wikipedia.org/wiki/بته_و_فرش>), [Boteh of Sarouk](<https://fa.wikipedia.org/wiki/بته_و_فرش>), [Boteh of Tabriz](<https://fa.wikipedia.org/wiki/بته_و_فرش>), [Boteh of Sistan](<https://fa.wikipedia.org/wiki/بته_و_فرش>), [Boteh taki](<https://fa.wikipedia.org/wiki/بته_و_فرش>), [Boteh oqabi](<https://fa.wikipedia.org/wiki/بته_و_فرش>)
+
 <div dir="rtl">
 
 ## بته (بته‌جقه)
 
 **ردیف‌هایی از نقش اشک‌مانند با سر خمیده که در سراسر متن تکرار می‌شود.**
 
-- نام‌های دیگر: Paisley، Botah، Buta، Boteh-jegheh، بته‌جقه، بته میری، بته سرابندی، بته ترمه، مادر و بچه
+- نام‌های دیگر: Paisley، Botah، Buta، Boteh-jegheh، بته‌جقه، بته میری، بته سرابندی، بته ترمه، مادر و بچه، Boteh badami
 - نوع: خانوادهٔ طرح
 - ناحیه: در جاهای بسیار
 - بافندگان: سرابند، قم، کاشان، کرمان، خراسان، سنندج، همدان، فارس و افشار
@@ -102,6 +106,10 @@ Kilims of Sanandaj also carry botehs.
 
 - **[محرمات (قلمدانی)](<moharramat.md>)**: در محرمات بته‌ها درون راه‌های رنگی می‌نشینند.
 - **[سروی](<sarv.md>)**: سرو راست است و ریشه دارد؛ بته خمیده و معلق.
+
+### روستاها، طایفه‌ها، کارگاه‌ها و نقشه‌های درون آن
+
+[قبادخانی](<https://dyadartisans.com/guide>)، [بتهٔ قلمکار اصفهان، بتهٔ کردستانی یا هشت‌پر، بتهٔ خراسان](<https://fa.wikipedia.org/wiki/قالی_ایرانی>)، [بته شاخ‌گوزن](<https://www.carpetmaster.ir/tarheh-farsh/>)، [بته خرقه‌ای](<https://fa.wikipedia.org/wiki/بته_و_فرش>)، [بته قلمکار اصفهان](<https://fa.wikipedia.org/wiki/بته_و_فرش>)، [هشت‌گل](<https://www.carpetmaster.ir/tarheh-farsh/>)، [هشت‌بته (بته کردستانی)](<https://fa.wikipedia.org/wiki/بته_و_فرش>)، [بته میر شکسته](<https://www.carpetmaster.ir/tarheh-farsh/>)، [بته لچک‌ترنج](<https://fa.wikipedia.org/wiki/بته_و_فرش>)، [بته بازوبندی](<https://www.carpetmaster.ir/tarheh-farsh/>)، [بته اردبیل](<https://fa.wikipedia.org/wiki/بته_و_فرش>)، [بته قمشه‌ای](<https://fa.wikipedia.org/wiki/بته_و_فرش>)، [بته خراسان](<https://fa.wikipedia.org/wiki/بته_و_فرش>)، [بته ساروق](<https://fa.wikipedia.org/wiki/بته_و_فرش>)، [بته تبریز](<https://fa.wikipedia.org/wiki/بته_و_فرش>)، [بته سیستان](<https://fa.wikipedia.org/wiki/بته_و_فرش>)، [بته تاکی](<https://fa.wikipedia.org/wiki/بته_و_فرش>)، [بته عقابی](<https://fa.wikipedia.org/wiki/بته_و_فرش>)
 
 
 </div>
