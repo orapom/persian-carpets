@@ -6,6 +6,7 @@ import {
 } from '../loom.js';
 import { add } from '../knots.js';
 import Rabadeh_4 from '../real/abadeh-4.js';
+import Rabadeh_5 from '../real/abadeh-5.js';
 
 const designs = {};
 {
@@ -1624,4 +1625,5 @@ designs['safi-khani'] = {
 };
 }
 add(designs, 'abadeh', 4, Rabadeh_4);
+add(designs, 'abadeh', 5, Rabadeh_5);
 export default designs;

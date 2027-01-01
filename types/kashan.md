@@ -165,10 +165,10 @@ New drawings after the type, made in code. They are not pictures of real carpets
 
 **Manchester Kashan · کاشان منچستر**
 
-| brick red · سرخ آجری | crimson · لاکی |
-|:-:|:-:|
-| <a href="../images/kashan-manchester/kashan-manchester-1.webp"><img src="../images/small/kashan-manchester-1.webp" width="180" loading="lazy" alt="Manchester Kashan, brick red"></a> | <a href="../images/kashan-manchester/kashan-manchester-2.webp"><img src="../images/small/kashan-manchester-2.webp" width="180" loading="lazy" alt="Manchester Kashan, crimson"></a> |
-| [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/kashan-rugs/manchester-kashan/>) | [drawn after · کشیده از روی](<https://www.claremontrug.com/antique-oriental-rugs-carpets/persian/deep-red/manchester-kashan-antique-persian-rug-11121>) |
+| brick red · سرخ آجری | crimson · لاکی | madder red and dark blue, in smooth lines · سرخ روناسی و سرمه‌ای، با خط صاف |
+|:-:|:-:|:-:|
+| <a href="../images/kashan-manchester/kashan-manchester-1.webp"><img src="../images/small/kashan-manchester-1.webp" width="180" loading="lazy" alt="Manchester Kashan, brick red"></a> | <a href="../images/kashan-manchester/kashan-manchester-2.webp"><img src="../images/small/kashan-manchester-2.webp" width="180" loading="lazy" alt="Manchester Kashan, crimson"></a> | <a href="../images/kashan-manchester/kashan-manchester-3.webp"><img src="../images/small/kashan-manchester-3.webp" width="180" loading="lazy" alt="Manchester Kashan, madder red and dark blue, in smooth lines"></a> |
+| [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/kashan-rugs/manchester-kashan/>) | [drawn after · کشیده از روی](<https://www.claremontrug.com/antique-oriental-rugs-carpets/persian/deep-red/manchester-kashan-antique-persian-rug-11121>) | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/kashan-rugs/manchester-kashan/>) |
 
 **Mohtasham Kashan · محتشم کاشان**
 

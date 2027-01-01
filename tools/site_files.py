@@ -9,7 +9,7 @@ import shutil, sys
 from build import CODE, HOME, LARGE, ROOT, SITE_LIMIT, front
 
 COPY = ['page', 'src', 'examples', 'palettes', 'images/wall', 'images/small']
-FILES = ['carpets.json', 'types.json', 'glossary.json', 'carpets.csv', 'types.csv', 'LICENSE', '.nojekyll']
+FILES = ['textures.html', 'carpets.json', 'types.json', 'glossary.json', 'carpets.csv', 'types.csv', 'LICENSE', '.nojekyll']
 MARK = 'page/data/index.js'
 
 LOST = '''<!doctype html>

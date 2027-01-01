@@ -130,10 +130,10 @@ New drawings after the type, made in code. They are not pictures of real carpets
 
 **Abadeh, Heybatlu and vases · آباده (هیبت‌لو و گلدانی)**
 
-| navy and red · سرمه‌ای و سرخ | ivory · عاجی | soft ivory and madder · عاجی ملایم و روناسی |
-|:-:|:-:|:-:|
-| <a href="../images/abadeh/abadeh-1.webp"><img src="../images/small/abadeh-1.webp" width="180" loading="lazy" alt="Abadeh, Heybatlu and vases, navy and red"></a> | <a href="../images/abadeh/abadeh-2.webp"><img src="../images/small/abadeh-2.webp" width="180" loading="lazy" alt="Abadeh, Heybatlu and vases, ivory"></a> | <a href="../images/abadeh/abadeh-4.webp"><img src="../images/small/abadeh-4.webp" width="180" loading="lazy" alt="Abadeh, Heybatlu and vases, soft ivory and madder"></a> |
-| [drawn after · کشیده از روی](<https://knightsantiques.co.uk/983845/antique-abedeh-rug-with-tribal-design-outstanding-example-circa-1920/>) | [drawn after · کشیده از روی](<https://www.knightsantiques.co.uk/528834/antique-abedeh-rug-with-zili-sultan-design-superb-soft-colours-circa-1900/>) | [drawn after · کشیده از روی](<https://www.knightsantiques.co.uk/528834/antique-abedeh-rug-with-zili-sultan-design-superb-soft-colours-circa-1900/>) |
+| navy and red · سرمه‌ای و سرخ | ivory · عاجی | soft ivory and madder · عاجی ملایم و روناسی | soft ivory and madder, in smooth lines · عاجی ملایم و روناسی، با خط صاف |
+|:-:|:-:|:-:|:-:|
+| <a href="../images/abadeh/abadeh-1.webp"><img src="../images/small/abadeh-1.webp" width="180" loading="lazy" alt="Abadeh, Heybatlu and vases, navy and red"></a> | <a href="../images/abadeh/abadeh-2.webp"><img src="../images/small/abadeh-2.webp" width="180" loading="lazy" alt="Abadeh, Heybatlu and vases, ivory"></a> | <a href="../images/abadeh/abadeh-4.webp"><img src="../images/small/abadeh-4.webp" width="180" loading="lazy" alt="Abadeh, Heybatlu and vases, soft ivory and madder"></a> | <a href="../images/abadeh/abadeh-5.webp"><img src="../images/small/abadeh-5.webp" width="180" loading="lazy" alt="Abadeh, Heybatlu and vases, soft ivory and madder, in smooth lines"></a> |
+| [drawn after · کشیده از روی](<https://knightsantiques.co.uk/983845/antique-abedeh-rug-with-tribal-design-outstanding-example-circa-1920/>) | [drawn after · کشیده از روی](<https://www.knightsantiques.co.uk/528834/antique-abedeh-rug-with-zili-sultan-design-superb-soft-colours-circa-1900/>) | [drawn after · کشیده از روی](<https://www.knightsantiques.co.uk/528834/antique-abedeh-rug-with-zili-sultan-design-superb-soft-colours-circa-1900/>) | [drawn after · کشیده از روی](<https://www.knightsantiques.co.uk/528834/antique-abedeh-rug-with-zili-sultan-design-superb-soft-colours-circa-1900/>) |
 
 ## Sources · منابع
 

@@ -134,7 +134,7 @@ def make(b, compact):
     rugs, special = [], {}
     late = {}                                    # the newest carpets, one of a type, for the top of the list
     for made, c, v in sorted(((v['made'], c, v) for c in b.carpets for v in c['variants'] if v.get('made')), key=lambda x: x[0], reverse=True):
-        late.setdefault(c['type_id'] or c['id'], f'{c["id"]}-{v["n"]}')
+        late.setdefault(f'{c["id"]}-{v["n"]}' if v.get('ratio') else c['type_id'] or c['id'], f'{c["id"]}-{v["n"]}')
     for c in b.carpets:
         pot = lambda v: {p['role']: p['hex'] for p in v['palette']}
         rugs.append([c['id'], c['school'], c['type_id'], *two(c['name']), *two(b.place(c)), [[v['n'], *two(v['tone']), colour_family(v['tone']['en'], pot(v)['field'], page['colours']), pot(v)['field'], v['pile'], *(pot(v).get(f'{k} motif colour', '') for k in ('first', 'second')), *([two(v['name']) if v.get('name') else 0] if v.get('name') or v.get('ratio') else []), *([v['ratio']] if v.get('ratio') else [])] for v in c['variants']]])

@@ -4,7 +4,7 @@
 import {
   D, K, P, PI, T, TAU, abs, along, atan2, bands, ceil, cnv, contour, cos, ctx, dia, dot, field, floor, four,
   frame, guard, hex, hypot, ink, leaf, lotus, main, max, min, ogee, okl, palmette, polar, rng, rosette, round,
-  sin, sqrt, tone, trace, turn, under,
+  sin, sqrt, tone, trace, turn, under, whole,
 } from '../loom.js';
 
 const designs = {};
@@ -68,7 +68,7 @@ const mix=(L,s)=>L.flatMap((a,i)=>[1,2].map(j=>({a,b:L[(i+j)%L.length],c:L[(i+3-
 const F=(a,b,c,s)=>s?{a,b,c,s}:{a,b,c};
 /* --- the loom --- */
 const loom=(g,w,h,p,o,u0,flat)=>{
- const u=max(1,round(u0*K))/K,{cx,cy}=o,I0=ceil(cx/u),J0=ceil(cy/u),ox=cx-(I0+.5)*u,oy=cy-(J0+.5)*u,nx=ceil((w-ox)/u),ny=ceil((h-oy)/u),N=nx*ny,V=!flat&&h>w*1.1;
+ const u=whole(u0),{cx,cy}=o,I0=ceil(cx/u),J0=ceil(cy/u),ox=cx-(I0+.5)*u,oy=cy-(J0+.5)*u,nx=ceil((w-ox)/u),ny=ceil((h-oy)/u),N=nx*ny,V=!flat&&h>w*1.1;
  const X1=ceil(max(cx,w-cx)/u),Y1=ceil(max(cy,h-cy)/u),HA=V?Y1:X1,HB=V?X1:Y1,fx=cx<=w/2+1?1:-1,fy=cy<=h/2+1?1:-1,sa=V?fy:fx,sb=V?fx:fy;
  const C=new Uint32Array(N),Z=new Uint8Array(N).fill(1),B=new Uint8Array(N);
  const R={u,V,HA,HB,FA:HA,FB:HB,sa,sb,E:0,C,Z,p,

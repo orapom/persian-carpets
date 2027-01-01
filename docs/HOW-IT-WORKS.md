@@ -45,11 +45,13 @@ python3 tools/check.py                               # everything; must be clean
 `index.html` with `page/` is a page without a server or a framework. To see it, run `python3 -m http.server` here and open the address it names.
 
 - The page shows no pictures. Every carpet on it is woven in the browser by `page/draw.js`, with the same designs, at the size it is seen. Until it is ready one sees the colour of its ground. Only a browser that cannot weave gets the pictures.
-- The list shows near pieces. The switch “Whole carpets” shows whole ones; it is off at first.
+- The list shows near pieces. The switch “Whole carpets” shows whole ones; it is off at first. It lies in a bar above the newest carpets, beside the choice of cloth (its own, the older cloth, a plain one, none), comes along under the head and shares one line with the filters in the list.
 - An opened carpet is always shown whole. It can be zoomed until single strands of wool are seen: `page/near.js` draws them on the graphics card. Without one, zooming ends where the pixels would show.
+- Carpets made the careful way ([FAITHFUL.md](FAITHFUL.md)) have a cloth of their own: `care: 1` on their line in `real` of `src/compose.js`, with their density, strands, pile and sheen beside it. Only these open with a ruler, a lamp, turning and leaning, a sample of their cloth (`page/cloth.js`) and the page of cloths (`textures.html`, `page/cloths.js`). `src/wool.js` holds what is known of the cloth of every type.
+- All others wear the older cloth; `page/near0.js` is its near view and does not change with `page/near.js`.
 - Carpets lie on their side, unless their figures would lie too: those in `STAND` in `page/page.js`, and all that follow a real carpet, stand upright.
 - With whole carpets on, each row is as high as it must be for its carpets, whatever their proportions, to fill it.
-- A download is woven at that moment too, in the size and format the reader picks. Beside it is a link to the code of that carpet.
+- A download is woven at that moment too, in the size, format and cloth the reader picks. Beside it is a link to the code of that carpet.
 - The head of a page is a carpet spread under the words, on phones too: soft beneath them, clear below.
 - Language, day or night and the switch are remembered on the device.
 

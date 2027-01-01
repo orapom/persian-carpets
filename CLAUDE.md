@@ -2,7 +2,7 @@
 
 Persian carpets drawn by deterministic code, with an encyclopedia in Persian and English. Public, CC0.
 
-Read first: [docs/HOW-IT-WORKS.md](docs/HOW-IT-WORKS.md) for the parts and commands, [docs/QUALITY.md](docs/QUALITY.md) before you touch a carpet, [CONTRIBUTING.md](CONTRIBUTING.md) for adding one, [docs/FAITHFUL.md](docs/FAITHFUL.md) for weaving after a real carpet: five to ten rounds of weaving and judging, always.
+Read first: [docs/HOW-IT-WORKS.md](docs/HOW-IT-WORKS.md) for the parts and commands, [docs/QUALITY.md](docs/QUALITY.md) before you touch a carpet, [CONTRIBUTING.md](CONTRIBUTING.md) for adding one, [docs/FAITHFUL.md](docs/FAITHFUL.md) for weaving after a real carpet: sharp shapes, a fresh maker and a fresh judge in every round, always.
 
 - Edit sources, not made files (table in HOW-IT-WORKS). Then `python3 tools/build.py`.
 - `python3 tools/check.py` must be clean before every commit.

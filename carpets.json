@@ -25826,6 +25826,38 @@
      "height": 2560,
      "bytes": 1728114,
      "made": "2026-12-31T14:45Z"
+    },
+    {
+     "n": 3,
+     "tone": {"en": "madder red and dark blue, in smooth lines", "fa": "سرخ روناسی و سرمه‌ای، با خط صاف"},
+     "differs": {
+      "en": "The carpet of number 1 read anew from its picture: every spray where it stands there, in the proportions of the real one.",
+      "fa": "همان قالی شمارهٔ ۱ که از نو از روی عکسش خوانده شده است: هر شاخه سر جای خودش و به اندازه‌های قالی واقعی."
+     },
+     "after": {
+      "en": "Drawn after the carpet on this page",
+      "fa": "کشیده‌شده از روی قالیِ این صفحه",
+      "url": "https://www.jozan.net/oriental-rugs-textiles/persian-rugs/kashan-rugs/manchester-kashan/"
+     },
+     "pile": "#8E3222",
+     "palette": [
+      {"role": "outline", "hex": "#221A1B"},
+      {"role": "field", "hex": "#BF4623"},
+      {"role": "second ground", "hex": "#1B2443"},
+      {"role": "first motif colour", "hex": "#CC9069"},
+      {"role": "second motif colour", "hex": "#2B4871"},
+      {"role": "third motif colour", "hex": "#4E6E8E"},
+      {"role": "stems and leaves", "hex": "#5E573C"},
+      {"role": "second leaf", "hex": "#74857A"},
+      {"role": "highlights", "hex": "#CDBB93"}
+     ],
+     "image": "images/kashan-manchester/kashan-manchester-3.webp",
+     "small": "images/small/kashan-manchester-3.webp",
+     "width": 3840,
+     "height": 2464,
+     "bytes": 1738272,
+     "made": "2027-01-01T04:00Z",
+     "ratio": 1.5583
     }
    ]
   },
@@ -26946,7 +26978,36 @@
      "width": 3840,
      "height": 2848,
      "bytes": 2171438,
-     "made": "2026-12-31T21:59Z"
+     "made": "2026-12-31T23:59Z"
+    },
+    {
+     "n": 5,
+     "tone": {"en": "soft ivory and madder, in smooth lines", "fa": "عاجی ملایم و روناسی، با خط صاف"},
+     "differs": {"en": "The same carpet as the one before, drawn with smooth lines instead of knots.", "fa": "همان قالی پیشین، این بار با خط صاف به جای گره."},
+     "after": {
+      "en": "Drawn after the carpet on this page",
+      "fa": "کشیده‌شده از روی قالیِ این صفحه",
+      "url": "https://www.knightsantiques.co.uk/528834/antique-abedeh-rug-with-zili-sultan-design-superb-soft-colours-circa-1900/"
+     },
+     "ratio": 1.3482,
+     "pile": "#4A211C",
+     "palette": [
+      {"role": "outline", "hex": "#1F1816"},
+      {"role": "field", "hex": "#C4AE85"},
+      {"role": "second ground", "hex": "#192840"},
+      {"role": "first motif colour", "hex": "#83382D"},
+      {"role": "second motif colour", "hex": "#91473D"},
+      {"role": "third motif colour", "hex": "#192840"},
+      {"role": "stems and leaves", "hex": "#252A26"},
+      {"role": "second leaf", "hex": "#30372F"},
+      {"role": "highlights", "hex": "#C4AE85"}
+     ],
+     "image": "images/abadeh/abadeh-5.webp",
+     "small": "images/small/abadeh-5.webp",
+     "width": 3840,
+     "height": 2848,
+     "bytes": 2833544,
+     "made": "2027-01-01T00:00Z"
     }
    ]
   },

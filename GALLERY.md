@@ -1,6 +1,6 @@
 # Gallery · نگارخانه
 
-219 designs, 896 carpets, in the order of the regions. Click a picture for the large one (3840×2560). All of them are new drawings after traditional types, not pictures of real carpets.
+219 designs, 898 carpets, in the order of the regions. Click a picture for the large one (3840×2560). All of them are new drawings after traditional types, not pictures of real carpets.
 
 [All types](types/README.md) · [Glossary](GLOSSARY.md) · [Home](README.md)
 
@@ -594,10 +594,10 @@
 
 **Manchester Kashan** · کاشان منچستر · `kashan-manchester`
 
-| brick red · سرخ آجری | crimson · لاکی |
-|:-:|:-:|
-| <a href="images/kashan-manchester/kashan-manchester-1.webp"><img src="images/small/kashan-manchester-1.webp" width="200" loading="lazy" alt="Manchester Kashan, brick red"></a> | <a href="images/kashan-manchester/kashan-manchester-2.webp"><img src="images/small/kashan-manchester-2.webp" width="200" loading="lazy" alt="Manchester Kashan, crimson"></a> |
-| [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/kashan-rugs/manchester-kashan/>) | [drawn after · کشیده از روی](<https://www.claremontrug.com/antique-oriental-rugs-carpets/persian/deep-red/manchester-kashan-antique-persian-rug-11121>) |
+| brick red · سرخ آجری | crimson · لاکی | madder red and dark blue, in smooth lines · سرخ روناسی و سرمه‌ای، با خط صاف |
+|:-:|:-:|:-:|
+| <a href="images/kashan-manchester/kashan-manchester-1.webp"><img src="images/small/kashan-manchester-1.webp" width="200" loading="lazy" alt="Manchester Kashan, brick red"></a> | <a href="images/kashan-manchester/kashan-manchester-2.webp"><img src="images/small/kashan-manchester-2.webp" width="200" loading="lazy" alt="Manchester Kashan, crimson"></a> | <a href="images/kashan-manchester/kashan-manchester-3.webp"><img src="images/small/kashan-manchester-3.webp" width="200" loading="lazy" alt="Manchester Kashan, madder red and dark blue, in smooth lines"></a> |
+| [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/kashan-rugs/manchester-kashan/>) | [drawn after · کشیده از روی](<https://www.claremontrug.com/antique-oriental-rugs-carpets/persian/deep-red/manchester-kashan-antique-persian-rug-11121>) | [drawn after · کشیده از روی](<https://www.jozan.net/oriental-rugs-textiles/persian-rugs/kashan-rugs/manchester-kashan/>) |
 
 ### [Mohtasham Kashan](types/kashan-mohtasham.md) · محتشم کاشان
 
@@ -1032,10 +1032,10 @@
 
 **Abadeh, Heybatlu and vases** · آباده (هیبت‌لو و گلدانی) · `abadeh`
 
-| navy and red · سرمه‌ای و سرخ | ivory · عاجی | soft ivory and madder · عاجی ملایم و روناسی |
-|:-:|:-:|:-:|
-| <a href="images/abadeh/abadeh-1.webp"><img src="images/small/abadeh-1.webp" width="200" loading="lazy" alt="Abadeh, Heybatlu and vases, navy and red"></a> | <a href="images/abadeh/abadeh-2.webp"><img src="images/small/abadeh-2.webp" width="200" loading="lazy" alt="Abadeh, Heybatlu and vases, ivory"></a> | <a href="images/abadeh/abadeh-4.webp"><img src="images/small/abadeh-4.webp" width="200" loading="lazy" alt="Abadeh, Heybatlu and vases, soft ivory and madder"></a> |
-| [drawn after · کشیده از روی](<https://knightsantiques.co.uk/983845/antique-abedeh-rug-with-tribal-design-outstanding-example-circa-1920/>) | [drawn after · کشیده از روی](<https://www.knightsantiques.co.uk/528834/antique-abedeh-rug-with-zili-sultan-design-superb-soft-colours-circa-1900/>) | [drawn after · کشیده از روی](<https://www.knightsantiques.co.uk/528834/antique-abedeh-rug-with-zili-sultan-design-superb-soft-colours-circa-1900/>) |
+| navy and red · سرمه‌ای و سرخ | ivory · عاجی | soft ivory and madder · عاجی ملایم و روناسی | soft ivory and madder, in smooth lines · عاجی ملایم و روناسی، با خط صاف |
+|:-:|:-:|:-:|:-:|
+| <a href="images/abadeh/abadeh-1.webp"><img src="images/small/abadeh-1.webp" width="200" loading="lazy" alt="Abadeh, Heybatlu and vases, navy and red"></a> | <a href="images/abadeh/abadeh-2.webp"><img src="images/small/abadeh-2.webp" width="200" loading="lazy" alt="Abadeh, Heybatlu and vases, ivory"></a> | <a href="images/abadeh/abadeh-4.webp"><img src="images/small/abadeh-4.webp" width="200" loading="lazy" alt="Abadeh, Heybatlu and vases, soft ivory and madder"></a> | <a href="images/abadeh/abadeh-5.webp"><img src="images/small/abadeh-5.webp" width="200" loading="lazy" alt="Abadeh, Heybatlu and vases, soft ivory and madder, in smooth lines"></a> |
+| [drawn after · کشیده از روی](<https://knightsantiques.co.uk/983845/antique-abedeh-rug-with-tribal-design-outstanding-example-circa-1920/>) | [drawn after · کشیده از روی](<https://www.knightsantiques.co.uk/528834/antique-abedeh-rug-with-zili-sultan-design-superb-soft-colours-circa-1900/>) | [drawn after · کشیده از روی](<https://www.knightsantiques.co.uk/528834/antique-abedeh-rug-with-zili-sultan-design-superb-soft-colours-circa-1900/>) | [drawn after · کشیده از روی](<https://www.knightsantiques.co.uk/528834/antique-abedeh-rug-with-zili-sultan-design-superb-soft-colours-circa-1900/>) |
 
 ### [Amaleh](types/amaleh.md) · عمله
 

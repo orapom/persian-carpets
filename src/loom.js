@@ -28,7 +28,14 @@ export const rng=s=>()=>{
   t=t+Math.imul(t^t>>>7,61|t)^t;
   return((t^t>>>14)>>>0)/4294967296
 };
-export const cnv=(w,h)=>{const c=document.createElement('canvas');c.width=w;c.height=h;return c},ctx=c=>c.getContext('2d',{willReadFrequently:true});
+/* a part woven by itself, much larger than the rest, may ask for sheets that no browser holds, and an empty one would be drawn in silence:
+   while `room(n, f)` is set, a sheet of more than n pixels is refused aloud. f: how many times larger than the sheet it is laid over; room(0) lifts it */
+let most=0;
+export let finer=1;
+export const room=(n,f=1)=>{most=n;finer=f};
+/* a measure that has to be whole pixels, u units or nearly. In a finer part it stays as large as it is on the sheet */
+export const whole=u=>max(1,round(u*K/finer))*finer/K;
+export const cnv=(w,h)=>{if(most&&(w*h>most||w>32e3||h>32e3))throw new RangeError('sheet too large');const c=document.createElement('canvas');c.width=w;c.height=h;return c},ctx=c=>c.getContext('2d',{willReadFrequently:true});
 export const hex=s=>[1,3,5].map(i=>parseInt(s.slice(i,i+2),16));
 
 /* --- dyes are mixed in OKLCH --- */
@@ -819,9 +826,9 @@ export function*weave(c,o={}){
   const w=c.width,h=c.height,g=ctx(c),d=o.d||1,kn=o.knot||max(2,round(1.35*d)),im=g.getImageData(0,0,w,h),src=new Uint32Array(im.data.buffer);
   yield;
   const o2=g.createImageData(w,h),out=new Uint32Array(o2.data.buffer),nx=ceil(w/kn)+2,ny=ceil(h/kn)+2,R=rng(o.seed||11),N=new Float32Array(nx),W0=new Float32Array(nx),J=new Int32Array(nx),fz=o.fuzz||max(1,round(d*.6));
-  // one knot: light on its head, shade where the next row begins, a parting between neighbours
-  const sh=[];
-  for(let y=0;y<kn;y++)for(let x=0;x<kn;x++)sh.push(1.045-.105*(y+.5)/kn*(y+.5)/kn*1.3-(x==kn-1?.035:0));
+  // one knot: light on its head, shade where the next row begins, a parting between neighbours; mesh below 1: a pile so dense and soft that single knots hardly show
+  const sh=[],ms=o.mesh??1;
+  for(let y=0;y<kn;y++)for(let x=0;x<kn;x++)sh.push(ms==1?1.045-.105*(y+.5)/kn*(y+.5)/kn*1.3-(x==kn-1?.035:0):1+ms*(.045-.1365*(y+.5)/kn*(y+.5)/kn));
   const wave=(n,f)=>{
     const a=Array.from({length:n+3},()=>R()*2-1);
     return t=>{t*=f;const i=floor(t)%n,q=t-floor(t),s=q*q*(3-2*q);return a[i]*(1-s)+a[i+1]*s}
@@ -847,7 +854,7 @@ export function*weave(c,o={}){
         Z^=Z>>>17;
         Z^=Z<<5;
         const e=(Z&1023)/1023;
-        N[i]=r0*(1+am*.065*lay(i*kn,y))*(.94+.12*e);
+        N[i]=r0*(1+am*.065*lay(i*kn,y))*(ms==1?.94+.12*e:1+ms*(.12*e-.06));
         J[i]=((Z>>>10&3)==0?fz:(Z>>>10&3)==1?-fz:0)+((Z>>>12&3)==0&&y>2*fz&&y<h-kn-2*fz?w*fz:(Z>>>12&3)==1&&y>2*fz&&y<h-kn-2*fz?-w*fz:0);
         if(worn){
           const X=i*kn/g2/3.2,Y=y/g2,a=floor(X),b=floor(Y),s=sm(X-a),t=sm(Y-b),H=(a,b)=>wa[(a*73+b*151)&511];
@@ -1291,15 +1298,17 @@ export const D={
    stays clear, and `edge` of the design draws the fringes there after the pile is made.
    knot: pixels to a knot; left out, it follows from the size, about 960 knots along the longer side at any size.
    fuzz: how many pixels a dye may run into its neighbour; left out, one at 3840, so that edges are equally fine from near and far.
+   view: [x, y, w, h] in pixels: only this part of the sheet is drawn, and left without a pile; page/near.js gives it one.
    The finished canvas is the last value of the generator. */
 export function* carpet(design, o = {}) {
   if (o.set) return yield* composed(design, o);
   const v = o.v || 0, width = o.width || 3840, height = o.height || 2560;
   const units = o.units || o.exact || 1100, k = max(width, height) / units, z = o.exact ? 1 : units / 1100, hem = o.inset && !o.bare ? HEM * z : 0;
-  const c = cnv(width, height), g = ctx(c), W = width / k, H = height / k, w = W - 2 * hem, h = H - 2 * hem, p = { ...design.dyes[v] };
+  const c = o.view ? cnv(o.view[2], o.view[3]) : cnv(width, height), g = ctx(c), W = width / k, H = height / k, w = W - 2 * hem, h = H - 2 * hem, p = { ...design.dyes[v] };
   // the centre, and the measures a design is set out from: L the heart of the carpet, W half of its medallion; full says that the whole carpet is shown, not a piece
   const at = { cx: w / 2 + (o.shift || 0), cy: h / 2, L: o.L || 165, W: o.W || 350, R: 264, seed: 4 + v, v, e: 1, full: o.full };
   K = k;
+  if (o.view) g.translate(-o.view[0], -o.view[1]);
   g.scale(k, k);
   g.fillStyle = p.g;
   if (!o.bare) g.fillRect(0, 0, W, H);
@@ -1328,6 +1337,8 @@ export function* carpet(design, o = {}) {
     g.restore();
   }
   if (!o.bare) yield* surround(g, W, H, p, o.frame || 0, z, o.as ?? v);
+  const ends = function* () { if (!o.bare || !design.edge) return; K = k; g.save(); g.setTransform(k, 0, 0, k, o.view ? -o.view[0] : 0, o.view ? -o.view[1] : 0); yield* design.edge(g, W, H, p, at); g.restore(); };      // fringes, cords and ends, thread by thread, without the pile
+  if (o.view) { yield* ends(); return c; }
   let shape;
   if (o.bare) {                                   // what the drawing leaves empty stays empty: the ground under the wool is only lent
     shape = cnv(width, height);
@@ -1337,14 +1348,14 @@ export function* carpet(design, o = {}) {
     g.globalCompositeOperation = 'source-over';
     yield;
   }
-  yield* weave(c, { grain: o.grain, d: k / 2, seed: 11 + v * 7 + round(units), knot: o.knot || max(1, round(max(width, height) / 960)), fuzz: o.fuzz || max(1, round(max(width, height) / 3840)) });
+  yield* weave(c, { grain: o.grain, mesh: o.mesh, abrash: o.abrash, d: k / 2, seed: 11 + v * 7 + round(units), knot: o.knot || max(1, round(max(width, height) / 960)), fuzz: o.fuzz || max(1, round(max(width, height) / 3840)) });
   if (o.bare) {
     g.save();
     g.setTransform(1, 0, 0, 1, 0, 0);
     g.globalCompositeOperation = 'destination-in';
     g.drawImage(shape, 0, 0);
     g.restore();
-    if (design.edge) { K = k; g.save(); g.setTransform(k, 0, 0, k, 0, 0); yield* design.edge(g, W, H, p, at); g.restore(); }      // fringes, cords and ends, thread by thread, without the pile
+    yield* ends();
   }
   return c;
 }
@@ -1356,9 +1367,10 @@ function* composed(design, o) {
   const f = s.frame && FRAMES[s.frame], z = s.z || 1, side = s.side != null, b = f ? f.wide : s.b, B = b * z;
   const run = side || f && !s.R ? s.h || 733 : 0, half = s.f || run / 2 - (f ? 0 : b), rh = run || 2 * half + (s.trim || 0) + (s.foot ?? (s.trim || 0));
   const h = 2 * (half + B + HEM), k = height / h, w = width / k, dx = s.dx || 0, tail = s.end ? s.end[1] * z : 0, X = w / 2 - B - HEM - tail, Y = half;
-  const e = s.e || (s.R ? s.R - dx : X), q = X / e, c = cnv(width, height), g = ctx(c), p = { ...design.dyes[v] };
+  const e = s.e || (s.R ? s.R - dx : X), q = X / e, c = o.view ? cnv(o.view[2], o.view[3]) : cnv(width, height), g = ctx(c), p = { ...design.dyes[v] };
   const at = { L: o.L || 165, W: o.W || 350, R: 264, seed: 4 + v, v, e: 1, whole: s.whole, out: s.out, wide: s.wide };
   K = k;
+  if (o.view) g.translate(-o.view[0], -o.view[1]);
   g.scale(k, k);
   g.fillStyle = p.g;
   g.fillRect(0, 0, w, h);
@@ -1447,7 +1459,8 @@ function* composed(design, o) {
     K = k;
   }
   yield* surround(g, w, h, p, 0, 1, v);
-  yield* weave(c, { grain: o.grain, d: k / 2, seed: 11 + v * 7 + round(w), knot: o.knot || max(1, round(width / 960)), fuzz: o.fuzz || max(1, round(width / 3840)) });
+  if (o.view) return c;
+  yield* weave(c, { grain: o.grain, mesh: o.mesh, abrash: o.abrash, d: k / 2, seed: 11 + v * 7 + round(w), knot: o.knot || max(1, round(width / 960)), fuzz: o.fuzz || max(1, round(width / 3840)) });
   if (!up) return c;
   const r = cnv(height, width), rg = ctx(r);      // a standing sheet: the same carpet, turned
   rg.transform(0, 1, -1, 0, height, 0);

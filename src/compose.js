@@ -233,10 +233,29 @@ const sheet = new Set(`hamadan-shahrbaf-5 kurdistan-old-1 kurdistan-old-3 kurdis
   tehran-vase-5 mashhad-amoghli-5 kizil-ayak-3 kizil-ayak-4 ferdows-arab-4 bijar-hexagon-5 bashir-clouds-5`.split(/\s+/));
 /* the carpets of src/real/, each by its number */
 const real = {
-  'saraband-6': { bare: 1, full: 1, exact: 5000, ratio: 1.422, knot: 1 },
+  'saraband-6': { bare: 1, full: 1, exact: 5000, ratio: 1.422, knot: 1, trim: { ends: [20 / 960, 20 / 960], web: [22 / 960, 22 / 960], side: 10 / 675, margin: 10 / 675 } },
   'abadeh-4': { bare: 1, full: 1, knot: 1, exact: 1100, ratio: 1.3482 },
+  'abadeh-5': { care: 1, bare: 1, full: 1, knot: 1, exact: 1100, ratio: 1.3482, mesh: .3, grain: 2.2, wool: { cm: [192, 147], ends: [15 / 1150, 24 / 1150], web: [20.5 / 1150, 29.5 / 1150], margin: 3.4 / 853, cord: 8.4 / 853, rows: 1110, across: 844, strands: 7, deep: 1.1, shine: .6, yarn: ['cw', 'c', 'w'], sure: 'DkS' } },
+  'kashan-manchester-3': { care: 1, bare: 1, full: 1, knot: 1, exact: 882, ratio: 1.5583, abrash: .55, wool: { cm: [200.7, 129.5], ends: [7 / 938, 7 / 938], side: 3 / 566, web: [8.2 / 938, 8.2 / 938], margin: 3 / 566, cord: 2.4 / 566, rows: 1316, across: 845, strands: 5, deep: .8, shine: 1, yarn: ['c', 'c', 'w'], sure: 'kS' } },
 };
+import { wool } from './wool.js';
+/* care: 1 on the line of a carpet above: it was made with care after one real carpet, design first and then its cloth. Only these have a cloth of their own (wool.js,
+   unless their line says it itself), and with it all that the page does with cloth: surfaces, lamp, turning, ruler, sample. All others stay as they were */
+export const careful = (id, v) => !!real[`${id}-${v + 1}`]?.care;
 export function plan(id, sch, v) {
+  const p = laid(id, sch, v);
+  if (!p.care) return p;
+  p.wool ||= woolOf(id, sch, v);
+  p.abrash ??= p.wool.abrash;
+  p.mesh ??= p.wool.cloth ? .25 : Math.min(1, .35 + p.wool.deep * .4);
+  return p;
+}
+/* what is known of the cloth of any carpet, also of those that do not wear it: for the page that explains cloths */
+export function woolOf(id, sch, v) {
+  const p = laid(id, sch, v);
+  return p.wool || (w => w && p.trim ? Object.assign(w, p.trim) : w)(wool(id, v + 1, p.ratio));
+}
+function laid(id, sch, v) {
   const r = real[`${id}-${v + 1}`];
   if (r) return { ...r };
   if (sheet.has(`${id}-${v + 1}`)) return { inset: 1, frame: 0, units: 694, full: 1, L: 168, W: 381 };

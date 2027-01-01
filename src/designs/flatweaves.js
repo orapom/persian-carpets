@@ -2,8 +2,8 @@
    Each entry: fa, en names; from the place; tone the colour of each variant; dyes one pot for each; draw a generator that
    draws the whole carpet, w×h units, set out from its centre o.cx, o.cy. o.v is the variant. */
 import {
-  D, K, P, PI, T, TAU, abs, ceil, cell, cnv, cos, ctx, dia, floor, hypot, ink, max, min, pick, rng, round, sin,
-  spr, tone, turn,
+  D, K, P, PI, T, TAU, abs, ceil, cell, cnv, cos, ctx, dia, finer, floor, hypot, ink, max, min, pick, rng, round, sin,
+  spr, tone, turn, whole,
 } from '../loom.js';
 
 const designs = {};
@@ -17,7 +17,7 @@ const spr=s=>s.trim().split(/\s+/),mir=s=>spr(s).map(r=>r+[...r].slice(0,-1).rev
 const vec=(W,H,L)=>{const O=Array.from({length:H},()=>Array(W).fill('.')),c=cnv(W,H),g=ctx(c);for(const[k,f]of L){g.setTransform(1,0,0,1,0,0);g.clearRect(0,0,W,H);g.translate(W/2,H/2);g.fillStyle=g.strokeStyle='#000';f(g);const d=g.getImageData(0,0,W,H).data;for(let i=0;i<W*H;i++)if(d[i*4+3]>120)O[i/W|0][i%W]=k}return O};
 /* the loom: a buffer of cells centred on cx,cy; X,Y are counted from that centre. turn: the carpet lies on its side */
 const loom=(g,w,h,p,o,u=2,turn=0)=>{if(h<w)o={...o,cy:h/2}; /* a lying carpet keeps its own middle; only along its length it follows the centre */
- const px=max(1,round(u*K)),U=px/K,l=ceil(o.cx/U),t=ceil(o.cy/U),NX=l+1+ceil((w-o.cx)/U),NY=t+1+ceil((h-o.cy)/U),buf=new Uint32Array(NX*NY),
+ const U=whole(u),k1=K/finer,l=ceil(o.cx/U),t=ceil(o.cy/U),NX=l+1+ceil((w-o.cx)/U),NY=t+1+ceil((h-o.cy)/U),buf=new Uint32Array(NX*NY),
   N=turn?NY:NX,M=turn?NX:NY,ox=turn?t:l,oy=turn?l:t,C={};
  for(const k of['k','f','g','t','u','d','a','b','c','s','t2','i']){const z=k=='t2'?'w':k;C[z]=num(p[k]);C[z+'1']=num(T(p[k],.055));C[z+'0']=C[z.toUpperCase()]=num(T(p[k],-.055))}
  const B={C,N,M,ox,oy,whole:!!o.full&&h/w>.5&&h/w<.9,R:[0,0,N-1,M-1],U};
@@ -48,7 +48,7 @@ const loom=(g,w,h,p,o,u=2,turn=0)=>{if(h<w)o={...o,cy:h/2}; /* a lying carpet ke
  /* the weft carries small shifts of dye (abrash); then the cells go to the canvas */
  B.end=(am=.05,warp=0,seed=7)=>{const n=warp?N:M,r=rng(seed),F=new Float32Array(n);let v=0,go=0,left=0;for(let i=0;i<n;i++){if(--left<0){left=4+r()*16;go=(r()*2-1)*am}v+=(go-v)*.4;F[i]=1+v+(r()-.5)*am*.35}
   const b8=new Uint8ClampedArray(buf.buffer);for(let y=0;y<M;y++)for(let x=0;x<N;x++){const i=at(x,y)*4,f=F[warp?x:y];b8[i]*=f;b8[i+1]*=f;b8[i+2]*=f;b8[i+3]=255}
-  const c=cnv(NX,NY);ctx(c).putImageData(new ImageData(b8,NX,NY),0,0);g.save();g.imageSmoothingEnabled=false;const X=round((o.cx-(l+.5)*U)*K)/K,Y=round((o.cy-(t+.5)*U)*K)/K;g.drawImage(c,X,Y,NX*U,NY*U);g.restore()};
+  const c=cnv(NX,NY);ctx(c).putImageData(new ImageData(b8,NX,NY),0,0);g.save();g.imageSmoothingEnabled=false;const X=round((o.cx-(l+.5)*U)*k1)/k1,Y=round((o.cy-(t+.5)*U)*k1)/k1;g.drawImage(c,X,Y,NX*U,NY*U);g.restore()};
  return B};
 const mid=(p,n)=>abs(p-(n-1)/2);
 /* the half-tone of the jajim: fine slanting lines of both colours */

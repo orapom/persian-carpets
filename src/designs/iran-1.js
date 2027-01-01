@@ -2,6 +2,8 @@
    City carpets of Isfahan, Nain, Kashan and Kerman, and the hunting carpets of the Safavid court.
    Each entry: fa, en names; from the place; tone the colour of each variant; dyes one pot for each; draw a generator that
    draws the whole carpet, w×h units, set out from its centre o.cx, o.cy. o.v is the variant. */
+import { add } from '../knots.js';
+import Rkashan_3 from '../real/kashan-manchester-3.js';
 import {
   D, K, P, PI, T, TAU, abs, along, atan2, bands, beads, ceil, cell, cnv, contour, cos, ctx, dot, field, floor, heart,
   hypot, ink, ivory, leaf, lotus, max, min, ogee, palmette, petal, play, rng, rosette, round,
@@ -1020,4 +1022,5 @@ function menorahB(g,w,k){at(g,0,w*.44,0,1,g=>menorah(g,w*.84,'#D9B25E',k,'#F1E5C
 function ink2(g,f,k){g.lineJoin='round';g.strokeStyle=k;g.lineWidth=1.8;g.stroke();g.fillStyle=f;g.fill()}
 }
 }
+add(designs, 'kashan-manchester', 3, Rkashan_3);
 export default designs;
