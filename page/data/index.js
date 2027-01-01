@@ -1329,7 +1329,7 @@ window.GUIDE={
 ["isfahan-davari","iran-1","isfahan-davari","داوری اصفهان","Davari of Isfahan","اصفهان","Isfahan",[[1,"هلویی","peach","pink","#DC9A80","#8E4A3E","#F0E2CC","#A03848"],[2,"آبی آسمانی","sky blue","blue","#DDE6E6","#3A5F7E","#F1E8D8","#C9707A"]]],
 ["nain-habibian","iran-1","nain-habibian","حبیبیان نایین","Habibian of Nain","نایین","Nain",[[1,"خاکستری سنگی","stone grey","dark","#E6DDC2","#6E7F92","#F4EFE0","#4F7FA8"],[2,"کرم","ivory","light","#EBE1B6","#5A6488","#F2EAD2","#2C3C78"]]],
 ["kashan-dabir","iran-1","kashan-dabir","دبیر کاشان","Dabir Kashan","کاشان","Kashan",[[1,"زرد کاهی","yellow","gold","#DCC47C","#8E6A2A","#EAD9A8","#A83238"],[2,"سرمه‌ای","navy","blue","#1B1C36","#1D1D30","#E8C9A0","#B8412E"]]],
-["kashan-manchester","iran-1","kashan-manchester","کاشان منچستر","Manchester Kashan","کاشان","Kashan",[[1,"سرخ آجری","brick red","orange","#B4432E","#8E3222","#D3A98C","#24407A"],[2,"لاکی","crimson","red","#A01E30","#7A1626","#E3C08A","#1F4470"]]],
+["kashan-manchester","iran-1","kashan-manchester","کاشان منچستر","Manchester Kashan","کاشان","Kashan",[[1,"سرخ آجری","brick red","orange","#B4432E","#8E3222","#D3A98C","#24407A"],[2,"لاکی","crimson","red","#A01E30","#7A1626","#E3C08A","#1F4470"],[3,"سرخ روناسی و سرمه‌ای، با خط صاف","madder red and dark blue, in smooth lines","red","#BF4623","#8E3222","#CC9069","#2B4871",0,1.5583]]],
 ["kerman-shawl","iran-1","kerman-shawl","کرمان ترمه‌ای","Kerman shawl design","کرمان","Kerman",[[1,"سبز کم‌رنگ","pale green","green","#D3D3A4","#7E9A7A","#EFE4BE","#B03A48"],[2,"کرم","cream","light","#D8CBA0","#7A6A4E","#EDE0B8","#A83A48"]]],
 ["kerman-american","iran-1","kerman-american","کرمان آمریکایی","American Kerman","کرمان و شهرک‌های پیرامون","Kerman and the towns around it",[[1,"کرم","cream","light","#EFE3CC","#5B7FA6","#F2DCCB","#D88A7E"],[2,"کرم و شرابی","cream and wine","light","#EDE2C8","#5A2430","#F0DCC0","#CB6F72"]]],
 ["safavid-hunting","iran-1","safavid-hunting","شکارگاه صفوی","Safavid hunting carpet","کاشان (وین) و احتمالاً تبریز (میلان)","Kashan (Vienna) and perhaps Tabriz (Milan)",[[1,"سالمونی","salmon","pink","#CF9A78","#8A2632","#EFE0C0","#A8283A"],[2,"سرمه‌ای","dark blue","blue","#1F2750","#1F2750","#EADCC0","#B8463A"]]],
@@ -1341,7 +1341,7 @@ window.GUIDE={
 ["shesh-boluki","iran-2","shesh-boluki","شش‌بلوکی (مرغ گردن‌دراز و گل‌های ردیفی)","Shesh Boluki, fowl and flower rows","فارس؛ سردسیر در شمال فارس، پیرامون اقلید و آباده","Fars; summer lands in the north of the province",[[1,"عاجی","ivory","light","#D9CBA6","#1B2C52","#D9986C","#AE2230"],[2,"آبی","blue","blue","#1C4460","#16304A","#E0B584","#A2302A"]]],
 ["arab-jinni","iran-2","arab-jinni","عرب جنی (آدمک‌ها و شیر و خورشید)","Arab Jinni, people and sun lions","دشت مرغاب؛ زمستان‌گاه احتمالی نزدیک فسا","The Morghab plain; possible winter lands near Fasa",[[1,"سرمه‌ای","deep blue","blue","#262246","#201A3A","#D9A060","#A8202C"],[2,"سیاه","black","dark","#1D1614","#2A1A16","#D07A4A","#A02C24"]]],
 ["baharlu","iran-2","baharlu","بهارلو (باغ پرندگان)","Baharlu, garden of birds","داراب و دشت‌های خاور فارس","Darab and the plains of eastern Fars",[[1,"سرمه‌ای تیره","night blue","dark","#1D2140","#1A1C36","#D48A72","#B0302C"],[2,"نیلی","indigo","blue","#22305E","#1B2450","#C27C5E","#A03426"]]],
-["abadeh","iran-2","abadeh","آباده (هیبت‌لو و گلدانی)","Abadeh, Heybatlu and vases","آباده، شمال فارس","Abadeh, northern Fars",[[1,"سرمه‌ای و سرخ","navy and red","blue","#1E2542","#1A1E3A","#CE8466","#A2302C"],[2,"عاجی","ivory","light","#E6D9B8","#5C2A48","#D98C78","#B8504A"],[4,"عاجی ملایم و روناسی","soft ivory and madder","light","#C4AE85","#4A211C","#83382D","#91473D",0,1.3482]]],
+["abadeh","iran-2","abadeh","آباده (هیبت‌لو و گلدانی)","Abadeh, Heybatlu and vases","آباده، شمال فارس","Abadeh, northern Fars",[[1,"سرمه‌ای و سرخ","navy and red","blue","#1E2542","#1A1E3A","#CE8466","#A2302C"],[2,"عاجی","ivory","light","#E6D9B8","#5C2A48","#D98C78","#B8504A"],[4,"عاجی ملایم و روناسی","soft ivory and madder","light","#C4AE85","#4A211C","#83382D","#91473D",0,1.3482],[5,"عاجی ملایم و روناسی، با خط صاف","soft ivory and madder, in smooth lines","light","#C4AE85","#4A211C","#83382D","#91473D",0,1.3482]]],
 ["chaleshtor","iran-2","chaleshtor","چالشتر (ترنج‌های پَرپَر)","Chaleshtor, petalled medallions","چالشتر، شمال شهرکرد","Chaleshtor, just north of Shahrekord",[[1,"روناسی","madder red","red","#A8242F","#5E121E","#E07480","#C93A4C"],[2,"زرشکی","crimson","red","#A01E30","#58101E","#E08484","#C43A4A"]]],
 ["saman","iran-2","saman","سامان (خشتی و ترنجی)","Saman, panels and medallion","سامان، شمال شهرکرد، نزدیک زاینده‌رود","Saman, north of Shahrekord, near the Zayandeh Rud",[[1,"عاجی و سرخ","ivory and red","light","#8F3A32","#5E1F1E","#E0988A","#A83234"],[2,"سرخ قهوه‌ای","brownish red","red","#86382E","#54201E","#DB9A82","#A23A34"]]],
 ["boldaji","iran-2","boldaji","بلداجی (خشت‌های شکسته)","Boldaji, angular panels","بلداجی، جنوب باختری بروجن","Boldaji, south-west of Borujen",[[1,"سبز سیر و سیاه","dark green and black","green","#17382F","#16302A","#D9826E","#A2362E"],[2,"یاقوتی و عاجی","ruby and ivory","red","#A81F3C","#4A1424","#E27C8C","#B02440"]]],
@@ -1366,14 +1366,14 @@ window.GUIDE={
 ["joshaqani-shrubs","classics","joshaqani","جوشقانی (بوته‌های شکسته)","Joshaqani, angular flowering shrubs","جوشقان، میان کاشان و اصفهان","Joshaqan, between Kashan and Isfahan",[[1,"آبی نفتی","petrol blue","turq","#14090B","#0B4356","#C08A3C","#B3162E"]]]
 ],
 "new":[
-"saraband-6",
+"kashan-manchester-3",
+"abadeh-5",
 "abadeh-4",
+"saraband-6",
 "isfahan-haghighi-1",
 "isfahan-ahmad-1",
 "isfahan-davari-1",
-"nain-habibian-1",
-"kashan-dabir-1",
-"kashan-manchester-1"
+"nain-habibian-1"
 ],
 "woven":1
 };

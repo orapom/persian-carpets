@@ -12241,6 +12241,21 @@
     "highlights": "#F2E2BE"
    }
   },
+  "kashan-manchester-3": {
+   "name": "Manchester Kashan, madder red and dark blue, in smooth lines",
+   "name_fa": "کاشان منچستر، سرخ روناسی و سرمه‌ای، با خط صاف",
+   "dyes": {
+    "outline": "#221A1B",
+    "field": "#BF4623",
+    "second-ground": "#1B2443",
+    "first-motif-colour": "#CC9069",
+    "second-motif-colour": "#2B4871",
+    "third-motif-colour": "#4E6E8E",
+    "stems-and-leaves": "#5E573C",
+    "second-leaf": "#74857A",
+    "highlights": "#CDBB93"
+   }
+  },
   "kerman-shawl-1": {
    "name": "Kerman shawl design, pale green",
    "name_fa": "کرمان ترمه‌ای، سبز کم‌رنگ",
@@ -12604,6 +12619,21 @@
   "abadeh-4": {
    "name": "Abadeh, Heybatlu and vases, soft ivory and madder",
    "name_fa": "آباده (هیبت‌لو و گلدانی)، عاجی ملایم و روناسی",
+   "dyes": {
+    "outline": "#1F1816",
+    "field": "#C4AE85",
+    "second-ground": "#192840",
+    "first-motif-colour": "#83382D",
+    "second-motif-colour": "#91473D",
+    "third-motif-colour": "#192840",
+    "stems-and-leaves": "#252A26",
+    "second-leaf": "#30372F",
+    "highlights": "#C4AE85"
+   }
+  },
+  "abadeh-5": {
+   "name": "Abadeh, Heybatlu and vases, soft ivory and madder, in smooth lines",
+   "name_fa": "آباده (هیبت‌لو و گلدانی)، عاجی ملایم و روناسی، با خط صاف",
    "dyes": {
     "outline": "#1F1816",
     "field": "#C4AE85",

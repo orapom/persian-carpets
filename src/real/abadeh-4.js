@@ -1,5 +1,5 @@
 /* abadeh-4, after one real carpet: https://www.knightsantiques.co.uk/528834/antique-abedeh-rug-with-zili-sultan-design-superb-soft-colours-circa-1900/ */
-import { TAU, abs, atan2, ceil, cnv, cos, floor, hypot, max, min, rng, round, sin } from '../loom.js';
+import { TAU, abs, atan2, ceil, cnv, cos, finer, floor, hypot, max, min, rng, round, sin } from '../loom.js';
 import { rows } from '../knots.js';
 
 /* ---------- Abadeh, the fourth: rows of vases with birds, one old carpet drawn figure by figure ----------
@@ -999,7 +999,7 @@ EE.EEEEEEEEEE....
     if (!near) { border(A); yield; }
     const m = g.getTransform(), k = hyp(m.a, m.b), PW = ceil(w * k) + 1, PH = ceil(h * k) + 1, Aw = lie ? h : w, Ah = lie ? w : h;
     const U = near ? max(Aw / 330, Ah / 470) * k : 0, ux = near ? U : Aw * k / (W + 2 * MX), uy = near ? U : Ah * k / (H + MT + MB);       // points of the picture to a knot
-    const t = cnv(PW, PH), q = t.getContext('2d', { willReadFrequently: true }), im = q.createImageData(PW, PH), D = new Uint32Array(im.data.buffer);
+    const seen = m.b || m.c ? [PW, PH] : [min(PW, g.canvas.width + 1), min(PH, g.canvas.height + 1)], t = cnv(...seen), q = t.getContext('2d', { willReadFrequently: true }), im = q.createImageData(...seen), D = new Uint32Array(im.data.buffer);
     // every knot its colour: the dye, the bath of its row, the wear of its place
     const R = rng(5), col = new Uint32Array(W * H), net = (a, b, s) => { const n = ceil(W / a) + 2, L = Float32Array.from({ length: n * (ceil(H / b) + 2) }, () => R() * 2 - 1); return (x, y) => { const u = x / a, v = y / b, i = floor(u), j = floor(v), p = u - i, q = v - j, c = j * n + i; return (L[c] * (1 - p) + L[c + 1] * p) * (1 - q) + (L[c + n] * (1 - p) + L[c + n + 1] * p) * q; }; };
     /* abrash: level bands of 3 to 25 rows, from whitish to yellow; many do not reach across but end at a place of their own */
@@ -1029,11 +1029,12 @@ EE.EEEEEEEEEE....
     for (let i = 1, a = col[0], z = W * H - 1; i < z; i++) { const c = col[i], d = col[i + 1], f = n => ((a >>> n & 255) + (d >>> n & 255) + (c >>> n & 255) * 12) / 14 | 0; col[i] = 255 << 24 | f(16) << 16 | f(8) << 8 | f(0); a = c; }
     yield;
     const wx = Float32Array.from({ length: H + MT + MB + 4 }, (_, y) => bent(y - (near ? 0 : MT))), wy = Float32Array.from({ length: W + 2 * MX + 4 }, (_, x) => dip(x - (near ? 0 : MX))), { dx, dy, li } = tuft();
-    const soften = min(ux, uy) < 2 ? 1 : 1.35, ox = near ? (W - Aw * k / ux) / 2 : 0, oy = near ? (H - Ah * k / uy) / 2 : 0, B = Aw * k, X0 = near ? 0 : MX, Y0 = near ? 0 : MT;
+    const soften = min(ux, uy) < 2 ? 1 : finer > 1 ? 2.6 : 1.35, ox = near ? (W - Aw * k / ux) / 2 : 0, oy = near ? (H - Ah * k / uy) / 2 : 0, B = Aw * k, X0 = near ? 0 : MX, Y0 = near ? 0 : MT;
     const x2 = near ? -99 : CORD - 1.2, x3 = near ? W + 99 : W - CORD + 1.2, y2 = near ? -99 : STRIP, y3 = near ? H + 99 : H - STRIP;                // the wool ends here
-    const even = near ? 0 : rowsOf(g.canvas), top = max(0, round(m.f));
-    for (let j = 0, i = 0; j < PH; j++) {
-      for (let a = 0; a < PW; a++, i++) {
+    const even = near || finer > 1 ? 0 : rowsOf(g.canvas), top = max(0, round(m.f));
+    const a0 = m.b || m.c ? 0 : max(0, -round(m.e)), j0 = m.b || m.c ? 0 : max(0, -round(m.f)), TW = t.width, TH = t.height;               // the corner of what is seen of it
+    for (let j = j0, i = 0; j < j0 + TH; j++) {
+      for (let a = a0; a < a0 + TW; a++, i++) {
         const x0 = (lie ? B - 1 - j : a) / ux + ox, y0 = (lie ? a : j) / uy + oy, x1 = x0 - X0 + wx[y0 < 0 ? 0 : y0 | 0], y9 = y0 - Y0 + wy[x0 < 0 ? 0 : x0 | 0], y1 = near || y9 > 85 ? y9 : y9 + hump[x0 < MX ? 0 : x0 - MX | 0] * (y9 < 0 ? 1 : 1 - y9 / 85);
         const h = ((y1 + 64) * 8 & 511) << 9 | (x1 + 64) * 8 & 511, X1 = x1 + dx[h], Y1 = y1 + dy[h];
         if (X1 < x2 || X1 >= x3 || Y1 < y2 || Y1 >= y3) continue;
@@ -1049,7 +1050,7 @@ EE.EEEEEEEEEE....
     }
     q.putImageData(im, 0, 0);
     g.save();
-    if (m.b || m.c) g.drawImage(t, 0, 0, PW / k, PH / k); else { g.setTransform(1, 0, 0, 1, round(m.e), round(m.f)); g.drawImage(t, 0, 0); }
+    if (m.b || m.c) g.drawImage(t, 0, 0, PW / k, PH / k); else { g.setTransform(1, 0, 0, 1, round(m.e) + a0, round(m.f) + j0); g.drawImage(t, 0, 0); }
     g.restore();
     yield;
   }
